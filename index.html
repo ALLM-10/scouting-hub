@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>scouting-hub — Résultats &amp; Classements</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="brand">scouting<span>-hub</span></div>
+      <span id="meta-updated" class="meta">Chargement...</span>
+    </div>
+
+    <div class="league-switch" role="tablist" aria-label="Championnats">
+      <button class="league-btn active" data-league="ligue1">Ligue 1</button>
+      <button class="league-btn" data-league="epl">Premier League</button>
+      <button class="league-btn" data-league="laliga">La Liga</button>
+      <button class="league-btn" data-league="seriea">Serie A</button>
+      <button class="league-btn" data-league="bundesliga">Bundesliga</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs" aria-label="Vues">
+      <button class="tab active" data-tab="standings">Classement</button>
+      <button class="tab" data-tab="matches">Résultats &amp; Calendrier</button>
+    </nav>
+
+    <!-- Onglet Classement -->
+    <section id="tab-standings" class="panel active">
+      <div class="card table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Club</th>
+              <th title="Matchs joués">MJ</th>
+              <th title="Victoires">V</th>
+              <th title="Nuls">N</th>
+              <th title="Défaites">D</th>
+              <th title="Buts pour">BP</th>
+              <th title="Buts contre">BC</th>
+              <th title="Différence de buts">Diff</th>
+              <th title="Points">Pts</th>
+              <th>Forme</th>
+            </tr>
+          </thead>
+          <tbody id="standings-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Onglet Résultats & Calendrier -->
+    <section id="tab-matches" class="panel">
+      <div class="filters card">
+        <label for="filter-matchday">Journée :</label>
+        <select id="filter-matchday">
+          <option value="all">Toutes</option>
+        </select>
+
+        <label for="filter-team">Club :</label>
+        <select id="filter-team">
+          <option value="all">Tous les clubs</option>
+        </select>
+
+        <label for="filter-status">État :</label>
+        <select id="filter-status">
+          <option value="all">Tous</option>
+          <option value="finished">Terminés</option>
+          <option value="scheduled">À venir</option>
+        </select>
+      </div>
+
+      <div id="matches-list" class="matches-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

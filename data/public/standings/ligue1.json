@@ -1,0 +1,362 @@
+[
+  {
+    "team": "Paris Saint-Germain",
+    "played": 14,
+    "won": 11,
+    "drawn": 2,
+    "lost": 1,
+    "gf": 31,
+    "ga": 12,
+    "gd": 19,
+    "penalty": 0,
+    "points": 35,
+    "form": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+    ],
+    "rank": 1
+  },
+  {
+    "team": "Olympique de Marseille",
+    "played": 14,
+    "won": 9,
+    "drawn": 0,
+    "lost": 5,
+    "gf": 29,
+    "ga": 18,
+    "gd": 11,
+    "penalty": 1,
+    "points": 26,
+    "form": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+    ],
+    "rank": 2
+  },
+  {
+    "team": "Paris FC",
+    "played": 14,
+    "won": 7,
+    "drawn": 3,
+    "lost": 4,
+    "gf": 21,
+    "ga": 13,
+    "gd": 8,
+    "penalty": 0,
+    "points": 24,
+    "form": [
+      "V",
+      "V",
+      "D",
+      "N",
+      "D"
+    ],
+    "rank": 3
+  },
+  {
+    "team": "Olympique Lyonnais",
+    "played": 14,
+    "won": 7,
+    "drawn": 2,
+    "lost": 5,
+    "gf": 20,
+    "ga": 15,
+    "gd": 5,
+    "penalty": 0,
+    "points": 23,
+    "form": [
+      "D",
+      "V",
+      "D",
+      "V",
+      "D"
+    ],
+    "rank": 4
+  },
+  {
+    "team": "AS Monaco",
+    "played": 14,
+    "won": 6,
+    "drawn": 5,
+    "lost": 3,
+    "gf": 21,
+    "ga": 18,
+    "gd": 3,
+    "penalty": 0,
+    "points": 23,
+    "form": [
+      "N",
+      "N",
+      "V",
+      "V",
+      "D"
+    ],
+    "rank": 5
+  },
+  {
+    "team": "Stade Rennais FC",
+    "played": 14,
+    "won": 7,
+    "drawn": 2,
+    "lost": 5,
+    "gf": 32,
+    "ga": 30,
+    "gd": 2,
+    "penalty": 0,
+    "points": 23,
+    "form": [
+      "D",
+      "N",
+      "D",
+      "V",
+      "V"
+    ],
+    "rank": 6
+  },
+  {
+    "team": "LOSC Lille",
+    "played": 14,
+    "won": 6,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 16,
+    "ga": 13,
+    "gd": 3,
+    "penalty": 0,
+    "points": 22,
+    "form": [
+      "V",
+      "D",
+      "D",
+      "N",
+      "D"
+    ],
+    "rank": 7
+  },
+  {
+    "team": "FC Lorient",
+    "played": 14,
+    "won": 6,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 14,
+    "ga": 11,
+    "gd": 3,
+    "penalty": 0,
+    "points": 22,
+    "form": [
+      "V",
+      "N",
+      "D",
+      "V",
+      "V"
+    ],
+    "rank": 8
+  },
+  {
+    "team": "Stade Brestois 29",
+    "played": 14,
+    "won": 6,
+    "drawn": 3,
+    "lost": 5,
+    "gf": 23,
+    "ga": 17,
+    "gd": 6,
+    "penalty": 0,
+    "points": 21,
+    "form": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "D"
+    ],
+    "rank": 9
+  },
+  {
+    "team": "RC Lens",
+    "played": 14,
+    "won": 6,
+    "drawn": 2,
+    "lost": 6,
+    "gf": 25,
+    "ga": 20,
+    "gd": 5,
+    "penalty": 0,
+    "points": 20,
+    "form": [
+      "D",
+      "N",
+      "V",
+      "D",
+      "V"
+    ],
+    "rank": 10
+  },
+  {
+    "team": "OGC Nice",
+    "played": 14,
+    "won": 6,
+    "drawn": 2,
+    "lost": 6,
+    "gf": 22,
+    "ga": 19,
+    "gd": 3,
+    "penalty": 0,
+    "points": 20,
+    "form": [
+      "V",
+      "D",
+      "V",
+      "D",
+      "D"
+    ],
+    "rank": 11
+  },
+  {
+    "team": "Toulouse FC",
+    "played": 14,
+    "won": 4,
+    "drawn": 6,
+    "lost": 4,
+    "gf": 20,
+    "ga": 20,
+    "gd": 0,
+    "penalty": 0,
+    "points": 18,
+    "form": [
+      "V",
+      "N",
+      "V",
+      "D",
+      "N"
+    ],
+    "rank": 12
+  },
+  {
+    "team": "Le Mans FC",
+    "played": 14,
+    "won": 3,
+    "drawn": 6,
+    "lost": 5,
+    "gf": 17,
+    "ga": 24,
+    "gd": -7,
+    "penalty": 0,
+    "points": 15,
+    "form": [
+      "N",
+      "V",
+      "V",
+      "N",
+      "D"
+    ],
+    "rank": 13
+  },
+  {
+    "team": "ESTAC Troyes",
+    "played": 14,
+    "won": 4,
+    "drawn": 2,
+    "lost": 8,
+    "gf": 13,
+    "ga": 24,
+    "gd": -11,
+    "penalty": 0,
+    "points": 14,
+    "form": [
+      "D",
+      "V",
+      "D",
+      "D",
+      "V"
+    ],
+    "rank": 14
+  },
+  {
+    "team": "RC Strasbourg Alsace",
+    "played": 14,
+    "won": 4,
+    "drawn": 1,
+    "lost": 9,
+    "gf": 21,
+    "ga": 27,
+    "gd": -6,
+    "penalty": 0,
+    "points": 13,
+    "form": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "D"
+    ],
+    "rank": 15
+  },
+  {
+    "team": "AJ Auxerre",
+    "played": 14,
+    "won": 3,
+    "drawn": 4,
+    "lost": 7,
+    "gf": 16,
+    "ga": 29,
+    "gd": -13,
+    "penalty": 0,
+    "points": 13,
+    "form": [
+      "D",
+      "N",
+      "D",
+      "N",
+      "N"
+    ],
+    "rank": 16
+  },
+  {
+    "team": "Angers SCO",
+    "played": 14,
+    "won": 3,
+    "drawn": 2,
+    "lost": 9,
+    "gf": 13,
+    "ga": 30,
+    "gd": -17,
+    "penalty": 0,
+    "points": 11,
+    "form": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "V"
+    ],
+    "rank": 17
+  },
+  {
+    "team": "Havre Athletic Club",
+    "played": 14,
+    "won": 2,
+    "drawn": 2,
+    "lost": 10,
+    "gf": 14,
+    "ga": 28,
+    "gd": -14,
+    "penalty": 0,
+    "points": 8,
+    "form": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "V"
+    ],
+    "rank": 18
+  }
+]
