@@ -44,6 +44,37 @@ TEAM_ALIASES: dict[str, str] = {
     "Hull": "Hull City",
     "Ipswich": "Ipswich Town",
     "Leeds": "Leeds United",
+        # La Liga
+    "Atlético Madrid": "Atletico Madrid",
+    "Atletico": "Atletico Madrid",
+    "Athletic": "Athletic Club",
+    "Betis": "Real Betis",
+    "Celta": "Celta Vigo",
+    "Espanyol": "RCD Espanyol",
+    "Rayo": "Rayo Vallecano",
+    "Sociedad": "Real Sociedad",
+    # Serie A
+    "Inter": "Inter Milan",
+    "Internazionale": "Inter Milan",
+    "AC Milan": "Milan",
+    "Hellas Verona": "Verona",
+    "Juve": "Juventus",
+    # Bundesliga
+    "Bayern": "Bayern Munich",
+    "Dortmund": "Borussia Dortmund",
+    "Gladbach": "Borussia Monchengladbach",
+    "M'gladbach": "Borussia Monchengladbach",
+    "Leverkusen": "Bayer Leverkusen",
+    "RB Leipzig": "Leipzig",
+    "Frankfurt": "Eintracht Frankfurt",
+    "Hoffenheim": "TSG Hoffenheim",
+    "Mainz": "FSV Mainz 05",
+    "Stuttgart": "VfB Stuttgart",
+    "Werder": "Werder Bremen",
+    "Wolfsburg": "VfL Wolfsburg",
+    "Köln": "FC Koln",
+    "FC Köln": "FC Koln",
+    "Schalke": "FC Schalke 04",
 }
 
 POINT_PENALTIES: dict[str, dict[str, int]] = {

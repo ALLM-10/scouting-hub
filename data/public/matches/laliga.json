@@ -1,0 +1,3422 @@
+[
+  {
+    "date": "2026-08-15",
+    "matchday": 1,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Getafe CF",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-15",
+    "matchday": 1,
+    "home_team": "Sevilla FC",
+    "away_team": "Rayo Vallecano",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-16",
+    "matchday": 1,
+    "home_team": "R. Racing Club",
+    "away_team": "Villarreal CF",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-16",
+    "matchday": 1,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Levante UD",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-17",
+    "matchday": 1,
+    "home_team": "RC Deportivo",
+    "away_team": "Elche CF",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-19",
+    "matchday": 1,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Málaga CF",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-20",
+    "matchday": 2,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Deportivo Alavés",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-21",
+    "matchday": 2,
+    "home_team": "Real Betis",
+    "away_team": "Real Sociedad",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-22",
+    "matchday": 2,
+    "home_team": "Athletic Club",
+    "away_team": "Sevilla FC",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-22",
+    "matchday": 2,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Real Madrid",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-22",
+    "matchday": 2,
+    "home_team": "Valencia CF",
+    "away_team": "Celta Vigo",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-23",
+    "matchday": 2,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Villarreal CF",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-23",
+    "matchday": 2,
+    "home_team": "Elche CF",
+    "away_team": "FC Barcelona",
+    "home_goals": 0,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-23",
+    "matchday": 2,
+    "home_team": "Getafe CF",
+    "away_team": "R. Racing Club",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-24",
+    "matchday": 2,
+    "home_team": "CA Osasuna",
+    "away_team": "Levante UD",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-24",
+    "matchday": 2,
+    "home_team": "Málaga CF",
+    "away_team": "RC Deportivo",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-25",
+    "matchday": 1,
+    "home_team": "Valencia CF",
+    "away_team": "Real Betis",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-26",
+    "matchday": 1,
+    "home_team": "Real Madrid",
+    "away_team": "Real Sociedad",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-27",
+    "matchday": 1,
+    "home_team": "Celta Vigo",
+    "away_team": "CA Osasuna",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-27",
+    "matchday": 1,
+    "home_team": "FC Barcelona",
+    "away_team": "Athletic Club",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-28",
+    "matchday": 3,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Villarreal CF",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-28",
+    "matchday": 3,
+    "home_team": "R. Racing Club",
+    "away_team": "Elche CF",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 3,
+    "home_team": "Levante UD",
+    "away_team": "Real Betis",
+    "home_goals": 5,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 3,
+    "home_team": "Real Sociedad",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 3,
+    "home_team": "Sevilla FC",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 3,
+    "home_team": "Celta Vigo",
+    "away_team": "Athletic Club",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 3,
+    "home_team": "RC Deportivo",
+    "away_team": "Valencia CF",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 3,
+    "home_team": "Real Madrid",
+    "away_team": "Málaga CF",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-31",
+    "matchday": 3,
+    "home_team": "CA Osasuna",
+    "away_team": "Getafe CF",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-31",
+    "matchday": 3,
+    "home_team": "FC Barcelona",
+    "away_team": "Rayo Vallecano",
+    "home_goals": 5,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-03",
+    "matchday": 6,
+    "home_team": "Real Sociedad",
+    "away_team": "Celta Vigo",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-04",
+    "matchday": 4,
+    "home_team": "Real Betis",
+    "away_team": "Real Madrid",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 4,
+    "home_team": "Athletic Club",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 4,
+    "home_team": "Rayo Vallecano",
+    "away_team": "R. Racing Club",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 4,
+    "home_team": "Villarreal CF",
+    "away_team": "RC Deportivo",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-06",
+    "matchday": 4,
+    "home_team": "Deportivo Alavés",
+    "away_team": "CA Osasuna",
+    "home_goals": 5,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-06",
+    "matchday": 4,
+    "home_team": "Málaga CF",
+    "away_team": "Levante UD",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-06",
+    "matchday": 4,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Sevilla FC",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-06",
+    "matchday": 4,
+    "home_team": "Valencia CF",
+    "away_team": "FC Barcelona",
+    "home_goals": 0,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-07",
+    "matchday": 4,
+    "home_team": "Elche CF",
+    "away_team": "Real Sociedad",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-07",
+    "matchday": 4,
+    "home_team": "Getafe CF",
+    "away_team": "Celta Vigo",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-11",
+    "matchday": 5,
+    "home_team": "Sevilla FC",
+    "away_team": "Valencia CF",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 5,
+    "home_team": "Athletic Club",
+    "away_team": "Elche CF",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 5,
+    "home_team": "CA Osasuna",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 5,
+    "home_team": "R. Racing Club",
+    "away_team": "Deportivo Alavés",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 5,
+    "home_team": "Real Madrid",
+    "away_team": "Rayo Vallecano",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-13",
+    "matchday": 5,
+    "home_team": "Celta Vigo",
+    "away_team": "Málaga CF",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-13",
+    "matchday": 5,
+    "home_team": "Getafe CF",
+    "away_team": "RC Deportivo",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-13",
+    "matchday": 5,
+    "home_team": "Levante UD",
+    "away_team": "FC Barcelona",
+    "home_goals": 2,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-13",
+    "matchday": 5,
+    "home_team": "Real Sociedad",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-14",
+    "matchday": 5,
+    "home_team": "Villarreal CF",
+    "away_team": "Real Betis",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-15",
+    "matchday": 6,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Valencia CF",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-15",
+    "matchday": 6,
+    "home_team": "Elche CF",
+    "away_team": "Real Madrid",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-15",
+    "matchday": 6,
+    "home_team": "Rayo Vallecano",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-16",
+    "matchday": 6,
+    "home_team": "Atlético de Madrid",
+    "away_team": "CA Osasuna",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-16",
+    "matchday": 6,
+    "home_team": "FC Barcelona",
+    "away_team": "R. Racing Club",
+    "home_goals": 7,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-16",
+    "matchday": 6,
+    "home_team": "RC Deportivo",
+    "away_team": "Sevilla FC",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-17",
+    "matchday": 6,
+    "home_team": "Málaga CF",
+    "away_team": "Villarreal CF",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-17",
+    "matchday": 6,
+    "home_team": "Real Betis",
+    "away_team": "Getafe CF",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-18",
+    "matchday": 7,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Elche CF",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 7,
+    "home_team": "Athletic Club",
+    "away_team": "Deportivo Alavés",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 7,
+    "home_team": "CA Osasuna",
+    "away_team": "Rayo Vallecano",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 7,
+    "home_team": "Celta Vigo",
+    "away_team": "R. Racing Club",
+    "home_goals": 5,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 7,
+    "home_team": "Sevilla FC",
+    "away_team": "FC Barcelona",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 7,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Real Madrid",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 7,
+    "home_team": "Getafe CF",
+    "away_team": "Málaga CF",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 7,
+    "home_team": "RC Deportivo",
+    "away_team": "Real Betis",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 7,
+    "home_team": "Valencia CF",
+    "away_team": "Real Sociedad",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 7,
+    "home_team": "Villarreal CF",
+    "away_team": "Levante UD",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-09",
+    "matchday": 8,
+    "home_team": "Málaga CF",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 8,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 8,
+    "home_team": "FC Barcelona",
+    "away_team": "Getafe CF",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 8,
+    "home_team": "Real Madrid",
+    "away_team": "Villarreal CF",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 8,
+    "home_team": "Elche CF",
+    "away_team": "Celta Vigo",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 8,
+    "home_team": "R. Racing Club",
+    "away_team": "Valencia CF",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 8,
+    "home_team": "Real Betis",
+    "away_team": "CA Osasuna",
+    "home_goals": 5,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 8,
+    "home_team": "Real Sociedad",
+    "away_team": "RC Deportivo",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-12",
+    "matchday": 8,
+    "home_team": "Levante UD",
+    "away_team": "Sevilla FC",
+    "home_goals": 3,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-16",
+    "matchday": 9,
+    "home_team": "RC Deportivo",
+    "away_team": "Levante UD",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 9,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 9,
+    "home_team": "Real Betis",
+    "away_team": "FC Barcelona",
+    "home_goals": 2,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 9,
+    "home_team": "Valencia CF",
+    "away_team": "Athletic Club",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 9,
+    "home_team": "Villarreal CF",
+    "away_team": "Elche CF",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 9,
+    "home_team": "CA Osasuna",
+    "away_team": "R. Racing Club",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 9,
+    "home_team": "Celta Vigo",
+    "away_team": "Deportivo Alavés",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 9,
+    "home_team": "Málaga CF",
+    "away_team": "Real Sociedad",
+    "home_goals": 2,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 9,
+    "home_team": "Real Madrid",
+    "away_team": "Sevilla FC",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-19",
+    "matchday": 9,
+    "home_team": "Getafe CF",
+    "away_team": "Rayo Vallecano",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 6,
+    "home_team": "Levante UD",
+    "away_team": "Athletic Club",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-23",
+    "matchday": 10,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Málaga CF",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 10,
+    "home_team": "Atlético de Madrid",
+    "away_team": "RC Deportivo",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 10,
+    "home_team": "R. Racing Club",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 10,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Elche CF",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 10,
+    "home_team": "Valencia CF",
+    "away_team": "Villarreal CF",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 10,
+    "home_team": "Athletic Club",
+    "away_team": "Getafe CF",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 10,
+    "home_team": "Celta Vigo",
+    "away_team": "Real Betis",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 10,
+    "home_team": "FC Barcelona",
+    "away_team": "Real Madrid",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 10,
+    "home_team": "Real Sociedad",
+    "away_team": "Levante UD",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-26",
+    "matchday": 10,
+    "home_team": "Sevilla FC",
+    "away_team": "CA Osasuna",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-30",
+    "matchday": 11,
+    "home_team": "Villarreal CF",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 11,
+    "home_team": "FC Barcelona",
+    "away_team": "Deportivo Alavés",
+    "home_goals": 6,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 11,
+    "home_team": "Levante UD",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 11,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Celta Vigo",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 11,
+    "home_team": "Real Betis",
+    "away_team": "Málaga CF",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-01",
+    "matchday": 11,
+    "home_team": "Athletic Club",
+    "away_team": "Real Sociedad",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-01",
+    "matchday": 11,
+    "home_team": "Elche CF",
+    "away_team": "Valencia CF",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-01",
+    "matchday": 11,
+    "home_team": "Getafe CF",
+    "away_team": "Sevilla FC",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-01",
+    "matchday": 11,
+    "home_team": "R. Racing Club",
+    "away_team": "Real Madrid",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-02",
+    "matchday": 11,
+    "home_team": "RC Deportivo",
+    "away_team": "CA Osasuna",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-06",
+    "matchday": 12,
+    "home_team": "Sevilla FC",
+    "away_team": "Deportivo Alavés",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 12,
+    "home_team": "CA Osasuna",
+    "away_team": "Athletic Club",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 12,
+    "home_team": "Málaga CF",
+    "away_team": "R. Racing Club",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 12,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "RC Deportivo",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 12,
+    "home_team": "Valencia CF",
+    "away_team": "Real Madrid",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 12,
+    "home_team": "Atlético de Madrid",
+    "away_team": "FC Barcelona",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 12,
+    "home_team": "Celta Vigo",
+    "away_team": "Levante UD",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 12,
+    "home_team": "Elche CF",
+    "away_team": "Real Betis",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 12,
+    "home_team": "Real Sociedad",
+    "away_team": "Rayo Vallecano",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 12,
+    "home_team": "Villarreal CF",
+    "away_team": "Getafe CF",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-20",
+    "matchday": 13,
+    "home_team": "Athletic Club",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 13,
+    "home_team": "Deportivo Alavés",
+    "away_team": "RC Deportivo",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 13,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Valencia CF",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 13,
+    "home_team": "Real Madrid",
+    "away_team": "Celta Vigo",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 13,
+    "home_team": "Sevilla FC",
+    "away_team": "Real Betis",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-22",
+    "matchday": 13,
+    "home_team": "CA Osasuna",
+    "away_team": "Málaga CF",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-22",
+    "matchday": 13,
+    "home_team": "FC Barcelona",
+    "away_team": "Villarreal CF",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-22",
+    "matchday": 13,
+    "home_team": "Getafe CF",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-22",
+    "matchday": 13,
+    "home_team": "R. Racing Club",
+    "away_team": "Real Sociedad",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-23",
+    "matchday": 13,
+    "home_team": "Levante UD",
+    "away_team": "Elche CF",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-27",
+    "matchday": 14,
+    "home_team": "Levante UD",
+    "away_team": "R. Racing Club",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 14,
+    "home_team": "Elche CF",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 14,
+    "home_team": "Málaga CF",
+    "away_team": "Athletic Club",
+    "home_goals": 3,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 14,
+    "home_team": "Real Betis",
+    "away_team": "Rayo Vallecano",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 14,
+    "home_team": "Real Madrid",
+    "away_team": "Deportivo Alavés",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 14,
+    "home_team": "Celta Vigo",
+    "away_team": "Villarreal CF",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 14,
+    "home_team": "RC Deportivo",
+    "away_team": "FC Barcelona",
+    "home_goals": 1,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 14,
+    "home_team": "Real Sociedad",
+    "away_team": "Sevilla FC",
+    "home_goals": 2,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 14,
+    "home_team": "Valencia CF",
+    "away_team": "CA Osasuna",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-30",
+    "matchday": 14,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Getafe CF",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 23,
+    "home_team": "FC Barcelona",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 23,
+    "home_team": "Real Sociedad",
+    "away_team": "Real Madrid",
+    "home_goals": 0,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-04",
+    "matchday": 15,
+    "home_team": "Deportivo Alavés",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 15,
+    "home_team": "FC Barcelona",
+    "away_team": "Celta Vigo",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 15,
+    "home_team": "R. Racing Club",
+    "away_team": "RC Deportivo",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 15,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Levante UD",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 15,
+    "home_team": "Villarreal CF",
+    "away_team": "Real Sociedad",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 15,
+    "home_team": "Athletic Club",
+    "away_team": "Real Madrid",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 15,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Real Betis",
+    "home_goals": 5,
+    "away_goals": 6,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 15,
+    "home_team": "CA Osasuna",
+    "away_team": "Elche CF",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 15,
+    "home_team": "Getafe CF",
+    "away_team": "Valencia CF",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-07",
+    "matchday": 15,
+    "home_team": "Sevilla FC",
+    "away_team": "Málaga CF",
+    "home_goals": 6,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 8,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Athletic Club",
+    "home_goals": 0,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-11",
+    "matchday": 16,
+    "home_team": "Elche CF",
+    "away_team": "Sevilla FC",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 16,
+    "home_team": "Levante UD",
+    "away_team": "Deportivo Alavés",
+    "home_goals": 3,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 16,
+    "home_team": "Málaga CF",
+    "away_team": "FC Barcelona",
+    "home_goals": 0,
+    "away_goals": 6,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 16,
+    "home_team": "Real Betis",
+    "away_team": "R. Racing Club",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 16,
+    "home_team": "Villarreal CF",
+    "away_team": "Rayo Vallecano",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 16,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Valencia CF",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 16,
+    "home_team": "RC Deportivo",
+    "away_team": "Athletic Club",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 16,
+    "home_team": "Real Madrid",
+    "away_team": "CA Osasuna",
+    "home_goals": 5,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 16,
+    "home_team": "Real Sociedad",
+    "away_team": "Getafe CF",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-14",
+    "matchday": 16,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Celta Vigo",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 17,
+    "home_team": "CA Osasuna",
+    "away_team": "Villarreal CF",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 17,
+    "home_team": "FC Barcelona",
+    "away_team": "Real Sociedad",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 17,
+    "home_team": "Sevilla FC",
+    "away_team": "R. Racing Club",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 17,
+    "home_team": "Valencia CF",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 17,
+    "home_team": "Celta Vigo",
+    "away_team": "Atlético de Madrid",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 17,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Elche CF",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 17,
+    "home_team": "Getafe CF",
+    "away_team": "Levante UD",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 17,
+    "home_team": "RC Deportivo",
+    "away_team": "Real Madrid",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 17,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Málaga CF",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-21",
+    "matchday": 17,
+    "home_team": "Athletic Club",
+    "away_team": "Real Betis",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 18,
+    "home_team": "Levante UD",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 18,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 18,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 18,
+    "home_team": "Real Sociedad",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-03",
+    "matchday": 18,
+    "home_team": "Celta Vigo",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-03",
+    "matchday": 18,
+    "home_team": "Málaga CF",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-03",
+    "matchday": 18,
+    "home_team": "R. Racing Club",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-03",
+    "matchday": 18,
+    "home_team": "Real Madrid",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-03",
+    "matchday": 18,
+    "home_team": "Villarreal CF",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-04",
+    "matchday": 18,
+    "home_team": "Real Betis",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-08",
+    "matchday": 19,
+    "home_team": "Elche CF",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 19,
+    "home_team": "Atlético de Madrid",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 19,
+    "home_team": "RC Deportivo",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 19,
+    "home_team": "Real Madrid",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 19,
+    "home_team": "Valencia CF",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-10",
+    "matchday": 19,
+    "home_team": "Athletic Club",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-10",
+    "matchday": 19,
+    "home_team": "CA Osasuna",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-10",
+    "matchday": 19,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-10",
+    "matchday": 19,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-11",
+    "matchday": 19,
+    "home_team": "Sevilla FC",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "Celta Vigo",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "FC Barcelona",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "Getafe CF",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "Levante UD",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "Málaga CF",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "R. Racing Club",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "Real Betis",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 20,
+    "home_team": "Villarreal CF",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "Athletic Club",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "Deportivo Alavés",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "Elche CF",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "Getafe CF",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "R. Racing Club",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "RC Deportivo",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "Real Madrid",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "Real Sociedad",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 21,
+    "home_team": "Valencia CF",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "Atlético de Madrid",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "CA Osasuna",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "Celta Vigo",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "FC Barcelona",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "Levante UD",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "Málaga CF",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "Real Betis",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "Sevilla FC",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 22,
+    "home_team": "Villarreal CF",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 23,
+    "home_team": "Athletic Club",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 23,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 23,
+    "home_team": "Elche CF",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 23,
+    "home_team": "Getafe CF",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 23,
+    "home_team": "RC Deportivo",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 23,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 23,
+    "home_team": "Real Betis",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 23,
+    "home_team": "Valencia CF",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "CA Osasuna",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "Celta Vigo",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "Elche CF",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "Levante UD",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "R. Racing Club",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "Real Madrid",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "Real Sociedad",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "Sevilla FC",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "Valencia CF",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 24,
+    "home_team": "Villarreal CF",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "Athletic Club",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "Deportivo Alavés",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "FC Barcelona",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "Málaga CF",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "RC Deportivo",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "Sevilla FC",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 25,
+    "home_team": "Villarreal CF",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "Athletic Club",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "CA Osasuna",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "Celta Vigo",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "Getafe CF",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "Levante UD",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "Málaga CF",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "R. Racing Club",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "Real Betis",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "Real Madrid",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 26,
+    "home_team": "Real Sociedad",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "Elche CF",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "FC Barcelona",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "RC Deportivo",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "Rayo Vallecano",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "Sevilla FC",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "Valencia CF",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-07",
+    "matchday": 27,
+    "home_team": "Villarreal CF",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "Athletic Club",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "CA Osasuna",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "Elche CF",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "FC Barcelona",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "Getafe CF",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "Málaga CF",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "R. Racing Club",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "Real Betis",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-14",
+    "matchday": 28,
+    "home_team": "Real Madrid",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "Celta Vigo",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "Levante UD",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "R. Racing Club",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "Rayo Vallecano",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "Real Sociedad",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "Sevilla FC",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "Valencia CF",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-21",
+    "matchday": 29,
+    "home_team": "Villarreal CF",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "Athletic Club",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "Elche CF",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "FC Barcelona",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "Getafe CF",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "Levante UD",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "Málaga CF",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "RC Deportivo",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "Real Betis",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "Real Madrid",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-04",
+    "matchday": 30,
+    "home_team": "Real Sociedad",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "CA Osasuna",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "Celta Vigo",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "R. Racing Club",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "Sevilla FC",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "Valencia CF",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-11",
+    "matchday": 31,
+    "home_team": "Villarreal CF",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "Elche CF",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "FC Barcelona",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "Getafe CF",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "Levante UD",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "Málaga CF",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "RC Deportivo",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "Real Betis",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-18",
+    "matchday": 32,
+    "home_team": "Real Sociedad",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "Athletic Club",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "CA Osasuna",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "Celta Vigo",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "Getafe CF",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "R. Racing Club",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "Real Madrid",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "Sevilla FC",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "Valencia CF",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-21",
+    "matchday": 33,
+    "home_team": "Villarreal CF",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "Celta Vigo",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "Elche CF",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "FC Barcelona",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "Levante UD",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "Málaga CF",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "RC Deportivo",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "Real Betis",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-02",
+    "matchday": 34,
+    "home_team": "Real Sociedad",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "Athletic Club",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "CA Osasuna",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "Getafe CF",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "R. Racing Club",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "Rayo Vallecano",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "Real Betis",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "Real Madrid",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "Valencia CF",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-09",
+    "matchday": 35,
+    "home_team": "Villarreal CF",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "CA Osasuna",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "Elche CF",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "Levante UD",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "Málaga CF",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "RC Deportivo",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "Real Madrid",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "Real Sociedad",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-16",
+    "matchday": 36,
+    "home_team": "Sevilla FC",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Atlético de Madrid",
+    "away_team": "Athletic Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Celta Vigo",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Deportivo Alavés",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "FC Barcelona",
+    "away_team": "Málaga CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "R. Racing Club",
+    "away_team": "Levante UD",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "RC Deportivo",
+    "away_team": "RCD Espanyol de Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Rayo Vallecano",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Sevilla FC",
+    "away_team": "Getafe CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Valencia CF",
+    "away_team": "Elche CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Villarreal CF",
+    "away_team": "CA Osasuna",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Athletic Club",
+    "away_team": "Rayo Vallecano",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "CA Osasuna",
+    "away_team": "Valencia CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Elche CF",
+    "away_team": "R. Racing Club",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Getafe CF",
+    "away_team": "FC Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Levante UD",
+    "away_team": "Celta Vigo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Málaga CF",
+    "away_team": "Sevilla FC",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "RCD Espanyol de Barcelona",
+    "away_team": "Deportivo Alavés",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Real Betis",
+    "away_team": "Atlético de Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Real Madrid",
+    "away_team": "RC Deportivo",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Real Sociedad",
+    "away_team": "Villarreal CF",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  }
+]

@@ -1,0 +1,2756 @@
+[
+  {
+    "date": "2026-08-28",
+    "matchday": 1,
+    "home_team": "FC Bayern München",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 5,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 1,
+    "home_team": "1. FC Köln",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 1,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": 3,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 1,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "SC Paderborn 07",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 1,
+    "home_team": "Borussia Dortmund",
+    "away_team": "Hamburger SV",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 1,
+    "home_team": "Leipzig",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 1,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 1,
+    "home_team": "FC Augsburg",
+    "away_team": "FC Schalke 04",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 1,
+    "home_team": "SC Freiburg",
+    "away_team": "SV Werder Bremen",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-04",
+    "matchday": 2,
+    "home_team": "VfB Stuttgart",
+    "away_team": "1. FC Köln",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 2,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 2,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": 3,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 2,
+    "home_team": "FC Schalke 04",
+    "away_team": "FC Bayern München",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 2,
+    "home_team": "SC Paderborn 07",
+    "away_team": "SC Freiburg",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 2,
+    "home_team": "SV Werder Bremen",
+    "away_team": "Leipzig",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 2,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-06",
+    "matchday": 2,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "FC Augsburg",
+    "home_goals": 1,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-06",
+    "matchday": 2,
+    "home_team": "Hamburger SV",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": 0,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-11",
+    "matchday": 3,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "FC Schalke 04",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 3,
+    "home_team": "1. FC Köln",
+    "away_team": "SV Werder Bremen",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 3,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 3,
+    "home_team": "Borussia Dortmund",
+    "away_team": "SC Paderborn 07",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 3,
+    "home_team": "FC Augsburg",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 3,
+    "home_team": "SC Freiburg",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": 5,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 3,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-13",
+    "matchday": 3,
+    "home_team": "Leipzig",
+    "away_team": "Hamburger SV",
+    "home_goals": 5,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-13",
+    "matchday": 3,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "FC Bayern München",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-18",
+    "matchday": 4,
+    "home_team": "FC Bayern München",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": 7,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 4,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": 3,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 4,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "SC Freiburg",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 4,
+    "home_team": "Hamburger SV",
+    "away_team": "1. FC Köln",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 4,
+    "home_team": "SV Werder Bremen",
+    "away_team": "FC Augsburg",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 4,
+    "home_team": "VfB Stuttgart",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 4,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "Leipzig",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 4,
+    "home_team": "FC Schalke 04",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 4,
+    "home_team": "SC Paderborn 07",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-09",
+    "matchday": 5,
+    "home_team": "Borussia Dortmund",
+    "away_team": "SV Werder Bremen",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 5,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 5,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": 3,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 5,
+    "home_team": "FC Augsburg",
+    "away_team": "FC Bayern München",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 5,
+    "home_team": "Leipzig",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": 6,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 5,
+    "home_team": "SC Paderborn 07",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 5,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "Hamburger SV",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 5,
+    "home_team": "1. FC Köln",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 5,
+    "home_team": "SC Freiburg",
+    "away_team": "FC Schalke 04",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-16",
+    "matchday": 6,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "1. FC Köln",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 6,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 6,
+    "home_team": "FC Bayern München",
+    "away_team": "Leipzig",
+    "home_goals": 6,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 6,
+    "home_team": "FC Schalke 04",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 6,
+    "home_team": "Hamburger SV",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 6,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "FC Augsburg",
+    "home_goals": 4,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 6,
+    "home_team": "SV Werder Bremen",
+    "away_team": "SC Paderborn 07",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 6,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "SC Freiburg",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 6,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-23",
+    "matchday": 7,
+    "home_team": "VfB Stuttgart",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 7,
+    "home_team": "1. FC Köln",
+    "away_team": "FC Schalke 04",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 7,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "SV Werder Bremen",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 7,
+    "home_team": "Borussia Dortmund",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 7,
+    "home_team": "FC Augsburg",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 7,
+    "home_team": "Leipzig",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 7,
+    "home_team": "SC Paderborn 07",
+    "away_team": "Hamburger SV",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 7,
+    "home_team": "SC Freiburg",
+    "away_team": "FC Bayern München",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 7,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-30",
+    "matchday": 8,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 8,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 2,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 8,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "SC Paderborn 07",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 8,
+    "home_team": "FC Augsburg",
+    "away_team": "SC Freiburg",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 8,
+    "home_team": "FC Bayern München",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 8,
+    "home_team": "FC Schalke 04",
+    "away_team": "Leipzig",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 8,
+    "home_team": "SV Werder Bremen",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-01",
+    "matchday": 8,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "1. FC Köln",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-01",
+    "matchday": 8,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Hamburger SV",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-06",
+    "matchday": 9,
+    "home_team": "Hamburger SV",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 9,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "FC Bayern München",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 9,
+    "home_team": "Borussia Dortmund",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 9,
+    "home_team": "Leipzig",
+    "away_team": "FC Augsburg",
+    "home_goals": 5,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 9,
+    "home_team": "SC Paderborn 07",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 9,
+    "home_team": "VfB Stuttgart",
+    "away_team": "SV Werder Bremen",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 9,
+    "home_team": "1. FC Köln",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 9,
+    "home_team": "SC Freiburg",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 9,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "FC Schalke 04",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-20",
+    "matchday": 10,
+    "home_team": "FC Bayern München",
+    "away_team": "1. FC Köln",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 10,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "Leipzig",
+    "home_goals": 1,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 10,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "SC Paderborn 07",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 10,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 10,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 10,
+    "home_team": "FC Schalke 04",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 10,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "SC Freiburg",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-22",
+    "matchday": 10,
+    "home_team": "FC Augsburg",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-22",
+    "matchday": 10,
+    "home_team": "SV Werder Bremen",
+    "away_team": "Hamburger SV",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-27",
+    "matchday": 11,
+    "home_team": "SV Werder Bremen",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": 3,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 11,
+    "home_team": "1. FC Köln",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": 5,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 11,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 11,
+    "home_team": "Hamburger SV",
+    "away_team": "FC Bayern München",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 11,
+    "home_team": "SC Paderborn 07",
+    "away_team": "FC Schalke 04",
+    "home_goals": 8,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 11,
+    "home_team": "VfB Stuttgart",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 11,
+    "home_team": "Borussia Dortmund",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 11,
+    "home_team": "SC Freiburg",
+    "away_team": "Leipzig",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 11,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "FC Augsburg",
+    "home_goals": 0,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-04",
+    "matchday": 12,
+    "home_team": "FC Bayern München",
+    "away_team": "SC Paderborn 07",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 12,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "Hamburger SV",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 12,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 12,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "SV Werder Bremen",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 12,
+    "home_team": "FC Augsburg",
+    "away_team": "1. FC Köln",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 12,
+    "home_team": "Leipzig",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 12,
+    "home_team": "SC Freiburg",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 12,
+    "home_team": "FC Schalke 04",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 12,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 5,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-11",
+    "matchday": 13,
+    "home_team": "Hamburger SV",
+    "away_team": "FC Schalke 04",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 13,
+    "home_team": "1. FC Köln",
+    "away_team": "Leipzig",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 13,
+    "home_team": "Borussia Dortmund",
+    "away_team": "FC Augsburg",
+    "home_goals": 4,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 13,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 13,
+    "home_team": "SC Paderborn 07",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": 1,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 13,
+    "home_team": "VfB Stuttgart",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 13,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "SC Freiburg",
+    "home_goals": 1,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 13,
+    "home_team": "SV Werder Bremen",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 13,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "FC Bayern München",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-18",
+    "matchday": 14,
+    "home_team": "FC Bayern München",
+    "away_team": "SV Werder Bremen",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 14,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "1. FC Köln",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 14,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 14,
+    "home_team": "FC Augsburg",
+    "away_team": "SC Paderborn 07",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 14,
+    "home_team": "Leipzig",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 14,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "Hamburger SV",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 14,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": 1,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 14,
+    "home_team": "FC Schalke 04",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 14,
+    "home_team": "SC Freiburg",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2027-01-08",
+    "matchday": 15,
+    "home_team": "Borussia Dortmund",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 15,
+    "home_team": "1. FC Köln",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 15,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 15,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 15,
+    "home_team": "SC Paderborn 07",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 15,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-09",
+    "matchday": 15,
+    "home_team": "VfB Stuttgart",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-10",
+    "matchday": 15,
+    "home_team": "Hamburger SV",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-10",
+    "matchday": 15,
+    "home_team": "SV Werder Bremen",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-12",
+    "matchday": 16,
+    "home_team": "1. FC Köln",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-12",
+    "matchday": 16,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-12",
+    "matchday": 16,
+    "home_team": "FC Augsburg",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-12",
+    "matchday": 16,
+    "home_team": "Leipzig",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-13",
+    "matchday": 16,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-13",
+    "matchday": 16,
+    "home_team": "FC Bayern München",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-13",
+    "matchday": 16,
+    "home_team": "SC Freiburg",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-13",
+    "matchday": 16,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-14",
+    "matchday": 16,
+    "home_team": "FC Schalke 04",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-15",
+    "matchday": 17,
+    "home_team": "VfB Stuttgart",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 17,
+    "home_team": "Borussia Dortmund",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 17,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 17,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 17,
+    "home_team": "Hamburger SV",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 17,
+    "home_team": "SC Paderborn 07",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 17,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 17,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 17,
+    "home_team": "SV Werder Bremen",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-22",
+    "matchday": 18,
+    "home_team": "SV Werder Bremen",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 18,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 18,
+    "home_team": "FC Schalke 04",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 18,
+    "home_team": "Hamburger SV",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 18,
+    "home_team": "SC Paderborn 07",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 18,
+    "home_team": "VfB Stuttgart",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 18,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 18,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 18,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-29",
+    "matchday": 19,
+    "home_team": "FC Augsburg",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 19,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 19,
+    "home_team": "FC Bayern München",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 19,
+    "home_team": "Leipzig",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 19,
+    "home_team": "SC Freiburg",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 19,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 19,
+    "home_team": "1. FC Köln",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 19,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 19,
+    "home_team": "Borussia Dortmund",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-05",
+    "matchday": 20,
+    "home_team": "SV Werder Bremen",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 20,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 20,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 20,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 20,
+    "home_team": "FC Schalke 04",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 20,
+    "home_team": "Hamburger SV",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 20,
+    "home_team": "VfB Stuttgart",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 20,
+    "home_team": "FC Bayern München",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 20,
+    "home_team": "SC Paderborn 07",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-12",
+    "matchday": 21,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-13",
+    "matchday": 21,
+    "home_team": "1. FC Köln",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-13",
+    "matchday": 21,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-13",
+    "matchday": 21,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-13",
+    "matchday": 21,
+    "home_team": "Borussia Dortmund",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-13",
+    "matchday": 21,
+    "home_team": "Leipzig",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-13",
+    "matchday": 21,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 21,
+    "home_team": "FC Augsburg",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-14",
+    "matchday": 21,
+    "home_team": "SC Freiburg",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-19",
+    "matchday": 22,
+    "home_team": "FC Schalke 04",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 22,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 22,
+    "home_team": "FC Bayern München",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 22,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 22,
+    "home_team": "SV Werder Bremen",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 22,
+    "home_team": "VfB Stuttgart",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 22,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 22,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 22,
+    "home_team": "Hamburger SV",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "1. FC Köln",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "Borussia Dortmund",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "FC Augsburg",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "Leipzig",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "SC Freiburg",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "SC Paderborn 07",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 23,
+    "home_team": "VfB Stuttgart",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "FC Bayern München",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "FC Schalke 04",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "Hamburger SV",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-02",
+    "matchday": 24,
+    "home_team": "SV Werder Bremen",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "1. FC Köln",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "Borussia Dortmund",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "Hamburger SV",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "Leipzig",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "SC Freiburg",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "SC Paderborn 07",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-06",
+    "matchday": 25,
+    "home_team": "VfB Stuttgart",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "FC Augsburg",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "FC Bayern München",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "FC Schalke 04",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 26,
+    "home_team": "SV Werder Bremen",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "1. FC Köln",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "Borussia Dortmund",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "Hamburger SV",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "Leipzig",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "SC Freiburg",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "SC Paderborn 07",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 27,
+    "home_team": "VfB Stuttgart",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "FC Augsburg",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "FC Bayern München",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "FC Schalke 04",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "Leipzig",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-03",
+    "matchday": 28,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "1. FC Köln",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "Borussia Dortmund",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "Hamburger SV",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "SC Paderborn 07",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "SV Werder Bremen",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 29,
+    "home_team": "VfB Stuttgart",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "FC Augsburg",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "FC Bayern München",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "FC Schalke 04",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "Leipzig",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "SC Freiburg",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 30,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "1. FC Köln",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "Borussia Dortmund",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "Hamburger SV",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "SC Paderborn 07",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "SV Werder Bremen",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 31,
+    "home_team": "VfB Stuttgart",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "FC Augsburg",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "FC Bayern München",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "FC Schalke 04",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "Leipzig",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "SC Freiburg",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 32,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "Bayer 04 Leverkusen",
+    "away_team": "FC Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "Borussia Dortmund",
+    "away_team": "1. FC Köln",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "Borussia Mönchengladbach",
+    "away_team": "FC Augsburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "SV 07 Elversberg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "Hamburger SV",
+    "away_team": "SC Freiburg",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "SC Paderborn 07",
+    "away_team": "1. FC Union Berlin",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "SV Werder Bremen",
+    "away_team": "FC Schalke 04",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "TSG Hoffenheim",
+    "away_team": "1. FSV Mainz 05",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 33,
+    "home_team": "VfB Stuttgart",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "1. FC Köln",
+    "away_team": "SC Paderborn 07",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "1. FC Union Berlin",
+    "away_team": "Borussia Mönchengladbach",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "VfB Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "FC Augsburg",
+    "away_team": "Hamburger SV",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "FC Bayern München",
+    "away_team": "Eintracht Frankfurt",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "FC Schalke 04",
+    "away_team": "Bayer 04 Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "Leipzig",
+    "away_team": "TSG Hoffenheim",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "SC Freiburg",
+    "away_team": "Borussia Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-22",
+    "matchday": 34,
+    "home_team": "SV 07 Elversberg",
+    "away_team": "SV Werder Bremen",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  }
+]

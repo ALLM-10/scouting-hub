@@ -1,0 +1,381 @@
+date,matchday,home_team,away_team,home_goals,away_goals,status
+2026-08-15,1,Deportivo Alavés,Getafe CF,3,0,finished
+2026-08-15,1,Sevilla FC,Rayo Vallecano,2,1,finished
+2026-08-16,1,R. Racing Club,Villarreal CF,2,2,finished
+2026-08-16,1,RCD Espanyol de Barcelona,Levante UD,3,0,finished
+2026-08-17,1,RC Deportivo,Elche CF,1,1,finished
+2026-08-19,1,Atlético de Madrid,Málaga CF,2,0,finished
+2026-08-20,2,Rayo Vallecano,Deportivo Alavés,1,1,finished
+2026-08-21,2,Real Betis,Real Sociedad,1,0,finished
+2026-08-22,2,Athletic Club,Sevilla FC,1,3,finished
+2026-08-22,2,RCD Espanyol de Barcelona,Real Madrid,1,2,finished
+2026-08-22,2,Valencia CF,Celta,0,0,finished
+2026-08-23,2,Atlético de Madrid,Villarreal CF,2,2,finished
+2026-08-23,2,Elche CF,FC Barcelona,0,5,finished
+2026-08-23,2,Getafe CF,R. Racing Club,1,0,finished
+2026-08-24,2,CA Osasuna,Levante UD,0,0,finished
+2026-08-24,2,Málaga CF,RC Deportivo,1,1,finished
+2026-08-25,1,Valencia CF,Real Betis,0,1,finished
+2026-08-26,1,Real Madrid,Real Sociedad,4,1,finished
+2026-08-27,1,Celta,CA Osasuna,1,2,finished
+2026-08-27,1,FC Barcelona,Athletic Club,2,0,finished
+2026-08-28,3,Deportivo Alavés,Villarreal CF,1,0,finished
+2026-08-28,3,R. Racing Club,Elche CF,3,2,finished
+2026-08-29,3,Levante UD,Real Betis,5,2,finished
+2026-08-29,3,Real Sociedad,RCD Espanyol de Barcelona,2,1,finished
+2026-08-29,3,Sevilla FC,Atlético de Madrid,1,3,finished
+2026-08-30,3,Celta,Athletic Club,0,2,finished
+2026-08-30,3,RC Deportivo,Valencia CF,3,1,finished
+2026-08-30,3,Real Madrid,Málaga CF,4,0,finished
+2026-08-31,3,CA Osasuna,Getafe CF,1,0,finished
+2026-08-31,3,FC Barcelona,Rayo Vallecano,5,2,finished
+2026-09-03,6,Real Sociedad,Celta,0,0,finished
+2026-09-04,4,Real Betis,Real Madrid,1,0,finished
+2026-09-05,4,Athletic Club,Atlético de Madrid,3,0,finished
+2026-09-05,4,Rayo Vallecano,R. Racing Club,3,2,finished
+2026-09-05,4,Villarreal CF,RC Deportivo,2,3,finished
+2026-09-06,4,Deportivo Alavés,CA Osasuna,5,2,finished
+2026-09-06,4,Málaga CF,Levante UD,0,0,finished
+2026-09-06,4,RCD Espanyol de Barcelona,Sevilla FC,1,1,finished
+2026-09-06,4,Valencia CF,FC Barcelona,0,5,finished
+2026-09-07,4,Elche CF,Real Sociedad,2,3,finished
+2026-09-07,4,Getafe CF,Celta,1,1,finished
+2026-09-11,5,Sevilla FC,Valencia CF,1,0,finished
+2026-09-12,5,Athletic Club,Elche CF,1,1,finished
+2026-09-12,5,CA Osasuna,RCD Espanyol de Barcelona,0,2,finished
+2026-09-12,5,R. Racing Club,Deportivo Alavés,2,1,finished
+2026-09-12,5,Real Madrid,Rayo Vallecano,4,1,finished
+2026-09-13,5,Celta,Málaga CF,1,1,finished
+2026-09-13,5,Getafe CF,RC Deportivo,1,1,finished
+2026-09-13,5,Levante UD,FC Barcelona,2,4,finished
+2026-09-13,5,Real Sociedad,Atlético de Madrid,0,3,finished
+2026-09-14,5,Villarreal CF,Real Betis,1,2,finished
+2026-09-15,6,Deportivo Alavés,Valencia CF,0,1,finished
+2026-09-15,6,Elche CF,Real Madrid,2,3,finished
+2026-09-15,6,Rayo Vallecano,RCD Espanyol de Barcelona,2,1,finished
+2026-09-16,6,Atlético de Madrid,CA Osasuna,4,0,finished
+2026-09-16,6,FC Barcelona,R. Racing Club,7,2,finished
+2026-09-16,6,RC Deportivo,Sevilla FC,0,1,finished
+2026-09-17,6,Málaga CF,Villarreal CF,1,3,finished
+2026-09-17,6,Real Betis,Getafe CF,1,0,finished
+2026-09-18,7,RCD Espanyol de Barcelona,Elche CF,1,3,finished
+2026-09-19,7,Athletic Club,Deportivo Alavés,0,0,finished
+2026-09-19,7,CA Osasuna,Rayo Vallecano,1,1,finished
+2026-09-19,7,Celta,R. Racing Club,5,0,finished
+2026-09-19,7,Sevilla FC,FC Barcelona,1,3,finished
+2026-09-20,7,Atlético de Madrid,Real Madrid,2,1,finished
+2026-09-20,7,Getafe CF,Málaga CF,1,0,finished
+2026-09-20,7,RC Deportivo,Real Betis,1,1,finished
+2026-09-20,7,Valencia CF,Real Sociedad,2,3,finished
+2026-09-20,7,Villarreal CF,Levante UD,3,1,finished
+2026-10-09,8,Málaga CF,RCD Espanyol de Barcelona,1,1,finished
+2026-10-10,8,Deportivo Alavés,Atlético de Madrid,1,2,finished
+2026-10-10,8,FC Barcelona,Getafe CF,3,0,finished
+2026-10-10,8,Real Madrid,Villarreal CF,1,0,finished
+2026-10-11,8,Elche CF,Celta,0,0,finished
+2026-10-11,8,R. Racing Club,Valencia CF,2,2,finished
+2026-10-11,8,Real Betis,CA Osasuna,5,2,finished
+2026-10-11,8,Real Sociedad,RC Deportivo,3,2,finished
+2026-10-12,8,Levante UD,Sevilla FC,3,3,finished
+2026-10-16,9,RC Deportivo,Levante UD,1,1,finished
+2026-10-17,9,RCD Espanyol de Barcelona,Atlético de Madrid,0,1,finished
+2026-10-17,9,Real Betis,FC Barcelona,2,5,finished
+2026-10-17,9,Valencia CF,Athletic Club,0,0,finished
+2026-10-17,9,Villarreal CF,Elche CF,0,0,finished
+2026-10-18,9,CA Osasuna,R. Racing Club,2,0,finished
+2026-10-18,9,Celta,Deportivo Alavés,2,1,finished
+2026-10-18,9,Málaga CF,Real Sociedad,2,5,finished
+2026-10-18,9,Real Madrid,Sevilla FC,4,1,finished
+2026-10-19,9,Getafe CF,Rayo Vallecano,1,1,finished
+2026-10-21,6,Levante UD,Athletic Club,3,1,finished
+2026-10-23,10,Deportivo Alavés,Málaga CF,1,1,finished
+2026-10-24,10,Atlético de Madrid,RC Deportivo,1,0,finished
+2026-10-24,10,R. Racing Club,RCD Espanyol de Barcelona,2,1,finished
+2026-10-24,10,Rayo Vallecano,Elche CF,0,3,finished
+2026-10-24,10,Valencia CF,Villarreal CF,1,2,finished
+2026-10-25,10,Athletic Club,Getafe CF,4,0,finished
+2026-10-25,10,Celta,Real Betis,0,0,finished
+2026-10-25,10,FC Barcelona,Real Madrid,1,2,finished
+2026-10-25,10,Real Sociedad,Levante UD,2,1,finished
+2026-10-26,10,Sevilla FC,CA Osasuna,2,0,finished
+2026-10-30,11,Villarreal CF,RCD Espanyol de Barcelona,0,1,finished
+2026-10-31,11,FC Barcelona,Deportivo Alavés,6,1,finished
+2026-10-31,11,Levante UD,Atlético de Madrid,0,2,finished
+2026-10-31,11,Rayo Vallecano,Celta,3,0,finished
+2026-10-31,11,Real Betis,Málaga CF,2,1,finished
+2026-11-01,11,Athletic Club,Real Sociedad,2,1,finished
+2026-11-01,11,Elche CF,Valencia CF,0,1,finished
+2026-11-01,11,Getafe CF,Sevilla FC,3,1,finished
+2026-11-01,11,R. Racing Club,Real Madrid,0,3,finished
+2026-11-02,11,RC Deportivo,CA Osasuna,2,1,finished
+2026-11-06,12,Sevilla FC,Deportivo Alavés,0,0,finished
+2026-11-07,12,CA Osasuna,Athletic Club,1,1,finished
+2026-11-07,12,Málaga CF,R. Racing Club,1,2,finished
+2026-11-07,12,RCD Espanyol de Barcelona,RC Deportivo,0,0,finished
+2026-11-07,12,Valencia CF,Real Madrid,0,3,finished
+2026-11-08,12,Atlético de Madrid,FC Barcelona,1,2,finished
+2026-11-08,12,Celta,Levante UD,0,0,finished
+2026-11-08,12,Elche CF,Real Betis,0,2,finished
+2026-11-08,12,Real Sociedad,Rayo Vallecano,1,0,finished
+2026-11-08,12,Villarreal CF,Getafe CF,2,0,finished
+2026-11-20,13,Athletic Club,RCD Espanyol de Barcelona,0,1,finished
+2026-11-21,13,Deportivo Alavés,RC Deportivo,3,1,finished
+2026-11-21,13,Rayo Vallecano,Valencia CF,0,1,finished
+2026-11-21,13,Real Madrid,Celta,2,1,finished
+2026-11-21,13,Sevilla FC,Real Betis,1,1,finished
+2026-11-22,13,CA Osasuna,Málaga CF,1,0,finished
+2026-11-22,13,FC Barcelona,Villarreal CF,3,2,finished
+2026-11-22,13,Getafe CF,Atlético de Madrid,0,3,finished
+2026-11-22,13,R. Racing Club,Real Sociedad,3,2,finished
+2026-11-23,13,Levante UD,Elche CF,1,1,finished
+2026-11-27,14,Levante UD,R. Racing Club,1,3,finished
+2026-11-28,14,Elche CF,Atlético de Madrid,2,3,finished
+2026-11-28,14,Málaga CF,Athletic Club,3,4,finished
+2026-11-28,14,Real Betis,Rayo Vallecano,0,1,finished
+2026-11-28,14,Real Madrid,Deportivo Alavés,1,2,finished
+2026-11-29,14,Celta,Villarreal CF,1,2,finished
+2026-11-29,14,RC Deportivo,FC Barcelona,1,5,finished
+2026-11-29,14,Real Sociedad,Sevilla FC,2,4,finished
+2026-11-29,14,Valencia CF,CA Osasuna,1,1,finished
+2026-11-30,14,RCD Espanyol de Barcelona,Getafe CF,0,0,finished
+2026-12-02,23,FC Barcelona,Atlético de Madrid,2,1,finished
+2026-12-02,23,Real Sociedad,Real Madrid,0,4,finished
+2026-12-04,15,Deportivo Alavés,RCD Espanyol de Barcelona,2,2,finished
+2026-12-05,15,FC Barcelona,Celta,4,1,finished
+2026-12-05,15,R. Racing Club,RC Deportivo,1,2,finished
+2026-12-05,15,Rayo Vallecano,Levante UD,2,1,finished
+2026-12-05,15,Villarreal CF,Real Sociedad,3,1,finished
+2026-12-06,15,Athletic Club,Real Madrid,1,1,finished
+2026-12-06,15,Atlético de Madrid,Real Betis,5,6,finished
+2026-12-06,15,CA Osasuna,Elche CF,2,0,finished
+2026-12-06,15,Getafe CF,Valencia CF,0,3,finished
+2026-12-07,15,Sevilla FC,Málaga CF,6,1,finished
+2026-12-09,8,Rayo Vallecano,Athletic Club,0,5,finished
+2026-12-11,16,Elche CF,Sevilla FC,0,0,finished
+2026-12-12,16,Levante UD,Deportivo Alavés,3,3,finished
+2026-12-12,16,Málaga CF,FC Barcelona,0,6,finished
+2026-12-12,16,Real Betis,R. Racing Club,1,1,finished
+2026-12-12,16,Villarreal CF,Rayo Vallecano,2,0,finished
+2026-12-13,16,Atlético de Madrid,Valencia CF,2,2,finished
+2026-12-13,16,RC Deportivo,Athletic Club,1,1,finished
+2026-12-13,16,Real Madrid,CA Osasuna,5,0,finished
+2026-12-13,16,Real Sociedad,Getafe CF,2,0,finished
+2026-12-14,16,RCD Espanyol de Barcelona,Celta,1,1,finished
+2026-12-19,17,CA Osasuna,Villarreal CF,1,3,finished
+2026-12-19,17,FC Barcelona,Real Sociedad,3,0,finished
+2026-12-19,17,Sevilla FC,R. Racing Club,4,0,finished
+2026-12-19,17,Valencia CF,RCD Espanyol de Barcelona,0,2,finished
+2026-12-20,17,Celta,Atlético de Madrid,0,2,finished
+2026-12-20,17,Deportivo Alavés,Elche CF,2,0,finished
+2026-12-20,17,Getafe CF,Levante UD,1,0,finished
+2026-12-20,17,RC Deportivo,Real Madrid,0,3,finished
+2026-12-20,17,Rayo Vallecano,Málaga CF,3,2,finished
+2026-12-21,17,Athletic Club,Real Betis,2,1,finished
+2027-01-02,18,Levante UD,Valencia CF,,,scheduled
+2027-01-02,18,RCD Espanyol de Barcelona,FC Barcelona,,,scheduled
+2027-01-02,18,Rayo Vallecano,Atlético de Madrid,,,scheduled
+2027-01-02,18,Real Sociedad,CA Osasuna,,,scheduled
+2027-01-03,18,Celta,RC Deportivo,,,scheduled
+2027-01-03,18,Málaga CF,Elche CF,,,scheduled
+2027-01-03,18,R. Racing Club,Athletic Club,,,scheduled
+2027-01-03,18,Real Madrid,Getafe CF,,,scheduled
+2027-01-03,18,Villarreal CF,Sevilla FC,,,scheduled
+2027-01-04,18,Real Betis,Deportivo Alavés,,,scheduled
+2027-01-08,19,Elche CF,Getafe CF,,,scheduled
+2027-01-09,19,Atlético de Madrid,R. Racing Club,,,scheduled
+2027-01-09,19,RC Deportivo,Rayo Vallecano,,,scheduled
+2027-01-09,19,Real Madrid,Levante UD,,,scheduled
+2027-01-09,19,Valencia CF,Málaga CF,,,scheduled
+2027-01-10,19,Athletic Club,Villarreal CF,,,scheduled
+2027-01-10,19,CA Osasuna,FC Barcelona,,,scheduled
+2027-01-10,19,Deportivo Alavés,Real Sociedad,,,scheduled
+2027-01-10,19,RCD Espanyol de Barcelona,Real Betis,,,scheduled
+2027-01-11,19,Sevilla FC,Celta,,,scheduled
+2027-01-17,20,Atlético de Madrid,Real Sociedad,,,scheduled
+2027-01-17,20,Celta,Valencia CF,,,scheduled
+2027-01-17,20,FC Barcelona,Elche CF,,,scheduled
+2027-01-17,20,Getafe CF,Athletic Club,,,scheduled
+2027-01-17,20,Levante UD,RCD Espanyol de Barcelona,,,scheduled
+2027-01-17,20,Málaga CF,Real Madrid,,,scheduled
+2027-01-17,20,R. Racing Club,CA Osasuna,,,scheduled
+2027-01-17,20,Rayo Vallecano,Sevilla FC,,,scheduled
+2027-01-17,20,Real Betis,RC Deportivo,,,scheduled
+2027-01-17,20,Villarreal CF,Deportivo Alavés,,,scheduled
+2027-01-24,21,Athletic Club,Levante UD,,,scheduled
+2027-01-24,21,Deportivo Alavés,FC Barcelona,,,scheduled
+2027-01-24,21,Elche CF,Rayo Vallecano,,,scheduled
+2027-01-24,21,Getafe CF,CA Osasuna,,,scheduled
+2027-01-24,21,R. Racing Club,Celta,,,scheduled
+2027-01-24,21,RC Deportivo,Atlético de Madrid,,,scheduled
+2027-01-24,21,RCD Espanyol de Barcelona,Villarreal CF,,,scheduled
+2027-01-24,21,Real Madrid,Real Betis,,,scheduled
+2027-01-24,21,Real Sociedad,Málaga CF,,,scheduled
+2027-01-24,21,Valencia CF,Sevilla FC,,,scheduled
+2027-01-31,22,Atlético de Madrid,RCD Espanyol de Barcelona,,,scheduled
+2027-01-31,22,CA Osasuna,RC Deportivo,,,scheduled
+2027-01-31,22,Celta,Getafe CF,,,scheduled
+2027-01-31,22,FC Barcelona,Valencia CF,,,scheduled
+2027-01-31,22,Levante UD,Real Sociedad,,,scheduled
+2027-01-31,22,Málaga CF,Deportivo Alavés,,,scheduled
+2027-01-31,22,Rayo Vallecano,Real Madrid,,,scheduled
+2027-01-31,22,Real Betis,Elche CF,,,scheduled
+2027-01-31,22,Sevilla FC,Athletic Club,,,scheduled
+2027-01-31,22,Villarreal CF,R. Racing Club,,,scheduled
+2027-02-07,23,Athletic Club,CA Osasuna,,,scheduled
+2027-02-07,23,Deportivo Alavés,Celta,,,scheduled
+2027-02-07,23,Elche CF,Levante UD,,,scheduled
+2027-02-07,23,Getafe CF,Villarreal CF,,,scheduled
+2027-02-07,23,RC Deportivo,Málaga CF,,,scheduled
+2027-02-07,23,RCD Espanyol de Barcelona,Rayo Vallecano,,,scheduled
+2027-02-07,23,Real Betis,Sevilla FC,,,scheduled
+2027-02-07,23,Valencia CF,R. Racing Club,,,scheduled
+2027-02-14,24,CA Osasuna,Atlético de Madrid,,,scheduled
+2027-02-14,24,Celta,Rayo Vallecano,,,scheduled
+2027-02-14,24,Elche CF,RC Deportivo,,,scheduled
+2027-02-14,24,Levante UD,Málaga CF,,,scheduled
+2027-02-14,24,R. Racing Club,Getafe CF,,,scheduled
+2027-02-14,24,Real Madrid,Athletic Club,,,scheduled
+2027-02-14,24,Real Sociedad,Real Betis,,,scheduled
+2027-02-14,24,Sevilla FC,RCD Espanyol de Barcelona,,,scheduled
+2027-02-14,24,Valencia CF,Deportivo Alavés,,,scheduled
+2027-02-14,24,Villarreal CF,FC Barcelona,,,scheduled
+2027-02-21,25,Athletic Club,Celta,,,scheduled
+2027-02-21,25,Atlético de Madrid,Elche CF,,,scheduled
+2027-02-21,25,Deportivo Alavés,R. Racing Club,,,scheduled
+2027-02-21,25,FC Barcelona,Levante UD,,,scheduled
+2027-02-21,25,Málaga CF,Real Betis,,,scheduled
+2027-02-21,25,RC Deportivo,Real Sociedad,,,scheduled
+2027-02-21,25,RCD Espanyol de Barcelona,CA Osasuna,,,scheduled
+2027-02-21,25,Rayo Vallecano,Getafe CF,,,scheduled
+2027-02-21,25,Sevilla FC,Real Madrid,,,scheduled
+2027-02-21,25,Villarreal CF,Valencia CF,,,scheduled
+2027-02-28,26,Athletic Club,FC Barcelona,,,scheduled
+2027-02-28,26,CA Osasuna,Sevilla FC,,,scheduled
+2027-02-28,26,Celta,RCD Espanyol de Barcelona,,,scheduled
+2027-02-28,26,Getafe CF,Deportivo Alavés,,,scheduled
+2027-02-28,26,Levante UD,RC Deportivo,,,scheduled
+2027-02-28,26,Málaga CF,Atlético de Madrid,,,scheduled
+2027-02-28,26,R. Racing Club,Rayo Vallecano,,,scheduled
+2027-02-28,26,Real Betis,Villarreal CF,,,scheduled
+2027-02-28,26,Real Madrid,Valencia CF,,,scheduled
+2027-02-28,26,Real Sociedad,Elche CF,,,scheduled
+2027-03-07,27,Atlético de Madrid,Celta,,,scheduled
+2027-03-07,27,Deportivo Alavés,Athletic Club,,,scheduled
+2027-03-07,27,Elche CF,Málaga CF,,,scheduled
+2027-03-07,27,FC Barcelona,Real Betis,,,scheduled
+2027-03-07,27,RC Deportivo,Getafe CF,,,scheduled
+2027-03-07,27,RCD Espanyol de Barcelona,R. Racing Club,,,scheduled
+2027-03-07,27,Rayo Vallecano,CA Osasuna,,,scheduled
+2027-03-07,27,Sevilla FC,Real Sociedad,,,scheduled
+2027-03-07,27,Valencia CF,Levante UD,,,scheduled
+2027-03-07,27,Villarreal CF,Real Madrid,,,scheduled
+2027-03-14,28,Athletic Club,Valencia CF,,,scheduled
+2027-03-14,28,CA Osasuna,Celta,,,scheduled
+2027-03-14,28,Deportivo Alavés,Sevilla FC,,,scheduled
+2027-03-14,28,Elche CF,Villarreal CF,,,scheduled
+2027-03-14,28,FC Barcelona,RC Deportivo,,,scheduled
+2027-03-14,28,Getafe CF,Real Sociedad,,,scheduled
+2027-03-14,28,Málaga CF,Rayo Vallecano,,,scheduled
+2027-03-14,28,R. Racing Club,Atlético de Madrid,,,scheduled
+2027-03-14,28,Real Betis,Levante UD,,,scheduled
+2027-03-14,28,Real Madrid,RCD Espanyol de Barcelona,,,scheduled
+2027-03-21,29,Atlético de Madrid,Getafe CF,,,scheduled
+2027-03-21,29,Celta,Real Madrid,,,scheduled
+2027-03-21,29,Levante UD,CA Osasuna,,,scheduled
+2027-03-21,29,R. Racing Club,Real Betis,,,scheduled
+2027-03-21,29,RCD Espanyol de Barcelona,Athletic Club,,,scheduled
+2027-03-21,29,Rayo Vallecano,FC Barcelona,,,scheduled
+2027-03-21,29,Real Sociedad,Deportivo Alavés,,,scheduled
+2027-03-21,29,Sevilla FC,Elche CF,,,scheduled
+2027-03-21,29,Valencia CF,RC Deportivo,,,scheduled
+2027-03-21,29,Villarreal CF,Málaga CF,,,scheduled
+2027-04-04,30,Athletic Club,R. Racing Club,,,scheduled
+2027-04-04,30,Elche CF,Deportivo Alavés,,,scheduled
+2027-04-04,30,FC Barcelona,Sevilla FC,,,scheduled
+2027-04-04,30,Getafe CF,RCD Espanyol de Barcelona,,,scheduled
+2027-04-04,30,Levante UD,Rayo Vallecano,,,scheduled
+2027-04-04,30,Málaga CF,CA Osasuna,,,scheduled
+2027-04-04,30,RC Deportivo,Villarreal CF,,,scheduled
+2027-04-04,30,Real Betis,Celta,,,scheduled
+2027-04-04,30,Real Madrid,Atlético de Madrid,,,scheduled
+2027-04-04,30,Real Sociedad,Valencia CF,,,scheduled
+2027-04-11,31,Atlético de Madrid,Levante UD,,,scheduled
+2027-04-11,31,CA Osasuna,Real Madrid,,,scheduled
+2027-04-11,31,Celta,Elche CF,,,scheduled
+2027-04-11,31,Deportivo Alavés,Real Betis,,,scheduled
+2027-04-11,31,R. Racing Club,FC Barcelona,,,scheduled
+2027-04-11,31,RCD Espanyol de Barcelona,Málaga CF,,,scheduled
+2027-04-11,31,Rayo Vallecano,Real Sociedad,,,scheduled
+2027-04-11,31,Sevilla FC,RC Deportivo,,,scheduled
+2027-04-11,31,Valencia CF,Getafe CF,,,scheduled
+2027-04-11,31,Villarreal CF,Athletic Club,,,scheduled
+2027-04-18,32,Atlético de Madrid,Sevilla FC,,,scheduled
+2027-04-18,32,Deportivo Alavés,Rayo Vallecano,,,scheduled
+2027-04-18,32,Elche CF,CA Osasuna,,,scheduled
+2027-04-18,32,FC Barcelona,RCD Espanyol de Barcelona,,,scheduled
+2027-04-18,32,Getafe CF,Real Madrid,,,scheduled
+2027-04-18,32,Levante UD,Villarreal CF,,,scheduled
+2027-04-18,32,Málaga CF,Valencia CF,,,scheduled
+2027-04-18,32,RC Deportivo,Celta,,,scheduled
+2027-04-18,32,Real Betis,Athletic Club,,,scheduled
+2027-04-18,32,Real Sociedad,R. Racing Club,,,scheduled
+2027-04-21,33,Athletic Club,RC Deportivo,,,scheduled
+2027-04-21,33,CA Osasuna,Deportivo Alavés,,,scheduled
+2027-04-21,33,Celta,FC Barcelona,,,scheduled
+2027-04-21,33,Getafe CF,Real Betis,,,scheduled
+2027-04-21,33,R. Racing Club,Málaga CF,,,scheduled
+2027-04-21,33,RCD Espanyol de Barcelona,Real Sociedad,,,scheduled
+2027-04-21,33,Real Madrid,Elche CF,,,scheduled
+2027-04-21,33,Sevilla FC,Levante UD,,,scheduled
+2027-04-21,33,Valencia CF,Rayo Vallecano,,,scheduled
+2027-04-21,33,Villarreal CF,Atlético de Madrid,,,scheduled
+2027-05-02,34,Atlético de Madrid,Deportivo Alavés,,,scheduled
+2027-05-02,34,Celta,Sevilla FC,,,scheduled
+2027-05-02,34,Elche CF,RCD Espanyol de Barcelona,,,scheduled
+2027-05-02,34,FC Barcelona,CA Osasuna,,,scheduled
+2027-05-02,34,Levante UD,Real Madrid,,,scheduled
+2027-05-02,34,Málaga CF,Getafe CF,,,scheduled
+2027-05-02,34,RC Deportivo,R. Racing Club,,,scheduled
+2027-05-02,34,Rayo Vallecano,Villarreal CF,,,scheduled
+2027-05-02,34,Real Betis,Valencia CF,,,scheduled
+2027-05-02,34,Real Sociedad,Athletic Club,,,scheduled
+2027-05-09,35,Athletic Club,Málaga CF,,,scheduled
+2027-05-09,35,CA Osasuna,Real Sociedad,,,scheduled
+2027-05-09,35,Deportivo Alavés,Levante UD,,,scheduled
+2027-05-09,35,Getafe CF,Elche CF,,,scheduled
+2027-05-09,35,R. Racing Club,Sevilla FC,,,scheduled
+2027-05-09,35,Rayo Vallecano,RC Deportivo,,,scheduled
+2027-05-09,35,Real Betis,RCD Espanyol de Barcelona,,,scheduled
+2027-05-09,35,Real Madrid,FC Barcelona,,,scheduled
+2027-05-09,35,Valencia CF,Atlético de Madrid,,,scheduled
+2027-05-09,35,Villarreal CF,Celta,,,scheduled
+2027-05-16,36,Atlético de Madrid,Rayo Vallecano,,,scheduled
+2027-05-16,36,CA Osasuna,Real Betis,,,scheduled
+2027-05-16,36,Elche CF,Athletic Club,,,scheduled
+2027-05-16,36,Levante UD,Getafe CF,,,scheduled
+2027-05-16,36,Málaga CF,Celta,,,scheduled
+2027-05-16,36,RC Deportivo,Deportivo Alavés,,,scheduled
+2027-05-16,36,RCD Espanyol de Barcelona,Valencia CF,,,scheduled
+2027-05-16,36,Real Madrid,R. Racing Club,,,scheduled
+2027-05-16,36,Real Sociedad,FC Barcelona,,,scheduled
+2027-05-16,36,Sevilla FC,Villarreal CF,,,scheduled
+2027-05-23,37,Atlético de Madrid,Athletic Club,,,scheduled
+2027-05-23,37,Celta,Real Sociedad,,,scheduled
+2027-05-23,37,Deportivo Alavés,Real Madrid,,,scheduled
+2027-05-23,37,FC Barcelona,Málaga CF,,,scheduled
+2027-05-23,37,R. Racing Club,Levante UD,,,scheduled
+2027-05-23,37,RC Deportivo,RCD Espanyol de Barcelona,,,scheduled
+2027-05-23,37,Rayo Vallecano,Real Betis,,,scheduled
+2027-05-23,37,Sevilla FC,Getafe CF,,,scheduled
+2027-05-23,37,Valencia CF,Elche CF,,,scheduled
+2027-05-23,37,Villarreal CF,CA Osasuna,,,scheduled
+2027-05-30,38,Athletic Club,Rayo Vallecano,,,scheduled
+2027-05-30,38,CA Osasuna,Valencia CF,,,scheduled
+2027-05-30,38,Elche CF,R. Racing Club,,,scheduled
+2027-05-30,38,Getafe CF,FC Barcelona,,,scheduled
+2027-05-30,38,Levante UD,Celta,,,scheduled
+2027-05-30,38,Málaga CF,Sevilla FC,,,scheduled
+2027-05-30,38,RCD Espanyol de Barcelona,Deportivo Alavés,,,scheduled
+2027-05-30,38,Real Betis,Atlético de Madrid,,,scheduled
+2027-05-30,38,Real Madrid,RC Deportivo,,,scheduled
+2027-05-30,38,Real Sociedad,Villarreal CF,,,scheduled

@@ -1,0 +1,402 @@
+[
+  {
+    "team": "Lazio",
+    "played": 16,
+    "won": 13,
+    "drawn": 3,
+    "lost": 0,
+    "gf": 40,
+    "ga": 15,
+    "gd": 25,
+    "penalty": 0,
+    "points": 42,
+    "form": [
+      "V",
+      "V",
+      "N",
+      "V",
+      "V"
+    ],
+    "rank": 1
+  },
+  {
+    "team": "Inter Milan",
+    "played": 16,
+    "won": 11,
+    "drawn": 4,
+    "lost": 1,
+    "gf": 48,
+    "ga": 25,
+    "gd": 23,
+    "penalty": 0,
+    "points": 37,
+    "form": [
+      "N",
+      "V",
+      "N",
+      "N",
+      "V"
+    ],
+    "rank": 2
+  },
+  {
+    "team": "Milan",
+    "played": 16,
+    "won": 10,
+    "drawn": 5,
+    "lost": 1,
+    "gf": 32,
+    "ga": 16,
+    "gd": 16,
+    "penalty": 0,
+    "points": 35,
+    "form": [
+      "V",
+      "V",
+      "V",
+      "N",
+      "N"
+    ],
+    "rank": 3
+  },
+  {
+    "team": "Roma",
+    "played": 16,
+    "won": 10,
+    "drawn": 3,
+    "lost": 3,
+    "gf": 41,
+    "ga": 17,
+    "gd": 24,
+    "penalty": 0,
+    "points": 33,
+    "form": [
+      "V",
+      "V",
+      "D",
+      "D",
+      "D"
+    ],
+    "rank": 4
+  },
+  {
+    "team": "Como",
+    "played": 16,
+    "won": 10,
+    "drawn": 3,
+    "lost": 3,
+    "gf": 26,
+    "ga": 14,
+    "gd": 12,
+    "penalty": 0,
+    "points": 33,
+    "form": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "N"
+    ],
+    "rank": 5
+  },
+  {
+    "team": "Juventus",
+    "played": 16,
+    "won": 8,
+    "drawn": 3,
+    "lost": 5,
+    "gf": 27,
+    "ga": 17,
+    "gd": 10,
+    "penalty": 0,
+    "points": 27,
+    "form": [
+      "V",
+      "D",
+      "V",
+      "D",
+      "V"
+    ],
+    "rank": 6
+  },
+  {
+    "team": "Frosinone",
+    "played": 16,
+    "won": 8,
+    "drawn": 3,
+    "lost": 5,
+    "gf": 37,
+    "ga": 32,
+    "gd": 5,
+    "penalty": 0,
+    "points": 27,
+    "form": [
+      "D",
+      "V",
+      "N",
+      "V",
+      "D"
+    ],
+    "rank": 7
+  },
+  {
+    "team": "Bologna",
+    "played": 16,
+    "won": 7,
+    "drawn": 4,
+    "lost": 5,
+    "gf": 22,
+    "ga": 18,
+    "gd": 4,
+    "penalty": 0,
+    "points": 25,
+    "form": [
+      "N",
+      "N",
+      "V",
+      "D",
+      "V"
+    ],
+    "rank": 8
+  },
+  {
+    "team": "Atalanta",
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "gf": 30,
+    "ga": 29,
+    "gd": 1,
+    "penalty": 0,
+    "points": 23,
+    "form": [
+      "N",
+      "V",
+      "N",
+      "V",
+      "N"
+    ],
+    "rank": 9
+  },
+  {
+    "team": "Napoli",
+    "played": 16,
+    "won": 5,
+    "drawn": 6,
+    "lost": 5,
+    "gf": 22,
+    "ga": 18,
+    "gd": 4,
+    "penalty": 0,
+    "points": 21,
+    "form": [
+      "V",
+      "N",
+      "D",
+      "N",
+      "N"
+    ],
+    "rank": 10
+  },
+  {
+    "team": "Torino",
+    "played": 16,
+    "won": 5,
+    "drawn": 4,
+    "lost": 7,
+    "gf": 22,
+    "ga": 25,
+    "gd": -3,
+    "penalty": 0,
+    "points": 19,
+    "form": [
+      "D",
+      "D",
+      "N",
+      "N",
+      "V"
+    ],
+    "rank": 11
+  },
+  {
+    "team": "Monza",
+    "played": 16,
+    "won": 6,
+    "drawn": 1,
+    "lost": 9,
+    "gf": 26,
+    "ga": 31,
+    "gd": -5,
+    "penalty": 0,
+    "points": 19,
+    "form": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+    ],
+    "rank": 12
+  },
+  {
+    "team": "Cagliari",
+    "played": 16,
+    "won": 5,
+    "drawn": 2,
+    "lost": 9,
+    "gf": 11,
+    "ga": 22,
+    "gd": -11,
+    "penalty": 0,
+    "points": 17,
+    "form": [
+      "D",
+      "D",
+      "D",
+      "N",
+      "D"
+    ],
+    "rank": 13
+  },
+  {
+    "team": "Genoa",
+    "played": 16,
+    "won": 5,
+    "drawn": 2,
+    "lost": 9,
+    "gf": 15,
+    "ga": 27,
+    "gd": -12,
+    "penalty": 0,
+    "points": 17,
+    "form": [
+      "V",
+      "D",
+      "N",
+      "D",
+      "D"
+    ],
+    "rank": 14
+  },
+  {
+    "team": "Sassuolo",
+    "played": 16,
+    "won": 4,
+    "drawn": 3,
+    "lost": 9,
+    "gf": 22,
+    "ga": 34,
+    "gd": -12,
+    "penalty": 0,
+    "points": 15,
+    "form": [
+      "D",
+      "N",
+      "D",
+      "V",
+      "V"
+    ],
+    "rank": 15
+  },
+  {
+    "team": "Lecce",
+    "played": 16,
+    "won": 4,
+    "drawn": 1,
+    "lost": 11,
+    "gf": 15,
+    "ga": 33,
+    "gd": -18,
+    "penalty": 0,
+    "points": 13,
+    "form": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "D"
+    ],
+    "rank": 16
+  },
+  {
+    "team": "Fiorentina",
+    "played": 16,
+    "won": 3,
+    "drawn": 3,
+    "lost": 10,
+    "gf": 21,
+    "ga": 34,
+    "gd": -13,
+    "penalty": 0,
+    "points": 12,
+    "form": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "D"
+    ],
+    "rank": 17
+  },
+  {
+    "team": "Udinese",
+    "played": 16,
+    "won": 3,
+    "drawn": 3,
+    "lost": 10,
+    "gf": 18,
+    "ga": 33,
+    "gd": -15,
+    "penalty": 0,
+    "points": 12,
+    "form": [
+      "N",
+      "V",
+      "D",
+      "D",
+      "V"
+    ],
+    "rank": 18
+  },
+  {
+    "team": "Venezia",
+    "played": 16,
+    "won": 3,
+    "drawn": 2,
+    "lost": 11,
+    "gf": 11,
+    "ga": 28,
+    "gd": -17,
+    "penalty": 0,
+    "points": 11,
+    "form": [
+      "D",
+      "N",
+      "V",
+      "N",
+      "D"
+    ],
+    "rank": 19
+  },
+  {
+    "team": "Parma",
+    "played": 16,
+    "won": 3,
+    "drawn": 2,
+    "lost": 11,
+    "gf": 12,
+    "ga": 30,
+    "gd": -18,
+    "penalty": 0,
+    "points": 11,
+    "form": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "D"
+    ],
+    "rank": 20
+  }
+]

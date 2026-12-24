@@ -1,0 +1,362 @@
+[
+  {
+    "team": "Bayer 04 Leverkusen",
+    "played": 14,
+    "won": 10,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 36,
+    "ga": 20,
+    "gd": 16,
+    "penalty": 0,
+    "points": 31,
+    "form": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+    ],
+    "rank": 1
+  },
+  {
+    "team": "SC Freiburg",
+    "played": 14,
+    "won": 9,
+    "drawn": 3,
+    "lost": 2,
+    "gf": 30,
+    "ga": 15,
+    "gd": 15,
+    "penalty": 0,
+    "points": 30,
+    "form": [
+      "V",
+      "N",
+      "N",
+      "V",
+      "V"
+    ],
+    "rank": 2
+  },
+  {
+    "team": "Borussia Dortmund",
+    "played": 14,
+    "won": 9,
+    "drawn": 3,
+    "lost": 2,
+    "gf": 23,
+    "ga": 13,
+    "gd": 10,
+    "penalty": 0,
+    "points": 30,
+    "form": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "D"
+    ],
+    "rank": 3
+  },
+  {
+    "team": "FC Bayern München",
+    "played": 14,
+    "won": 8,
+    "drawn": 5,
+    "lost": 1,
+    "gf": 34,
+    "ga": 13,
+    "gd": 21,
+    "penalty": 0,
+    "points": 29,
+    "form": [
+      "N",
+      "N",
+      "V",
+      "D",
+      "V"
+    ],
+    "rank": 4
+  },
+  {
+    "team": "Leipzig",
+    "played": 14,
+    "won": 8,
+    "drawn": 1,
+    "lost": 5,
+    "gf": 38,
+    "ga": 23,
+    "gd": 15,
+    "penalty": 0,
+    "points": 25,
+    "form": [
+      "V",
+      "N",
+      "D",
+      "D",
+      "V"
+    ],
+    "rank": 5
+  },
+  {
+    "team": "FC Augsburg",
+    "played": 14,
+    "won": 6,
+    "drawn": 3,
+    "lost": 5,
+    "gf": 34,
+    "ga": 27,
+    "gd": 7,
+    "penalty": 0,
+    "points": 21,
+    "form": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+    ],
+    "rank": 6
+  },
+  {
+    "team": "SV 07 Elversberg",
+    "played": 14,
+    "won": 6,
+    "drawn": 2,
+    "lost": 6,
+    "gf": 27,
+    "ga": 28,
+    "gd": -1,
+    "penalty": 0,
+    "points": 20,
+    "form": [
+      "D",
+      "D",
+      "V",
+      "V",
+      "N"
+    ],
+    "rank": 7
+  },
+  {
+    "team": "Eintracht Frankfurt",
+    "played": 14,
+    "won": 5,
+    "drawn": 5,
+    "lost": 4,
+    "gf": 23,
+    "ga": 29,
+    "gd": -6,
+    "penalty": 0,
+    "points": 20,
+    "form": [
+      "V",
+      "N",
+      "V",
+      "N",
+      "D"
+    ],
+    "rank": 8
+  },
+  {
+    "team": "SV Werder Bremen",
+    "played": 14,
+    "won": 5,
+    "drawn": 4,
+    "lost": 5,
+    "gf": 25,
+    "ga": 25,
+    "gd": 0,
+    "penalty": 0,
+    "points": 19,
+    "form": [
+      "V",
+      "N",
+      "D",
+      "D",
+      "D"
+    ],
+    "rank": 9
+  },
+  {
+    "team": "TSG Hoffenheim",
+    "played": 14,
+    "won": 6,
+    "drawn": 1,
+    "lost": 7,
+    "gf": 25,
+    "ga": 25,
+    "gd": 0,
+    "penalty": 0,
+    "points": 19,
+    "form": [
+      "D",
+      "D",
+      "N",
+      "V",
+      "V"
+    ],
+    "rank": 10
+  },
+  {
+    "team": "1. FC Köln",
+    "played": 14,
+    "won": 4,
+    "drawn": 5,
+    "lost": 5,
+    "gf": 22,
+    "ga": 20,
+    "gd": 2,
+    "penalty": 0,
+    "points": 17,
+    "form": [
+      "N",
+      "V",
+      "D",
+      "V",
+      "N"
+    ],
+    "rank": 11
+  },
+  {
+    "team": "1. FSV Mainz 05",
+    "played": 14,
+    "won": 5,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 27,
+    "ga": 30,
+    "gd": -3,
+    "penalty": 0,
+    "points": 17,
+    "form": [
+      "D",
+      "V",
+      "V",
+      "D",
+      "N"
+    ],
+    "rank": 12
+  },
+  {
+    "team": "VfB Stuttgart",
+    "played": 14,
+    "won": 5,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 22,
+    "ga": 25,
+    "gd": -3,
+    "penalty": 0,
+    "points": 17,
+    "form": [
+      "N",
+      "N",
+      "D",
+      "V",
+      "D"
+    ],
+    "rank": 13
+  },
+  {
+    "team": "Hamburger SV",
+    "played": 14,
+    "won": 5,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 14,
+    "ga": 29,
+    "gd": -15,
+    "penalty": 0,
+    "points": 17,
+    "form": [
+      "D",
+      "N",
+      "V",
+      "D",
+      "N"
+    ],
+    "rank": 14
+  },
+  {
+    "team": "SC Paderborn 07",
+    "played": 14,
+    "won": 3,
+    "drawn": 4,
+    "lost": 7,
+    "gf": 19,
+    "ga": 24,
+    "gd": -5,
+    "penalty": 0,
+    "points": 13,
+    "form": [
+      "D",
+      "V",
+      "D",
+      "D",
+      "D"
+    ],
+    "rank": 15
+  },
+  {
+    "team": "FC Schalke 04",
+    "played": 14,
+    "won": 3,
+    "drawn": 4,
+    "lost": 7,
+    "gf": 11,
+    "ga": 22,
+    "gd": -11,
+    "penalty": 0,
+    "points": 13,
+    "form": [
+      "N",
+      "D",
+      "D",
+      "V",
+      "V"
+    ],
+    "rank": 16
+  },
+  {
+    "team": "1. FC Union Berlin",
+    "played": 14,
+    "won": 1,
+    "drawn": 4,
+    "lost": 9,
+    "gf": 12,
+    "ga": 37,
+    "gd": -25,
+    "penalty": 0,
+    "points": 7,
+    "form": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    "rank": 17
+  },
+  {
+    "team": "Borussia Mönchengladbach",
+    "played": 14,
+    "won": 1,
+    "drawn": 3,
+    "lost": 10,
+    "gf": 19,
+    "ga": 36,
+    "gd": -17,
+    "penalty": 0,
+    "points": 6,
+    "form": [
+      "D",
+      "N",
+      "D",
+      "N",
+      "D"
+    ],
+    "rank": 18
+  }
+]
