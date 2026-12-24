@@ -1,20 +1,15 @@
 from __future__ import annotations
 
 import argparse
-import os
-import sys
-import time
+from io import StringIO
 from pathlib import Path
 
 import pandas as pd
 import requests
 
-DEFAULT_HEADERS = {
-    "User-Agent": "scouting-hub-bot/0.1 (+https://github.com)",
-    "Accept": "text/csv,*/*;q=0.8",
-}
+BASE_RAW_URL = "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data"
 
-LEAGUE_BASE_PATHS = {
+LEAGUE_PATHS: dict[str, str] = {
     "ligue1": "FRA_1_ligue-1",
     "epl": "ENG_1_premier-league",
     "laliga": "ESP_1_la-liga",
@@ -22,108 +17,98 @@ LEAGUE_BASE_PATHS = {
     "bundesliga": "GER_1_bundesliga",
 }
 
-COLUMN_ALIASES = {
-    "Date": "date",
-    "gw": "matchday",
-    "Round": "matchday",
-    "Matchday": "matchday",
-    "home": "home_team",
-    "away": "away_team",
-    "HomeTeam": "home_team",
-    "AwayTeam": "away_team",
-    "ft_home": "home_goals",
-    "ft_away": "away_goals",
-    "FTHG": "home_goals",
-    "FTAG": "away_goals",
-}
+
+def download_csv(url: str) -> pd.DataFrame | None:
+    try:
+        resp = requests.get(url, timeout=30)
+        if resp.status_code == 404:
+            return None
+        resp.raise_for_status()
+        return pd.read_csv(StringIO(resp.text))
+    except Exception as exc:
+        print(f"Avertissement téléchargement ({url}) : {exc}")
+        return None
 
 
-def download_csv(url: str, timeout: int = 20) -> pd.DataFrame:
-    resp = requests.get(url, headers=DEFAULT_HEADERS, timeout=timeout)
-    resp.raise_for_status()
-    from io import StringIO
-    return pd.read_csv(StringIO(resp.text))
+def normalize_matches(df: pd.DataFrame, default_status: str) -> pd.DataFrame:
+    cols = {c.lower().strip(): c for c in df.columns}
+
+    def pick(*names: str) -> str | None:
+        for n in names:
+            if n in cols:
+                return cols[n]
+        return None
+
+    c_date = pick("date", "match_date")
+    c_md = pick("gw", "matchday", "round", "wk", "week")
+    c_home = pick("home", "home_team", "team_home")
+    c_away = pick("away", "away_team", "team_away")
+    c_hg = pick("ft_home", "home_goals", "hg", "home_score", "fthg")
+    c_ag = pick("ft_away", "away_goals", "ag", "away_score", "ftag")
+    c_status = pick("status", "state")
+
+    out = pd.DataFrame()
+    out["date"] = df[c_date].astype(str).str.strip() if c_date else ""
+    out["matchday"] = pd.to_numeric(df[c_md], errors="coerce").fillna(0).astype(int) if c_md else 0
+    out["home_team"] = df[c_home].astype(str).str.strip() if c_home else ""
+    out["away_team"] = df[c_away].astype(str).str.strip() if c_away else ""
+    out["home_goals"] = pd.to_numeric(df[c_hg], errors="coerce") if c_hg else pd.NA
+    out["away_goals"] = pd.to_numeric(df[c_ag], errors="coerce") if c_ag else pd.NA
+
+    if c_status:
+        out["status"] = df[c_status].astype(str).str.strip().str.lower()
+    else:
+        has_scores = out["home_goals"].notna() & out["away_goals"].notna()
+        out["status"] = has_scores.map(lambda ok: "finished" if ok else default_status)
+
+    out = out[(out["home_team"] != "") & (out["away_team"] != "")].copy()
+    return out
 
 
-def normalize_part(df: pd.DataFrame, default_status: str) -> pd.DataFrame:
-    df = df.rename(columns={k: v for k, v in COLUMN_ALIASES.items() if k in df.columns})
-    for col in ("date", "home_team", "away_team"):
-        if col not in df.columns:
-            raise ValueError(f"Colonne manquante : {col}")
+def fetch_league(league: str, root: Path) -> Path:
+    league = league.lower()
+    folder = LEAGUE_PATHS.get(league)
+    raw_dir = root / "data" / "raw"
+    raw_dir.mkdir(parents=True, exist_ok=True)
+    out_csv = raw_dir / f"{league}.csv"
 
-    if "matchday" not in df.columns:
-        df["matchday"] = 0
-    if "home_goals" not in df.columns:
-        df["home_goals"] = None
-    if "away_goals" not in df.columns:
-        df["away_goals"] = None
+    if not folder:
+        if out_csv.exists():
+            print(f"Info : {league} non configuré dans LEAGUE_PATHS, conservation de {out_csv}.")
+            return out_csv
+        raise ValueError(f"Ligue non supportée : {league}")
 
-    has_score = df["home_goals"].notna() & df["away_goals"].notna()
-    df["status"] = [
-        "finished" if ok else ("scheduled" if default_status == "scheduled" else "scheduled")
-        for ok in has_score
-    ]
-    if default_status == "finished":
-        df.loc[has_score, "status"] = "finished"
+    frames: list[pd.DataFrame] = []
 
-    return df[["date", "matchday", "home_team", "away_team", "home_goals", "away_goals", "status"]]
+    results_df = download_csv(f"{BASE_RAW_URL}/{folder}/results_2627.csv")
+    if results_df is not None and not results_df.empty:
+        frames.append(normalize_matches(results_df, "finished"))
+
+    fixtures_df = download_csv(f"{BASE_RAW_URL}/{folder}/fixtures_2627.csv")
+    if fixtures_df is not None and not fixtures_df.empty:
+        frames.append(normalize_matches(fixtures_df, "scheduled"))
+
+    if not frames:
+        if out_csv.exists():
+            print(f"Info : aucun CSV distant trouvé pour {league}, conservation de {out_csv}.")
+            return out_csv
+        raise RuntimeError(f"Impossible de récupérer les matchs pour {league}.")
+
+    merged = pd.concat(frames, ignore_index=True)
+    merged = merged.sort_values(["date", "matchday", "home_team", "away_team"]).reset_index(drop=True)
+    merged = merged.drop_duplicates(subset=["date", "home_team", "away_team"], keep="first")
+    merged.to_csv(out_csv, index=False)
+    print(f"OK fetch : {league} -> {len(merged)} lignes dans {out_csv}")
+    return out_csv
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(description="Télécharge et normalise les CSV de matchs.")
     parser.add_argument("--league", default="ligue1")
-    parser.add_argument("--results-url", default="")
-    parser.add_argument("--fixtures-url", default="")
-    parser.add_argument("--sleep", type=float, default=1.0)
     args = parser.parse_args()
 
-    league = args.league.lower()
-    folder = LEAGUE_BASE_PATHS.get(league)
-
-    results_url = (
-        args.results_url
-        or os.getenv(f"MATCHES_RESULTS_URL_{league.upper()}", "").strip()
-        or (f"https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/{folder}/results_2627.csv" if folder else "")
-    )
-    fixtures_url = (
-        args.fixtures_url
-        or os.getenv(f"MATCHES_FIXTURES_URL_{league.upper()}", "").strip()
-        or (f"https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/{folder}/fixtures_2627.csv" if folder else "")
-    )
-
     root = Path(__file__).resolve().parent.parent
-    target_csv = root / "data" / "raw" / f"{league}.csv"
-    tmp_csv = root / "data" / "raw" / f".{league}.csv.tmp"
-    target_csv.parent.mkdir(parents=True, exist_ok=True)
-
-    if not results_url and not fixtures_url:
-        print(f"[INFO] Aucune URL pour {league} ; conservation de {target_csv}.")
-        return
-
-    parts: list[pd.DataFrame] = []
-    try:
-        if results_url:
-            res_df = normalize_part(download_csv(results_url), "finished")
-            parts.append(res_df)
-            time.sleep(args.sleep)
-        if fixtures_url:
-            fix_df = normalize_part(download_csv(fixtures_url), "scheduled")
-            parts.append(fix_df)
-
-        merged = pd.concat(parts, ignore_index=True)
-        merged = merged.drop_duplicates(subset=["date", "home_team", "away_team"], keep="first")
-        if merged.empty:
-            raise ValueError("Aucune ligne exploitable après fusion.")
-
-        merged.to_csv(tmp_csv, index=False)
-        tmp_csv.replace(target_csv)
-        print(f"[OK] {target_csv} mis à jour ({len(merged)} matchs).")
-    except Exception as exc:
-        if tmp_csv.exists():
-            tmp_csv.unlink(missing_ok=True)
-        print(f"[WARN] Échec collecte {league} : {exc}", file=sys.stderr)
-        print(f"[INFO] {target_csv} conservé intact.", file=sys.stderr)
-        sys.exit(0)
+    fetch_league(args.league, root)
 
 
 if __name__ == "__main__":

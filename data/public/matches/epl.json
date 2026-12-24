@@ -1,0 +1,3422 @@
+[
+  {
+    "date": "2026-08-21",
+    "matchday": 1,
+    "home_team": "Arsenal",
+    "away_team": "Coventry City",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-22",
+    "matchday": 1,
+    "home_team": "Brentford",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-22",
+    "matchday": 1,
+    "home_team": "Everton",
+    "away_team": "Crystal Palace",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-22",
+    "matchday": 1,
+    "home_team": "Hull City",
+    "away_team": "Manchester United",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-22",
+    "matchday": 1,
+    "home_team": "Ipswich Town",
+    "away_team": "Sunderland",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-22",
+    "matchday": 1,
+    "home_team": "Nottingham Forest",
+    "away_team": "Leeds United",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-23",
+    "matchday": 1,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Aston Villa",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-23",
+    "matchday": 1,
+    "home_team": "Manchester City",
+    "away_team": "Bournemouth",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-23",
+    "matchday": 1,
+    "home_team": "Newcastle United",
+    "away_team": "Liverpool",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-24",
+    "matchday": 1,
+    "home_team": "Fulham",
+    "away_team": "Chelsea",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-28",
+    "matchday": 2,
+    "home_team": "Crystal Palace",
+    "away_team": "Manchester City",
+    "home_goals": 1,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 2,
+    "home_team": "Bournemouth",
+    "away_team": "Everton",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 2,
+    "home_team": "Coventry City",
+    "away_team": "Hull City",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 2,
+    "home_team": "Liverpool",
+    "away_team": "Nottingham Forest",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-29",
+    "matchday": 2,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Newcastle United",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 2,
+    "home_team": "Chelsea",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": 4,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 2,
+    "home_team": "Leeds United",
+    "away_team": "Brentford",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 2,
+    "home_team": "Manchester United",
+    "away_team": "Ipswich Town",
+    "home_goals": 5,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-30",
+    "matchday": 2,
+    "home_team": "Sunderland",
+    "away_team": "Fulham",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-08-31",
+    "matchday": 2,
+    "home_team": "Aston Villa",
+    "away_team": "Arsenal",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-04",
+    "matchday": 3,
+    "home_team": "Ipswich Town",
+    "away_team": "Liverpool",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 3,
+    "home_team": "Brentford",
+    "away_team": "Sunderland",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 3,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Leeds United",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 3,
+    "home_team": "Fulham",
+    "away_team": "Crystal Palace",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 3,
+    "home_team": "Hull City",
+    "away_team": "Aston Villa",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 3,
+    "home_team": "Manchester City",
+    "away_team": "Coventry City",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 3,
+    "home_team": "Newcastle United",
+    "away_team": "Bournemouth",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-05",
+    "matchday": 3,
+    "home_team": "Nottingham Forest",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-06",
+    "matchday": 3,
+    "home_team": "Arsenal",
+    "away_team": "Chelsea",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-06",
+    "matchday": 3,
+    "home_team": "Everton",
+    "away_team": "Manchester United",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 4,
+    "home_team": "Aston Villa",
+    "away_team": "Nottingham Forest",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 4,
+    "home_team": "Bournemouth",
+    "away_team": "Brentford",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 4,
+    "home_team": "Chelsea",
+    "away_team": "Hull City",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 4,
+    "home_team": "Crystal Palace",
+    "away_team": "Ipswich Town",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 4,
+    "home_team": "Liverpool",
+    "away_team": "Fulham",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 4,
+    "home_team": "Sunderland",
+    "away_team": "Arsenal",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-12",
+    "matchday": 4,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Everton",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-13",
+    "matchday": 4,
+    "home_team": "Coventry City",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": 0,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-13",
+    "matchday": 4,
+    "home_team": "Manchester United",
+    "away_team": "Manchester City",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-14",
+    "matchday": 4,
+    "home_team": "Leeds United",
+    "away_team": "Newcastle United",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-18",
+    "matchday": 5,
+    "home_team": "Brentford",
+    "away_team": "Chelsea",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 5,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Arsenal",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 5,
+    "home_team": "Everton",
+    "away_team": "Ipswich Town",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 5,
+    "home_team": "Newcastle United",
+    "away_team": "Hull City",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 5,
+    "home_team": "Nottingham Forest",
+    "away_team": "Coventry City",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-19",
+    "matchday": 5,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Aston Villa",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 5,
+    "home_team": "Bournemouth",
+    "away_team": "Liverpool",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 5,
+    "home_team": "Fulham",
+    "away_team": "Manchester United",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 5,
+    "home_team": "Leeds United",
+    "away_team": "Crystal Palace",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-20",
+    "matchday": 5,
+    "home_team": "Manchester City",
+    "away_team": "Sunderland",
+    "home_goals": 5,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 6,
+    "home_team": "Arsenal",
+    "away_team": "Leeds United",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 6,
+    "home_team": "Aston Villa",
+    "away_team": "Brentford",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 6,
+    "home_team": "Chelsea",
+    "away_team": "Bournemouth",
+    "home_goals": 5,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 6,
+    "home_team": "Ipswich Town",
+    "away_team": "Fulham",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 6,
+    "home_team": "Manchester United",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-10",
+    "matchday": 6,
+    "home_team": "Sunderland",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 6,
+    "home_team": "Crystal Palace",
+    "away_team": "Nottingham Forest",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 6,
+    "home_team": "Hull City",
+    "away_team": "Everton",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-11",
+    "matchday": 6,
+    "home_team": "Liverpool",
+    "away_team": "Manchester City",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-12",
+    "matchday": 6,
+    "home_team": "Coventry City",
+    "away_team": "Newcastle United",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 7,
+    "home_team": "Brentford",
+    "away_team": "Liverpool",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 7,
+    "home_team": "Everton",
+    "away_team": "Chelsea",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 7,
+    "home_team": "Fulham",
+    "away_team": "Hull City",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 7,
+    "home_team": "Manchester City",
+    "away_team": "Ipswich Town",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-17",
+    "matchday": 7,
+    "home_team": "Newcastle United",
+    "away_team": "Aston Villa",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 7,
+    "home_team": "Bournemouth",
+    "away_team": "Sunderland",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 7,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Crystal Palace",
+    "home_goals": 5,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 7,
+    "home_team": "Leeds United",
+    "away_team": "Manchester United",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-18",
+    "matchday": 7,
+    "home_team": "Nottingham Forest",
+    "away_team": "Arsenal",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-19",
+    "matchday": 7,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Coventry City",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-23",
+    "matchday": 8,
+    "home_team": "Ipswich Town",
+    "away_team": "Nottingham Forest",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 8,
+    "home_team": "Arsenal",
+    "away_team": "Everton",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 8,
+    "home_team": "Aston Villa",
+    "away_team": "Manchester City",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 8,
+    "home_team": "Chelsea",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-24",
+    "matchday": 8,
+    "home_team": "Coventry City",
+    "away_team": "Fulham",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 8,
+    "home_team": "Crystal Palace",
+    "away_team": "Newcastle United",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 8,
+    "home_team": "Hull City",
+    "away_team": "Brentford",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 8,
+    "home_team": "Liverpool",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 8,
+    "home_team": "Manchester United",
+    "away_team": "Bournemouth",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-25",
+    "matchday": 8,
+    "home_team": "Sunderland",
+    "away_team": "Leeds United",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 9,
+    "home_team": "Aston Villa",
+    "away_team": "Fulham",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 9,
+    "home_team": "Bournemouth",
+    "away_team": "Leeds United",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 9,
+    "home_team": "Brentford",
+    "away_team": "Nottingham Forest",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 9,
+    "home_team": "Chelsea",
+    "away_team": "Manchester United",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 9,
+    "home_team": "Coventry City",
+    "away_team": "Sunderland",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 9,
+    "home_team": "Hull City",
+    "away_team": "Ipswich Town",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 9,
+    "home_team": "Manchester City",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-31",
+    "matchday": 9,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Crystal Palace",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-01",
+    "matchday": 9,
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-02",
+    "matchday": 9,
+    "home_team": "Newcastle United",
+    "away_team": "Everton",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-06",
+    "matchday": 10,
+    "home_team": "Everton",
+    "away_team": "Coventry City",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 10,
+    "home_team": "Arsenal",
+    "away_team": "Hull City",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 10,
+    "home_team": "Fulham",
+    "away_team": "Newcastle United",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 10,
+    "home_team": "Leeds United",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-07",
+    "matchday": 10,
+    "home_team": "Nottingham Forest",
+    "away_team": "Manchester City",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 10,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Brentford",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 10,
+    "home_team": "Crystal Palace",
+    "away_team": "Liverpool",
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 10,
+    "home_team": "Ipswich Town",
+    "away_team": "Bournemouth",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 10,
+    "home_team": "Manchester United",
+    "away_team": "Aston Villa",
+    "home_goals": 4,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-08",
+    "matchday": 10,
+    "home_team": "Sunderland",
+    "away_team": "Chelsea",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 11,
+    "home_team": "Aston Villa",
+    "away_team": "Sunderland",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 11,
+    "home_team": "Bournemouth",
+    "away_team": "Nottingham Forest",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 11,
+    "home_team": "Chelsea",
+    "away_team": "Leeds United",
+    "home_goals": 1,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 11,
+    "home_team": "Coventry City",
+    "away_team": "Crystal Palace",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 11,
+    "home_team": "Manchester City",
+    "away_team": "Fulham",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 11,
+    "home_team": "Newcastle United",
+    "away_team": "Arsenal",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-21",
+    "matchday": 11,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Ipswich Town",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-22",
+    "matchday": 11,
+    "home_team": "Hull City",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-22",
+    "matchday": 11,
+    "home_team": "Liverpool",
+    "away_team": "Manchester United",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-23",
+    "matchday": 11,
+    "home_team": "Brentford",
+    "away_team": "Everton",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-27",
+    "matchday": 12,
+    "home_team": "Nottingham Forest",
+    "away_team": "Chelsea",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 12,
+    "home_team": "Ipswich Town",
+    "away_team": "Aston Villa",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 12,
+    "home_team": "Leeds United",
+    "away_team": "Coventry City",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-28",
+    "matchday": 12,
+    "home_team": "Manchester United",
+    "away_team": "Brentford",
+    "home_goals": 0,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 12,
+    "home_team": "Arsenal",
+    "away_team": "Manchester City",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 12,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Newcastle United",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 12,
+    "home_team": "Crystal Palace",
+    "away_team": "Hull City",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 12,
+    "home_team": "Everton",
+    "away_team": "Liverpool",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 12,
+    "home_team": "Fulham",
+    "away_team": "Bournemouth",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-29",
+    "matchday": 12,
+    "home_team": "Sunderland",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-01",
+    "matchday": 13,
+    "home_team": "Coventry City",
+    "away_team": "Ipswich Town",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 13,
+    "home_team": "Aston Villa",
+    "away_team": "Everton",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 13,
+    "home_team": "Bournemouth",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 13,
+    "home_team": "Brentford",
+    "away_team": "Arsenal",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 13,
+    "home_team": "Chelsea",
+    "away_team": "Crystal Palace",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 13,
+    "home_team": "Hull City",
+    "away_team": "Nottingham Forest",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 13,
+    "home_team": "Liverpool",
+    "away_team": "Sunderland",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 13,
+    "home_team": "Manchester City",
+    "away_team": "Leeds United",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-02",
+    "matchday": 13,
+    "home_team": "Newcastle United",
+    "away_team": "Manchester United",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-03",
+    "matchday": 13,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Fulham",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 14,
+    "home_team": "Aston Villa",
+    "away_team": "Crystal Palace",
+    "home_goals": 3,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 14,
+    "home_team": "Bournemouth",
+    "away_team": "Hull City",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 14,
+    "home_team": "Brentford",
+    "away_team": "Manchester City",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 14,
+    "home_team": "Chelsea",
+    "away_team": "Liverpool",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 14,
+    "home_team": "Leeds United",
+    "away_team": "Ipswich Town",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 14,
+    "home_team": "Manchester United",
+    "away_team": "Coventry City",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-05",
+    "matchday": 14,
+    "home_team": "Nottingham Forest",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 14,
+    "home_team": "Everton",
+    "away_team": "Fulham",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 14,
+    "home_team": "Newcastle United",
+    "away_team": "Sunderland",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-06",
+    "matchday": 14,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Arsenal",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 15,
+    "home_team": "Fulham",
+    "away_team": "Brentford",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 15,
+    "home_team": "Ipswich Town",
+    "away_team": "Newcastle United",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 15,
+    "home_team": "Liverpool",
+    "away_team": "Leeds United",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-12",
+    "matchday": 15,
+    "home_team": "Manchester City",
+    "away_team": "Chelsea",
+    "home_goals": 3,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 15,
+    "home_team": "Arsenal",
+    "away_team": "Bournemouth",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 15,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Everton",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 15,
+    "home_team": "Coventry City",
+    "away_team": "Aston Villa",
+    "home_goals": 0,
+    "away_goals": 6,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 15,
+    "home_team": "Crystal Palace",
+    "away_team": "Manchester United",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-13",
+    "matchday": 15,
+    "home_team": "Sunderland",
+    "away_team": "Nottingham Forest",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-14",
+    "matchday": 15,
+    "home_team": "Hull City",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 16,
+    "home_team": "Bournemouth",
+    "away_team": "Coventry City",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 16,
+    "home_team": "Brentford",
+    "away_team": "Newcastle United",
+    "home_goals": 1,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 16,
+    "home_team": "Leeds United",
+    "away_team": "Fulham",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 16,
+    "home_team": "Liverpool",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-19",
+    "matchday": 16,
+    "home_team": "Manchester City",
+    "away_team": "Hull City",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 16,
+    "home_team": "Arsenal",
+    "away_team": "Manchester United",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 16,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Ipswich Town",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 16,
+    "home_team": "Nottingham Forest",
+    "away_team": "Everton",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-20",
+    "matchday": 16,
+    "home_team": "Sunderland",
+    "away_team": "Crystal Palace",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-21",
+    "matchday": 16,
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-26",
+    "matchday": 17,
+    "home_team": "Aston Villa",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "matchday": 17,
+    "home_team": "Everton",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "matchday": 17,
+    "home_team": "Fulham",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "matchday": 17,
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "matchday": 17,
+    "home_team": "Ipswich Town",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "matchday": 17,
+    "home_team": "Newcastle United",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "matchday": 17,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "matchday": 17,
+    "home_team": "Coventry City",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "matchday": 17,
+    "home_team": "Crystal Palace",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "matchday": 17,
+    "home_team": "Manchester United",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "matchday": 18,
+    "home_team": "Everton",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "matchday": 18,
+    "home_team": "Hull City",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "matchday": 18,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "matchday": 18,
+    "home_team": "Aston Villa",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "matchday": 18,
+    "home_team": "Coventry City",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "matchday": 18,
+    "home_team": "Crystal Palace",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "matchday": 18,
+    "home_team": "Fulham",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "matchday": 18,
+    "home_team": "Ipswich Town",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "matchday": 18,
+    "home_team": "Manchester United",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "matchday": 18,
+    "home_team": "Newcastle United",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "matchday": 19,
+    "home_team": "Leeds United",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 19,
+    "home_team": "Arsenal",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 19,
+    "home_team": "Bournemouth",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 19,
+    "home_team": "Brentford",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 19,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 19,
+    "home_team": "Liverpool",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 19,
+    "home_team": "Nottingham Forest",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-02",
+    "matchday": 19,
+    "home_team": "Sunderland",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-03",
+    "matchday": 19,
+    "home_team": "Chelsea",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-03",
+    "matchday": 19,
+    "home_team": "Manchester City",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-05",
+    "matchday": 20,
+    "home_team": "Arsenal",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-05",
+    "matchday": 20,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-05",
+    "matchday": 20,
+    "home_team": "Everton",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-05",
+    "matchday": 20,
+    "home_team": "Nottingham Forest",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-05",
+    "matchday": 20,
+    "home_team": "Sunderland",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-06",
+    "matchday": 20,
+    "home_team": "Crystal Palace",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-06",
+    "matchday": 20,
+    "home_team": "Fulham",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-06",
+    "matchday": 20,
+    "home_team": "Ipswich Town",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-06",
+    "matchday": 20,
+    "home_team": "Leeds United",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-07",
+    "matchday": 20,
+    "home_team": "Manchester United",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 21,
+    "home_team": "Aston Villa",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 21,
+    "home_team": "Chelsea",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 21,
+    "home_team": "Coventry City",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 21,
+    "home_team": "Hull City",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 21,
+    "home_team": "Liverpool",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 21,
+    "home_team": "Manchester City",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-16",
+    "matchday": 21,
+    "home_team": "Newcastle United",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 21,
+    "home_team": "Bournemouth",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-17",
+    "matchday": 21,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-18",
+    "matchday": 21,
+    "home_team": "Brentford",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 22,
+    "home_team": "Arsenal",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 22,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 22,
+    "home_team": "Fulham",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-23",
+    "matchday": 22,
+    "home_team": "Ipswich Town",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 22,
+    "home_team": "Crystal Palace",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 22,
+    "home_team": "Everton",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 22,
+    "home_team": "Manchester United",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 22,
+    "home_team": "Nottingham Forest",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-24",
+    "matchday": 22,
+    "home_team": "Sunderland",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-25",
+    "matchday": 22,
+    "home_team": "Leeds United",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 23,
+    "home_team": "Aston Villa",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 23,
+    "home_team": "Chelsea",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 23,
+    "home_team": "Liverpool",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-30",
+    "matchday": 23,
+    "home_team": "Newcastle United",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 23,
+    "home_team": "Bournemouth",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 23,
+    "home_team": "Coventry City",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 23,
+    "home_team": "Hull City",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 23,
+    "home_team": "Manchester City",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-31",
+    "matchday": 23,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-01",
+    "matchday": 23,
+    "home_team": "Brentford",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-05",
+    "matchday": 24,
+    "home_team": "Leeds United",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 24,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 24,
+    "home_team": "Crystal Palace",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 24,
+    "home_team": "Ipswich Town",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 24,
+    "home_team": "Manchester United",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 24,
+    "home_team": "Nottingham Forest",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-06",
+    "matchday": 24,
+    "home_team": "Sunderland",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 24,
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 24,
+    "home_team": "Everton",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-07",
+    "matchday": 24,
+    "home_team": "Fulham",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-09",
+    "matchday": 25,
+    "home_team": "Aston Villa",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-09",
+    "matchday": 25,
+    "home_team": "Crystal Palace",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-09",
+    "matchday": 25,
+    "home_team": "Hull City",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-09",
+    "matchday": 25,
+    "home_team": "Manchester United",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-10",
+    "matchday": 25,
+    "home_team": "Coventry City",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-10",
+    "matchday": 25,
+    "home_team": "Everton",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-10",
+    "matchday": 25,
+    "home_team": "Fulham",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-10",
+    "matchday": 25,
+    "home_team": "Newcastle United",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-10",
+    "matchday": 25,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-11",
+    "matchday": 25,
+    "home_team": "Ipswich Town",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 26,
+    "home_team": "Arsenal",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 26,
+    "home_team": "Bournemouth",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 26,
+    "home_team": "Brentford",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 26,
+    "home_team": "Chelsea",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 26,
+    "home_team": "Leeds United",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 26,
+    "home_team": "Manchester City",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-20",
+    "matchday": 26,
+    "home_team": "Sunderland",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 26,
+    "home_team": "Liverpool",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-21",
+    "matchday": 26,
+    "home_team": "Nottingham Forest",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-22",
+    "matchday": 26,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-26",
+    "matchday": 27,
+    "home_team": "Fulham",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 27,
+    "home_team": "Coventry City",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 27,
+    "home_team": "Crystal Palace",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 27,
+    "home_team": "Everton",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 27,
+    "home_team": "Hull City",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 27,
+    "home_team": "Ipswich Town",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 27,
+    "home_team": "Newcastle United",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-27",
+    "matchday": 27,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 27,
+    "home_team": "Aston Villa",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-02-28",
+    "matchday": 27,
+    "home_team": "Manchester United",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Arsenal",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Bournemouth",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Brentford",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Chelsea",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Leeds United",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Liverpool",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Manchester City",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Nottingham Forest",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-03",
+    "matchday": 28,
+    "home_team": "Sunderland",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Aston Villa",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Bournemouth",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Chelsea",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Coventry City",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Crystal Palace",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Leeds United",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Liverpool",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Manchester United",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Sunderland",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-13",
+    "matchday": 29,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Arsenal",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Brentford",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Everton",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Fulham",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Hull City",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Ipswich Town",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Manchester City",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Newcastle United",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-03-20",
+    "matchday": 30,
+    "home_team": "Nottingham Forest",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Aston Villa",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Bournemouth",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Chelsea",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Coventry City",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Crystal Palace",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Leeds United",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Liverpool",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Manchester United",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Sunderland",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-10",
+    "matchday": 31,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Arsenal",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Brentford",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Everton",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Fulham",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Hull City",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Ipswich Town",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Manchester City",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Newcastle United",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-17",
+    "matchday": 32,
+    "home_team": "Nottingham Forest",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Aston Villa",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Bournemouth",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Brentford",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Chelsea",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Everton",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Leeds United",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Manchester United",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Newcastle United",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Nottingham Forest",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-04-24",
+    "matchday": 33,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Arsenal",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Coventry City",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Crystal Palace",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Fulham",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Hull City",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Ipswich Town",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Liverpool",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Manchester City",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-01",
+    "matchday": 34,
+    "home_team": "Sunderland",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Bournemouth",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Brentford",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Everton",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Fulham",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Leeds United",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Manchester City",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Newcastle United",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Nottingham Forest",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-08",
+    "matchday": 35,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Arsenal",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Aston Villa",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Chelsea",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Coventry City",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Crystal Palace",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Hull City",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Ipswich Town",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Liverpool",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Manchester United",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-15",
+    "matchday": 36,
+    "home_team": "Sunderland",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Bournemouth",
+    "away_team": "Chelsea",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Brentford",
+    "away_team": "Hull City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Everton",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Fulham",
+    "away_team": "Coventry City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Leeds United",
+    "away_team": "Sunderland",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Manchester City",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Newcastle United",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Nottingham Forest",
+    "away_team": "Ipswich Town",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-23",
+    "matchday": 37,
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Manchester United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Arsenal",
+    "away_team": "Brighton & Hove Albion",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Aston Villa",
+    "away_team": "Tottenham Hotspur",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Chelsea",
+    "away_team": "Brentford",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Coventry City",
+    "away_team": "Nottingham Forest",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Crystal Palace",
+    "away_team": "Leeds United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Hull City",
+    "away_team": "Newcastle United",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Ipswich Town",
+    "away_team": "Everton",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Liverpool",
+    "away_team": "Bournemouth",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Manchester United",
+    "away_team": "Fulham",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-05-30",
+    "matchday": 38,
+    "home_team": "Sunderland",
+    "away_team": "Manchester City",
+    "home_goals": null,
+    "away_goals": null,
+    "status": "scheduled"
+  }
+]

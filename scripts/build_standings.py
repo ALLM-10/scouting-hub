@@ -9,6 +9,7 @@ from pathlib import Path
 import pandas as pd
 
 TEAM_ALIASES: dict[str, str] = {
+    # Ligue 1
     "Stade Rennais": "Stade Rennais FC",
     "Rennes": "Stade Rennais FC",
     "PSG": "Paris Saint-Germain",
@@ -29,13 +30,27 @@ TEAM_ALIASES: dict[str, str] = {
     "Lorient": "FC Lorient",
     "Troyes": "ESTAC Troyes",
     "Le Mans": "Le Mans FC",
+    # Premier League (à ajuster selon les variantes exactes de results_2627.csv)
+    "Man Utd": "Manchester United",
+    "Man City": "Manchester City",
+    "Nott'm Forest": "Nottingham Forest",
+    "Forest": "Nottingham Forest",
+    "Spurs": "Tottenham Hotspur",
+    "Newcastle": "Newcastle United",
+    "West Ham": "West Ham United",
+    "Wolves": "Wolverhampton Wanderers",
+    "Brighton": "Brighton & Hove Albion",
+    "Coventry": "Coventry City",
+    "Hull": "Hull City",
+    "Ipswich": "Ipswich Town",
+    "Leeds": "Leeds United",
 }
 
-# Pénalités administratives (ex. DNCG) soustraites après le calcul des points de match
 POINT_PENALTIES: dict[str, dict[str, int]] = {
     "ligue1": {
         "Olympique de Marseille": 1,
     },
+    "epl": {},
 }
 
 
@@ -72,8 +87,6 @@ def build_league(raw_csv: Path, league: str) -> tuple[list[dict], list[dict]]:
 
     df = df[(df["home_team"] != "") & (df["away_team"] != "")].copy()
     df = df.sort_values(["date", "matchday", "home_team", "away_team"]).reset_index(drop=True)
-
-    # Évite les doublons après normalisation des noms de clubs
     df = df.drop_duplicates(subset=["date", "home_team", "away_team"], keep="first")
 
     matches: list[dict] = []

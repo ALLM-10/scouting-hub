@@ -1,0 +1,402 @@
+[
+  {
+    "team": "Arsenal",
+    "played": 16,
+    "won": 11,
+    "drawn": 4,
+    "lost": 1,
+    "gf": 28,
+    "ga": 14,
+    "gd": 14,
+    "penalty": 0,
+    "points": 37,
+    "form": [
+      "N",
+      "N",
+      "N",
+      "V",
+      "V"
+    ],
+    "rank": 1
+  },
+  {
+    "team": "Manchester City",
+    "played": 16,
+    "won": 9,
+    "drawn": 4,
+    "lost": 3,
+    "gf": 32,
+    "ga": 21,
+    "gd": 11,
+    "penalty": 0,
+    "points": 31,
+    "form": [
+      "N",
+      "V",
+      "N",
+      "N",
+      "V"
+    ],
+    "rank": 2
+  },
+  {
+    "team": "Brighton & Hove Albion",
+    "played": 16,
+    "won": 9,
+    "drawn": 3,
+    "lost": 4,
+    "gf": 32,
+    "ga": 11,
+    "gd": 21,
+    "penalty": 0,
+    "points": 30,
+    "form": [
+      "D",
+      "N",
+      "N",
+      "V",
+      "V"
+    ],
+    "rank": 3
+  },
+  {
+    "team": "Liverpool",
+    "played": 16,
+    "won": 8,
+    "drawn": 5,
+    "lost": 3,
+    "gf": 23,
+    "ga": 16,
+    "gd": 7,
+    "penalty": 0,
+    "points": 29,
+    "form": [
+      "N",
+      "V",
+      "D",
+      "N",
+      "V"
+    ],
+    "rank": 4
+  },
+  {
+    "team": "Leeds United",
+    "played": 16,
+    "won": 7,
+    "drawn": 6,
+    "lost": 3,
+    "gf": 22,
+    "ga": 12,
+    "gd": 10,
+    "penalty": 0,
+    "points": 27,
+    "form": [
+      "V",
+      "D",
+      "V",
+      "N",
+      "V"
+    ],
+    "rank": 5
+  },
+  {
+    "team": "Brentford",
+    "played": 16,
+    "won": 6,
+    "drawn": 7,
+    "lost": 3,
+    "gf": 29,
+    "ga": 17,
+    "gd": 12,
+    "penalty": 0,
+    "points": 25,
+    "form": [
+      "V",
+      "N",
+      "N",
+      "V",
+      "D"
+    ],
+    "rank": 6
+  },
+  {
+    "team": "Aston Villa",
+    "played": 16,
+    "won": 6,
+    "drawn": 7,
+    "lost": 3,
+    "gf": 29,
+    "ga": 23,
+    "gd": 6,
+    "penalty": 0,
+    "points": 25,
+    "form": [
+      "N",
+      "V",
+      "N",
+      "V",
+      "V"
+    ],
+    "rank": 7
+  },
+  {
+    "team": "Newcastle United",
+    "played": 16,
+    "won": 7,
+    "drawn": 4,
+    "lost": 5,
+    "gf": 25,
+    "ga": 21,
+    "gd": 4,
+    "penalty": 0,
+    "points": 25,
+    "form": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+    ],
+    "rank": 8
+  },
+  {
+    "team": "Hull City",
+    "played": 16,
+    "won": 6,
+    "drawn": 6,
+    "lost": 4,
+    "gf": 22,
+    "ga": 16,
+    "gd": 6,
+    "penalty": 0,
+    "points": 24,
+    "form": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "D"
+    ],
+    "rank": 9
+  },
+  {
+    "team": "Chelsea",
+    "played": 16,
+    "won": 7,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 30,
+    "ga": 29,
+    "gd": 1,
+    "penalty": 0,
+    "points": 23,
+    "form": [
+      "D",
+      "V",
+      "V",
+      "N",
+      "D"
+    ],
+    "rank": 10
+  },
+  {
+    "team": "Bournemouth",
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "gf": 22,
+    "ga": 22,
+    "gd": 0,
+    "penalty": 0,
+    "points": 23,
+    "form": [
+      "V",
+      "N",
+      "D",
+      "D",
+      "N"
+    ],
+    "rank": 11
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "played": 16,
+    "won": 5,
+    "drawn": 5,
+    "lost": 6,
+    "gf": 17,
+    "ga": 17,
+    "gd": 0,
+    "penalty": 0,
+    "points": 20,
+    "form": [
+      "V",
+      "N",
+      "N",
+      "D",
+      "D"
+    ],
+    "rank": 12
+  },
+  {
+    "team": "Nottingham Forest",
+    "played": 16,
+    "won": 4,
+    "drawn": 6,
+    "lost": 6,
+    "gf": 17,
+    "ga": 21,
+    "gd": -4,
+    "penalty": 0,
+    "points": 18,
+    "form": [
+      "V",
+      "N",
+      "N",
+      "N",
+      "V"
+    ],
+    "rank": 13
+  },
+  {
+    "team": "Everton",
+    "played": 16,
+    "won": 4,
+    "drawn": 6,
+    "lost": 6,
+    "gf": 18,
+    "ga": 23,
+    "gd": -5,
+    "penalty": 0,
+    "points": 18,
+    "form": [
+      "N",
+      "D",
+      "N",
+      "D",
+      "D"
+    ],
+    "rank": 14
+  },
+  {
+    "team": "Coventry City",
+    "played": 16,
+    "won": 5,
+    "drawn": 1,
+    "lost": 10,
+    "gf": 17,
+    "ga": 34,
+    "gd": -17,
+    "penalty": 0,
+    "points": 16,
+    "form": [
+      "D",
+      "V",
+      "D",
+      "D",
+      "N"
+    ],
+    "rank": 15
+  },
+  {
+    "team": "Sunderland",
+    "played": 16,
+    "won": 3,
+    "drawn": 5,
+    "lost": 8,
+    "gf": 14,
+    "ga": 25,
+    "gd": -11,
+    "penalty": 0,
+    "points": 14,
+    "form": [
+      "D",
+      "D",
+      "V",
+      "N",
+      "N"
+    ],
+    "rank": 16
+  },
+  {
+    "team": "Fulham",
+    "played": 16,
+    "won": 2,
+    "drawn": 7,
+    "lost": 7,
+    "gf": 15,
+    "ga": 23,
+    "gd": -8,
+    "penalty": 0,
+    "points": 13,
+    "form": [
+      "D",
+      "N",
+      "N",
+      "D",
+      "D"
+    ],
+    "rank": 17
+  },
+  {
+    "team": "Crystal Palace",
+    "played": 16,
+    "won": 3,
+    "drawn": 3,
+    "lost": 10,
+    "gf": 22,
+    "ga": 38,
+    "gd": -16,
+    "penalty": 0,
+    "points": 12,
+    "form": [
+      "D",
+      "D",
+      "N",
+      "V",
+      "N"
+    ],
+    "rank": 18
+  },
+  {
+    "team": "Ipswich Town",
+    "played": 16,
+    "won": 3,
+    "drawn": 3,
+    "lost": 10,
+    "gf": 18,
+    "ga": 35,
+    "gd": -17,
+    "penalty": 0,
+    "points": 12,
+    "form": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    "rank": 19
+  },
+  {
+    "team": "Manchester United",
+    "played": 16,
+    "won": 2,
+    "drawn": 5,
+    "lost": 9,
+    "gf": 21,
+    "ga": 35,
+    "gd": -14,
+    "penalty": 0,
+    "points": 11,
+    "form": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "D"
+    ],
+    "rank": 20
+  }
+]
