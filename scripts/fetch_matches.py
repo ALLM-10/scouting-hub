@@ -65,21 +65,20 @@ def normalize_matches(df: pd.DataFrame, default_status: str) -> pd.DataFrame:
     return out
 
 
-def fetch_league(league: str, root: Path) -> Path:
+def fetch_league(league: str, root: Path) -> None:
     league = league.lower()
     folder = LEAGUE_PATHS.get(league)
     raw_dir = root / "data" / "raw"
     raw_dir.mkdir(parents=True, exist_ok=True)
-    out_csv = raw_dir / f"{league}.csv"
+
+    out_matches = raw_dir / f"{league}.csv"
+    out_players = raw_dir / f"{league}_players.csv"
 
     if not folder:
-        if out_csv.exists():
-            print(f"Info : {league} non configuré dans LEAGUE_PATHS, conservation de {out_csv}.")
-            return out_csv
         raise ValueError(f"Ligue non supportée : {league}")
 
+    # 1. Matchs (résultats + calendrier)
     frames: list[pd.DataFrame] = []
-
     results_df = download_csv(f"{BASE_RAW_URL}/{folder}/results_2627.csv")
     if results_df is not None and not results_df.empty:
         frames.append(normalize_matches(results_df, "finished"))
@@ -88,22 +87,30 @@ def fetch_league(league: str, root: Path) -> Path:
     if fixtures_df is not None and not fixtures_df.empty:
         frames.append(normalize_matches(fixtures_df, "scheduled"))
 
-    if not frames:
-        if out_csv.exists():
-            print(f"Info : aucun CSV distant trouvé pour {league}, conservation de {out_csv}.")
-            return out_csv
+    if frames:
+        merged = pd.concat(frames, ignore_index=True)
+        merged = merged.sort_values(["date", "matchday", "home_team", "away_team"]).reset_index(drop=True)
+        merged = merged.drop_duplicates(subset=["date", "home_team", "away_team"], keep="first")
+        merged.to_csv(out_matches, index=False)
+        print(f"OK fetch matchs : {league} -> {len(merged)} lignes ({out_matches})")
+    elif out_matches.exists():
+        print(f"Info matchs : conservation de {out_matches}")
+    else:
         raise RuntimeError(f"Impossible de récupérer les matchs pour {league}.")
 
-    merged = pd.concat(frames, ignore_index=True)
-    merged = merged.sort_values(["date", "matchday", "home_team", "away_team"]).reset_index(drop=True)
-    merged = merged.drop_duplicates(subset=["date", "home_team", "away_team"], keep="first")
-    merged.to_csv(out_csv, index=False)
-    print(f"OK fetch : {league} -> {len(merged)} lignes dans {out_csv}")
-    return out_csv
+    # 2. Joueurs
+    players_df = download_csv(f"{BASE_RAW_URL}/{folder}/players_2627.csv")
+    if players_df is not None and not players_df.empty:
+        players_df.to_csv(out_players, index=False)
+        print(f"OK fetch joueurs : {league} -> {len(players_df)} lignes ({out_players})")
+    elif out_players.exists():
+        print(f"Info joueurs : conservation de {out_players}")
+    else:
+        print(f"Avertissement joueurs : aucun players_2627.csv pour {league}")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Télécharge et normalise les CSV de matchs.")
+    parser = argparse.ArgumentParser(description="Télécharge matchs et joueurs open-matchday.")
     parser.add_argument("--league", default="ligue1")
     args = parser.parse_args()
 

@@ -1,103 +1,103 @@
 date,matchday,home_team,away_team,home_goals,away_goals,status
 2026-08-21,1,Olympique de Marseille,RC Strasbourg Alsace,4,0,finished
-2026-08-22,1,RC Lens,AJ Auxerre,5,2,finished
 2026-08-22,1,ESTAC Troyes,Paris FC,0,0,finished
 2026-08-22,1,Le Mans FC,Stade Brestois 29,2,2,finished
 2026-08-22,1,OGC Nice,FC Lorient,0,0,finished
+2026-08-22,1,RC Lens,AJ Auxerre,5,2,finished
 2026-08-22,1,Toulouse FC,Olympique Lyonnais,0,2,finished
 2026-08-23,1,Angers SCO,LOSC Lille,0,2,finished
 2026-08-23,1,Havre Athletic Club,AS Monaco,0,1,finished
 2026-08-23,1,Stade Rennais FC,Paris Saint-Germain,2,2,finished
 2026-08-28,2,LOSC Lille,Paris Saint-Germain,2,2,finished
-2026-08-29,2,RC Strasbourg Alsace,RC Lens,2,1,finished
 2026-08-29,2,AJ Auxerre,Angers SCO,1,3,finished
 2026-08-29,2,FC Lorient,ESTAC Troyes,1,2,finished
 2026-08-29,2,Olympique Lyonnais,Havre Athletic Club,1,1,finished
+2026-08-29,2,RC Strasbourg Alsace,RC Lens,2,1,finished
 2026-08-29,2,Stade Brestois 29,Toulouse FC,2,2,finished
+2026-08-30,2,AS Monaco,Olympique de Marseille,2,0,finished
 2026-08-30,2,Paris FC,OGC Nice,3,0,finished
 2026-08-30,2,Stade Rennais FC,Le Mans FC,3,2,finished
-2026-08-30,2,AS Monaco,Olympique de Marseille,2,0,finished
 2026-09-03,3,Toulouse FC,LOSC Lille,0,1,finished
 2026-09-04,3,Olympique Lyonnais,AJ Auxerre,3,1,finished
 2026-09-04,3,Paris Saint-Germain,AS Monaco,1,2,finished
-2026-09-05,3,RC Lens,FC Lorient,0,1,finished
 2026-09-05,3,Havre Athletic Club,Stade Brestois 29,1,2,finished
 2026-09-05,3,OGC Nice,Le Mans FC,1,1,finished
-2026-09-06,3,ESTAC Troyes,RC Strasbourg Alsace,2,6,finished
+2026-09-05,3,RC Lens,FC Lorient,0,1,finished
 2026-09-06,3,Angers SCO,Stade Rennais FC,1,2,finished
+2026-09-06,3,ESTAC Troyes,RC Strasbourg Alsace,2,6,finished
 2026-09-06,3,Olympique de Marseille,Paris FC,2,3,finished
 2026-09-11,4,Stade Rennais FC,Olympique de Marseille,1,0,finished
-2026-09-12,4,RC Strasbourg Alsace,AS Monaco,1,1,finished
 2026-09-12,4,AJ Auxerre,OGC Nice,1,0,finished
 2026-09-12,4,FC Lorient,Toulouse FC,2,2,finished
 2026-09-12,4,Havre Athletic Club,Angers SCO,0,0,finished
 2026-09-12,4,Paris FC,Olympique Lyonnais,0,0,finished
+2026-09-12,4,RC Strasbourg Alsace,AS Monaco,1,1,finished
 2026-09-13,4,LOSC Lille,ESTAC Troyes,2,0,finished
 2026-09-13,4,Le Mans FC,RC Lens,2,2,finished
 2026-09-13,4,Stade Brestois 29,Paris Saint-Germain,0,1,finished
 2026-09-18,5,AS Monaco,RC Lens,2,1,finished
-2026-09-19,5,Paris FC,RC Strasbourg Alsace,2,1,finished
 2026-09-19,5,Angers SCO,ESTAC Troyes,2,0,finished
 2026-09-19,5,Le Mans FC,FC Lorient,2,1,finished
 2026-09-19,5,Olympique Lyonnais,Stade Rennais FC,4,0,finished
+2026-09-19,5,Paris FC,RC Strasbourg Alsace,2,1,finished
 2026-09-19,5,Toulouse FC,Havre Athletic Club,3,2,finished
 2026-09-20,5,AJ Auxerre,Stade Brestois 29,2,1,finished
 2026-09-20,5,OGC Nice,LOSC Lille,2,1,finished
 2026-09-20,5,Olympique de Marseille,Paris Saint-Germain,1,2,finished
 2026-10-09,6,RC Lens,Olympique Lyonnais,2,1,finished
-2026-10-10,6,LOSC Lille,Havre Athletic Club,1,0,finished
 2026-10-10,6,AS Monaco,Toulouse FC,2,2,finished
 2026-10-10,6,FC Lorient,Paris FC,1,0,finished
+2026-10-10,6,LOSC Lille,Havre Athletic Club,1,0,finished
 2026-10-10,6,Paris Saint-Germain,Le Mans FC,3,1,finished
 2026-10-10,6,Stade Brestois 29,Angers SCO,5,1,finished
+2026-10-11,6,ESTAC Troyes,Olympique de Marseille,0,2,finished
 2026-10-11,6,OGC Nice,RC Strasbourg Alsace,2,1,finished
 2026-10-11,6,Stade Rennais FC,AJ Auxerre,4,1,finished
-2026-10-11,6,ESTAC Troyes,Olympique de Marseille,0,2,finished
 2026-10-16,7,Le Mans FC,Toulouse FC,0,3,finished
-2026-10-17,7,RC Strasbourg Alsace,Paris Saint-Germain,1,3,finished
 2026-10-17,7,ESTAC Troyes,RC Lens,1,3,finished
 2026-10-17,7,LOSC Lille,Stade Brestois 29,1,1,finished
+2026-10-17,7,RC Strasbourg Alsace,Paris Saint-Germain,1,3,finished
 2026-10-18,7,Angers SCO,Olympique de Marseille,2,5,finished
 2026-10-18,7,FC Lorient,AS Monaco,1,0,finished
 2026-10-18,7,Havre Athletic Club,AJ Auxerre,1,3,finished
-2026-10-18,7,Paris FC,Stade Rennais FC,4,3,finished
 2026-10-18,7,Olympique Lyonnais,OGC Nice,2,1,finished
+2026-10-18,7,Paris FC,Stade Rennais FC,4,3,finished
 2026-10-23,8,Stade Brestois 29,OGC Nice,1,2,finished
 2026-10-24,8,RC Lens,Paris FC,2,1,finished
-2026-10-25,8,AS Monaco,LOSC Lille,1,1,finished
 2026-10-25,8,AJ Auxerre,Le Mans FC,1,1,finished
+2026-10-25,8,AS Monaco,LOSC Lille,1,1,finished
 2026-10-25,8,Angers SCO,FC Lorient,0,0,finished
 2026-10-25,8,Olympique de Marseille,Havre Athletic Club,4,3,finished
 2026-10-25,8,Stade Rennais FC,RC Strasbourg Alsace,3,0,finished
 2026-10-25,8,Toulouse FC,ESTAC Troyes,0,0,finished
 2026-10-26,8,Paris Saint-Germain,Olympique Lyonnais,2,0,finished
 2026-10-30,9,Havre Athletic Club,Paris Saint-Germain,1,5,finished
-2026-10-30,9,OGC Nice,Stade Rennais FC,5,2,finished
 2026-10-30,9,LOSC Lille,RC Lens,1,0,finished
+2026-10-30,9,OGC Nice,Stade Rennais FC,5,2,finished
 2026-10-31,9,ESTAC Troyes,Le Mans FC,2,0,finished
-2026-11-01,9,RC Strasbourg Alsace,AJ Auxerre,5,1,finished
 2026-11-01,9,Olympique Lyonnais,Angers SCO,2,0,finished
-2026-11-01,9,Paris FC,AS Monaco,3,1,finished
 2026-11-01,9,Olympique de Marseille,Toulouse FC,2,0,finished
+2026-11-01,9,Paris FC,AS Monaco,3,1,finished
+2026-11-01,9,RC Strasbourg Alsace,AJ Auxerre,5,1,finished
 2026-11-02,9,FC Lorient,Stade Brestois 29,0,2,finished
 2026-11-06,10,Toulouse FC,RC Strasbourg Alsace,3,1,finished
 2026-11-07,10,AJ Auxerre,Paris FC,0,1,finished
 2026-11-07,10,Paris Saint-Germain,ESTAC Troyes,1,0,finished
-2026-11-08,10,Stade Rennais FC,LOSC Lille,1,2,finished
 2026-11-08,10,Angers SCO,OGC Nice,0,2,finished
 2026-11-08,10,Havre Athletic Club,FC Lorient,0,2,finished
 2026-11-08,10,Le Mans FC,AS Monaco,1,1,finished
-2026-11-08,10,Stade Brestois 29,Olympique Lyonnais,2,0,finished
 2026-11-08,10,RC Lens,Olympique de Marseille,1,2,finished
+2026-11-08,10,Stade Brestois 29,Olympique Lyonnais,2,0,finished
+2026-11-08,10,Stade Rennais FC,LOSC Lille,1,2,finished
 2026-11-20,11,ESTAC Troyes,Havre Athletic Club,3,1,finished
-2026-11-21,11,OGC Nice,Paris Saint-Germain,2,3,finished
 2026-11-21,11,AS Monaco,AJ Auxerre,1,1,finished
 2026-11-21,11,LOSC Lille,Olympique Lyonnais,0,1,finished
+2026-11-21,11,OGC Nice,Paris Saint-Germain,2,3,finished
 2026-11-21,11,RC Lens,Toulouse FC,1,1,finished
 2026-11-21,11,RC Strasbourg Alsace,Stade Brestois 29,0,1,finished
-2026-11-22,11,Paris FC,Angers SCO,4,0,finished
 2026-11-22,11,FC Lorient,Stade Rennais FC,1,1,finished
 2026-11-22,11,Olympique de Marseille,Le Mans FC,2,3,finished
+2026-11-22,11,Paris FC,Angers SCO,4,0,finished
 2026-11-27,12,Stade Brestois 29,Paris FC,1,0,finished
 2026-11-28,12,Angers SCO,RC Lens,2,5,finished
 2026-11-28,12,Havre Athletic Club,RC Strasbourg Alsace,1,3,finished
@@ -105,52 +105,52 @@ date,matchday,home_team,away_team,home_goals,away_goals,status
 2026-11-28,12,OGC Nice,ESTAC Troyes,4,1,finished
 2026-11-28,12,Paris Saint-Germain,FC Lorient,2,0,finished
 2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,finished
-2026-11-29,12,Toulouse FC,Stade Rennais FC,3,2,finished
 2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,finished
+2026-11-29,12,Toulouse FC,Stade Rennais FC,3,2,finished
 2026-12-04,13,Toulouse FC,Paris Saint-Germain,0,2,finished
-2026-12-05,13,LOSC Lille,AJ Auxerre,1,1,finished
 2026-12-05,13,AS Monaco,Angers SCO,2,1,finished
+2026-12-05,13,LOSC Lille,AJ Auxerre,1,1,finished
 2026-12-05,13,Paris FC,Le Mans FC,0,0,finished
 2026-12-05,13,RC Lens,Havre Athletic Club,0,1,finished
 2026-12-05,13,RC Strasbourg Alsace,FC Lorient,0,2,finished
 2026-12-06,13,ESTAC Troyes,Olympique Lyonnais,1,2,finished
-2026-12-06,13,Stade Rennais FC,Stade Brestois 29,4,3,finished
 2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,finished
+2026-12-06,13,Stade Rennais FC,Stade Brestois 29,4,3,finished
 2026-12-11,14,AJ Auxerre,Toulouse FC,1,1,finished
-2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,finished
 2026-12-12,14,Angers SCO,RC Strasbourg Alsace,1,0,finished
 2026-12-12,14,Havre Athletic Club,Le Mans FC,2,0,finished
 2026-12-12,14,OGC Nice,RC Lens,1,2,finished
+2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,finished
 2026-12-12,14,Stade Brestois 29,ESTAC Troyes,0,1,finished
 2026-12-13,14,FC Lorient,LOSC Lille,2,0,finished
-2026-12-13,14,Stade Rennais FC,AS Monaco,4,2,finished
 2026-12-13,14,Olympique Lyonnais,Olympique de Marseille,1,2,finished
-2027-01-02,15,Stade Brestois 29,Olympique de Marseille,,,scheduled
+2026-12-13,14,Stade Rennais FC,AS Monaco,4,2,finished
 2027-01-02,15,AS Monaco,OGC Nice,,,scheduled
 2027-01-02,15,ESTAC Troyes,Stade Rennais FC,,,scheduled
 2027-01-02,15,FC Lorient,AJ Auxerre,,,scheduled
+2027-01-02,15,Stade Brestois 29,Olympique de Marseille,,,scheduled
 2027-01-02,15,Toulouse FC,Angers SCO,,,scheduled
-2027-01-03,15,Le Mans FC,Olympique Lyonnais,,,scheduled
 2027-01-03,15,LOSC Lille,RC Strasbourg Alsace,,,scheduled
+2027-01-03,15,Le Mans FC,Olympique Lyonnais,,,scheduled
 2027-01-03,15,Paris FC,Havre Athletic Club,,,scheduled
 2027-01-03,15,RC Lens,Paris Saint-Germain,,,scheduled
 2027-01-15,16,Olympique de Marseille,LOSC Lille,,,scheduled
-2027-01-16,16,Angers SCO,Paris Saint-Germain,,,scheduled
 2027-01-16,16,AJ Auxerre,ESTAC Troyes,,,scheduled
+2027-01-16,16,Angers SCO,Paris Saint-Germain,,,scheduled
 2027-01-16,16,OGC Nice,Havre Athletic Club,,,scheduled
 2027-01-16,16,RC Strasbourg Alsace,Le Mans FC,,,scheduled
 2027-01-16,16,Stade Rennais FC,RC Lens,,,scheduled
-2027-01-17,16,Paris FC,Toulouse FC,,,scheduled
 2027-01-17,16,AS Monaco,Stade Brestois 29,,,scheduled
 2027-01-17,16,Olympique Lyonnais,FC Lorient,,,scheduled
+2027-01-17,16,Paris FC,Toulouse FC,,,scheduled
 2027-01-22,17,ESTAC Troyes,AS Monaco,,,scheduled
 2027-01-23,17,LOSC Lille,Paris FC,,,scheduled
 2027-01-23,17,Le Mans FC,Angers SCO,,,scheduled
 2027-01-23,17,Paris Saint-Germain,AJ Auxerre,,,scheduled
 2027-01-23,17,RC Lens,Stade Brestois 29,,,scheduled
 2027-01-23,17,Toulouse FC,OGC Nice,,,scheduled
-2027-01-24,17,Havre Athletic Club,Stade Rennais FC,,,scheduled
 2027-01-24,17,FC Lorient,Olympique de Marseille,,,scheduled
+2027-01-24,17,Havre Athletic Club,Stade Rennais FC,,,scheduled
 2027-01-24,17,RC Strasbourg Alsace,Olympique Lyonnais,,,scheduled
 2027-01-29,18,Stade Brestois 29,RC Strasbourg Alsace,,,scheduled
 2027-01-30,18,AS Monaco,Paris Saint-Germain,,,scheduled
@@ -158,9 +158,9 @@ date,matchday,home_team,away_team,home_goals,away_goals,status
 2027-01-30,18,Le Mans FC,OGC Nice,,,scheduled
 2027-01-30,18,Paris FC,AJ Auxerre,,,scheduled
 2027-01-30,18,Toulouse FC,RC Lens,,,scheduled
-2027-01-31,18,Stade Rennais FC,FC Lorient,,,scheduled
-2027-01-31,18,Olympique de Marseille,ESTAC Troyes,,,scheduled
 2027-01-31,18,Olympique Lyonnais,LOSC Lille,,,scheduled
+2027-01-31,18,Olympique de Marseille,ESTAC Troyes,,,scheduled
+2027-01-31,18,Stade Rennais FC,FC Lorient,,,scheduled
 2027-02-05,19,AJ Auxerre,AS Monaco,,,scheduled
 2027-02-05,19,ESTAC Troyes,LOSC Lille,,,scheduled
 2027-02-05,19,FC Lorient,Le Mans FC,,,scheduled

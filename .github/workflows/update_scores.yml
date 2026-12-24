@@ -2,8 +2,8 @@ name: Update Football Scores
 
 on:
   schedule:
-    - cron: '0 3 * * *'   # Tous les jours à 3h UTC
-  workflow_dispatch:      # Lancement manuel en 1 clic
+    - cron: "0 6 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,27 +12,29 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - name: Récupérer le dépôt
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Installer Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.12"
 
-      - name: Installer les dépendances
-        run: pip install -r scripts/requirements.txt
+      - name: Install dependencies
+        run: pip install pandas requests
 
-      - name: Collecter et calculer les classements
+      - name: Fetch and build all leagues
         run: |
-          for league in ligue1 epl laliga seriea bundesliga; do
-            python scripts/fetch_matches.py --league "$league"
-            python scripts/build_standings.py --league "$league"
+          for lg in ligue1 epl laliga seriea bundesliga; do
+            python3 scripts/fetch_matches.py --league "$lg"
+            python3 scripts/build_standings.py --league "$lg"
+            python3 scripts/build_players.py --league "$lg"
           done
 
-      - name: Commiter les mises à jour
+      - name: Commit and push updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update daily scores & standings" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update matches, standings and player stats"
+            git push
+          fi

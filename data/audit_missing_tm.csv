@@ -1,0 +1,137 @@
+league,team,player,minutes,missing_val,missing_pos,reason
+bundesliga,Leipzig,Arthur Vermeeren,7,True,True,not_in_tm_or_name_diff
+bundesliga,SV Elversberg,Lukasz Poreba,1260,True,True,not_in_tm_or_name_diff
+bundesliga,SV Werder Bremen,Patrice Covic,5,True,True,not_in_tm_or_name_diff
+bundesliga,Borussia Mönchengladbach,Lion Schweers,6,True,True,not_in_tm_or_name_diff
+bundesliga,TSG Hoffenheim,Valentin Lässig,13,True,True,not_in_tm_or_name_diff
+bundesliga,TSG Hoffenheim,Jykese Fields,3,True,True,not_in_tm_or_name_diff
+bundesliga,TSG Hoffenheim,Muhammed Yasin Batuhan Zor,3,True,True,not_in_tm_or_name_diff
+bundesliga,Eintracht Frankfurt,Niko Iličević,56,True,True,not_in_tm_or_name_diff
+bundesliga,Hamburg SV,Jason-Dean Bissi Mouelle,1,True,True,not_in_tm_or_name_diff
+bundesliga,FC Bayern München,Tim Binder,51,True,True,not_in_tm_or_name_diff
+bundesliga,FC Bayern München,Noah Codjo-Evora,243,True,False,not_in_tm_or_name_diff
+bundesliga,FC Augsburg,Loris Husic,15,True,True,not_in_tm_or_name_diff
+bundesliga,Borussia Dortmund,Jan-Luca Riedl,10,True,True,not_in_tm_or_name_diff
+bundesliga,Hamburg SV,Jannes Von Diczelski,6,True,True,not_in_tm_or_name_diff
+bundesliga,FC Cologne,Nilas Kossi Henriksen Yacubi,1,True,True,not_in_tm_or_name_diff
+bundesliga,Leipzig,Benno Kaltefleiter,0,True,False,club_mismatch
+bundesliga,SV 07 Elversberg,Elias Etringer,0,True,False,tm_value_or_pos_empty
+epl,Hull City,Liam Millar,50,True,True,not_in_tm_or_name_diff
+epl,Manchester City,Kaden Braithwaite,1,True,True,not_in_tm_or_name_diff
+epl,Sunderland,Juan Angulo,10,True,True,not_in_tm_or_name_diff
+epl,Tottenham Hotspur,Luca Williams-Barnett,294,True,False,not_in_tm_or_name_diff
+epl,Fulham,Macauley Zepa,21,True,True,not_in_tm_or_name_diff
+epl,Fulham,Alex Borto,0,True,False,club_mismatch
+epl,Manchester United,Dermot Mee,0,True,False,tm_value_or_pos_empty
+laliga,Deportivo Alavés,Youssef Lekhedim,461,True,False,not_in_tm_or_name_diff
+laliga,Sevilla FC,Nico Guillén,90,True,True,not_in_tm_or_name_diff
+laliga,R. Racing Club,Sergio Martínez,79,True,True,not_in_tm_or_name_diff
+laliga,R. Racing Club,Gustavo Puerta,268,True,True,not_in_tm_or_name_diff
+laliga,R. Racing Club,Diego Diaz,13,True,True,not_in_tm_or_name_diff
+laliga,RCD Espanyol de Barcelona,Cala,480,True,False,not_in_tm_or_name_diff
+laliga,Levante UD,Carlos Álvarez,45,True,False,not_in_tm_or_name_diff
+laliga,Levante UD,Kareem Tunde,14,True,True,not_in_tm_or_name_diff
+laliga,RC Deportivo,Kevin Sánchez,15,True,True,not_in_tm_or_name_diff
+laliga,Elche CF,Álvaro Padilla Escribá,9,True,True,not_in_tm_or_name_diff
+laliga,Elche CF,Umaru,21,True,True,not_in_tm_or_name_diff
+laliga,Atletico Madrid,Jorge Domínguez,37,True,False,not_in_tm_or_name_diff
+laliga,Atletico Madrid,Carlos Martín,57,True,True,not_in_tm_or_name_diff
+laliga,CA Osasuna,Enrique Barja,308,True,False,not_in_tm_or_name_diff
+laliga,Athletic Club,Adama Boiro,20,True,True,not_in_tm_or_name_diff
+laliga,RC Deportivo,Teun Gijselhart,26,True,True,not_in_tm_or_name_diff
+laliga,Celta Vigo,Andrés Antañón,321,True,False,not_in_tm_or_name_diff
+laliga,Deportivo Alavés,Xanet Oláiz,30,True,True,not_in_tm_or_name_diff
+laliga,Getafe CF,Óscar López,10,True,True,not_in_tm_or_name_diff
+laliga,Getafe CF,Joselu Pérez,6,True,True,not_in_tm_or_name_diff
+laliga,RCD Espanyol de Barcelona,José Ángel López,119,True,False,not_in_tm_or_name_diff
+laliga,Valencia CF,Aimar Blázquez,43,True,True,not_in_tm_or_name_diff
+laliga,Villarreal CF,Nizar El Jmili,33,True,True,not_in_tm_or_name_diff
+laliga,Real Betis,José Morante,69,True,True,not_in_tm_or_name_diff
+laliga,Athletic Club,Christian Imga,22,True,True,not_in_tm_or_name_diff
+laliga,Athletic Club,Jesús Vizcay Hurtado,14,True,True,not_in_tm_or_name_diff
+laliga,RCD Espanyol de Barcelona,Alejandro Santiago,420,True,True,not_in_tm_or_name_diff
+laliga,RCD Espanyol de Barcelona,Jan Peries Duran,13,True,True,not_in_tm_or_name_diff
+laliga,Málaga CF,Juani,11,True,True,not_in_tm_or_name_diff
+laliga,R. Racing Club,Andrés Vallecillo,1,True,True,not_in_tm_or_name_diff
+laliga,R. Racing Club,Hugo Pérez Sañudo,63,True,True,not_in_tm_or_name_diff
+laliga,Real Sociedad,Daniel Díaz,29,True,True,not_in_tm_or_name_diff
+laliga,Real Sociedad,Alex Lebarbier,10,True,True,not_in_tm_or_name_diff
+laliga,Villarreal CF,Cheikh Ahmad Tidiane Thiam,1,True,True,not_in_tm_or_name_diff
+laliga,Málaga CF,Óscar González,115,True,False,not_in_tm_or_name_diff
+laliga,Sevilla FC,Marc Scuri,5,True,True,not_in_tm_or_name_diff
+laliga,R. Racing Club,Jorge Castellanos Del Olmo,45,True,True,not_in_tm_or_name_diff
+laliga,Real Sociedad,Ibai Aguirre,1,True,True,not_in_tm_or_name_diff
+laliga,Málaga CF,Adrián López Molina,1,True,True,not_in_tm_or_name_diff
+laliga,Celta Vigo,Ángel Arcos,90,True,False,not_in_tm_or_name_diff
+laliga,Deportivo Alavés,Facundo Garcés,0,True,False,tm_value_or_pos_empty
+ligue1,RC Strasbourg Alsace,Andrew Omobamidele,180,True,False,not_in_tm_or_name_diff
+ligue1,AJ Auxerre,Josué Casimir,22,True,True,not_in_tm_or_name_diff
+ligue1,Stade Brestois 29,Axel Camblan,19,True,True,not_in_tm_or_name_diff
+ligue1,Toulouse FC,Mathis Saka,4,True,True,not_in_tm_or_name_diff
+ligue1,Olympique Lyonnais,Mathys De Carvalho,69,True,False,not_in_tm_or_name_diff
+ligue1,Angers SCO,Jacques Ekomie,90,True,False,not_in_tm_or_name_diff
+ligue1,Angers SCO,Mamadou Simbakoli,158,True,False,not_in_tm_or_name_diff
+ligue1,Havre Athletic Club,Yanis Zouaoui,40,True,True,not_in_tm_or_name_diff
+ligue1,Havre Athletic Club,Fodé Doucouré,60,True,True,not_in_tm_or_name_diff
+ligue1,AS Monaco,Oumar Konaté,9,True,True,not_in_tm_or_name_diff
+ligue1,AS Monaco,Ilane Touré,10,True,True,not_in_tm_or_name_diff
+ligue1,AS Monaco,Thilo Kehrer,1,True,True,not_in_tm_or_name_diff
+ligue1,RC Lens,Mezian Soares,347,True,False,not_in_tm_or_name_diff
+ligue1,AJ Auxerre,Thelonius Bair,19,True,True,not_in_tm_or_name_diff
+ligue1,OGC Nice,Djelan Morana,8,True,True,not_in_tm_or_name_diff
+ligue1,Le Mans FC,Milan Robin,9,True,True,not_in_tm_or_name_diff
+ligue1,AS Monaco,Safouane Benzahra,42,True,True,not_in_tm_or_name_diff
+ligue1,Havre Athletic Club,Hakim Dongopandji,281,True,False,not_in_tm_or_name_diff
+ligue1,RC Strasbourg Alsace,Yaya Diémé,55,True,True,not_in_tm_or_name_diff
+ligue1,Havre Athletic Club,Mouhamed N'Diaye,253,True,True,not_in_tm_or_name_diff
+ligue1,Toulouse FC,Aron Donnum,241,True,False,not_in_tm_or_name_diff
+ligue1,Stade Brestois 29,Ibrahim Kanté,28,True,True,not_in_tm_or_name_diff
+ligue1,AJ Auxerre,Youssef Khoudda,21,True,True,not_in_tm_or_name_diff
+ligue1,LOSC Lille,Matah Yondjio,10,True,True,not_in_tm_or_name_diff
+ligue1,Toulouse FC,Aymen Ammaouch,1,True,True,not_in_tm_or_name_diff
+ligue1,Le Mans FC,Adnane Hamza Kharroubi,24,True,True,not_in_tm_or_name_diff
+ligue1,Havre Athletic Club,Bocar Wade,9,True,True,not_in_tm_or_name_diff
+ligue1,AS Monaco,Ilies Belmokhtar,16,True,True,not_in_tm_or_name_diff
+ligue1,Angers SCO,Jules Bouffandeau,4,True,True,not_in_tm_or_name_diff
+ligue1,Olympique de Marseille,Alexi Koum,27,True,True,not_in_tm_or_name_diff
+ligue1,Stade Rennais FC,Kilian Belazzoug,270,True,False,tm_value_or_pos_empty
+ligue1,Havre Athletic Club,Louis Moussier,19,True,True,not_in_tm_or_name_diff
+ligue1,AJ Auxerre,Ackah-Tidiane Zoukrou,0,True,False,tm_value_or_pos_empty
+ligue1,Le Mans FC,Augustin Delbecque,0,True,False,tm_value_or_pos_empty
+ligue1,Le Mans FC,Enzo Vagner,0,True,False,tm_value_or_pos_empty
+ligue1,OGC Nice,Martin Ponsot,0,True,False,tm_value_or_pos_empty
+ligue1,OGC Nice,Nassim Laarej,0,True,False,tm_value_or_pos_empty
+ligue1,Olympique de Marseille,Jelle Van Neck,0,True,False,club_mismatch
+ligue1,RC Lens,Ilan Jourdren,0,True,False,tm_value_or_pos_empty
+ligue1,RC Strasbourg Alsace,Hermann Malonga,0,True,False,tm_value_or_pos_empty
+ligue1,Stade Brestois 29,Romain Cagnon,0,True,False,tm_value_or_pos_empty
+ligue1,Stade Brestois 29,Noé Poillion,0,True,False,tm_value_or_pos_empty
+seriea,Monza,Semuel Pizzignacco,90,True,False,not_in_tm_or_name_diff
+seriea,Monza,Manga Foe Ondoa,571,True,False,not_in_tm_or_name_diff
+seriea,Monza,Filippo Delli Carri,31,True,True,not_in_tm_or_name_diff
+seriea,Monza,Nicolas Galazzi,20,True,True,not_in_tm_or_name_diff
+seriea,Udinese,Bayo Youssouf,358,True,False,not_in_tm_or_name_diff
+seriea,Genoa,Alexsandro Amorim,274,True,False,not_in_tm_or_name_diff
+seriea,Genoa,Vitinha,566,True,False,club_mismatch
+seriea,Genoa,Ethan Meichtry,124,True,True,not_in_tm_or_name_diff
+seriea,Genoa,Adam Žulevič,3,True,True,not_in_tm_or_name_diff
+seriea,Parma,Rachid Kouda,15,True,True,not_in_tm_or_name_diff
+seriea,Cagliari,Kingstone Mutandwa,3,True,True,not_in_tm_or_name_diff
+seriea,Cagliari,Gabriele Zappa,24,True,True,not_in_tm_or_name_diff
+seriea,Cagliari,Gennaro Borrelli,36,True,True,not_in_tm_or_name_diff
+seriea,Juventus,Mattia Perin,1,True,True,not_in_tm_or_name_diff
+seriea,Sassuolo,Tommaso Macchioni,74,True,False,not_in_tm_or_name_diff
+seriea,Sassuolo,Gabriel Kulla,3,True,True,not_in_tm_or_name_diff
+seriea,Torino,Marcus Holmgren Pedersen,70,True,True,not_in_tm_or_name_diff
+seriea,Parma,José Romero,451,True,False,not_in_tm_or_name_diff
+seriea,Lecce,Amar Ahmed,649,True,False,not_in_tm_or_name_diff
+seriea,Cagliari,Alessandro Sugamele,98,True,True,not_in_tm_or_name_diff
+seriea,Lecce,Francisco Esteban Sánchez,250,True,False,not_in_tm_or_name_diff
+seriea,Juventus,Justin Oboavwoduo,3,True,True,not_in_tm_or_name_diff
+seriea,Venezia,Lamine Dabo,31,True,True,not_in_tm_or_name_diff
+seriea,Roma,Alessandro Di Nunzio,2,True,True,not_in_tm_or_name_diff
+seriea,Parma,Djibril Diallo,20,True,True,not_in_tm_or_name_diff
+seriea,Inter Milan,Matteo Lavelli,12,True,True,not_in_tm_or_name_diff
+seriea,Atalanta,Javison Idele,14,True,True,not_in_tm_or_name_diff
+seriea,Como,Matteo Papaccioli,6,True,True,not_in_tm_or_name_diff
+seriea,Inter Milan,Leonardo Bovio,5,True,True,not_in_tm_or_name_diff
