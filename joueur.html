@@ -5,10 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Profil joueur — Scouting Hub</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#111d38">
 </head>
 <body data-page="joueur">
   <header id="top"></header>
   <main id="app"><p class="empty">Chargement…</p></main>
   <script src="app.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch((err) => {
+        console.warn("[SW]", err);
+      });
+    });
+  }
+  </script>
 </body>
 </html>
