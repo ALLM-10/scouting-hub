@@ -66,10 +66,21 @@ aside button { display:block; width:100%; text-align:left; margin-bottom:.3rem; 
 .kpi span { display:block; color:var(--muted); font-size:.78rem; }
 .kpi b { font-size:1.15rem; }
 
-/* Graphique de centiles style Zechiel */
-.pie-card { display:flex; flex-direction:column; align-items:center; gap:.9rem; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:1.25rem 1rem 1rem; }
-.pie-svg { width:100%; max-width:640px; height:auto; overflow:visible; }
-.pie-note { max-width:640px; margin:0; color:var(--muted); font-size:.82rem; font-style:italic; text-align:center; }
+/* Graphique de centiles */
+.scout-card { max-width:540px; margin:0 auto; background:#151d3b; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+.scout-head { display:flex; gap:1rem; align-items:center; padding:.9rem 1rem 0; }
+.scout-head img, .scout-initials { width:80px; height:80px; border-radius:6px; background:#fff; color:#151d3b; object-fit:cover; flex:none; }
+.scout-initials { display:grid; place-items:center; font-size:1.7rem; font-weight:800; }
+.scout-head strong { display:block; font-size:clamp(1.4rem,6vw,2.3rem); line-height:1.1; font-weight:900; text-transform:uppercase; }
+.scout-head span { text-transform:uppercase; letter-spacing:.2em; font-size:.8rem; }
+.scout-card svg { display:block; width:100%; height:auto; }
+.scout-card p { margin:0; padding:.6rem 1rem .9rem; text-align:center; font-size:.78rem; font-style:italic; color:var(--muted); }
+.pie-value, .pie-label { text-anchor:middle; dominant-baseline:central; font-weight:700; }
+.pie-value { fill:#0b1226; font-size:17px; }
+.pie-label { fill:#eef3ff; font-size:13px; }
+.pie-spoke { stroke:#151d3b; stroke-width:4; }
+.pie-ring { fill:none; stroke:#8d9abd; stroke-width:1.5; opacity:.6; }
+.pie-core { fill:#151d3b; stroke:#8d9abd; stroke-width:2; }
 
 /* Détail de match en modale centrée */
 body.modal-open { overflow: hidden; }
@@ -213,8 +224,6 @@ body.modal-open { overflow: hidden; }
   .extra { display:none; }
   .matches li { grid-template-columns:1fr 4rem 1fr auto; }
   time { grid-column:1 / -1; text-align:center; font-size:.8rem; }
-  .pie-card { padding:1rem .5rem; }
-  .pie-svg { max-width:460px; }
   .match-detail-panel { padding: 1rem; }
   .goal-columns { grid-template-columns: 1fr; }
   .match-cards-note .cards-row { grid-template-columns: 1fr; }

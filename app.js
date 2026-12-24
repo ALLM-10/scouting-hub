@@ -652,107 +652,53 @@ function computeRolePercentiles(players, target) {
   });
 }
 
+/* ===== Graphique de centiles (style "fiche scout") ===== */
 function percentilePieSvg(player, allPlayers = []) {
   const items = computeRolePercentiles(allPlayers, player);
-  const n = items.length;
+  const R = 200, size = 510, c = size / 2;
+  const sector = (2 * Math.PI) / items.length;
+  const P = (r, a) => [c + Math.cos(a) * r, c + Math.sin(a) * r].map((v) => v.toFixed(1));
+  const colorFor = (v) => (v >= 90 ? "#10b981" : v >= 80 ? "#22c55e" : v >= 65 ? "#84cc16" : v >= 50 ? "#eab308" : v >= 35 ? "#f97316" : "#ef4444");
 
-  const size = 640;
-  const cx = size / 2;
-  const cy = size / 2;
-  const R = 210;
-  const rCore = 22;
-  const gapDeg = 2.2;
+  const slices = items.map((it, i) => {
+    const start = -Math.PI / 2 + i * sector, end = start + sector, mid = start + sector / 2;
+    const r = R * Math.max(0.08, it.pct / 100);
+    const [tx, ty] = P(Math.max(32, r * 0.64), mid);
+    return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct)}"><title>${esc(it.label)} : ${esc(it.valueText)}</title></path>
+      <text x="${tx}" y="${ty}" class="pie-value">${it.pct}</text>`;
+  }).join("");
 
-  const colorFor = (pct) => {
-    if (pct >= 85) return "#00c48c";
-    if (pct >= 70) return "#9bdc2c";
-    if (pct >= 55) return "#f2d024";
-    if (pct >= 40) return "#f7a21b";
-    return "#d9432f";
-  };
+  const spokes = items.map((_, i) => {
+    const [x, y] = P(R, -Math.PI / 2 + i * sector);
+    return `<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" class="pie-spoke"/>`;
+  }).join("");
 
-  const sector = (360 / n) * (Math.PI / 180);
-  const half = sector / 2 - (gapDeg * Math.PI) / 180;
-  const angleOf = (i) => -Math.PI / 2 + i * sector;
-  const P = (r, a) => [cx + Math.cos(a) * r, cy + Math.sin(a) * r];
+  // Libellés tournés le long du cercle, remis à l'endroit dans la moitié basse
+  const labels = items.map((it, i) => {
+    const a = -Math.PI / 2 + (i + 0.5) * sector;
+    const [x, y] = P(R + 26, a);
+    const turn = (a * 180) / Math.PI + (Math.sin(a) > 0.01 ? -90 : 90);
+    return `<text transform="translate(${x} ${y}) rotate(${turn.toFixed(1)})" class="pie-label">${esc(it.label)}</text>`;
+  }).join("");
 
-  const petalPath = (rOut, aMid) => {
-    const a1 = aMid - half;
-    const a2 = aMid + half;
-    const [x1i, y1i] = P(rCore, a1);
-    const [x2i, y2i] = P(rCore, a2);
-    const [x1o, y1o] = P(rOut, a1);
-    const [x2o, y2o] = P(rOut, a2);
-    const large = rOut - rCore > 0 ? 1 : 0;
-    return [
-      `M ${x1i.toFixed(2)} ${y1i.toFixed(2)}`,
-      `L ${x1o.toFixed(2)} ${y1o.toFixed(2)}`,
-      `A ${rOut.toFixed(2)} ${rOut.toFixed(2)} 0 ${large} 1 ${x2o.toFixed(2)} ${y2o.toFixed(2)}`,
-      `L ${x2i.toFixed(2)} ${y2i.toFixed(2)}`,
-      `A ${rCore.toFixed(2)} ${rCore.toFixed(2)} 0 ${large} 0 ${x1i.toFixed(2)} ${y1i.toFixed(2)}`,
-      "Z",
-    ].join(" ");
-  };
+  const photo = /^https?:\/\//i.test(player.image_url || "")
+    ? `<img src="${esc(player.image_url)}" alt="">`
+    : `<span class="scout-initials">${esc(String(player.player).split(/\s+/).map((w) => w[0]).slice(0, 2).join(""))}</span>`;
+  const parts = String(player.player).trim().split(/\s+/);
+  const shortName = parts.length > 1 ? `${parts[0][0]}. ${parts.slice(1).join(" ")}` : parts[0];
 
-  const bg = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#0f1b33" stroke="#1e2d4f" stroke-width="1.5"></circle>`;
-
-  const petals = items
-    .map((it, i) => {
-      const ratio = Math.max(0.04, it.pct / 100);
-      const rOut = rCore + (R - rCore) * ratio;
-      const aMid = angleOf(i);
-      const col = colorFor(it.pct);
-      return `<path d="${petalPath(rOut, aMid)}" fill="${col}" stroke="#0a1224" stroke-width="1.2"><title>${esc(it.label)} : ${esc(it.valueText)} (P${it.pct})</title></path>`;
-    })
-    .join("");
-
-  const numbers = items
-    .map((it, i) => {
-      const ratio = Math.max(0.04, it.pct / 100);
-      const rOut = rCore + (R - rCore) * ratio;
-      const rMid = rCore + (rOut - rCore) * 0.55;
-      const [x, y] = P(rMid, angleOf(i));
-      return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" dominant-baseline="central" fill="#06121f" font-size="15" font-weight="800">${it.pct}</text>`;
-    })
-    .join("");
-
-  const labels = items
-    .map((it, i) => {
-      const a = angleOf(i);
-      const [x, y] = P(R + 42, a);
-      const anchor = Math.cos(a) > 0.25 ? "start" : Math.cos(a) < -0.25 ? "end" : "middle";
-      const words = String(it.label).split(" ");
-      const mid = Math.ceil(words.length / 2);
-      const l1 = words.slice(0, mid).join(" ");
-      const l2 = words.slice(mid).join(" ");
-      return `
-        <text x="${x.toFixed(1)}" y="${(y - (l2 ? 8 : 0)).toFixed(1)}" text-anchor="${anchor}" dominant-baseline="central" fill="#eef3ff" font-size="13" font-weight="700">${esc(l1)}</text>
-        ${l2 ? `<text x="${x.toFixed(1)}" y="${(y + 8).toFixed(1)}" text-anchor="${anchor}" dominant-baseline="central" fill="#eef3ff" font-size="13" font-weight="700">${esc(l2)}</text>` : ""}
-      `;
-    })
-    .join("");
-
-  const core = `<circle cx="${cx}" cy="${cy}" r="${rCore}" fill="#16233d" stroke="#0a1224" stroke-width="1.2"></circle>`;
-
-  const spokes = items
-    .map((_, i) => {
-      const a = angleOf(i) + sector / 2;
-      const [x1, y1] = P(rCore, a);
-      const [x2, y2] = P(R, a);
-      return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="rgba(150,166,204,0.12)" stroke-width="1"></line>`;
-    })
-    .join("");
-
-  return `<div class="pie-card zechiel-pie">
-    <svg viewBox="0 0 ${size} ${size}" class="pie-svg zechiel-svg" role="img" aria-label="Graphique des centiles par poste">
-      ${bg}
-      ${spokes}
-      ${petals}
-      ${core}
-      ${numbers}
+  return `<div class="scout-card">
+    <div class="scout-head">${photo}<div>
+      <strong>${esc(shortName)}</strong>
+      <span>${esc(player.team)}${player.age != null ? ` - ${esc(player.age)} ans` : ""}</span>
+    </div></div>
+    <svg viewBox="0 0 ${size} ${size}" role="img" aria-label="Graphique des centiles par poste">
+      ${slices}${spokes}
+      <circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/>
+      <circle cx="${c}" cy="${c}" r="7" class="pie-core"/>
       ${labels}
     </svg>
-    <p class="pie-note">Un score de 85 signifie que le joueur est meilleur que 85% des joueurs à son poste dans le championnat.</p>
+    <p>Un 85 signifie que le joueur est meilleur que 85% des joueurs à son poste en championnat.</p>
   </div>`;
 }
 
