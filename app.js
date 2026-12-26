@@ -146,12 +146,12 @@ const POSITION_LABELS = {
   "defensive midfield": "Milieu défensif", "dm": "Milieu défensif",
   "central midfield": "Milieu central", "cm": "Milieu central", "cm-l": "Milieu central", "cm-r": "Milieu central",
   "attacking midfield": "Milieu offensif", "am": "Milieu offensif",
-  "left winger": "Ailier gauche", "lw": "Ailier gauche", "lf": "Ailier gauche",
-  "right winger": "Ailier droit", "rw": "Ailier droit", "rf": "Ailier droit",
-  "rm": "Milieu droit", "lm": "Milieu gauche",
+  "left winger": "Ailier gauche", "lw": "Ailier gauche", "lf": "Ailier gauche", "left midfield": "Ailier gauche", "lm": "Ailier gauche",
+  "right winger": "Ailier droit", "rw": "Ailier droit", "rf": "Ailier droit", "right midfield": "Ailier droit", "rm": "Ailier droit",
   "centre-forward": "Avant-centre", "center-forward": "Avant-centre", "cf": "Avant-centre", "f": "Attaquant",
   "sub": "Remplaçant",
 };
+
 
 function formatPosition(p) {
   const raw = String(p.position || "").trim();
