@@ -9,6 +9,7 @@ const LEAGUES = {
   uecl: "Conference League",
 };
 const FOOTY_11_LEAGUES = new Set(["ligue1", "epl", "laliga", "seriea", "bundesliga"]);
+const MIN_MINUTES_RELIABILITY = 270;
 const PAGE = document.body.dataset.page;
 const params = new URLSearchParams(location.search);
 const league = LEAGUES[params.get("l")] ? params.get("l") : "ligue1";
@@ -155,6 +156,13 @@ function formatPosition(p) {
   const spaceKey = normKey(raw);
   if (POSITION_LABELS[spaceKey]) return POSITION_LABELS[spaceKey];
   return raw || p.position_group || "-";
+}
+
+function positionKey(p) {
+  const label = formatPosition(p);
+  const k = normKey(label);
+  if (!k || k === "-" || k === "poste non precise" || k === "remplacant") return "";
+  return k;
 }
 
 function formatMarketValue(eur) {
@@ -519,7 +527,7 @@ function computeTeamMetrics(team, standing, matches, squad) {
 function mountTeamMatchesHistory(container, teamName, allMatches) {
   let statusFilter = "all";
   let venueFilter = "all";
-  let sortDir = "desc";
+  let sortMode = "played_first";
   let searchText = "";
 
   const draw = () => {
@@ -539,8 +547,13 @@ function mountTeamMatchesHistory(container, teamName, allMatches) {
         return true;
       })
       .sort((a, b) => {
-        const cmp = String(a.date || "").localeCompare(String(b.date || "")) || (Number(a.matchday) || 0) - (Number(b.matchday) || 0);
-        return sortDir === "desc" ? -cmp : cmp;
+        const cmpDate = String(a.date || "").localeCompare(String(b.date || "")) || (Number(a.matchday) || 0) - (Number(b.matchday) || 0);
+        if (sortMode === "asc") return cmpDate;
+        if (sortMode === "desc") return -cmpDate;
+        const aDone = done(a) ? 0 : 1;
+        const bDone = done(b) ? 0 : 1;
+        if (aDone !== bDone) return aDone - bDone;
+        return aDone === 0 ? -cmpDate : cmpDate;
       });
 
     const listEl = container.querySelector("#team-all-matches-list");
@@ -559,6 +572,7 @@ function mountTeamMatchesHistory(container, teamName, allMatches) {
         <option value="away">Extérieur</option>
       </select>
       <select id="team-sort-dir" aria-label="Ordre">
+        <option value="played_first">Joués puis à venir</option>
         <option value="desc">Plus récents d'abord</option>
         <option value="asc">Plus anciens d'abord</option>
       </select>
@@ -575,7 +589,7 @@ function mountTeamMatchesHistory(container, teamName, allMatches) {
     };
   });
   container.querySelector("#team-venue-filter").onchange = (e) => { venueFilter = e.target.value; draw(); };
-  container.querySelector("#team-sort-dir").onchange = (e) => { sortDir = e.target.value; draw(); };
+  container.querySelector("#team-sort-dir").onchange = (e) => { sortMode = e.target.value; draw(); };
   container.querySelector("#team-match-search").oninput = (e) => { searchText = e.target.value; draw(); };
   draw();
 }
@@ -833,9 +847,8 @@ function averageRankPctClient(values, target) {
   return Math.round(((below + 0.5 * equal) / n) * 100);
 }
 
-function buildCategoryPieCard(group, target, pool, scoutingIndex) {
+function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel) {
   const targetSc = has11Footy ? findScoutingEntry(scoutingIndex, target) : null;
-  const prePct = has11Footy ? (targetSc?.percentiles_11footy || {}) : {};
   const nPool = pool.length || 1;
 
   const items = group.metrics.map((m) => {
@@ -844,15 +857,10 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex) {
       return { ...m, available: false, pct: 0, valueText: "—" };
     }
     const raw = getMetricValue(target, targetSc, m.key);
-    let pctVal;
-    if (has11Footy && Object.prototype.hasOwnProperty.call(prePct, m.key) && Number.isFinite(Number(prePct[m.key]))) {
-      pctVal = Math.max(0, Math.min(100, Number(prePct[m.key])));
-    } else {
-      const vals = pool
-        .map((p) => getMetricValue(p, has11Footy ? findScoutingEntry(scoutingIndex, p) : null, m.key))
-        .filter((v) => Number.isFinite(v));
-      pctVal = averageRankPctClient(vals, raw);
-    }
+    const vals = pool
+      .map((p) => getMetricValue(p, has11Footy ? findScoutingEntry(scoutingIndex, p) : null, m.key))
+      .filter((v) => Number.isFinite(v));
+    const pctVal = averageRankPctClient(vals, raw);
     return { ...m, available: true, raw, pct: pctVal, valueText: m.fmt(raw) };
   });
 
@@ -870,7 +878,7 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex) {
     const r = it.available ? R * Math.max(0.1, it.pct / 100) : R * 0.14;
     const [tx, ty] = P(Math.max(30, r * 0.64), mid);
     const title = it.available
-      ? `${it.label} : ${it.valueText} (P${it.pct} · n=${nPool})`
+      ? `${it.label} : ${it.valueText} (P${it.pct} · ${poolLabel}, n=${nPool})`
       : `${it.label} : donnée absente dans le dataset`;
     const labelPct = it.available ? String(it.pct) : "—";
     return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct, it.available)}"><title>${esc(title)}</title></path><text x="${tx}" y="${ty}" class="pie-value">${esc(labelPct)}</text>`;
@@ -895,35 +903,48 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex) {
 
   return `
     <section class="scout-card">
-      <h3>${esc(group.title)} <small>(n=${nPool})</small></h3>
+      <h3>${esc(group.title)} <small>(${esc(poolLabel)}, n=${nPool})</small></h3>
       <svg viewBox="0 0 ${size} ${size}" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg>
       ${defsHtml}
     </section>
   `;
 }
 
+function buildPositionPool(player, allPlayers = []) {
+  const gk = isGkPlayer(player);
+  const exactKey = positionKey(player);
+  if (exactKey) {
+    const exactPool = (allPlayers || []).filter((p) => positionKey(p) === exactKey);
+    if (exactPool.length >= 3) {
+      return { pool: exactPool, poolLabel: formatPosition(player) };
+    }
+  }
+  const grp = tmGroup(player);
+  const groupPool = (allPlayers || []).filter((p) => tmGroup(p) === grp);
+  if (groupPool.length) {
+    return { pool: groupPool, poolLabel: grp };
+  }
+  const gkPool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk);
+  return { pool: gkPool.length ? gkPool : [player], poolLabel: gk ? "Gardiens" : "Joueurs de champ" };
+}
+
 function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = new Map()) {
   const gk = isGkPlayer(player);
-  let pool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk && tmGroup(p) === tmGroup(player));
-  if (pool.length < 3) pool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk);
-  if (!pool.length) pool = [player];
-
+  const { pool, poolLabel } = buildPositionPool(player, allPlayers);
   const groups = has11Footy
     ? (gk ? GK_CHART_GROUPS : OUTFIELD_CHART_GROUPS)
     : (gk ? EURO_GK_CHART_GROUPS : EURO_OUTFIELD_CHART_GROUPS);
 
-  const scEntry = has11Footy ? findScoutingEntry(scoutingIndex, player) : null;
-  const coverageNote = has11Footy
-    ? (scEntry?.coverage_through
-      ? ` · Couverture 11footy jusqu'au ${esc(scEntry.coverage_through)}`
-      : " · Fallback stats de base si 11footy absent")
-    : " · Stats de base uniquement (couverture 11footy indisponible ou partielle sur cette coupe d'Europe)";
+  const mins = Number(player.minutes) || 0;
+  const warningHtml = mins < MIN_MINUTES_RELIABILITY
+    ? `<p class="meta warn">Attention : ce joueur totalise ${esc(mins)} minutes (seuil : ${MIN_MINUTES_RELIABILITY} min) ; certaines statistiques sont à prendre avec précaution.</p>`
+    : "";
 
   return `
     <h2>Profil de centiles par catégorie</h2>
-    <p class="meta">Comparaison ${gk ? "gardiens" : "joueurs de champ"} · affichage forcé sans restriction de minutes${coverageNote}</p>
+    ${warningHtml}
     <div class="scout-grid">
-      ${groups.map((grp) => buildCategoryPieCard(grp, player, pool, scoutingIndex)).join("")}
+      ${groups.map((grp) => buildCategoryPieCard(grp, player, pool, scoutingIndex, poolLabel)).join("")}
     </div>
   `;
 }
