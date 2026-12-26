@@ -604,16 +604,62 @@ async function pageJoueurs() {
   if (!Array.isArray(boardsData.top_key_passes) || !boardsData.top_key_passes.length) {
     boardsData.top_key_passes = buildScoutingBoard(scoutingMap, players, "key_passes", "key_passes_per_90");
   }
+
   const flat = Object.assign({}, ...Object.values(BOARDS));
-  app.innerHTML = `<h1>Joueurs ${LEAGUES[league]}</h1><div class="split"><aside>${Object.entries(BOARDS).map(([group, list]) => `<div><h2>${group}</h2>${Object.entries(list).map(([k, [label]]) => `<button data-k="${k}">${label}</button>`).join("")}</div>`).join("")}</aside><section id="board"></section></div>`;
-  const show = (key) => {
-    app.querySelectorAll("[data-k]").forEach((b) => b.classList.toggle("on", b.dataset.k === key));
-    app.querySelector("#board").innerHTML = table(flat[key][1], (boardsData[key] || []).slice(0, 30));
-    history.replaceState(null, "", url("joueurs.html", { t: key }));
+  const initialKey = flat[params.get("t")] ? params.get("t") : "top_scorers";
+  let currentKey = initialKey;
+  let minMinutes = Math.max(0, Number(params.get("min")) || 0);
+
+  app.innerHTML = `
+    <h1>Joueurs ${LEAGUES[league]}</h1>
+    <div class="split">
+      <aside>${Object.entries(BOARDS).map(([group, list]) => `<div><h2>${group}</h2>${Object.entries(list).map(([k, [label]]) => `<button data-k="${k}">${label}</button>`).join("")}</div>`).join("")}</aside>
+      <section>
+        <div class="days minutes-filter">
+          <span>Min. minutes :</span>
+          ${[0, 270, 450, 900].map((m) => `<button type="button" data-min="${m}">${m === 0 ? "Tous" : `${m}'`}</button>`).join("")}
+          <input id="min-minutes-input" type="number" min="0" step="30" value="${esc(minMinutes)}" aria-label="Minutes minimum" style="width:6.5rem">
+        </div>
+        <div id="board"></div>
+      </section>
+    </div>
+  `;
+
+  const syncControls = () => {
+    app.querySelectorAll("[data-k]").forEach((b) => b.classList.toggle("on", b.dataset.k === currentKey));
+    app.querySelectorAll("[data-min]").forEach((b) => b.classList.toggle("on", Number(b.dataset.min) === minMinutes));
+    const input = app.querySelector("#min-minutes-input");
+    if (input && Number(input.value) !== minMinutes) input.value = String(minMinutes);
   };
+
+  const show = (key = currentKey) => {
+    currentKey = key;
+    syncControls();
+    const rawRows = Array.isArray(boardsData[currentKey]) ? boardsData[currentKey] : [];
+    const filtered = rawRows
+      .filter((r) => r.minutes == null || Number(r.minutes) >= minMinutes)
+      .slice(0, 30)
+      .map((r, i) => ({ ...r, rank: i + 1 }));
+
+    app.querySelector("#board").innerHTML = table(flat[currentKey][1], filtered);
+    history.replaceState(null, "", url("joueurs.html", { t: currentKey, ...(minMinutes > 0 ? { min: minMinutes } : {}) }));
+  };
+
   app.querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => show(b.dataset.k)));
-  show(flat[params.get("t")] ? params.get("t") : "top_scorers");
+  app.querySelectorAll("[data-min]").forEach((b) => {
+    b.onclick = () => {
+      minMinutes = Math.max(0, Number(b.dataset.min) || 0);
+      show(currentKey);
+    };
+  });
+  app.querySelector("#min-minutes-input")?.addEventListener("input", (e) => {
+    minMinutes = Math.max(0, Number(e.target.value) || 0);
+    show(currentKey);
+  });
+
+  show(currentKey);
 }
+
 
 const TM_GROUPS = ["Gardiens", "Défenseurs", "Milieux", "Attaquants", "Poste non précisé"];
 function tmGroup(p) {
@@ -1116,10 +1162,9 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg 
     const r = it.available ? R * Math.max(0.1, it.pct / 100) : R * 0.14;
     const [tx, ty] = P(Math.max(30, r * 0.64), mid);
     const title = it.available
-      ? `${it.label} : ${it.valueText} (P${it.pct} · ${poolLabel}, n=${nPool})`
-      : `${it.label} : donnée absente dans le dataset`;
+      ? `${it.label} :${it.valueText} (P${it.pct} ·${poolLabel}, n=${nPool})` : `${it.label} : donnée absente dans le dataset`;
     const labelPct = it.available ? String(it.pct) : "—";
-    return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct, it.available)}"><title>${esc(title)}</title></path><text x="${tx}" y="${ty}" class="pie-value">${esc(labelPct)}</text>`;
+    return `<path d="M ${c}${c} L ${P(r, start)} A${r} ${r} 0 0 1${P(r, end)} Z" fill="${colorFor(it.pct, it.available)}"><title>${esc(title)}</title></path><text x="${tx}" y="${ty}" class="pie-value">${esc(labelPct)}</text>`;
   }).join("");
 
   const spokes = items.map((_, i) => {
@@ -1131,7 +1176,7 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg 
     const a = -Math.PI / 2 + (i + 0.5) * sector;
     const [x, y] = P(R + 28, a);
     const turn = (a * 180) / Math.PI + (Math.sin(a) > 0.01 ? -90 : 90);
-    return `<text transform="translate(${x} ${y}) rotate(${turn.toFixed(1)})" class="pie-label">${esc(it.label)}</text>`;
+    return `<text transform="translate(${x}${y}) rotate(${turn.toFixed(1)})" class="pie-label">${esc(it.label)}</text>`;
   }).join("");
 
   const defsHtml = `<ul class="metric-defs">${items.map((it) => {
@@ -1141,12 +1186,15 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg 
 
   return `
     <section class="scout-card">
-      <h3>${esc(group.title)} <small>(${esc(poolLabel)}, n=${nPool})</small></h3>
-      <svg viewBox="0 0 ${size} ${size}" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg>
-      ${defsHtml}
+      <div class="scout-card-head">
+        <h3>${esc(group.title)} <small>(${esc(poolLabel)}, n=${nPool})</small></h3>
+        <button type="button" class="btn-export-png" data-export-png>Export PNG</button>
+      </div>
+      <svg viewBox="0 0 ${size}${size}" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg>${defsHtml}
     </section>
   `;
 }
+
 
 const ROLE_LABELS = { GK: "Gardiens", DC: "Défenseurs centraux", LAT: "Latéraux", MIL: "Milieux", AIL: "Ailiers", ATT: "Attaquants" };
 // Statistiques où une valeur basse est meilleure : leur centile est inversé
@@ -1237,9 +1285,81 @@ function renderAgeDetailBox(p) {
   return `<div class="detail-box"><span>Âge</span><b>${esc(formatAge(p.age))}${p.age ? " ans" : ""}</b>${dob ? `<small>${esc(dob)}</small>` : ""}</div>`;
 }
 
+async function exportSvgAsPng(svgEl, filename = "graphique.png", bgColor = "#0f172a") {
+  if (!svgEl) return;
+  const clone = svgEl.cloneNode(true);
+  const viewBox = svgEl.getAttribute("viewBox")?.split(/\s+/).map(Number);
+  const width = viewBox?.length === 4 ? viewBox[2] : (svgEl.clientWidth || 560);
+  const height = viewBox?.length === 4 ? viewBox[3] : (svgEl.clientHeight || 560);
+
+  clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+  clone.setAttribute("width", String(width));
+  clone.setAttribute("height", String(height));
+
+  // Styles de base pour que le rendu PNG reste lisible hors CSS externe
+  const style = document.createElementNS("http://www.w3.org/2000/svg", "style");
+  style.textContent = `
+    text { font-family: system-ui, -apple-system, sans-serif; fill: #e2e8f0; }
+    .pie-value { font-size: 13px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .pie-label { font-size: 12px; fill: #cbd5e1; text-anchor: middle; }
+    .pie-spoke { stroke: rgba(148,163,184,0.35); stroke-width: 1; }
+    .pie-ring { fill: none; stroke: rgba(148,163,184,0.45); stroke-width: 1.5; }
+    .pie-core { fill: #0f172a; stroke: #e2e8f0; stroke-width: 1.5; }
+    .radar .ring { fill: none; stroke: rgba(148,163,184,0.35); stroke-width: 1.2; }
+    .radar line { stroke: rgba(148,163,184,0.28); stroke-width: 1; }
+    .radar text { font-size: 12px; fill: #e2e8f0; text-anchor: middle; dominant-baseline: central; }
+    .radar polygon { fill-opacity: 0.18; stroke-width: 2; }
+  `;
+  clone.prepend(style);
+
+  const svgStr = new XMLSerializer().serializeToString(clone);
+  const svgBlob = new Blob([svgStr], { type: "image/svg+xml;charset=utf-8" });
+  const urlObj = URL.createObjectURL(svgBlob);
+
+  try {
+    const img = new Image();
+    await new Promise((resolve, reject) => {
+      img.onload = resolve;
+      img.onerror = reject;
+      img.src = urlObj;
+    });
+
+    const scale = 2; // Retina / net
+    const canvas = document.createElement("canvas");
+    canvas.width = width * scale;
+    canvas.height = height * scale;
+    const ctx = canvas.getContext("2d");
+    ctx.scale(scale, scale);
+    ctx.fillStyle = bgColor;
+    ctx.fillRect(0, 0, width, height);
+    ctx.drawImage(img, 0, 0, width, height);
+
+    const pngUrl = canvas.toDataURL("image/png");
+    const a = document.createElement("a");
+    a.href = pngUrl;
+    a.download = filename;
+    a.click();
+  } finally {
+    URL.revokeObjectURL(urlObj);
+  }
+}
+
+
 async function pageJoueur() {
   const targetName = params.get("p") || "";
   const targetTeam = params.get("c") || "";
+
+  const bindExports = (playerLabel) => {
+    const slug = normKey(playerLabel || targetName || "joueur").replace(/\s+/g, "-") || "joueur";
+    app.querySelectorAll("[data-export-png]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".scout-card");
+        const svg = card?.querySelector("svg");
+        const title = normKey(card?.querySelector("h3")?.textContent || "profil").replace(/\s+/g, "-") || "profil";
+        exportSvgAsPng(svg, `scoutim-${slug}-${title}.png`);
+      });
+    });
+  };
 
   if (isCombinedMode && targetName) {
     const comps = await fetchPlayerAllCompetitions(targetName, targetTeam);
@@ -1279,6 +1399,7 @@ async function pageJoueur() {
           <div class="dual-col">${renderPlayerPercentileCharts(euro.player, euro.allPlayers, euro.scoutingIndex, euro.league, euro.label)}</div>
         </div>
       `;
+      bindExports(p.player);
       return;
     }
   }
@@ -1305,6 +1426,7 @@ async function pageJoueur() {
     </div>
     ${renderPlayerPercentileCharts(p, players, scoutingIndex)}
   `;
+  bindExports(p.player);
 }
 
 document.body.insertAdjacentHTML("beforeend", '<footer class="site-footer">Statistiques : 11footy (licence CC BY-NC 4.0, usage non commercial). Valeurs marchandes : Transfermarkt.</footer>');

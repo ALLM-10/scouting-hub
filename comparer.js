@@ -1,4 +1,4 @@
-// Comparaison de joueurs d'un même poste : sélection libre des stats, radar plafonné et tableau complet.
+// Comparaison de joueurs d'un même poste : sélection libre des stats, radar plafonné, tableau complet et export PNG.
 (async () => {
   const ROLES = {
     GK: ["Gardiens", "save_pct saves clean_sheets goals_conceded ga_per_90 gk_score matches minutes"],
@@ -147,7 +147,16 @@
           return `<circle cx="${x}" cy="${y}" r="6"><title>${esc(p.player)} : ${esc(META[k][0])} P${val}</title></circle>`;
         }).join("")}</g>`;
     }).join("");
-    return `${note}<svg class="radar" viewBox="0 0 560 560" role="img" aria-label="Radar de comparaison"><circle class="ring" cx="${c}" cy="${c}" r="${R}"/>${axes}${shapes}</svg>`;
+    return `
+      <div class="radar-block">
+        <div class="radar-toolbar">
+          <h2>Radar de comparaison</h2>
+          <button type="button" id="export-radar-png" class="btn-export-png">Export PNG</button>
+        </div>
+        ${note}
+        <svg class="radar" viewBox="0 0 560 560" role="img" aria-label="Radar de comparaison"><circle class="ring" cx="${c}" cy="${c}" r="${R}"/>${axes}${shapes}</svg>
+      </div>
+    `;
   }
 
   function fullTable(activeMetrics) {
@@ -222,6 +231,10 @@
     else if (b.dataset.tmode) { tableMode = b.dataset.tmode; render(); }
     else if (b.dataset.preset === "role") { selectedMetrics = defaultMetricsForRole(role); render(); }
     else if (b.dataset.preset === "all") { selectedMetrics = ALL_KEYS.filter((k) => !(FOOTY_11_ONLY_KEYS.has(k) && !FOOTY_11_LEAGUES.has(league))); render(); }
+    else if (b.id === "export-radar-png") {
+      const svg = app.querySelector("svg.radar");
+      exportSvgAsPng(svg, `scoutim-comparaison-${league}-${role.toLowerCase()}.png`);
+    }
     else if (b.dataset.del) { picked.splice(Number(b.dataset.del), 1); render(); }
     else if (b.dataset.add) add(b.dataset.add);
     else if (b.id === "add") add(app.querySelector("#name").value);
