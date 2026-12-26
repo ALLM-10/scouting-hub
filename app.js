@@ -108,8 +108,12 @@ const CLUB_ALIASES = {
   "riga fc": "riga",
   "sk brann": "brann",
   "universitatea craiova": "u craiova",
-
+  "Iberia 1999": "Iberia 1999",
+  "Iberia Tbilisi": "Iberia 1999",
+  "FC Iberia 1999": "Iberia 1999",
+  "FC Iberia 1999 Tbilisi": "Iberia 1999",
 };
+
 const clubKey = (name) => {
   const k = normKey(name);
   if (!k) return "";

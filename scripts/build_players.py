@@ -136,6 +136,10 @@ EXTRA_TEAM_ALIASES: dict[str, str] = {
     "mjallby aif": "Mjällby AIF",
     "aarhus": "Aarhus GF",
     "agf": "Aarhus GF",
+    "Iberia 1999": "Iberia 1999",
+    "Iberia Tbilisi": "Iberia 1999",
+    "FC Iberia 1999": "Iberia 1999",
+    "FC Iberia 1999 Tbilisi": "Iberia 1999",
 }
 
 CLUB_ID_ALIASES: dict[int, str] = {

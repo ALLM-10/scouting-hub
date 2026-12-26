@@ -117,6 +117,11 @@ TEAM_ALIASES: dict[str, str] = {
     "Mjällby AIF": "Mjällby AIF",
     "Aarhus": "Aarhus GF",
     "AGF": "Aarhus GF",
+    "Iberia 1999": "Iberia 1999",
+    "Iberia Tbilisi": "Iberia 1999",
+    "FC Iberia 1999": "Iberia 1999",
+    "FC Iberia 1999 Tbilisi": "Iberia 1999",
+
 }
 
 CANONICAL_TEAM_KEYS: dict[str, str] = {
@@ -206,6 +211,11 @@ CANONICAL_TEAM_KEYS: dict[str, str] = {
     "mjallby aif": "Mjällby AIF",
     "aarhus": "Aarhus GF",
     "agf": "Aarhus GF",
+    "Iberia 1999": "Iberia 1999",
+    "Iberia Tbilisi": "Iberia 1999",
+    "FC Iberia 1999": "Iberia 1999",
+    "FC Iberia 1999 Tbilisi": "Iberia 1999",
+
 }
 
 POINT_PENALTIES: dict[str, dict[str, int]] = {
