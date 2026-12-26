@@ -2,113 +2,92 @@ from __future__ import annotations
 
 import argparse
 import json
-import shutil
+import os
+import sys
+import urllib.request
 import zipfile
 from pathlib import Path
 
-import requests
-
-API_LATEST_URL = "https://api.github.com/repos/fm-devlab/11footy-dataset/releases/latest"
-
-LEAGUE_HINTS: dict[str, tuple[str, ...]] = {
-    "ligue1": ("france.ligue-1", "ligue-1", "ligue1"),
-    "epl": ("england.premier-league", "premier-league", "epl"),
-    "bundesliga": ("germany.bundesliga", "bundesliga"),
-    "seriea": ("italy.serie-a", "serie-a", "seriea"),
-    "laliga": ("spain.la-liga", "la-liga", "laliga"),
+DEFAULT_REPO = os.environ.get("FOOTY_11_REPO", "11footy/data")
+LEAGUE_ASSETS: dict[str, str] = {
+    "ligue1": "france.ligue-1.csv.zip",
+    "epl": "england.premier-league.csv.zip",
+    "laliga": "spain.la-liga.csv.zip",
+    "seriea": "italy.serie-a.csv.zip",
+    "bundesliga": "germany.bundesliga.csv.zip",
 }
 
 
-def fetch_latest_release() -> dict:
-    resp = requests.get(
-        API_LATEST_URL,
-        timeout=30,
-        headers={"Accept": "application/vnd.github+json", "User-Agent": "scoutim-updater/1.0"},
-    )
-    resp.raise_for_status()
-    return resp.json()
+def fetch_json(url: str, token: str = "") -> dict:
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "scoutim-ci"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
 
-def download_file(url: str, dest: Path) -> None:
-    with requests.get(url, stream=True, timeout=120, headers={"User-Agent": "scoutim-updater/1.0"}) as r:
-        r.raise_for_status()
-        with dest.open("wb") as f:
-            for chunk in r.iter_content(chunk_size=1024 * 256):
-                if chunk:
-                    f.write(chunk)
+def download_file(url: str, dest: Path, token: str = "") -> None:
+    headers = {"User-Agent": "scoutim-ci"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=180) as resp, dest.open("wb") as out:
+        while True:
+            chunk = resp.read(1024 * 256)
+            if not chunk:
+                break
+            out.write(chunk)
 
 
-def find_asset(assets: list[dict], hints: tuple[str, ...]) -> dict | None:
-    for asset in assets:
-        name = str(asset.get("name") or "").lower()
-        if name.endswith(".csv.zip") and any(h in name for h in hints):
-            return asset
-    return None
+def safe_extract_zip(zip_path: Path, dest_dir: Path) -> None:
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    root_resolved = dest_dir.resolve()
+    with zipfile.ZipFile(zip_path, "r") as zf:
+        for member in zf.infolist():
+            target = (dest_dir / member.filename).resolve()
+            if not str(target).startswith(str(root_resolved)):
+                raise RuntimeError(f"Chemin zip invalide : {member.filename}")
+        zf.extractall(dest_dir)
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Télécharge la dernière release 11footy-dataset.")
-    parser.add_argument("--leagues", nargs="*", default=list(LEAGUE_HINTS.keys()))
-    parser.add_argument("--force", action="store_true")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--leagues", nargs="*", default=list(LEAGUE_ASSETS.keys()))
+    parser.add_argument("--repo", default=DEFAULT_REPO)
+    parser.add_argument("--out-dir", default="")
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parent.parent
-    ext_root = root / "data" / "external"
-    ext_root.mkdir(parents=True, exist_ok=True)
+    token = os.environ.get("GITHUB_TOKEN", "") or os.environ.get("GH_TOKEN", "")
 
-    release = fetch_latest_release()
-    tag = str(release.get("tag_name") or "").strip()
-    if not tag:
-        raise RuntimeError("Impossible de lire tag_name sur la release 11footy.")
+    release = fetch_json(f"https://api.github.com/repos/{args.repo}/releases/latest", token=token)
+    tag = str(release.get("tag_name") or "11footy-latest")
+    assets = {str(a.get("name", "")): str(a.get("browser_download_url", "")) for a in release.get("assets", [])}
 
-    out_dir = ext_root / tag
-    marker = out_dir / ".release_ok"
-    if marker.exists() and not args.force:
-        print(f"[11footy] Déjà à jour ({tag}) -> {out_dir}")
-        print(out_dir)
-        return
-
-    assets = release.get("assets") or []
-    tmp_dir = ext_root / f".tmp_{tag}"
-    if tmp_dir.exists():
-        shutil.rmtree(tmp_dir)
+    dest_root = Path(args.out_dir) if args.out_dir else (root / "data" / "external" / tag)
+    tmp_dir = dest_root / "_zips"
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
-    extracted_any = False
+    wanted_names: list[str] = []
     for lg in args.leagues:
-        hints = LEAGUE_HINTS.get(lg)
-        if not hints:
-            continue
-        asset = find_asset(assets, hints)
-        if not asset:
-            print(f"[11footy] Asset non trouvé pour {lg} dans {tag}")
-            continue
-        zip_path = tmp_dir / asset["name"]
-        print(f"[11footy] Téléchargement {asset['name']} ({tag})...")
-        download_file(asset["browser_download_url"], zip_path)
-        with zipfile.ZipFile(zip_path, "r") as zf:
-            zf.extractall(tmp_dir / "extracted")
-        extracted_any = True
+        asset_name = LEAGUE_ASSETS.get(lg.lower())
+        if asset_name and asset_name in assets:
+            wanted_names.append(asset_name)
+    if "players.csv.zip" in assets:
+        wanted_names.append("players.csv.zip")
 
-    players_asset = find_asset(assets, ("players",))
-    if players_asset:
-        zip_path = tmp_dir / players_asset["name"]
-        print(f"[11footy] Téléchargement {players_asset['name']} ({tag})...")
-        download_file(players_asset["browser_download_url"], zip_path)
-        with zipfile.ZipFile(zip_path, "r") as zf:
-            zf.extractall(tmp_dir / "extracted")
+    for name in wanted_names:
+        url = assets[name]
+        print(f"[11footy] Téléchargement {name} ({tag})...", file=sys.stderr, flush=True)
+        zip_path = tmp_dir / name
+        download_file(url, zip_path, token=token)
+        extract_dir = dest_root / name[:-4]  # ex: france.ligue-1.csv/
+        safe_extract_zip(zip_path, extract_dir)
 
-    if not extracted_any:
-        shutil.rmtree(tmp_dir, ignore_errors=True)
-        raise RuntimeError(f"Aucune archive CSV extraite pour {tag}.")
-
-    if out_dir.exists():
-        shutil.rmtree(out_dir)
-    shutil.move(str(tmp_dir / "extracted"), str(out_dir))
-    shutil.rmtree(tmp_dir, ignore_errors=True)
-    marker.write_text(json.dumps({"tag": tag}), encoding="utf-8")
-    print(f"[11footy] Prêt -> {out_dir}")
-    print(out_dir)
+    (dest_root / ".release_ok").write_text(tag + "\n", encoding="utf-8")
+    print(f"[11footy] Prêt -> {dest_root}", file=sys.stderr, flush=True)
+    print(str(dest_root), flush=True)
 
 
 if __name__ == "__main__":

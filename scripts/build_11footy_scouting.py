@@ -66,9 +66,16 @@ def average_rank_percentile(values: list[float], target: float) -> int:
     return int(round(max(0.0, min(100.0, pct))))
 
 
+def resolve_csv(ext_root: Path, folder: str, filename: str) -> Path:
+    nested = ext_root / folder / filename
+    if nested.exists():
+        return nested
+    return ext_root / filename
+
+
 def load_players_index(ext_root: Path) -> tuple[dict[int, str], dict[int, int]]:
-    p_path = ext_root / "players.csv" / "players.csv"
-    m_path = ext_root / "players.csv" / "player_merges.csv"
+    p_path = resolve_csv(ext_root, "players.csv", "players.csv")
+    m_path = resolve_csv(ext_root, "players.csv", "player_merges.csv")
     id_to_name: dict[int, str] = {}
     if p_path.exists():
         df = pd.read_csv(p_path, usecols=lambda c: c in {"player_id", "name", "short_name"})
@@ -99,8 +106,7 @@ def load_players_index(ext_root: Path) -> tuple[dict[int, str], dict[int, int]]:
     return resolved_names, merge_map
 
 
-def pick_active_season_id(comp_dir: Path, target_season: str = "2026-27") -> int | None:
-    s_path = comp_dir / "seasons.csv"
+def pick_active_season_id(s_path: Path, target_season: str = "2026-27") -> int | None:
     if not s_path.exists():
         return None
     sdf = pd.read_csv(s_path)
@@ -113,8 +119,8 @@ def pick_active_season_id(comp_dir: Path, target_season: str = "2026-27") -> int
     return int(sdf.iloc[-1]["season_id"]) if not sdf.empty else None
 
 
-def detect_coverage_through(comp_dir: Path, season_id: int) -> str:
-    matches_path = comp_dir / "matches.csv"
+def detect_coverage_through(ext_root: Path, folder: str, season_id: int) -> str:
+    matches_path = resolve_csv(ext_root, folder, "matches.csv")
     if matches_path.exists():
         try:
             mdf = pd.read_csv(matches_path, usecols=lambda c: c in {"season_id", "kickoff_utc", "match_date", "date"})
@@ -126,7 +132,7 @@ def detect_coverage_through(comp_dir: Path, season_id: int) -> str:
                         return vals[-1]
         except Exception:
             pass
-    fv_path = comp_dir / "format_version.csv"
+    fv_path = resolve_csv(ext_root, folder, "format_version.csv")
     if fv_path.exists():
         try:
             fv = pd.read_csv(fv_path)
@@ -148,15 +154,17 @@ def build_league_scouting(
     folder = LEAGUE_DIRS.get(league)
     if not folder:
         return {}
-    comp_dir = ext_root / folder
-    if not comp_dir.exists():
+
+    seasons_path = resolve_csv(ext_root, folder, "seasons.csv")
+    pst_path = resolve_csv(ext_root, folder, "player_season_totals.csv")
+    if not seasons_path.exists() or not pst_path.exists():
         return {}
 
-    season_id = pick_active_season_id(comp_dir, season_name)
+    season_id = pick_active_season_id(seasons_path, season_name)
     if season_id is None:
         return {}
 
-    coverage_through = detect_coverage_through(comp_dir, season_id)
+    coverage_through = detect_coverage_through(ext_root, folder, season_id)
     player_names, merge_map = load_players_index(ext_root)
 
     def remap_pid(v: object) -> int:
@@ -167,7 +175,7 @@ def build_league_scouting(
             pid = merge_map[pid]
         return pid
 
-    pst = pd.read_csv(comp_dir / "player_season_totals.csv")
+    pst = pd.read_csv(pst_path)
     pst = pst[pst["season_id"] == season_id].copy()
     if pst.empty:
         return {}
@@ -198,13 +206,13 @@ def build_league_scouting(
 
     agg_pst = pst.groupby("pid", as_index=False)[desired_cols].sum(numeric_only=True)
 
-    matches_path = comp_dir / "matches.csv"
+    matches_path = resolve_csv(ext_root, folder, "matches.csv")
     valid_mids: set = set()
     if matches_path.exists():
         mdf = pd.read_csv(matches_path, usecols=lambda c: c in {"match_id", "season_id"})
         valid_mids = set(mdf.loc[mdf["season_id"] == season_id, "match_id"].dropna())
 
-    shots_path = comp_dir / "shots.csv"
+    shots_path = resolve_csv(ext_root, folder, "shots.csv")
     xg_by_pid: dict[int, float] = {}
     if valid_mids and shots_path.exists():
         sdf = pd.read_csv(shots_path, usecols=lambda c: c in {"match_id", "player_id", "xg"})
@@ -214,7 +222,7 @@ def build_league_scouting(
             sdf["xg"] = pd.to_numeric(sdf["xg"], errors="coerce").fillna(0.0)
             xg_by_pid = sdf.groupby("pid")["xg"].sum().to_dict()
 
-    ev_path = comp_dir / "player_match_event_counts.csv"
+    ev_path = resolve_csv(ext_root, folder, "player_match_event_counts.csv")
     ev_by_pid: dict[int, dict[str, float]] = {}
     ev_cols = ["big_chances", "attempts_inside_box", "headed_attempts"]
     if valid_mids and ev_path.exists():
@@ -233,7 +241,7 @@ def build_league_scouting(
 
     pos_by_pid: dict[int, str] = {}
     starts_mp_by_pid: dict[int, float] = {}
-    mp_path = comp_dir / "match_players.csv"
+    mp_path = resolve_csv(ext_root, folder, "match_players.csv")
     if valid_mids and mp_path.exists():
         mp = pd.read_csv(
             mp_path,
