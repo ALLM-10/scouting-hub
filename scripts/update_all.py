@@ -41,6 +41,15 @@ def find_latest_local_dataset(root: Path) -> str:
     return str(candidates[0])
 
 
+def has_scouting_sources(dataset_dir: str) -> bool:
+    if not dataset_dir:
+        return False
+    base = Path(dataset_dir)
+    if not base.exists():
+        return False
+    return any(base.rglob("player_season_totals.csv"))
+
+
 def validate_outputs(root: Path, leagues: list[str]) -> None:
     for lg in leagues:
         for folder in ("players", "leaderboards", "matches"):
@@ -82,12 +91,16 @@ def main() -> None:
         if dataset_dir:
             print(f"[11footy] Repli dataset local -> {dataset_dir}", flush=True)
 
+    scouting_ready = has_scouting_sources(dataset_dir)
+    if not scouting_ready:
+        print("[11footy] Aucun dataset exploitable : conservation des JSON scouting existants.", flush=True)
+
     for lg in args.leagues:
         if not args.skip_ingest:
             run_step([py, str(root / "scripts" / "fetch_matches.py"), "--league", lg], root, args.dry_run, timeout=180)
             if lg in ESPN_LEAGUES and not args.skip_espn:
                 try:
-                    run_step([py, str(root / "scripts" / "fetch_espn_europe.py"), "--league", lg], root, args.dry_run, timeout=240)
+                    run_step([py, str(root / "scripts" / "fetch_espn_europe.py"), "--league", lg], root, args.dry_run, timeout=120)
                 except Exception as exc:
                     print(f"[espn] Ignoré ({lg}) : {exc}", flush=True)
 
@@ -97,10 +110,8 @@ def main() -> None:
 
         run_step([py, str(root / "scripts" / "build_players.py"), "--league", lg], root, args.dry_run, timeout=180)
 
-        if lg in FOOTY_11_LEAGUES:
-            cmd = [py, str(root / "scripts" / "build_11footy_scouting.py"), "--league", lg]
-            if dataset_dir:
-                cmd.extend(["--dataset-dir", dataset_dir])
+        if lg in FOOTY_11_LEAGUES and scouting_ready:
+            cmd = [py, str(root / "scripts" / "build_11footy_scouting.py"), "--league", lg, "--dataset-dir", dataset_dir]
             run_step(cmd, root, args.dry_run, timeout=300)
 
     if not args.dry_run:
