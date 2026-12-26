@@ -5,16 +5,18 @@
     DC: ["Déf. centraux", "goals assists headed_attempts_per_90 fouls_committed_per_90 fouls_suffered_per_90 yellow_cards red_cards cards_total starts matches minutes"],
     LAT: ["Latéraux", "assists assists_per_90 key_passes_per_90 shots_per_90 fouls_suffered_per_90 fouls_committed_per_90 cards_total starts matches minutes"],
     MIL: ["Milieux", "goals goals_per_90 assists assists_per_90 key_passes_per_90 xg xg_per_90 shots_per_90 fouls_suffered_per_90 fouls_committed_per_90 cards_total matches minutes"],
-    AIL: ["Ailiers", "goals goals_per_90 xg xg_per_90 xg_diff_per_90 assists assists_per_90 key_passes_per_90 shots_per_90 sot_per_90 big_chances_per_90 fouls_suffered_per_90 matches minutes"],
-    ATT: ["Attaquants", "goals goals_per_90 xg xg_per_90 xg_diff_per_90 shots_per_90 sot_per_90 big_chances_per_90 attempts_inside_box_per_90 headed_attempts_per_90 assists assists_per_90 matches minutes"],
+    AIL: ["Ailiers", "goals goals_per_90 xg xg_per_90 xg_diff_per_90 assists assists_per_90 key_passes_per_90 shots_per_90 sot_per_90 fouls_suffered_per_90 matches minutes"],
+    ATT: ["Attaquants", "goals goals_per_90 xg xg_per_90 xg_diff_per_90 shots_per_90 sot_per_90 attempts_inside_box_per_90 headed_attempts_per_90 key_passes_per_90 assists assists_per_90 matches minutes"],
   };
 
+
   const GROUPS = [
-    { title: "Offensif", keys: ["goals", "goals_per_match", "goals_per_90", "xg", "xg_per_90", "xg_diff_per_90", "shots_per_90", "sot_per_90", "attempts_inside_box_per_90", "headed_attempts_per_90", "big_chances_per_90"] },
+    { title: "Offensif", keys: ["goals", "goals_per_match", "goals_per_90", "xg", "xg_per_90", "xg_diff_per_90", "shots_per_90", "sot_per_90", "attempts_inside_box_per_90", "headed_attempts_per_90"] },
     { title: "Création", keys: ["assists", "assists_per_match", "assists_per_90", "key_passes_per_90", "fouls_suffered_per_90"] },
     { title: "Volume & discipline", keys: ["matches", "minutes", "starts", "yellow_cards", "red_cards", "cards_total", "fouls_committed_per_90"] },
     { title: "Gardiens", keys: ["saves", "save_pct", "clean_sheets", "goals_conceded", "ga_per_90", "gk_score"] },
   ];
+
 
   const META = {
     matches: ["MJ", (v) => String(Math.round(v))],
