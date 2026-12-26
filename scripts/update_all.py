@@ -11,11 +11,16 @@ FOOTY_11_LEAGUES = {"ligue1", "epl", "laliga", "seriea", "bundesliga"}
 ESPN_LEAGUES = {"ucl", "uel", "uecl"}
 
 
-def run_step(cmd: list[str], cwd: Path, dry_run: bool) -> subprocess.CompletedProcess[str] | None:
-    print("->", " ".join(cmd))
+def run_step(cmd: list[str], cwd: Path, dry_run: bool, timeout: int = 300) -> str:
+    print("->", " ".join(cmd), flush=True)
     if dry_run:
-        return None
-    return subprocess.run(cmd, cwd=cwd, check=True, text=True, capture_output=True)
+        return ""
+    res = subprocess.run(cmd, cwd=cwd, check=True, text=True, capture_output=True, timeout=timeout)
+    if res.stdout:
+        print(res.stdout.strip(), flush=True)
+    if res.stderr:
+        print(res.stderr.strip(), file=sys.stderr, flush=True)
+    return res.stdout or ""
 
 
 def validate_outputs(root: Path, leagues: list[str]) -> None:
@@ -35,6 +40,7 @@ def main() -> None:
     parser.add_argument("--dataset-dir", default="")
     parser.add_argument("--skip-ingest", action="store_true")
     parser.add_argument("--skip-11footy", action="store_true")
+    parser.add_argument("--skip-espn", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
@@ -47,34 +53,36 @@ def main() -> None:
         dl_script = root / "scripts" / "download_11footy.py"
         if dl_script.exists():
             try:
-                res = run_step([py, str(dl_script), "--leagues", *domestic_targets], root, args.dry_run)
-                if res and res.stdout:
-                    print(res.stdout.strip())
-                    dataset_dir = res.stdout.strip().splitlines()[-1]
+                out = run_step([py, str(dl_script), "--leagues", *domestic_targets], root, args.dry_run, timeout=600)
+                if out.strip():
+                    dataset_dir = out.strip().splitlines()[-1]
             except Exception as exc:
-                print(f"[11footy] Avertissement téléchargement auto : {exc}")
+                print(f"[11footy] Avertissement téléchargement auto : {exc}", flush=True)
 
     for lg in args.leagues:
         if not args.skip_ingest:
-            run_step([py, str(root / "scripts" / "fetch_matches.py"), "--league", lg], root, args.dry_run)
-            if lg in ESPN_LEAGUES:
-                run_step([py, str(root / "scripts" / "fetch_espn_europe.py"), "--league", lg], root, args.dry_run)
+            run_step([py, str(root / "scripts" / "fetch_matches.py"), "--league", lg], root, args.dry_run, timeout=180)
+            if lg in ESPN_LEAGUES and not args.skip_espn:
+                try:
+                    run_step([py, str(root / "scripts" / "fetch_espn_europe.py"), "--league", lg], root, args.dry_run, timeout=240)
+                except Exception as exc:
+                    print(f"[espn] Ignoré ({lg}) : {exc}", flush=True)
 
         build_standings = root / "scripts" / "build_standings.py"
         if build_standings.exists():
-            run_step([py, str(build_standings), "--league", lg], root, args.dry_run)
+            run_step([py, str(build_standings), "--league", lg], root, args.dry_run, timeout=180)
 
-        run_step([py, str(root / "scripts" / "build_players.py"), "--league", lg], root, args.dry_run)
+        run_step([py, str(root / "scripts" / "build_players.py"), "--league", lg], root, args.dry_run, timeout=180)
 
         if lg in FOOTY_11_LEAGUES:
             cmd = [py, str(root / "scripts" / "build_11footy_scouting.py"), "--league", lg]
             if dataset_dir:
                 cmd.extend(["--dataset-dir", dataset_dir])
-            run_step(cmd, root, args.dry_run)
+            run_step(cmd, root, args.dry_run, timeout=300)
 
     if not args.dry_run:
         validate_outputs(root, args.leagues)
-    print("OK mise à jour terminée.")
+    print("OK mise à jour terminée.", flush=True)
 
 
 if __name__ == "__main__":
