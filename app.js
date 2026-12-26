@@ -1098,10 +1098,7 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg 
       return { ...m, available: false, pct: 0, valueText: "—" };
     }
     const raw = getMetricValue(target, targetSc, m.key);
-    const vals = pool
-      .map((p) => getMetricValue(p, FOOTY_11_LEAGUES.has(lg) ? findScoutingEntry(scoutingIndex, p, lg) : null, m.key))
-      .filter((v) => Number.isFinite(v));
-    const pctVal = averageRankPctClient(vals, raw);
+    const pctVal = percentileOf(target, pool, scoutingIndex, m.key, lg);
     return { ...m, available: true, raw, pct: pctVal, valueText: m.fmt(raw) };
   });
 
@@ -1151,22 +1148,38 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg 
   `;
 }
 
+const ROLE_LABELS = { GK: "Gardiens", DC: "Défenseurs centraux", LAT: "Latéraux", MIL: "Milieux", AIL: "Ailiers", ATT: "Attaquants" };
+// Statistiques où une valeur basse est meilleure : leur centile est inversé
+const LOWER_IS_BETTER = new Set(["ga_per_90", "goals_conceded", "fouls_committed_per_90", "cards_total"]);
+
+function roleKey(p) {
+  if (isGkPlayer(p)) return "GK";
+  const label = formatPosition(p);
+  if (label.startsWith("Latéral")) return "LAT";
+  if (label.startsWith("Ailier")) return "AIL";
+  return { "Défenseurs": "DC", "Milieux": "MIL", "Attaquants": "ATT" }[tmGroup(p)] || "";
+}
+
+// Seuls les joueurs ayant assez joué servent de référence (repli sur tout le groupe si trop peu)
+function reliablePool(all) {
+  const reliable = all.filter((p) => Number(p.minutes) >= MIN_MINUTES_RELIABILITY);
+  return reliable.length >= 5 ? reliable : all;
+}
+
+// Centile d'une statistique : rang du joueur dans la référence, inversé si une valeur basse est meilleure
+function percentileOf(target, pool, scoutingIndex, key, lg = league) {
+  const scOf = (p) => (FOOTY_11_LEAGUES.has(lg) ? findScoutingEntry(scoutingIndex, p, lg) : null);
+  const raw = getMetricValue(target, scOf(target), key);
+  const vals = pool.map((p) => getMetricValue(p, scOf(p), key)).filter((v) => Number.isFinite(v));
+  const pct = averageRankPctClient(vals, raw);
+  return LOWER_IS_BETTER.has(key) ? 100 - pct : pct;
+}
+
 function buildPositionPool(player, allPlayers = []) {
-  const gk = isGkPlayer(player);
-  const exactKey = positionKey(player);
-  if (exactKey) {
-    const exactPool = (allPlayers || []).filter((p) => positionKey(p) === exactKey);
-    if (exactPool.length >= 3) {
-      return { pool: exactPool, poolLabel: formatPosition(player) };
-    }
-  }
-  const grp = tmGroup(player);
-  const groupPool = (allPlayers || []).filter((p) => tmGroup(p) === grp);
-  if (groupPool.length) {
-    return { pool: groupPool, poolLabel: grp };
-  }
-  const gkPool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk);
-  return { pool: gkPool.length ? gkPool : [player], poolLabel: gk ? "Gardiens" : "Joueurs de champ" };
+  const key = roleKey(player);
+  const all = (allPlayers || []).filter((p) => roleKey(p) === key);
+  const pool = reliablePool(all.length ? all : [player]);
+  return { pool, poolLabel: ROLE_LABELS[key] || "Joueurs de champ" };
 }
 
 function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = new Map(), lg = league, headingText = "Profil de centiles par catégorie") {

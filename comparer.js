@@ -1,4 +1,5 @@
-// Comparaison de joueurs d'un même poste (utilise les fonctions de app.js)
+// Comparaison de joueurs d'un même poste : utilise roleKey, reliablePool et percentileOf de app.js,
+// donc les mêmes centiles que la fiche joueur.
 (async () => {
   const ROLES = {
     GK: ["Gardiens", "save_pct saves clean_sheets ga_per_90 gk_score minutes"],
@@ -9,7 +10,6 @@
     ATT: ["Attaquants", "goals_per_90 xg_per_90 shots_per_90 sot_per_90 big_chances_per_90 attempts_inside_box_per_90 assists_per_90 minutes"],
   };
   const LABELS = { save_pct: "% arrêts", saves: "Arrêts", clean_sheets: "Clean sheets", ga_per_90: "BC/90", gk_score: "Score GK", minutes: "Minutes", starts: "Titularisations", goals: "Buts", assists: "Passes D", goals_per_90: "Buts/90", assists_per_90: "PD/90", xg_per_90: "xG/90", shots_per_90: "Tirs/90", sot_per_90: "Cadrés/90", key_passes_per_90: "Passes clés/90", big_chances_per_90: "Gr. occasions/90", attempts_inside_box_per_90: "Tirs surface/90", headed_attempts_per_90: "Têtes/90", fouls_suffered_per_90: "Fautes subies/90", fouls_committed_per_90: "Fautes commises/90", cards_total: "Cartons" };
-  const LOWER_IS_BETTER = ["ga_per_90", "fouls_committed_per_90", "cards_total"];
   const color = (i) => ["#f08080", "#87ceeb", "#8ee08e", "#f2c94c", "#c79bf2", "#ff9f5a"][i] || `hsl(${(i * 137) % 360} 75% 70%)`;
 
   const [raw, scoutingMap] = await Promise.all([load("players", []), loadScouting()]);
@@ -17,31 +17,20 @@
   const idOf = (p) => `${p.player} (${p.team})`;
   const players = [...new Map(scopeLeaguePlayers(raw).map((p) => [idOf(p), p])).values()];
 
-  function roleOf(p) {
-    if (isGkPlayer(p)) return "GK";
-    const label = formatPosition(p);
-    if (label.startsWith("Latéral")) return "LAT";
-    if (label.startsWith("Ailier")) return "AIL";
-    return { "Défenseurs": "DC", "Milieux": "MIL", "Attaquants": "ATT" }[tmGroup(p)];
-  }
-
   let role = ROLES[params.get("pos")] ? params.get("pos") : "ATT";
-  let picked = params.getAll("j").map((id) => players.find((p) => idOf(p) === id)).filter((p) => p && roleOf(p) === role);
-  let metrics, stats;
+  let picked = params.getAll("j").map((id) => players.find((p) => idOf(p) === id)).filter((p) => p && roleKey(p) === role);
+  let metrics = [];
+  let stats = new Map();
+  let pool = [];
 
-  // Centiles de tous les joueurs du poste, par rapport à ceux qui ont assez joué
+  // Même pool et même calcul que la fiche joueur
   function compute() {
-    const all = players.filter((p) => roleOf(p) === role);
-    const regular = all.filter((p) => Number(p.minutes) >= MIN_MINUTES_RELIABILITY);
-    const pool = regular.length >= 5 ? regular : all;
+    const all = players.filter((p) => roleKey(p) === role);
+    pool = reliablePool(all);
     const sc = (p) => findScoutingEntry(scouting, p);
-    // Une statistique sans aucune valeur non nulle est absente des données : on la retire
+    // Une statistique sans aucune valeur non nulle n'existe pas dans les données : on la retire
     metrics = ROLES[role][1].split(" ").filter((k) => pool.some((p) => hasMetricData(p, sc(p), k) && getMetricValue(p, sc(p), k) !== 0));
-    const columns = metrics.map((k) => pool.map((p) => getMetricValue(p, sc(p), k)));
-    stats = new Map(all.map((p) => [p, metrics.map((k, i) => {
-      const pc = averageRankPctClient(columns[i], getMetricValue(p, sc(p), k));
-      return LOWER_IS_BETTER.includes(k) ? 100 - pc : pc;
-    })]));
+    stats = new Map(all.map((p) => [p, metrics.map((k) => percentileOf(p, pool, scouting, k))]));
   }
 
   function radar() {
@@ -64,12 +53,15 @@
     return `<svg class="radar" viewBox="0 0 560 560" role="img" aria-label="Radar de comparaison"><circle class="ring" cx="${c}" cy="${c}" r="${R}"/>${axes}${shapes}</svg>`;
   }
 
-  // 5 profils les plus proches du dernier joueur ajouté
+  // Les 5 profils les plus proches du dernier joueur ajouté
   function similar() {
     const ref = picked[picked.length - 1];
     if (!ref) return "";
     const gap = (p) => stats.get(p).reduce((sum, v, i) => sum + (v - stats.get(ref)[i]) ** 2, 0);
-    const near = [...stats.keys()].filter((p) => !picked.includes(p) && Number(p.minutes) >= MIN_MINUTES_RELIABILITY).sort((a, b) => gap(a) - gap(b)).slice(0, 5);
+    const near = [...stats.keys()]
+      .filter((p) => !picked.includes(p) && Number(p.minutes) >= MIN_MINUTES_RELIABILITY)
+      .sort((a, b) => gap(a) - gap(b))
+      .slice(0, 5);
     return `<h2>Profils proches de ${esc(ref.player)}</h2><div class="similar">${near.map((p) => `<button data-add="${esc(idOf(p))}">${esc(p.player)}<small>${esc(p.team)}</small></button>`).join("")}</div>`;
   }
 
@@ -79,6 +71,7 @@
     history.replaceState(null, "", `comparer.html?${query}`);
     app.innerHTML = `<h1>Comparer des joueurs</h1>
       <div class="days roles">${Object.entries(ROLES).map(([k, [label]]) => `<button data-role="${k}" class="${k === role ? "on" : ""}">${label}</button>`).join("")}</div>
+      <p class="meta">Référence : ${esc(ROLE_LABELS[role])}, ${pool.length} joueurs ayant joué au moins ${MIN_MINUTES_RELIABILITY} minutes.</p>
       <div class="days add"><input id="name" list="names" placeholder="Nom du joueur…" aria-label="Nom du joueur"><button id="add">Ajouter</button></div>
       <datalist id="names">${[...stats.keys()].filter((p) => !picked.includes(p)).map((p) => `<option value="${esc(idOf(p))}">`).join("")}</datalist>
       <p class="meta">${message}</p>
