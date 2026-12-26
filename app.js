@@ -1148,8 +1148,13 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg 
     return { ...m, available: true, raw, pct: pctVal, valueText: m.fmt(raw) };
   });
 
-  const R = 185, size = 490, c = size / 2, sector = (2 * Math.PI) / items.length;
-  const P = (r, a) => [c + Math.cos(a) * r, c + Math.sin(a) * r].map((v) => v.toFixed(1));
+  const R = 165;
+  const size = 540;
+  const c = size / 2;
+  const sector = (2 * Math.PI) / items.length;
+  const P = (r, a) => [c + Math.cos(a) * r, c + Math.sin(a) * r];
+  const fmtPt = (r, a) => P(r, a).map((v) => v.toFixed(1)).join(" ");
+
   const colorFor = (v, ok) => {
     if (!ok) return "#334155";
     return v >= 90 ? "#10b981" : v >= 80 ? "#22c55e" : v >= 65 ? "#84cc16" : v >= 50 ? "#eab308" : v >= 35 ? "#f97316" : "#ef4444";
@@ -1159,24 +1164,30 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg 
     const start = -Math.PI / 2 + i * sector;
     const end = start + sector;
     const mid = start + sector / 2;
-    const r = it.available ? R * Math.max(0.1, it.pct / 100) : R * 0.14;
-    const [tx, ty] = P(Math.max(30, r * 0.64), mid);
+    const r = it.available ? R * Math.max(0.14, it.pct / 100) : R * 0.14;
+    const largeArc = sector > Math.PI ? 1 : 0;
+    const [tx, ty] = P(Math.max(34, r * 0.65), mid);
     const title = it.available
-      ? `${it.label} :${it.valueText} (P${it.pct} ·${poolLabel}, n=${nPool})` : `${it.label} : donnée absente dans le dataset`;
+      ? `${it.label} : ${it.valueText} (P${it.pct} · ${poolLabel}, n=${nPool})`
+      : `${it.label} : donnée absente dans le dataset`;
     const labelPct = it.available ? String(it.pct) : "—";
-    return `<path d="M ${c}${c} L ${P(r, start)} A${r} ${r} 0 0 1${P(r, end)} Z" fill="${colorFor(it.pct, it.available)}"><title>${esc(title)}</title></path><text x="${tx}" y="${ty}" class="pie-value">${esc(labelPct)}</text>`;
+    return [
+      `<path d="M ${c} ${c} L ${fmtPt(r, start)} A ${r} ${r} 0 ${largeArc} 1 ${fmtPt(r, end)} Z" fill="${colorFor(it.pct, it.available)}"><title>${esc(title)}</title></path>`,
+      `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" class="pie-value">${esc(labelPct)}</text>`,
+    ].join("");
   }).join("");
 
   const spokes = items.map((_, i) => {
     const [x, y] = P(R, -Math.PI / 2 + i * sector);
-    return `<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" class="pie-spoke"/>`;
+    return `<line x1="${c}" y1="${c}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" class="pie-spoke"/>`;
   }).join("");
 
   const labels = items.map((it, i) => {
     const a = -Math.PI / 2 + (i + 0.5) * sector;
-    const [x, y] = P(R + 28, a);
-    const turn = (a * 180) / Math.PI + (Math.sin(a) > 0.01 ? -90 : 90);
-    return `<text transform="translate(${x}${y}) rotate(${turn.toFixed(1)})" class="pie-label">${esc(it.label)}</text>`;
+    const [x, y] = P(R + 24, a);
+    const cos = Math.cos(a);
+    const anchor = Math.abs(cos) < 0.2 ? "middle" : cos > 0 ? "start" : "end";
+    return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${anchor}" dominant-baseline="central" class="pie-label">${esc(it.label)}</text>`;
   }).join("");
 
   const defsHtml = `<ul class="metric-defs">${items.map((it) => {
@@ -1186,14 +1197,16 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg 
 
   return `
     <section class="scout-card">
-      <div class="scout-card-head">
-        <h3>${esc(group.title)} <small>(${esc(poolLabel)}, n=${nPool})</small></h3>
+      <div class="scout-card-head" style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;margin-bottom:0.5rem;">
+        <h3 style="margin:0;">${esc(group.title)} <small>(${esc(poolLabel)}, n=${nPool})</small></h3>
         <button type="button" class="btn-export-png" data-export-png>Export PNG</button>
       </div>
-      <svg viewBox="0 0 ${size}${size}" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg>${defsHtml}
+      <svg viewBox="0 0 ${size} ${size}" style="width:100%;max-width:540px;height:auto;display:block;margin:0 auto;overflow:visible;" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg>
+      ${defsHtml}
     </section>
   `;
 }
+
 
 
 const ROLE_LABELS = { GK: "Gardiens", DC: "Défenseurs centraux", LAT: "Latéraux", MIL: "Milieux", AIL: "Ailiers", ATT: "Attaquants" };
