@@ -375,11 +375,25 @@ function tmGroup(p) {
 }
 
 function dedupeSquadClient(squad) {
+  if (!Array.isArray(squad)) return [];
   const map = new Map();
-  for (const f of ["market_value_eur", "foot", "age", "height_cm", "nationality", "position_group", "position", "url"]) {
-  if ((cur[f] == null || cur[f] === "" || cur[f] === 0 || cur[f] === "Poste non précisé") && p[f] != null && p[f] !== "" && p[f] !== 0) {
-    cur[f] = p[f];
-  }
+  for (const p of squad) {
+    if (!p || typeof p !== "object") continue;
+    const k = playerDedupeKey(p.player) || normKey(p.player);
+    if (!k) continue;
+    if (!map.has(k)) {
+      map.set(k, { ...p });
+      continue;
+    }
+    const cur = map.get(k);
+    for (const s of ["matches", "minutes", "goals", "assists", "yellow_cards", "red_cards", "saves", "clean_sheets"]) {
+      cur[s] = Math.max(Number(cur[s] || 0), Number(p[s] || 0));
+    }
+    for (const f of ["market_value_eur", "foot", "age", "height_cm", "nationality", "position_group", "position", "url"]) {
+      if ((cur[f] == null || cur[f] === "" || cur[f] === 0 || cur[f] === "Poste non précisé") && p[f] != null && p[f] !== "" && p[f] !== 0) {
+        cur[f] = p[f];
+      }
+    }
   }
   return [...map.values()];
 }
