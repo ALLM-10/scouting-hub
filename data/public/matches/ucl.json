@@ -809,59 +809,6 @@
     ]
   },
   {
-    "id": "2026-09-10_slavia_prague_rc_lens",
-    "league": "ucl",
-    "matchday": 1,
-    "date": "2026-09-10",
-    "status": "finished",
-    "home_team": "Slavia Prague",
-    "away_team": "RC Lens",
-    "home_goals": 2,
-    "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 51,
-        "team": "Slavia Prague",
-        "side": "home",
-        "player": "Danijel Sturm",
-        "assist": "Samuel Isife",
-        "type": "goal"
-      },
-      {
-        "minute": 73,
-        "team": "RC Lens",
-        "side": "away",
-        "player": "Abdallah Sima",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 88,
-        "team": "Slavia Prague",
-        "side": "home",
-        "player": "Danijel Sturm",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "RC Lens",
-        "side": "away",
-        "player": "Ruben Aguilar",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
-  },
-  {
     "id": "2026-10-13_arsenal_losc_lille",
     "league": "ucl",
     "matchday": 2,
@@ -1135,43 +1082,6 @@
         "side": "away",
         "player": "Issa Doumbia",
         "assist": "Silas Andersen",
-        "type": "goal"
-      }
-    ]
-  },
-  {
-    "id": "2026-10-13_sabah_fk_slavia_prague",
-    "league": "ucl",
-    "matchday": 2,
-    "date": "2026-10-13",
-    "status": "finished",
-    "home_team": "Sabah FK",
-    "away_team": "Slavia Prague",
-    "home_goals": 2,
-    "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 49,
-        "team": "Sabah FK",
-        "side": "home",
-        "player": "Kaheem Parris",
-        "assist": "Ivan Lepinjica",
-        "type": "goal"
-      },
-      {
-        "minute": 88,
-        "team": "Sabah FK",
-        "side": "home",
-        "player": "Joy-Lance Mickels",
-        "assist": "Orphé Mbina",
         "type": "goal"
       }
     ]
@@ -1784,59 +1694,6 @@
         "side": "home",
         "player": "Gleiker Mendoza",
         "assist": "Isaque",
-        "type": "goal"
-      }
-    ]
-  },
-  {
-    "id": "2026-10-20_fenerbahce_slavia_prague",
-    "league": "ucl",
-    "matchday": 3,
-    "date": "2026-10-20",
-    "status": "finished",
-    "home_team": "Fenerbahçe",
-    "away_team": "Slavia Prague",
-    "home_goals": 2,
-    "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 4,
-        "team": "Fenerbahçe",
-        "side": "home",
-        "player": "Oguz Aydin",
-        "assist": "Milan Skriniar",
-        "type": "goal"
-      },
-      {
-        "minute": 11,
-        "team": "Fenerbahçe",
-        "side": "home",
-        "player": "Mason Greenwood",
-        "assist": "Nélson Semedo",
-        "type": "goal"
-      },
-      {
-        "minute": 15,
-        "team": "Slavia Prague",
-        "side": "away",
-        "player": "Lukás Provod",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 90,
-        "team": "Slavia Prague",
-        "side": "away",
-        "player": "Pavel Kacor",
-        "assist": "Emmanuel Dennis Ayaosi",
         "type": "goal"
       }
     ]
@@ -3456,51 +3313,6 @@
     ]
   },
   {
-    "id": "2026-11-04_slavia_prague_arsenal",
-    "league": "ucl",
-    "matchday": 4,
-    "date": "2026-11-04",
-    "status": "finished",
-    "home_team": "Slavia Prague",
-    "away_team": "Arsenal",
-    "home_goals": 1,
-    "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 9,
-        "team": "Arsenal",
-        "side": "away",
-        "player": "Noni Madueke",
-        "assist": "Viktor Gyökeres",
-        "type": "goal"
-      },
-      {
-        "minute": 38,
-        "team": "Arsenal",
-        "side": "away",
-        "player": "Viktor Gyökeres",
-        "assist": "Mikel Merino",
-        "type": "goal"
-      },
-      {
-        "minute": 90,
-        "team": "Slavia Prague",
-        "side": "home",
-        "player": "Wiktor Nowak",
-        "assist": "David Jurásek",
-        "type": "goal"
-      }
-    ]
-  },
-  {
     "id": "2026-11-04_viking_sabah_fk",
     "league": "ucl",
     "matchday": 4,
@@ -4181,35 +3993,6 @@
     ]
   },
   {
-    "id": "2026-11-25_slavia_prague_villarreal",
-    "league": "ucl",
-    "matchday": 5,
-    "date": "2026-11-25",
-    "status": "finished",
-    "home_team": "Slavia Prague",
-    "away_team": "Villarreal",
-    "home_goals": 0,
-    "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 62,
-        "team": "Villarreal",
-        "side": "away",
-        "player": "Tajon Buchanan",
-        "assist": "Ayoze Pérez",
-        "type": "goal"
-      }
-    ]
-  },
-  {
     "id": "2026-11-25_sporting_cp_manchester_united",
     "league": "ucl",
     "matchday": 5,
@@ -4361,83 +4144,6 @@
         "side": "home",
         "player": "Raphinha",
         "assist": "Dani Olmo",
-        "type": "goal"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-08_bayern_munich_slavia_prague",
-    "league": "ucl",
-    "matchday": 6,
-    "date": "2026-12-08",
-    "status": "finished",
-    "home_team": "Bayern Munich",
-    "away_team": "Slavia Prague",
-    "home_goals": 3,
-    "away_goals": 5,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 5,
-        "team": "Bayern Munich",
-        "side": "home",
-        "player": "Hiroki Ito",
-        "assist": "Aleksandar Pavlovic",
-        "type": "goal"
-      },
-      {
-        "minute": 19,
-        "team": "Slavia Prague",
-        "side": "away",
-        "player": "David Jurásek",
-        "assist": "Wiktor Nowak",
-        "type": "goal"
-      },
-      {
-        "minute": 46,
-        "team": "Slavia Prague",
-        "side": "away",
-        "player": "David Jurásek",
-        "assist": "Michal Sadílek",
-        "type": "goal"
-      },
-      {
-        "minute": 49,
-        "team": "Bayern Munich",
-        "side": "home",
-        "player": "Lennart Karl",
-        "assist": "Aleksandar Pavlovic",
-        "type": "goal"
-      },
-      {
-        "minute": 64,
-        "team": "Slavia Prague",
-        "side": "away",
-        "player": "Oskar Kubiak",
-        "assist": "David Jurásek",
-        "type": "goal"
-      },
-      {
-        "minute": 76,
-        "team": "Bayern Munich",
-        "side": "home",
-        "player": "Michael Olise",
-        "assist": "Joshua Kimmich",
-        "type": "goal"
-      },
-      {
-        "minute": 78,
-        "team": "Slavia Prague",
-        "side": "away",
-        "player": "Mubarak Suleiman",
-        "assist": "Emmanuel Dennis Ayaosi",
         "type": "goal"
       }
     ]
@@ -5232,26 +4938,6 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-19_porto_slavia_prague",
-    "league": "ucl",
-    "matchday": 7,
-    "date": "2027-01-19",
-    "status": "scheduled",
-    "home_team": "Porto",
-    "away_team": "Slavia Prague",
-    "home_goals": null,
-    "away_goals": null,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
-  },
-  {
     "id": "2027-01-19_real_madrid_lask",
     "league": "ucl",
     "matchday": 7,
@@ -5779,26 +5465,6 @@
     "status": "scheduled",
     "home_team": "Shakhtar",
     "away_team": "Real Madrid",
-    "home_goals": null,
-    "away_goals": null,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
-  },
-  {
-    "id": "2027-01-27_slavia_prague_aston_villa",
-    "league": "ucl",
-    "matchday": 8,
-    "date": "2027-01-27",
-    "status": "scheduled",
-    "home_team": "Slavia Prague",
-    "away_team": "Aston Villa",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,

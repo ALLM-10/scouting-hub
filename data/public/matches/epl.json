@@ -250,13 +250,13 @@
     ]
   },
   {
-    "id": "2026-08-23_manchester_city_bournemouth",
+    "id": "2026-08-23_manchester_city_afc_bournemouth",
     "league": "epl",
     "matchday": 1,
     "date": "2026-08-23",
     "status": "finished",
     "home_team": "Manchester City",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 2,
     "away_goals": 1,
     "home_yellow": null,
@@ -270,7 +270,7 @@
     "goals_events": [
       {
         "minute": 26,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Marcus Tavernier",
         "assist": "Evanilson",
@@ -446,12 +446,12 @@
     ]
   },
   {
-    "id": "2026-08-29_bournemouth_everton",
+    "id": "2026-08-29_afc_bournemouth_everton",
     "league": "epl",
     "matchday": 2,
     "date": "2026-08-29",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Everton",
     "home_goals": 1,
     "away_goals": 1,
@@ -466,7 +466,7 @@
     "goals_events": [
       {
         "minute": 41,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Alex Scott",
         "assist": "Evanilson",
@@ -1015,13 +1015,13 @@
     "goals_events": []
   },
   {
-    "id": "2026-09-05_newcastle_united_bournemouth",
+    "id": "2026-09-05_newcastle_united_afc_bournemouth",
     "league": "epl",
     "matchday": 3,
     "date": "2026-09-05",
     "status": "finished",
     "home_team": "Newcastle United",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 2,
     "away_goals": 2,
     "home_yellow": null,
@@ -1035,7 +1035,7 @@
     "goals_events": [
       {
         "minute": 9,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Marcus Tavernier",
         "assist": null,
@@ -1043,7 +1043,7 @@
       },
       {
         "minute": 35,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Malick Thiaw",
         "assist": null,
@@ -1215,12 +1215,12 @@
     ]
   },
   {
-    "id": "2026-09-12_bournemouth_brentford",
+    "id": "2026-09-12_afc_bournemouth_brentford",
     "league": "epl",
     "matchday": 4,
     "date": "2026-09-12",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Brentford",
     "home_goals": 2,
     "away_goals": 2,
@@ -1235,7 +1235,7 @@
     "goals_events": [
       {
         "minute": 38,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Justin Kluivert",
         "assist": null,
@@ -1243,7 +1243,7 @@
       },
       {
         "minute": 52,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Marcus Tavernier",
         "assist": "Evanilson",
@@ -1800,12 +1800,12 @@
     ]
   },
   {
-    "id": "2026-09-20_bournemouth_liverpool",
+    "id": "2026-09-20_afc_bournemouth_liverpool",
     "league": "epl",
     "matchday": 5,
     "date": "2026-09-20",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Liverpool",
     "home_goals": 0,
     "away_goals": 1,
@@ -2061,13 +2061,13 @@
     ]
   },
   {
-    "id": "2026-10-10_chelsea_bournemouth",
+    "id": "2026-10-10_chelsea_afc_bournemouth",
     "league": "epl",
     "matchday": 6,
     "date": "2026-10-10",
     "status": "finished",
     "home_team": "Chelsea",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 5,
     "away_goals": 1,
     "home_yellow": null,
@@ -2105,7 +2105,7 @@
       },
       {
         "minute": 51,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Evanilson",
         "assist": null,
@@ -2597,12 +2597,12 @@
     "goals_events": []
   },
   {
-    "id": "2026-10-18_bournemouth_sunderland",
+    "id": "2026-10-18_afc_bournemouth_sunderland",
     "league": "epl",
     "matchday": 7,
     "date": "2026-10-18",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Sunderland",
     "home_goals": 2,
     "away_goals": 0,
@@ -2617,7 +2617,7 @@
     "goals_events": [
       {
         "minute": 48,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Evanilson",
         "assist": null,
@@ -3054,13 +3054,13 @@
     ]
   },
   {
-    "id": "2026-10-25_manchester_united_bournemouth",
+    "id": "2026-10-25_manchester_united_afc_bournemouth",
     "league": "epl",
     "matchday": 8,
     "date": "2026-10-25",
     "status": "finished",
     "home_team": "Manchester United",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 0,
     "away_goals": 3,
     "home_yellow": null,
@@ -3074,7 +3074,7 @@
     "goals_events": [
       {
         "minute": 38,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Rayan",
         "assist": "Justin Kluivert",
@@ -3082,7 +3082,7 @@
       },
       {
         "minute": 43,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Marcus Tavernier",
         "assist": "Adrien Truffert",
@@ -3090,7 +3090,7 @@
       },
       {
         "minute": 71,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Evanilson",
         "assist": "Lewis Cook",
@@ -3156,12 +3156,12 @@
     ]
   },
   {
-    "id": "2026-10-31_bournemouth_leeds_united",
+    "id": "2026-10-31_afc_bournemouth_leeds_united",
     "league": "epl",
     "matchday": 9,
     "date": "2026-10-31",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Leeds United",
     "home_goals": 2,
     "away_goals": 0,
@@ -3176,7 +3176,7 @@
     "goals_events": [
       {
         "minute": 31,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Evanilson",
         "assist": "Justin Kluivert",
@@ -3184,7 +3184,7 @@
       },
       {
         "minute": 94,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Amine Adli",
         "assist": "Junior Kroupi",
@@ -3747,13 +3747,13 @@
     ]
   },
   {
-    "id": "2026-11-08_ipswich_town_bournemouth",
+    "id": "2026-11-08_ipswich_town_afc_bournemouth",
     "league": "epl",
     "matchday": 10,
     "date": "2026-11-08",
     "status": "finished",
     "home_team": "Ipswich Town",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 1,
     "away_goals": 2,
     "home_yellow": null,
@@ -3767,7 +3767,7 @@
     "goals_events": [
       {
         "minute": 5,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Evanilson",
         "assist": null,
@@ -3775,7 +3775,7 @@
       },
       {
         "minute": 46,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Leif Davis",
         "assist": null,
@@ -3918,12 +3918,12 @@
     "goals_events": []
   },
   {
-    "id": "2026-11-21_bournemouth_nottingham_forest",
+    "id": "2026-11-21_afc_bournemouth_nottingham_forest",
     "league": "epl",
     "matchday": 11,
     "date": "2026-11-21",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Nottingham Forest",
     "home_goals": 2,
     "away_goals": 0,
@@ -3938,7 +3938,7 @@
     "goals_events": [
       {
         "minute": 19,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Evanilson",
         "assist": "James Hill",
@@ -3946,7 +3946,7 @@
       },
       {
         "minute": 48,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Justin Kluivert",
         "assist": "Marcus Tavernier",
@@ -4667,13 +4667,13 @@
     ]
   },
   {
-    "id": "2026-11-29_fulham_bournemouth",
+    "id": "2026-11-29_fulham_afc_bournemouth",
     "league": "epl",
     "matchday": 12,
     "date": "2026-11-29",
     "status": "finished",
     "home_team": "Fulham",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 1,
     "away_goals": 2,
     "home_yellow": null,
@@ -4687,7 +4687,7 @@
     "goals_events": [
       {
         "minute": 21,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Marcus Tavernier",
         "assist": "Evanilson",
@@ -4703,7 +4703,7 @@
       },
       {
         "minute": 62,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Justin Kluivert",
         "assist": "Alex Scott",
@@ -4823,12 +4823,12 @@
     ]
   },
   {
-    "id": "2026-12-02_bournemouth_brighton_hove_albion",
+    "id": "2026-12-02_afc_bournemouth_brighton_hove_albion",
     "league": "epl",
     "matchday": 13,
     "date": "2026-12-02",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Brighton & Hove Albion",
     "home_goals": 0,
     "away_goals": 0,
@@ -5171,12 +5171,12 @@
     ]
   },
   {
-    "id": "2026-12-05_bournemouth_hull_city",
+    "id": "2026-12-05_afc_bournemouth_hull_city",
     "league": "epl",
     "matchday": 14,
     "date": "2026-12-05",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Hull City",
     "home_goals": 0,
     "away_goals": 2,
@@ -5650,13 +5650,13 @@
     ]
   },
   {
-    "id": "2026-12-13_arsenal_bournemouth",
+    "id": "2026-12-13_arsenal_afc_bournemouth",
     "league": "epl",
     "matchday": 15,
     "date": "2026-12-13",
     "status": "finished",
     "home_team": "Arsenal",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 4,
     "away_goals": 1,
     "home_yellow": null,
@@ -5952,12 +5952,12 @@
     ]
   },
   {
-    "id": "2026-12-19_bournemouth_coventry_city",
+    "id": "2026-12-19_afc_bournemouth_coventry_city",
     "league": "epl",
     "matchday": 16,
     "date": "2026-12-19",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Coventry City",
     "home_goals": 1,
     "away_goals": 1,
@@ -6441,13 +6441,13 @@
     "goals_events": []
   },
   {
-    "id": "2026-12-26_tottenham_hotspur_bournemouth",
+    "id": "2026-12-26_tottenham_hotspur_afc_bournemouth",
     "league": "epl",
     "matchday": 17,
     "date": "2026-12-26",
     "status": "scheduled",
     "home_team": "Tottenham Hotspur",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -6621,13 +6621,13 @@
     "goals_events": []
   },
   {
-    "id": "2026-12-30_crystal_palace_bournemouth",
+    "id": "2026-12-30_crystal_palace_afc_bournemouth",
     "league": "epl",
     "matchday": 18,
     "date": "2026-12-30",
     "status": "scheduled",
     "home_team": "Crystal Palace",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -6761,12 +6761,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-02_bournemouth_aston_villa",
+    "id": "2027-01-02_afc_bournemouth_aston_villa",
     "league": "epl",
     "matchday": 19,
     "date": "2027-01-02",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Aston Villa",
     "home_goals": null,
     "away_goals": null,
@@ -6941,13 +6941,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-05_brighton_hove_albion_bournemouth",
+    "id": "2027-01-05_brighton_hove_albion_afc_bournemouth",
     "league": "epl",
     "matchday": 20,
     "date": "2027-01-05",
     "status": "scheduled",
     "home_team": "Brighton & Hove Albion",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -7261,12 +7261,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-17_bournemouth_ipswich_town",
+    "id": "2027-01-17_afc_bournemouth_ipswich_town",
     "league": "epl",
     "matchday": 21,
     "date": "2027-01-17",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Ipswich Town",
     "home_goals": null,
     "away_goals": null,
@@ -7461,13 +7461,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-24_nottingham_forest_bournemouth",
+    "id": "2027-01-24_nottingham_forest_afc_bournemouth",
     "league": "epl",
     "matchday": 22,
     "date": "2027-01-24",
     "status": "scheduled",
     "home_team": "Nottingham Forest",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -7601,12 +7601,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-31_bournemouth_fulham",
+    "id": "2027-01-31_afc_bournemouth_fulham",
     "league": "epl",
     "matchday": 23,
     "date": "2027-01-31",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Fulham",
     "home_goals": null,
     "away_goals": null,
@@ -7721,13 +7721,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-02-05_leeds_united_bournemouth",
+    "id": "2027-02-05_leeds_united_afc_bournemouth",
     "league": "epl",
     "matchday": 24,
     "date": "2027-02-05",
     "status": "scheduled",
     "home_team": "Leeds United",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -7921,13 +7921,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-02-09_aston_villa_bournemouth",
+    "id": "2027-02-09_aston_villa_afc_bournemouth",
     "league": "epl",
     "matchday": 25,
     "date": "2027-02-09",
     "status": "scheduled",
     "home_team": "Aston Villa",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -8141,12 +8141,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-02-20_bournemouth_crystal_palace",
+    "id": "2027-02-20_afc_bournemouth_crystal_palace",
     "league": "epl",
     "matchday": 26,
     "date": "2027-02-20",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Crystal Palace",
     "home_goals": null,
     "away_goals": null,
@@ -8341,13 +8341,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-02-27_coventry_city_bournemouth",
+    "id": "2027-02-27_coventry_city_afc_bournemouth",
     "league": "epl",
     "matchday": 27,
     "date": "2027-02-27",
     "status": "scheduled",
     "home_team": "Coventry City",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -8541,12 +8541,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-03-03_bournemouth_tottenham_hotspur",
+    "id": "2027-03-03_afc_bournemouth_tottenham_hotspur",
     "league": "epl",
     "matchday": 28,
     "date": "2027-03-03",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Tottenham Hotspur",
     "home_goals": null,
     "away_goals": null,
@@ -8741,12 +8741,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-03-13_bournemouth_newcastle_united",
+    "id": "2027-03-13_afc_bournemouth_newcastle_united",
     "league": "epl",
     "matchday": 29,
     "date": "2027-03-13",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Newcastle United",
     "home_goals": null,
     "away_goals": null,
@@ -8941,13 +8941,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-03-20_brentford_bournemouth",
+    "id": "2027-03-20_brentford_afc_bournemouth",
     "league": "epl",
     "matchday": 30,
     "date": "2027-03-20",
     "status": "scheduled",
     "home_team": "Brentford",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -9141,12 +9141,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-04-10_bournemouth_manchester_city",
+    "id": "2027-04-10_afc_bournemouth_manchester_city",
     "league": "epl",
     "matchday": 31,
     "date": "2027-04-10",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Manchester City",
     "home_goals": null,
     "away_goals": null,
@@ -9381,13 +9381,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-04-17_everton_bournemouth",
+    "id": "2027-04-17_everton_afc_bournemouth",
     "league": "epl",
     "matchday": 32,
     "date": "2027-04-17",
     "status": "scheduled",
     "home_team": "Everton",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -9541,12 +9541,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-04-24_bournemouth_arsenal",
+    "id": "2027-04-24_afc_bournemouth_arsenal",
     "league": "epl",
     "matchday": 33,
     "date": "2027-04-24",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Arsenal",
     "home_goals": null,
     "away_goals": null,
@@ -9821,13 +9821,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-01_hull_city_bournemouth",
+    "id": "2027-05-01_hull_city_afc_bournemouth",
     "league": "epl",
     "matchday": 34,
     "date": "2027-05-01",
     "status": "scheduled",
     "home_team": "Hull City",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -9921,12 +9921,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-08_bournemouth_manchester_united",
+    "id": "2027-05-08_afc_bournemouth_manchester_united",
     "league": "epl",
     "matchday": 35,
     "date": "2027-05-08",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Manchester United",
     "home_goals": null,
     "away_goals": null,
@@ -10301,13 +10301,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-15_sunderland_bournemouth",
+    "id": "2027-05-15_sunderland_afc_bournemouth",
     "league": "epl",
     "matchday": 36,
     "date": "2027-05-15",
     "status": "scheduled",
     "home_team": "Sunderland",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -10321,12 +10321,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-23_bournemouth_chelsea",
+    "id": "2027-05-23_afc_bournemouth_chelsea",
     "league": "epl",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Chelsea",
     "home_goals": null,
     "away_goals": null,
@@ -10661,13 +10661,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-30_liverpool_bournemouth",
+    "id": "2027-05-30_liverpool_afc_bournemouth",
     "league": "epl",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
     "home_team": "Liverpool",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,

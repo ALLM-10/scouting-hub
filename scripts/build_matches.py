@@ -187,6 +187,22 @@ def attach_goals(matches: list[dict], by_pair: dict[tuple[str, str, str], list[d
         m["goals_events"] = evs or []
 
 
+def dedupe_matches(matches: list[dict]) -> list[dict]:
+    seen: set[tuple[str, str, str]] = set()
+    deduped: list[dict] = []
+    for m in matches:
+        key = (
+            norm_date(m.get("date")),
+            club_key(m.get("home_team")),
+            club_key(m.get("away_team")),
+        )
+        if key in seen:
+            continue
+        seen.add(key)
+        deduped.append(m)
+    return deduped
+
+
 def build_league(league: str) -> list[dict]:
     results_path = RAW_DIR / f"{league}.csv"
     goals_path = RAW_DIR / f"{league}_goals.csv"
@@ -195,6 +211,7 @@ def build_league(league: str) -> list[dict]:
     if goals_path.exists():
         attach_goals(results, parse_goals(read_csv_rows(goals_path)))
 
+    results = dedupe_matches(results)
     results.sort(key=lambda m: (m.get("date") or "", m.get("matchday") or 0))
     return results
 

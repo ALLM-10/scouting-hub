@@ -47,6 +47,7 @@ TEAM_ALIASES: dict[str, str] = {
     "Hull": "Hull City",
     "Ipswich": "Ipswich Town",
     "Leeds": "Leeds United",
+    "Bournemouth": "AFC Bournemouth",
     # La Liga
     "Atlético Madrid": "Atlético Madrid",
     "Atletico Madrid": "Atlético Madrid",
@@ -73,7 +74,8 @@ TEAM_ALIASES: dict[str, str] = {
     "B. Dortmund": "Borussia Dortmund",
     "Gladbach": "Borussia Monchengladbach",
     "M'gladbach": "Borussia Monchengladbach",
-    "Leverkusen": "Bayer Leverkusen",
+    "Leverkusen": "Bayer 04 Leverkusen",
+    "Bayer Leverkusen": "Bayer 04 Leverkusen",
     "RB Leipzig": "Leipzig",
     "Frankfurt": "Eintracht Frankfurt",
     "Hoffenheim": "TSG Hoffenheim",
@@ -82,8 +84,11 @@ TEAM_ALIASES: dict[str, str] = {
     "VfB Stuttgart": "VfB Stuttgart",
     "Werder": "Werder Bremen",
     "Wolfsburg": "VfL Wolfsburg",
-    "Köln": "FC Koln",
-    "FC Köln": "FC Koln",
+    "Köln": "1. FC Köln",
+    "FC Köln": "1. FC Köln",
+    "FC Cologne": "1. FC Köln",
+    "Hamburg SV": "Hamburger SV",
+    "SV Elversberg": "SV 07 Elversberg",
     "Schalke": "FC Schalke 04",
     # Coupes UEFA
     "Real Madrid CF": "Real Madrid",
@@ -94,8 +99,14 @@ TEAM_ALIASES: dict[str, str] = {
     "Porto": "Porto",
     "Slavia Prague": "Slavia Prague",
     "Slavia Praha": "Slavia Prague",
+    "Sparta Prague": "Sparta Prague",
+    "Sparta Praha": "Sparta Prague",
     "Sabah": "Sabah FK",
     "Sabah FK": "Sabah FK",
+    "Salzburg": "RB Salzburg",
+    "RB Salzburg": "RB Salzburg",
+    "Lillestrom": "Lillestrøm",
+    "Lillestrøm": "Lillestrøm",
 }
 
 CANONICAL_TEAM_KEYS: dict[str, str] = {
@@ -136,12 +147,21 @@ CANONICAL_TEAM_KEYS: dict[str, str] = {
     "borussia dortmund": "Borussia Dortmund",
     "slavia prague": "Slavia Prague",
     "slavia praha": "Slavia Prague",
+    "sparta prague": "Sparta Prague",
+    "sparta praha": "Sparta Prague",
     "sabah": "Sabah FK",
     "sabah fk": "Sabah FK",
-        # Bundesliga
+    "bournemouth": "AFC Bournemouth",
+    "afc bournemouth": "AFC Bournemouth",
+    "salzburg": "RB Salzburg",
+    "rb salzburg": "RB Salzburg",
+    "lillestrom": "Lillestrøm",
+    # Bundesliga
+    "leverkusen": "Bayer 04 Leverkusen",
     "bayer leverkusen": "Bayer 04 Leverkusen",
     "bayer 04 leverkusen": "Bayer 04 Leverkusen",
     "fc cologne": "1. FC Köln",
+    "1 fc koln": "1. FC Köln",
     "hamburg sv": "Hamburger SV",
     "sv elversberg": "SV 07 Elversberg",
     # UCL
@@ -167,7 +187,6 @@ CANONICAL_TEAM_KEYS: dict[str, str] = {
     "riga fc": "Riga",
     "sk brann": "Brann",
     "universitatea craiova": "U. Craiova",
-
 }
 
 POINT_PENALTIES: dict[str, dict[str, int]] = {

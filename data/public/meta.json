@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:12:56.719592+00:00",
+  "updated_at": "2026-12-26T14:56:01.532224+00:00",
   "leagues": {
     "ligue1": {
       "matches_count": 306,
@@ -26,8 +26,8 @@
       "teams_count": 36
     },
     "uel": {
-      "matches_count": 152,
-      "teams_count": 40
+      "matches_count": 144,
+      "teams_count": 36
     },
     "uecl": {
       "matches_count": 114,

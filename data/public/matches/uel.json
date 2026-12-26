@@ -74,26 +74,6 @@
     ]
   },
   {
-    "id": "2026-09-16_ararat_armenia_sparta_praha",
-    "league": "uel",
-    "matchday": 1,
-    "date": "2026-09-16",
-    "status": "finished",
-    "home_team": "Ararat-Armenia",
-    "away_team": "Sparta Praha",
-    "home_goals": 1,
-    "away_goals": 4,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
-  },
-  {
     "id": "2026-09-16_h_beer_sheva_gnk_dinamo",
     "league": "uel",
     "matchday": 1,
@@ -507,13 +487,13 @@
     ]
   },
   {
-    "id": "2026-09-17_levski_sofia_salzburg",
+    "id": "2026-09-17_levski_sofia_rb_salzburg",
     "league": "uel",
     "matchday": 1,
     "date": "2026-09-17",
     "status": "finished",
     "home_team": "Levski Sofia",
-    "away_team": "Salzburg",
+    "away_team": "RB Salzburg",
     "home_goals": 0,
     "away_goals": 1,
     "home_yellow": null,
@@ -527,7 +507,7 @@
     "goals_events": [
       {
         "minute": 39,
-        "team": "Salzburg",
+        "team": "RB Salzburg",
         "side": "away",
         "player": "Haris Tabakovic",
         "assist": null,
@@ -602,13 +582,13 @@
     ]
   },
   {
-    "id": "2026-09-17_real_sociedad_bournemouth",
+    "id": "2026-09-17_real_sociedad_afc_bournemouth",
     "league": "uel",
     "matchday": 1,
     "date": "2026-09-17",
     "status": "finished",
     "home_team": "Real Sociedad",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 1,
     "away_goals": 2,
     "home_yellow": null,
@@ -622,7 +602,7 @@
     "goals_events": [
       {
         "minute": 11,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Justin Kluivert",
         "assist": "Adrien Truffert",
@@ -774,12 +754,12 @@
     ]
   },
   {
-    "id": "2026-10-15_bournemouth_sturm_graz",
+    "id": "2026-10-15_afc_bournemouth_sturm_graz",
     "league": "uel",
     "matchday": 2,
     "date": "2026-10-15",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Sturm Graz",
     "home_goals": 3,
     "away_goals": 0,
@@ -794,7 +774,7 @@
     "goals_events": [
       {
         "minute": 76,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Rayan",
         "assist": null,
@@ -802,7 +782,7 @@
       },
       {
         "minute": 92,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Álvaro Rodríguez",
         "assist": null,
@@ -1273,12 +1253,12 @@
     ]
   },
   {
-    "id": "2026-10-15_salzburg_ac_milan",
+    "id": "2026-10-15_rb_salzburg_ac_milan",
     "league": "uel",
     "matchday": 2,
     "date": "2026-10-15",
     "status": "finished",
-    "home_team": "Salzburg",
+    "home_team": "RB Salzburg",
     "away_team": "AC Milan",
     "home_goals": 0,
     "away_goals": 4,
@@ -1310,13 +1290,13 @@
     ]
   },
   {
-    "id": "2026-10-15_sparta_prague_lillestrom",
+    "id": "2026-10-15_sparta_prague_lillestr_m",
     "league": "uel",
     "matchday": 2,
     "date": "2026-10-15",
     "status": "finished",
     "home_team": "Sparta Prague",
-    "away_team": "Lillestrom",
+    "away_team": "Lillestrøm",
     "home_goals": 1,
     "away_goals": 1,
     "home_yellow": null,
@@ -1338,33 +1318,13 @@
       },
       {
         "minute": 91,
-        "team": "Lillestrom",
+        "team": "Lillestrøm",
         "side": "away",
         "player": "Thomas Lehne Olsen",
         "assist": "Gustav Nordh",
         "type": "goal"
       }
     ]
-  },
-  {
-    "id": "2026-10-15_sparta_praha_lillestr_m",
-    "league": "uel",
-    "matchday": 2,
-    "date": "2026-10-15",
-    "status": "finished",
-    "home_team": "Sparta Praha",
-    "away_team": "Lillestrøm",
-    "home_goals": 1,
-    "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
   },
   {
     "id": "2026-10-15_torreense_sunderland",
@@ -1523,12 +1483,12 @@
     ]
   },
   {
-    "id": "2026-10-22_bournemouth_ac_milan",
+    "id": "2026-10-22_afc_bournemouth_ac_milan",
     "league": "uel",
     "matchday": 3,
     "date": "2026-10-22",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "AC Milan",
     "home_goals": 3,
     "away_goals": 0,
@@ -1543,7 +1503,7 @@
     "goals_events": [
       {
         "minute": 8,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Justin Kluivert",
         "assist": null,
@@ -1551,7 +1511,7 @@
       },
       {
         "minute": 32,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Marcus Tavernier",
         "assist": null,
@@ -1560,13 +1520,13 @@
     ]
   },
   {
-    "id": "2026-10-22_celje_salzburg",
+    "id": "2026-10-22_celje_rb_salzburg",
     "league": "uel",
     "matchday": 3,
     "date": "2026-10-22",
     "status": "finished",
     "home_team": "Celje",
-    "away_team": "Salzburg",
+    "away_team": "RB Salzburg",
     "home_goals": 2,
     "away_goals": 2,
     "home_yellow": null,
@@ -1580,7 +1540,7 @@
     "goals_events": [
       {
         "minute": 9,
-        "team": "Salzburg",
+        "team": "RB Salzburg",
         "side": "away",
         "player": "Sota Kitano",
         "assist": "Damir Redzic",
@@ -1588,7 +1548,7 @@
       },
       {
         "minute": 46,
-        "team": "Salzburg",
+        "team": "RB Salzburg",
         "side": "away",
         "player": "Jesper Lindstrom",
         "assist": "Damir Redzic",
@@ -2047,26 +2007,6 @@
     ]
   },
   {
-    "id": "2026-10-22_olympiacos_sparta_praha",
-    "league": "uel",
-    "matchday": 3,
-    "date": "2026-10-22",
-    "status": "finished",
-    "home_team": "Olympiacos",
-    "away_team": "Sparta Praha",
-    "home_goals": 1,
-    "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
-  },
-  {
     "id": "2026-10-22_omonia_benfica",
     "league": "uel",
     "matchday": 3,
@@ -2304,13 +2244,13 @@
     ]
   },
   {
-    "id": "2026-11-05_anderlecht_salzburg",
+    "id": "2026-11-05_anderlecht_rb_salzburg",
     "league": "uel",
     "matchday": 4,
     "date": "2026-11-05",
     "status": "finished",
     "home_team": "Anderlecht",
-    "away_team": "Salzburg",
+    "away_team": "RB Salzburg",
     "home_goals": 2,
     "away_goals": 0,
     "home_yellow": null,
@@ -2799,26 +2739,6 @@
     ]
   },
   {
-    "id": "2026-11-05_sparta_praha_bournemouth",
-    "league": "uel",
-    "matchday": 4,
-    "date": "2026-11-05",
-    "status": "finished",
-    "home_team": "Sparta Praha",
-    "away_team": "Bournemouth",
-    "home_goals": 1,
-    "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
-  },
-  {
     "id": "2026-11-05_sturm_graz_celje",
     "league": "uel",
     "matchday": 4,
@@ -2990,13 +2910,13 @@
     ]
   },
   {
-    "id": "2026-11-26_celta_vigo_bournemouth",
+    "id": "2026-11-26_celta_vigo_afc_bournemouth",
     "league": "uel",
     "matchday": 5,
     "date": "2026-11-26",
     "status": "finished",
     "home_team": "Celta Vigo",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": 1,
     "away_goals": 2,
     "home_yellow": null,
@@ -3018,7 +2938,7 @@
       },
       {
         "minute": 78,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "away",
         "player": "Rayan",
         "assist": "Marcus Tavernier",
@@ -3443,12 +3363,12 @@
     ]
   },
   {
-    "id": "2026-11-26_salzburg_ararat_armenia",
+    "id": "2026-11-26_rb_salzburg_ararat_armenia",
     "league": "uel",
     "matchday": 5,
     "date": "2026-11-26",
     "status": "finished",
-    "home_team": "Salzburg",
+    "home_team": "RB Salzburg",
     "away_team": "Ararat-Armenia",
     "home_goals": 2,
     "away_goals": 0,
@@ -3463,7 +3383,7 @@
     "goals_events": [
       {
         "minute": 47,
-        "team": "Salzburg",
+        "team": "RB Salzburg",
         "side": "home",
         "player": "Bartosz Mazurek",
         "assist": "Leandro Morgalla",
@@ -3471,7 +3391,7 @@
       },
       {
         "minute": 51,
-        "team": "Salzburg",
+        "team": "RB Salzburg",
         "side": "home",
         "player": "Bartosz Mazurek",
         "assist": "Soumaïla Diabaté",
@@ -3539,26 +3459,6 @@
         "type": "goal"
       }
     ]
-  },
-  {
-    "id": "2026-11-26_sparta_praha_az_alkmaar",
-    "league": "uel",
-    "matchday": 5,
-    "date": "2026-11-26",
-    "status": "finished",
-    "home_team": "Sparta Praha",
-    "away_team": "AZ Alkmaar",
-    "home_goals": 2,
-    "away_goals": 4,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
   },
   {
     "id": "2026-11-26_sunderland_jagiellonia",
@@ -3952,12 +3852,12 @@
     ]
   },
   {
-    "id": "2026-12-10_bournemouth_viktoria_plzen",
+    "id": "2026-12-10_afc_bournemouth_viktoria_plzen",
     "league": "uel",
     "matchday": 6,
     "date": "2026-12-10",
     "status": "finished",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "Viktoria Plzen",
     "home_goals": 2,
     "away_goals": 3,
@@ -3972,7 +3872,7 @@
     "goals_events": [
       {
         "minute": 7,
-        "team": "Bournemouth",
+        "team": "AFC Bournemouth",
         "side": "home",
         "player": "Junior Kroupi",
         "assist": "David Brooks",
@@ -4573,26 +4473,6 @@
     ]
   },
   {
-    "id": "2026-12-10_salzburg_sparta_praha",
-    "league": "uel",
-    "matchday": 6,
-    "date": "2026-12-10",
-    "status": "finished",
-    "home_team": "Salzburg",
-    "away_team": "Sparta Praha",
-    "home_goals": 1,
-    "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
-  },
-  {
     "id": "2027-01-21_az_alkmaar_gnk_dinamo",
     "league": "uel",
     "matchday": 7,
@@ -4713,26 +4593,6 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-21_crystal_palace_sparta_praha",
-    "league": "uel",
-    "matchday": 7,
-    "date": "2027-01-21",
-    "status": "scheduled",
-    "home_team": "Crystal Palace",
-    "away_team": "Sparta Praha",
-    "home_goals": null,
-    "away_goals": null,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
-  },
-  {
     "id": "2027-01-21_ferencvaros_juventus",
     "league": "uel",
     "matchday": 7,
@@ -4813,13 +4673,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-21_bayer_04_leverkusen_salzburg",
+    "id": "2027-01-21_bayer_04_leverkusen_rb_salzburg",
     "league": "uel",
     "matchday": 7,
     "date": "2027-01-21",
     "status": "scheduled",
     "home_team": "Bayer 04 Leverkusen",
-    "away_team": "Salzburg",
+    "away_team": "RB Salzburg",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -4853,13 +4713,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-21_lillestr_m_bournemouth",
+    "id": "2027-01-21_lillestr_m_afc_bournemouth",
     "league": "uel",
     "matchday": 7,
     "date": "2027-01-21",
     "status": "scheduled",
     "home_team": "Lillestrøm",
-    "away_team": "Bournemouth",
+    "away_team": "AFC Bournemouth",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,
@@ -4993,12 +4853,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-28_bournemouth_h_beer_sheva",
+    "id": "2027-01-28_afc_bournemouth_h_beer_sheva",
     "league": "uel",
     "matchday": 8,
     "date": "2027-01-28",
     "status": "scheduled",
-    "home_team": "Bournemouth",
+    "home_team": "AFC Bournemouth",
     "away_team": "H. Beer-Sheva",
     "home_goals": null,
     "away_goals": null,
@@ -5213,12 +5073,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-28_salzburg_crystal_palace",
+    "id": "2027-01-28_rb_salzburg_crystal_palace",
     "league": "uel",
     "matchday": 8,
     "date": "2027-01-28",
     "status": "scheduled",
-    "home_team": "Salzburg",
+    "home_team": "RB Salzburg",
     "away_team": "Crystal Palace",
     "home_goals": null,
     "away_goals": null,
@@ -5239,26 +5099,6 @@
     "date": "2027-01-28",
     "status": "scheduled",
     "home_team": "Sparta Prague",
-    "away_team": "Stade Rennais FC",
-    "home_goals": null,
-    "away_goals": null,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
-  },
-  {
-    "id": "2027-01-28_sparta_praha_stade_rennais_fc",
-    "league": "uel",
-    "matchday": 8,
-    "date": "2027-01-28",
-    "status": "scheduled",
-    "home_team": "Sparta Praha",
     "away_team": "Stade Rennais FC",
     "home_goals": null,
     "away_goals": null,
