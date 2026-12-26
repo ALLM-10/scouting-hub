@@ -30,7 +30,6 @@
     sot_per_90: ["Cadrés/90", (v) => v.toFixed(2)],
     attempts_inside_box_per_90: ["Surface/90", (v) => v.toFixed(2)],
     headed_attempts_per_90: ["Têtes/90", (v) => v.toFixed(2)],
-    big_chances_per_90: ["Gr. occ./90", (v) => v.toFixed(2)],
     assists: ["PD", (v) => String(Math.round(v))],
     assists_per_match: ["PD/MJ", (v) => v.toFixed(2)],
     assists_per_90: ["PD/90", (v) => v.toFixed(2)],
