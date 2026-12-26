@@ -4,7 +4,7 @@ const params = new URLSearchParams(location.search);
 const league = LEAGUES[params.get("l")] ? params.get("l") : "ligue1";
 const app = document.querySelector("#app");
 
-const esc = (v) => String(v ?? "-").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const esc = (v) => String(v ?? "-").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const url = (page, extra = {}) => `${page}?${new URLSearchParams({ l: league, ...extra })}`;
 const club = (name) => `<a href="${esc(url("equipe.html", { c: name }))}">${esc(name)}</a>`;
 const playerLink = (name, team) => `<a href="${esc(url("joueur.html", { p: name, c: team }))}">${esc(name)}</a>`;
@@ -157,7 +157,6 @@ function pageAccueil() {
 
 const num = (title, key, cls = "") => [title, (r) => esc(r[key]), cls];
 const strong = (title, key) => [title, (r) => `<b>${esc(r[key])}</b>`];
-
 const done = (m) => m.status === "finished" && m.home_goals !== null;
 
 function sideTable(teams, matches, side) {
@@ -194,7 +193,7 @@ async function pageClassement() {
     app.querySelectorAll("[data-v]").forEach((b) => b.classList.toggle("on", b.dataset.v === view));
     app.querySelector("#table").innerHTML = table([
       num("#", "rank"),
-      ["Club", (r) => club(r.team) + (r.penalty ? ` <small>(−${esc(r.penalty)})</small>` : "")],
+      ["Club", (r) => club(r.team) + (r.penalty ? ` <small>(-${esc(r.penalty)})</small>` : "")],
       num("MJ", "played"), num("V", "won", "extra"), num("N", "drawn", "extra"), num("D", "lost", "extra"),
       num("BP", "gf", "extra"), num("BC", "ga", "extra"),
       ["DB", (r) => signed(r.gd)],
@@ -240,7 +239,7 @@ function closeMatchPanel() {
 }
 
 function goalRowHtml(g, sideClass) {
-  const minute = g.minute != null ? `${esc(g.minute)}'` : "—";
+  const minute = g.minute != null ? `${esc(g.minute)}'` : "-";
   const player = esc(g.player || "Joueur");
   const assist = g.assist ? `<span class="goal-assist">PD ${esc(g.assist)}</span>` : "";
   const isPen = /penalty/i.test(String(g.type || ""));
@@ -289,8 +288,8 @@ function openMatchPanel(m) {
   const cardsHtml = hasCards
     ? `<div class="match-cards-note">
         <div class="cards-row">
-          <span>${esc(m.home_team)} : 🟨 ${esc(homeY)} · 🟥 ${esc(homeR)}</span>
-          <span>${esc(m.away_team)} : 🟨 ${esc(awayY)} · 🟥 ${esc(awayR)}</span>
+          <span>${esc(m.home_team)} : ${esc(homeY)}J / ${esc(homeR)}R</span>
+          <span>${esc(m.away_team)} : ${esc(awayY)}J / ${esc(awayR)}R</span>
         </div>
         <small>Totaux par équipe uniquement — minutes individuelles non fournies par open-matchday.</small>
       </div>`
@@ -300,19 +299,19 @@ function openMatchPanel(m) {
   if (m.possession) {
     const hp = m.possession.home;
     const ap = m.possession.away;
-    if (hp != null || ap != null) stats.push(`<div><span>Possession</span><b>${esc(hp ?? "-")}% — ${esc(ap ?? "-")}%</b></div>`);
+    if (hp != null || ap != null) stats.push(`<div><span>Possession</span><b>${esc(hp ?? "-")}% - ${esc(ap ?? "-")}%</b></div>`);
   }
   if (m.home_shots != null || m.away_shots != null) {
-    stats.push(`<div><span>Tirs</span><b>${esc(m.home_shots ?? "-")} — ${esc(m.away_shots ?? "-")}</b></div>`);
+    stats.push(`<div><span>Tirs</span><b>${esc(m.home_shots ?? "-")} - ${esc(m.away_shots ?? "-")}</b></div>`);
   }
   if (m.home_sot != null || m.away_sot != null) {
-    stats.push(`<div><span>Tirs cadrés</span><b>${esc(m.home_sot ?? "-")} — ${esc(m.away_sot ?? "-")}</b></div>`);
+    stats.push(`<div><span>Tirs cadrés</span><b>${esc(m.home_sot ?? "-")} - ${esc(m.away_sot ?? "-")}</b></div>`);
   }
   const statsHtml = stats.length ? `<div class="match-stats">${stats.join("")}</div>` : "";
 
   const q = encodeURIComponent(`${m.home_team} ${m.away_team} ${m.date || ""} match report`);
   const external = !goals.length
-    ? `<p class="match-ext"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener noreferrer">Rechercher la feuille de match ↗</a></p>`
+    ? `<p class="match-ext"><a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener noreferrer">Rechercher la feuille de match</a></p>`
     : "";
 
   const overlay = document.createElement("div");
@@ -328,7 +327,7 @@ function openMatchPanel(m) {
             <span class="md-team">${esc(m.away_team)}</span>
           </div>
         </div>
-        <button type="button" class="match-close" aria-label="Fermer le détail">✕</button>
+        <button type="button" class="match-close" aria-label="Fermer le détail">X</button>
       </header>
       <section>
         <h3>Chronologie des buts</h3>
@@ -631,7 +630,6 @@ function computeRolePercentiles(players, target) {
   });
 }
 
-/* ===== Graphique de centiles (style "fiche scout") ===== */
 function percentilePieSvg(player, allPlayers = []) {
   const items = computeRolePercentiles(allPlayers, player);
   const R = 200, size = 510, c = size / 2;
@@ -725,7 +723,7 @@ async function pageJoueur() {
       <div class="detail-box"><span>Valeur précédente</span><b>${esc(formatMarketValue(p.previous_market_value_eur))}</b>${p.previous_market_value_date ? `<small>${esc(p.previous_market_value_date)}</small>` : ""}</div>
       <div class="detail-box"><span>Variation</span><b>${formatChangePct(p.market_value_change_pct)}</b></div>
       <div class="detail-box"><span>Record (Vmax)</span><b>${esc(formatMarketValue(p.highest_market_value_eur))}</b>${p.highest_market_value_date ? `<small>${esc(p.highest_market_value_date)}</small>` : ""}</div>
-      <div class="detail-box"><span>Fiche externe</span><b>${safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">Transfermarkt ↗</a>` : "-"}</b></div>
+      <div class="detail-box"><span>Fiche externe</span><b>${safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">Transfermarkt</a>` : "-"}</b></div>
     </div>
 
     <div class="kpi-grid">
@@ -746,4 +744,3 @@ async function pageJoueur() {
 
 renderHeader();
 ({ classement: isHome ? pageAccueil : pageClassement, matchs: pageMatchs, joueurs: pageJoueurs, equipe: pageEquipe, joueur: pageJoueur })[PAGE]();
-```[cite: 9]
