@@ -1,0 +1,5680 @@
+[
+  {
+    "id": "2026-09-08_aek_athens_lask",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-08",
+    "status": "finished",
+    "home_team": "AEK Athens",
+    "away_team": "LASK",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-09-08_b_dortmund_villarreal",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-08",
+    "status": "finished",
+    "home_team": "B. Dortmund",
+    "away_team": "Villarreal",
+    "home_goals": 3,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 53,
+        "team": "B. Dortmund",
+        "side": "home",
+        "player": "Renato Veiga",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 80,
+        "team": "B. Dortmund",
+        "side": "home",
+        "player": "Serhou Guirassy",
+        "assist": "Fábio Silva",
+        "type": "goal"
+      },
+      {
+        "minute": 85,
+        "team": "B. Dortmund",
+        "side": "home",
+        "player": "Serhou Guirassy",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 93,
+        "team": "Villarreal",
+        "side": "away",
+        "player": "Serhou Guirassy",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-08_club_brugge_aston_villa",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-08",
+    "status": "finished",
+    "home_team": "Club Brugge",
+    "away_team": "Aston Villa",
+    "home_goals": 2,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 11,
+        "team": "Aston Villa",
+        "side": "away",
+        "player": "John McGinn",
+        "assist": "Pau Torres",
+        "type": "goal"
+      },
+      {
+        "minute": 19,
+        "team": "Club Brugge",
+        "side": "home",
+        "player": "Hugo Vetlesen",
+        "assist": "Jan Virgili",
+        "type": "goal"
+      },
+      {
+        "minute": 22,
+        "team": "Aston Villa",
+        "side": "away",
+        "player": "Emiliano Buendía",
+        "assist": "João Gomes",
+        "type": "goal"
+      },
+      {
+        "minute": 43,
+        "team": "Aston Villa",
+        "side": "away",
+        "player": "Nicolas Jackson",
+        "assist": "Pau Torres",
+        "type": "goal"
+      },
+      {
+        "minute": 61,
+        "team": "Club Brugge",
+        "side": "home",
+        "player": "Nicolo Tresoldi",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-08_lille_real_betis",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-08",
+    "status": "finished",
+    "home_team": "Lille",
+    "away_team": "Real Betis",
+    "home_goals": 2,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 53,
+        "team": "Real Betis",
+        "side": "away",
+        "player": "Troy Parrott",
+        "assist": "Rodrigo Riquelme",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-08_porto_man_city",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-08",
+    "status": "finished",
+    "home_team": "Porto",
+    "away_team": "Man City",
+    "home_goals": 0,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 91,
+        "team": "Man City",
+        "side": "away",
+        "player": "Erling Haaland",
+        "assist": "Rayan Aït-Nouri",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-08_real_madrid_inter",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-08",
+    "status": "finished",
+    "home_team": "Real Madrid",
+    "away_team": "Inter",
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 14,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Kylian Mbappé",
+        "assist": "Brahim Díaz",
+        "type": "goal"
+      },
+      {
+        "minute": 23,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Federico Valverde",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 77,
+        "team": "Inter",
+        "side": "away",
+        "player": "Carlos Augusto",
+        "assist": "Lautaro Martínez",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-09_barcelona_feyenoord",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-09",
+    "status": "finished",
+    "home_team": "Barcelona",
+    "away_team": "Feyenoord",
+    "home_goals": 5,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 3,
+        "team": "Barcelona",
+        "side": "home",
+        "player": "Raphinha",
+        "assist": "Lamine Yamal",
+        "type": "goal"
+      },
+      {
+        "minute": 22,
+        "team": "Barcelona",
+        "side": "home",
+        "player": "Karim Adeyemi",
+        "assist": "João Cancelo",
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "Barcelona",
+        "side": "home",
+        "player": "Raphinha",
+        "assist": "Pedri",
+        "type": "goal"
+      },
+      {
+        "minute": 82,
+        "team": "Feyenoord",
+        "side": "away",
+        "player": "Sem Steijn",
+        "assist": "Gonçalo Borges",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-09_liverpool_atleti",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-09",
+    "status": "finished",
+    "home_team": "Liverpool",
+    "away_team": "Atleti",
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 17,
+        "team": "Atleti",
+        "side": "away",
+        "player": "Marcos Llorente",
+        "assist": "Julián Álvarez",
+        "type": "goal"
+      },
+      {
+        "minute": 40,
+        "team": "Liverpool",
+        "side": "home",
+        "player": "Dominik Szoboszlai",
+        "assist": "Ronald Araujo",
+        "type": "goal"
+      },
+      {
+        "minute": 50,
+        "team": "Liverpool",
+        "side": "home",
+        "player": "Alexis Mac Allister",
+        "assist": "Alexander Isak",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-09_napoli_arsenal",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-09",
+    "status": "finished",
+    "home_team": "Napoli",
+    "away_team": "Arsenal",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 75,
+        "team": "Arsenal",
+        "side": "away",
+        "player": "Martin Ødegaard",
+        "assist": "Christos Tzolis",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-09_paris_s_bratislava",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-09",
+    "status": "finished",
+    "home_team": "Paris",
+    "away_team": "S. Bratislava",
+    "home_goals": 6,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 17,
+        "team": "Paris",
+        "side": "home",
+        "player": "Ousmane Dembélé",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 31,
+        "team": "Paris",
+        "side": "home",
+        "player": "Ferran Torres",
+        "assist": "Ousmane Dembélé",
+        "type": "goal"
+      },
+      {
+        "minute": 47,
+        "team": "Paris",
+        "side": "home",
+        "player": "Ferran Torres",
+        "assist": "Maghnes Akliouche",
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "Paris",
+        "side": "home",
+        "player": "Ferran Torres",
+        "assist": "Ousmane Dembélé",
+        "type": "goal"
+      },
+      {
+        "minute": 58,
+        "team": "S. Bratislava",
+        "side": "away",
+        "player": "Suleiman Camara",
+        "assist": "Tigran Barseghyan",
+        "type": "goal"
+      },
+      {
+        "minute": 87,
+        "team": "Paris",
+        "side": "home",
+        "player": "Fabián Ruiz",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-09_sporting_cp_galatasaray",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-09",
+    "status": "finished",
+    "home_team": "Sporting CP",
+    "away_team": "Galatasaray",
+    "home_goals": 3,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 5,
+        "team": "Galatasaray",
+        "side": "away",
+        "player": "Gonçalo Inácio",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 27,
+        "team": "Sporting CP",
+        "side": "home",
+        "player": "Geny Catamo",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "Sporting CP",
+        "side": "home",
+        "player": "Luis Suárez",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-09_stuttgart_viking",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-09",
+    "status": "finished",
+    "home_team": "Stuttgart",
+    "away_team": "Viking",
+    "home_goals": 3,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 20,
+        "team": "Stuttgart",
+        "side": "home",
+        "player": "Ermedin Demirovic",
+        "assist": "Angelo Stiller",
+        "type": "goal"
+      },
+      {
+        "minute": 22,
+        "team": "Viking",
+        "side": "away",
+        "player": "Zlatko Tripic",
+        "assist": "Henrik Bjørdal",
+        "type": "goal"
+      },
+      {
+        "minute": 26,
+        "team": "Stuttgart",
+        "side": "home",
+        "player": "Ermedin Demirovic",
+        "assist": "Deniz Undav",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-10_bayern_munchen_bod_glimt",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-10",
+    "status": "finished",
+    "home_team": "Bayern München",
+    "away_team": "Bodø/Glimt",
+    "home_goals": 5,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 47,
+        "team": "Bayern München",
+        "side": "home",
+        "player": "Jamal Musiala",
+        "assist": "Harry Kane",
+        "type": "goal"
+      },
+      {
+        "minute": 77,
+        "team": "Bayern München",
+        "side": "home",
+        "player": "Alphonso Davies",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 83,
+        "team": "Bayern München",
+        "side": "home",
+        "player": "Michael Olise",
+        "assist": "Lennart Karl",
+        "type": "goal"
+      },
+      {
+        "minute": 92,
+        "team": "Bayern München",
+        "side": "home",
+        "player": "Michael Olise",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-10_como_leipzig",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-10",
+    "status": "finished",
+    "home_team": "Como",
+    "away_team": "Leipzig",
+    "home_goals": 4,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 15,
+        "team": "Como",
+        "side": "home",
+        "player": "Martin Baturina",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 38,
+        "team": "Como",
+        "side": "home",
+        "player": "Tasos Douvikas",
+        "assist": "Martin Baturina",
+        "type": "goal"
+      },
+      {
+        "minute": 54,
+        "team": "Como",
+        "side": "home",
+        "player": "Assane Diao",
+        "assist": "Nico Paz",
+        "type": "goal"
+      },
+      {
+        "minute": 58,
+        "team": "Leipzig",
+        "side": "away",
+        "player": "Andrija Maksimovic",
+        "assist": "Christopher Nkunku",
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Como",
+        "side": "home",
+        "player": "Máximo Perrone",
+        "assist": "Nico Paz",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-10_fenerbahce_roma",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-10",
+    "status": "finished",
+    "home_team": "Fenerbahçe",
+    "away_team": "Roma",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 39,
+        "team": "Roma",
+        "side": "away",
+        "player": "Bryan Cristante",
+        "assist": "Donyell Malen",
+        "type": "goal"
+      },
+      {
+        "minute": 48,
+        "team": "Fenerbahçe",
+        "side": "home",
+        "player": "Archie Brown",
+        "assist": "Mason Greenwood",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-10_man_utd_sabah",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-10",
+    "status": "finished",
+    "home_team": "Man Utd",
+    "away_team": "Sabah",
+    "home_goals": 4,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 42,
+        "team": "Man Utd",
+        "side": "home",
+        "player": "Bruno Fernandes",
+        "assist": "Youri Tielemans",
+        "type": "goal"
+      },
+      {
+        "minute": 45,
+        "team": "Man Utd",
+        "side": "home",
+        "player": "Benjamin Sesko",
+        "assist": "Bryan Mbeumo",
+        "type": "goal"
+      },
+      {
+        "minute": 68,
+        "team": "Man Utd",
+        "side": "home",
+        "player": "Lisandro Martínez",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-10_psv_shakhtar",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-10",
+    "status": "finished",
+    "home_team": "PSV",
+    "away_team": "Shakhtar",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 46,
+        "team": "Shakhtar",
+        "side": "away",
+        "player": "Gleiker Mendoza",
+        "assist": "Isaque",
+        "type": "goal"
+      },
+      {
+        "minute": 48,
+        "team": "PSV",
+        "side": "home",
+        "player": "Sergiño Dest",
+        "assist": "Armando Obispo",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-10_slavia_prague_lens",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-10",
+    "status": "finished",
+    "home_team": "Slavia Prague",
+    "away_team": "Lens",
+    "home_goals": 2,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 51,
+        "team": "Slavia Prague",
+        "side": "home",
+        "player": "Danijel Sturm",
+        "assist": "Samuel Isife",
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "team": "Lens",
+        "side": "away",
+        "player": "Abdallah Sima",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 88,
+        "team": "Slavia Prague",
+        "side": "home",
+        "player": "Danijel Sturm",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 93,
+        "team": "Lens",
+        "side": "away",
+        "player": "Ruben Aguilar",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-10_slavia_praha_lens",
+    "league": "ucl",
+    "matchday": 1,
+    "date": "2026-09-10",
+    "status": "finished",
+    "home_team": "Slavia Praha",
+    "away_team": "Lens",
+    "home_goals": 2,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-10-13_arsenal_lille",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Arsenal",
+    "away_team": "Lille",
+    "home_goals": 3,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 64,
+        "team": "Arsenal",
+        "side": "home",
+        "player": "Jurriën Timber",
+        "assist": "Noni Madueke",
+        "type": "goal"
+      },
+      {
+        "minute": 67,
+        "team": "Arsenal",
+        "side": "home",
+        "player": "Eberechi Eze",
+        "assist": "Bukayo Saka",
+        "type": "goal"
+      },
+      {
+        "minute": 71,
+        "team": "Arsenal",
+        "side": "home",
+        "player": "Bukayo Saka",
+        "assist": "Kai Havertz",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_atleti_man_utd",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Atleti",
+    "away_team": "Man Utd",
+    "home_goals": 2,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 1,
+        "team": "Atleti",
+        "side": "home",
+        "player": "Pablo Barrios",
+        "assist": "Álex Baena",
+        "type": "goal"
+      },
+      {
+        "minute": 79,
+        "team": "Atleti",
+        "side": "home",
+        "player": "Ademola Lookman",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_galatasaray_barcelona",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Galatasaray",
+    "away_team": "Barcelona",
+    "home_goals": 1,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 28,
+        "team": "Galatasaray",
+        "side": "home",
+        "player": "Alexey Batrakov",
+        "assist": "Rafael Leão",
+        "type": "goal"
+      },
+      {
+        "minute": 43,
+        "team": "Barcelona",
+        "side": "away",
+        "player": "João Cancelo",
+        "assist": "Dani Olmo",
+        "type": "goal"
+      },
+      {
+        "minute": 53,
+        "team": "Barcelona",
+        "side": "away",
+        "player": "Anthony Gordon",
+        "assist": "Lamine Yamal",
+        "type": "goal"
+      },
+      {
+        "minute": 65,
+        "team": "Barcelona",
+        "side": "away",
+        "player": "Karim Adeyemi",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_inter_club_brugge",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Inter",
+    "away_team": "Club Brugge",
+    "home_goals": 3,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 30,
+        "team": "Club Brugge",
+        "side": "away",
+        "player": "Nicolo Tresoldi",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 44,
+        "team": "Inter",
+        "side": "home",
+        "player": "Lautaro Martínez",
+        "assist": "Federico Dimarco",
+        "type": "goal"
+      },
+      {
+        "minute": 63,
+        "team": "Club Brugge",
+        "side": "away",
+        "player": "Nicolo Tresoldi",
+        "assist": "Carlos Forbs",
+        "type": "goal"
+      },
+      {
+        "minute": 74,
+        "team": "Club Brugge",
+        "side": "away",
+        "player": "Nicolo Tresoldi",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "Inter",
+        "side": "home",
+        "player": "Lautaro Martínez",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 87,
+        "team": "Club Brugge",
+        "side": "away",
+        "player": "Romeo Vermant",
+        "assist": "Carlos Forbs",
+        "type": "goal"
+      },
+      {
+        "minute": 93,
+        "team": "Inter",
+        "side": "home",
+        "player": "Ange-Yoan Bonny",
+        "assist": "Aleksandar Stankovic",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_leipzig_psv",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Leipzig",
+    "away_team": "PSV",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 75,
+        "team": "Leipzig",
+        "side": "home",
+        "player": "Brajan Gruda",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_lens_sporting_cp",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Lens",
+    "away_team": "Sporting CP",
+    "home_goals": 0,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 22,
+        "team": "Sporting CP",
+        "side": "away",
+        "player": "Luis Suárez",
+        "assist": "Nestory Irankunda",
+        "type": "goal"
+      },
+      {
+        "minute": 74,
+        "team": "Sporting CP",
+        "side": "away",
+        "player": "Issa Doumbia",
+        "assist": "Silas Andersen",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_sabah_slavia_praha",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Sabah",
+    "away_team": "Slavia Praha",
+    "home_goals": 2,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-10-13_sabah_fk_slavia_prague",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Sabah FK",
+    "away_team": "Slavia Prague",
+    "home_goals": 2,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 49,
+        "team": "Sabah FK",
+        "side": "home",
+        "player": "Kaheem Parris",
+        "assist": "Ivan Lepinjica",
+        "type": "goal"
+      },
+      {
+        "minute": 88,
+        "team": "Sabah FK",
+        "side": "home",
+        "player": "Joy-Lance Mickels",
+        "assist": "Orphé Mbina",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_viking_bayern_munchen",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Viking",
+    "away_team": "Bayern München",
+    "home_goals": 3,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 38,
+        "team": "Viking",
+        "side": "home",
+        "player": "Peter Christiansen",
+        "assist": "Erik Botheim",
+        "type": "goal"
+      },
+      {
+        "minute": 54,
+        "team": "Bayern München",
+        "side": "away",
+        "player": "Harry Kane",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 71,
+        "team": "Bayern München",
+        "side": "away",
+        "player": "Luis Díaz",
+        "assist": "Konrad Laimer",
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Viking",
+        "side": "home",
+        "player": "Herman Haugen",
+        "assist": "Zlatko Tripic",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-13_villarreal_napoli",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-13",
+    "status": "finished",
+    "home_team": "Villarreal",
+    "away_team": "Napoli",
+    "home_goals": 3,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 8,
+        "team": "Napoli",
+        "side": "away",
+        "player": "Amir Rrahmani",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 23,
+        "team": "Villarreal",
+        "side": "home",
+        "player": "Georges Mikautadze",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 26,
+        "team": "Villarreal",
+        "side": "home",
+        "player": "Santiago Mouriño",
+        "assist": "Gerard Moreno",
+        "type": "goal"
+      },
+      {
+        "minute": 86,
+        "team": "Villarreal",
+        "side": "home",
+        "player": "Tani Oluwaseyi",
+        "assist": "Ayoze Pérez",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_aston_villa_fenerbahce",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "Aston Villa",
+    "away_team": "Fenerbahçe",
+    "home_goals": 6,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 31,
+        "team": "Aston Villa",
+        "side": "home",
+        "player": "Nicolas Jackson",
+        "assist": "Boubacar Kamara",
+        "type": "goal"
+      },
+      {
+        "minute": 39,
+        "team": "Aston Villa",
+        "side": "home",
+        "player": "Nicolas Jackson",
+        "assist": "Ross Barkley",
+        "type": "goal"
+      },
+      {
+        "minute": 68,
+        "team": "Aston Villa",
+        "side": "home",
+        "player": "Ross Barkley",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 72,
+        "team": "Aston Villa",
+        "side": "home",
+        "player": "Ross Barkley",
+        "assist": "Ibrahim Mbaye",
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Aston Villa",
+        "side": "home",
+        "player": "Tammy Abraham",
+        "assist": "Alysson",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_bod_glimt_b_dortmund",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "Bodø/Glimt",
+    "away_team": "B. Dortmund",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 52,
+        "team": "Bodø/Glimt",
+        "side": "home",
+        "player": "Fredrik Sjøvold",
+        "assist": "Sondre Auklend",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_feyenoord_como",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "Feyenoord",
+    "away_team": "Como",
+    "home_goals": 3,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 18,
+        "team": "Como",
+        "side": "away",
+        "player": "Assane Diao",
+        "assist": "Jacobo Ramón",
+        "type": "goal"
+      },
+      {
+        "minute": 20,
+        "team": "Feyenoord",
+        "side": "home",
+        "player": "Gjivai Zechiël",
+        "assist": "Luciano Valente",
+        "type": "goal"
+      },
+      {
+        "minute": 52,
+        "team": "Feyenoord",
+        "side": "home",
+        "player": "Anis Hadj Moussa",
+        "assist": "Gaoussou Diarra",
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "Feyenoord",
+        "side": "home",
+        "player": "Robert Sánchez",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 93,
+        "team": "Como",
+        "side": "away",
+        "player": "Tasos Douvikas",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_lask_liverpool",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "LASK",
+    "away_team": "Liverpool",
+    "home_goals": 3,
+    "away_goals": 6,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 24,
+        "team": "Liverpool",
+        "side": "away",
+        "player": "Bradley Barcola",
+        "assist": "Lewis Koumas",
+        "type": "goal"
+      },
+      {
+        "minute": 37,
+        "team": "Liverpool",
+        "side": "away",
+        "player": "Bradley Barcola",
+        "assist": "Florian Wirtz",
+        "type": "goal"
+      },
+      {
+        "minute": 63,
+        "team": "LASK",
+        "side": "home",
+        "player": "Robert Ljubicic",
+        "assist": "Yvan Dibango",
+        "type": "goal"
+      },
+      {
+        "minute": 66,
+        "team": "Liverpool",
+        "side": "away",
+        "player": "Bradley Barcola",
+        "assist": "Jeremie Frimpong",
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "Liverpool",
+        "side": "away",
+        "player": "Lewis Koumas",
+        "assist": "Jeremie Frimpong",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_man_city_paris",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "Man City",
+    "away_team": "Paris",
+    "home_goals": 2,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 13,
+        "team": "Paris",
+        "side": "away",
+        "player": "Désiré Doué",
+        "assist": "Fabián Ruiz",
+        "type": "goal"
+      },
+      {
+        "minute": 32,
+        "team": "Paris",
+        "side": "away",
+        "player": "Vitinha",
+        "assist": "Warren Zaïre-Emery",
+        "type": "goal"
+      },
+      {
+        "minute": 62,
+        "team": "Paris",
+        "side": "away",
+        "player": "Maghnes Akliouche",
+        "assist": "Ousmane Dembélé",
+        "type": "goal"
+      },
+      {
+        "minute": 75,
+        "team": "Man City",
+        "side": "home",
+        "player": "Erling Haaland",
+        "assist": "Ayyoub Bouaddi",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_real_betis_porto",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "Real Betis",
+    "away_team": "Porto",
+    "home_goals": 3,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 47,
+        "team": "Real Betis",
+        "side": "home",
+        "player": "Abde Ezzalzouli",
+        "assist": "Fran García",
+        "type": "goal"
+      },
+      {
+        "minute": 61,
+        "team": "Porto",
+        "side": "away",
+        "player": "Samu Aghehowa",
+        "assist": "Pepê",
+        "type": "goal"
+      },
+      {
+        "minute": 74,
+        "team": "Real Betis",
+        "side": "home",
+        "player": "Cucho Hernández",
+        "assist": "Antony",
+        "type": "goal"
+      },
+      {
+        "minute": 84,
+        "team": "Real Betis",
+        "side": "home",
+        "player": "Isco",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_roma_real_madrid",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "Roma",
+    "away_team": "Real Madrid",
+    "home_goals": 3,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 20,
+        "team": "Roma",
+        "side": "home",
+        "player": "Marten de Roon",
+        "assist": "Matìas Soulè",
+        "type": "goal"
+      },
+      {
+        "minute": 25,
+        "team": "Real Madrid",
+        "side": "away",
+        "player": "Kylian Mbappé",
+        "assist": "Yan Diomande",
+        "type": "goal"
+      },
+      {
+        "minute": 51,
+        "team": "Roma",
+        "side": "home",
+        "player": "Donyell Malen",
+        "assist": "Rodrigo Mora",
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "Roma",
+        "side": "home",
+        "player": "Donyell Malen",
+        "assist": "Matìas Soulè",
+        "type": "goal"
+      },
+      {
+        "minute": 83,
+        "team": "Real Madrid",
+        "side": "away",
+        "player": "Carlos Espí",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_s_bratislava_stuttgart",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "S. Bratislava",
+    "away_team": "Stuttgart",
+    "home_goals": 0,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 29,
+        "team": "Stuttgart",
+        "side": "away",
+        "player": "Deniz Undav",
+        "assist": "Angelo Stiller",
+        "type": "goal"
+      },
+      {
+        "minute": 64,
+        "team": "Stuttgart",
+        "side": "away",
+        "player": "Sandro Cruz",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-14_shakhtar_aek_athens",
+    "league": "ucl",
+    "matchday": 2,
+    "date": "2026-10-14",
+    "status": "finished",
+    "home_team": "Shakhtar",
+    "away_team": "AEK Athens",
+    "home_goals": 3,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 28,
+        "team": "AEK Athens",
+        "side": "away",
+        "player": "Lovro Majer",
+        "assist": "Stavros Pilios",
+        "type": "goal"
+      },
+      {
+        "minute": 34,
+        "team": "Shakhtar",
+        "side": "home",
+        "player": "Pedrinho",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 80,
+        "team": "Shakhtar",
+        "side": "home",
+        "player": "Vinícius Tobias",
+        "assist": "Alisson Santana",
+        "type": "goal"
+      },
+      {
+        "minute": 86,
+        "team": "Shakhtar",
+        "side": "home",
+        "player": "Gleiker Mendoza",
+        "assist": "Isaque",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_fenerbahce_slavia_prague",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Fenerbahce",
+    "away_team": "Slavia Prague",
+    "home_goals": 2,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 4,
+        "team": "Fenerbahce",
+        "side": "home",
+        "player": "Oguz Aydin",
+        "assist": "Milan Skriniar",
+        "type": "goal"
+      },
+      {
+        "minute": 11,
+        "team": "Fenerbahce",
+        "side": "home",
+        "player": "Mason Greenwood",
+        "assist": "Nélson Semedo",
+        "type": "goal"
+      },
+      {
+        "minute": 15,
+        "team": "Slavia Prague",
+        "side": "away",
+        "player": "Lukás Provod",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Slavia Prague",
+        "side": "away",
+        "player": "Pavel Kacor",
+        "assist": "Emmanuel Dennis Ayaosi",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_fenerbahce_slavia_praha",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Fenerbahçe",
+    "away_team": "Slavia Praha",
+    "home_goals": 2,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-10-20_liverpool_villarreal",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Liverpool",
+    "away_team": "Villarreal",
+    "home_goals": 4,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 4,
+        "team": "Villarreal",
+        "side": "away",
+        "player": "Georges Mikautadze",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 29,
+        "team": "Villarreal",
+        "side": "away",
+        "player": "Sergi Cardona",
+        "assist": "Nathan Saliba",
+        "type": "goal"
+      },
+      {
+        "minute": 65,
+        "team": "Liverpool",
+        "side": "home",
+        "player": "Alexis Mac Allister",
+        "assist": "Rio Ngumoha",
+        "type": "goal"
+      },
+      {
+        "minute": 68,
+        "team": "Liverpool",
+        "side": "home",
+        "player": "Florian Wirtz",
+        "assist": "Cody Gakpo",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_man_city_aek_athens",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Man City",
+    "away_team": "AEK Athens",
+    "home_goals": 5,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 12,
+        "team": "Man City",
+        "side": "home",
+        "player": "Elliot Anderson",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 34,
+        "team": "Man City",
+        "side": "home",
+        "player": "Phil Foden",
+        "assist": "Rico Lewis",
+        "type": "goal"
+      },
+      {
+        "minute": 52,
+        "team": "AEK Athens",
+        "side": "away",
+        "player": "Stavros Pilios",
+        "assist": "Zini",
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "Man City",
+        "side": "home",
+        "player": "Rayan Cherki",
+        "assist": "Phil Foden",
+        "type": "goal"
+      },
+      {
+        "minute": 65,
+        "team": "Man City",
+        "side": "home",
+        "player": "Phil Foden",
+        "assist": "Rico Lewis",
+        "type": "goal"
+      },
+      {
+        "minute": 76,
+        "team": "Man City",
+        "side": "home",
+        "player": "Phil Foden",
+        "assist": "Ryan McAidoo",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_napoli_bod_glimt",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Napoli",
+    "away_team": "Bodø/Glimt",
+    "home_goals": 4,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 27,
+        "team": "Bodø/Glimt",
+        "side": "away",
+        "player": "Jens Petter Hauge",
+        "assist": "Sondre Brunstad Fet",
+        "type": "goal"
+      },
+      {
+        "minute": 41,
+        "team": "Napoli",
+        "side": "home",
+        "player": "Scott McTominay",
+        "assist": "Kevin De Bruyne",
+        "type": "goal"
+      },
+      {
+        "minute": 62,
+        "team": "Bodø/Glimt",
+        "side": "away",
+        "player": "Andreas Helmersen",
+        "assist": "Sondre Brunstad Fet",
+        "type": "goal"
+      },
+      {
+        "minute": 88,
+        "team": "Napoli",
+        "side": "home",
+        "player": "Odin Bjørtuft",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_paris_barcelona",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Paris",
+    "away_team": "Barcelona",
+    "home_goals": 4,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 38,
+        "team": "Paris",
+        "side": "home",
+        "player": "Désiré Doué",
+        "assist": "João Neves",
+        "type": "goal"
+      },
+      {
+        "minute": 55,
+        "team": "Barcelona",
+        "side": "away",
+        "player": "Xavi Espart",
+        "assist": "Fermín López",
+        "type": "goal"
+      },
+      {
+        "minute": 79,
+        "team": "Barcelona",
+        "side": "away",
+        "player": "Lamine Yamal",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "Paris",
+        "side": "home",
+        "player": "Vitinha",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 86,
+        "team": "Paris",
+        "side": "home",
+        "player": "Fabián Ruiz",
+        "assist": "Achraf Hakimi",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_porto_psv",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Porto",
+    "away_team": "PSV",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 57,
+        "team": "PSV",
+        "side": "away",
+        "player": "Guus Til",
+        "assist": "Sven Mijnans",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_roma_s_bratislava",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Roma",
+    "away_team": "S. Bratislava",
+    "home_goals": 4,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 39,
+        "team": "Roma",
+        "side": "home",
+        "player": "Nahuel Molina",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 52,
+        "team": "Roma",
+        "side": "home",
+        "player": "Niccolò Pisilli",
+        "assist": "Donyell Malen",
+        "type": "goal"
+      },
+      {
+        "minute": 58,
+        "team": "Roma",
+        "side": "home",
+        "player": "Donyell Malen",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_sabah_b_dortmund",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Sabah",
+    "away_team": "B. Dortmund",
+    "home_goals": 1,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 10,
+        "team": "B. Dortmund",
+        "side": "away",
+        "player": "Serhou Guirassy",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-20_stuttgart_atleti",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-20",
+    "status": "finished",
+    "home_team": "Stuttgart",
+    "away_team": "Atleti",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 36,
+        "team": "Stuttgart",
+        "side": "home",
+        "player": "Jamie Leweling",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 47,
+        "team": "Atleti",
+        "side": "away",
+        "player": "Julián Álvarez",
+        "assist": "Ademola Lookman",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_aston_villa_viking",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Aston Villa",
+    "away_team": "Viking",
+    "home_goals": 3,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 37,
+        "team": "Aston Villa",
+        "side": "home",
+        "player": "Emiliano Buendía",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 62,
+        "team": "Aston Villa",
+        "side": "home",
+        "player": "Henrik Heggheim",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_bayern_munchen_arsenal",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Bayern München",
+    "away_team": "Arsenal",
+    "home_goals": 2,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 25,
+        "team": "Arsenal",
+        "side": "away",
+        "player": "Eberechi Eze",
+        "assist": "Martin Ødegaard",
+        "type": "goal"
+      },
+      {
+        "minute": 35,
+        "team": "Bayern München",
+        "side": "home",
+        "player": "Alphonso Davies",
+        "assist": "Harry Kane",
+        "type": "goal"
+      },
+      {
+        "minute": 61,
+        "team": "Bayern München",
+        "side": "home",
+        "player": "Harry Kane",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 82,
+        "team": "Arsenal",
+        "side": "away",
+        "player": "Declan Rice",
+        "assist": "Viktor Gyökeres",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_club_brugge_lens",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Club Brugge",
+    "away_team": "Lens",
+    "home_goals": 3,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 48,
+        "team": "Club Brugge",
+        "side": "home",
+        "player": "Hans Vanaken",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 50,
+        "team": "Club Brugge",
+        "side": "home",
+        "player": "Joaquin Seys",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "Club Brugge",
+        "side": "home",
+        "player": "Carlos Forbs",
+        "assist": "Hugo Vetlesen",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_como_man_utd",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Como",
+    "away_team": "Man Utd",
+    "home_goals": 4,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 2,
+        "team": "Como",
+        "side": "home",
+        "player": "Nico Paz",
+        "assist": "Lucas Da Cunha",
+        "type": "goal"
+      },
+      {
+        "minute": 49,
+        "team": "Como",
+        "side": "home",
+        "player": "Tasos Douvikas",
+        "assist": "Nico Paz",
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "Como",
+        "side": "home",
+        "player": "Nico Paz",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 91,
+        "team": "Man Utd",
+        "side": "away",
+        "player": "Joshua Zirkzee",
+        "assist": "Amad Diallo",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_inter_shakhtar",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Inter",
+    "away_team": "Shakhtar",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 77,
+        "team": "Inter",
+        "side": "home",
+        "player": "Carlos Augusto",
+        "assist": "Henrikh Mkhitaryan",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_lille_galatasaray",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Lille",
+    "away_team": "Galatasaray",
+    "home_goals": 2,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 2,
+        "team": "Galatasaray",
+        "side": "away",
+        "player": "Yunus Akgün",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 7,
+        "team": "Lille",
+        "side": "home",
+        "player": "Soriba Diaoune",
+        "assist": "Alexsandro",
+        "type": "goal"
+      },
+      {
+        "minute": 39,
+        "team": "Lille",
+        "side": "home",
+        "player": "Soriba Diaoune",
+        "assist": "Hákon Haraldsson",
+        "type": "goal"
+      },
+      {
+        "minute": 52,
+        "team": "Galatasaray",
+        "side": "away",
+        "player": "Berke Özer",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 61,
+        "team": "Galatasaray",
+        "side": "away",
+        "player": "Victor Osimhen",
+        "assist": "Baris Alper Yilmaz",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_real_betis_feyenoord",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Real Betis",
+    "away_team": "Feyenoord",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 59,
+        "team": "Real Betis",
+        "side": "home",
+        "player": "Isco",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_real_madrid_leipzig",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Real Madrid",
+    "away_team": "Leipzig",
+    "home_goals": 4,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 43,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Bernardo Silva",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 52,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Arda Güler",
+        "assist": "Kylian Mbappé",
+        "type": "goal"
+      },
+      {
+        "minute": 83,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Kylian Mbappé",
+        "assist": "Yan Diomande",
+        "type": "goal"
+      },
+      {
+        "minute": 85,
+        "team": "Leipzig",
+        "side": "away",
+        "player": "Tidiam Gomis",
+        "assist": "Christoph Baumgartner",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-21_sporting_cp_lask",
+    "league": "ucl",
+    "matchday": 3,
+    "date": "2026-10-21",
+    "status": "finished",
+    "home_team": "Sporting CP",
+    "away_team": "LASK",
+    "home_goals": 2,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 5,
+        "team": "Sporting CP",
+        "side": "home",
+        "player": "Luis Suárez",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 15,
+        "team": "LASK",
+        "side": "away",
+        "player": "Christoph Lang",
+        "assist": "Kasper Jørgensen",
+        "type": "goal"
+      },
+      {
+        "minute": 63,
+        "team": "LASK",
+        "side": "away",
+        "player": "Sasa Kalajdzic",
+        "assist": "Robert Ljubicic",
+        "type": "goal"
+      },
+      {
+        "minute": 68,
+        "team": "LASK",
+        "side": "away",
+        "player": "Krystof Danek",
+        "assist": "Samuel Adeniran",
+        "type": "goal"
+      },
+      {
+        "minute": 89,
+        "team": "Sporting CP",
+        "side": "home",
+        "player": "Luis Suárez",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-03_atleti_bayern_munchen",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "Atleti",
+    "away_team": "Bayern München",
+    "home_goals": 0,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 54,
+        "team": "Bayern München",
+        "side": "away",
+        "player": "Lennart Karl",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 74,
+        "team": "Bayern München",
+        "side": "away",
+        "player": "Konrad Laimer",
+        "assist": "Harry Kane",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-03_barcelona_aston_villa",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "Barcelona",
+    "away_team": "Aston Villa",
+    "home_goals": 3,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 7,
+        "team": "Barcelona",
+        "side": "home",
+        "player": "Lamine Yamal",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 52,
+        "team": "Barcelona",
+        "side": "home",
+        "player": "Raphinha",
+        "assist": "Fermín López",
+        "type": "goal"
+      },
+      {
+        "minute": 64,
+        "team": "Barcelona",
+        "side": "home",
+        "player": "Raphinha",
+        "assist": "João Cancelo",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-03_bod_glimt_lille",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "Bodø/Glimt",
+    "away_team": "Lille",
+    "home_goals": 0,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-11-03_feyenoord_inter",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "Feyenoord",
+    "away_team": "Inter",
+    "home_goals": 0,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 8,
+        "team": "Inter",
+        "side": "away",
+        "player": "Yann Bisseck",
+        "assist": "Djed Spence",
+        "type": "goal"
+      },
+      {
+        "minute": 54,
+        "team": "Inter",
+        "side": "away",
+        "player": "Piotr Zielinski",
+        "assist": "Nicolò Barella",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-03_galatasaray_stuttgart",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "Galatasaray",
+    "away_team": "Stuttgart",
+    "home_goals": 2,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 12,
+        "team": "Galatasaray",
+        "side": "home",
+        "player": "Alexey Batrakov",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 15,
+        "team": "Galatasaray",
+        "side": "home",
+        "player": "Alexey Batrakov",
+        "assist": "Davinson Sánchez",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-03_lask_s_bratislava",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "LASK",
+    "away_team": "S. Bratislava",
+    "home_goals": 4,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 44,
+        "team": "LASK",
+        "side": "home",
+        "player": "Robert Ljubicic",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 48,
+        "team": "LASK",
+        "side": "home",
+        "player": "Samuel Adeniran",
+        "assist": "Sascha Horvath",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-03_man_utd_roma",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "Man Utd",
+    "away_team": "Roma",
+    "home_goals": 3,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 11,
+        "team": "Roma",
+        "side": "away",
+        "player": "Matìas Soulè",
+        "assist": "Rodrigo Mora",
+        "type": "goal"
+      },
+      {
+        "minute": 17,
+        "team": "Roma",
+        "side": "away",
+        "player": "Donyell Malen",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 58,
+        "team": "Man Utd",
+        "side": "home",
+        "player": "Bruno Fernandes",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 83,
+        "team": "Man Utd",
+        "side": "home",
+        "player": "Matheus Cunha",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 86,
+        "team": "Man Utd",
+        "side": "home",
+        "player": "Matheus Cunha",
+        "assist": "Shea Lacey",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-03_shakhtar_sporting_cp",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "Shakhtar",
+    "away_team": "Sporting CP",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 59,
+        "team": "Sporting CP",
+        "side": "away",
+        "player": "Issa Doumbia",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-03_villarreal_paris",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-03",
+    "status": "finished",
+    "home_team": "Villarreal",
+    "away_team": "Paris",
+    "home_goals": 0,
+    "away_goals": 6,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 9,
+        "team": "Paris",
+        "side": "away",
+        "player": "João Neves",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 12,
+        "team": "Paris",
+        "side": "away",
+        "player": "Désiré Doué",
+        "assist": "Maghnes Akliouche",
+        "type": "goal"
+      },
+      {
+        "minute": 13,
+        "team": "Paris",
+        "side": "away",
+        "player": "Senny Mayulu",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 17,
+        "team": "Paris",
+        "side": "away",
+        "player": "Fabián Ruiz",
+        "assist": "Maghnes Akliouche",
+        "type": "goal"
+      },
+      {
+        "minute": 50,
+        "team": "Paris",
+        "side": "away",
+        "player": "Fabián Ruiz",
+        "assist": "Vitinha",
+        "type": "goal"
+      },
+      {
+        "minute": 78,
+        "team": "Paris",
+        "side": "away",
+        "player": "David Boly",
+        "assist": "João Neves",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_aek_athens_real_madrid",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "AEK Athens",
+    "away_team": "Real Madrid",
+    "home_goals": 2,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 12,
+        "team": "AEK Athens",
+        "side": "home",
+        "player": "Aboubakary Koita",
+        "assist": "Luka Jovic",
+        "type": "goal"
+      },
+      {
+        "minute": 32,
+        "team": "Real Madrid",
+        "side": "away",
+        "player": "Jude Bellingham",
+        "assist": "Marc Cucurella",
+        "type": "goal"
+      },
+      {
+        "minute": 75,
+        "team": "AEK Athens",
+        "side": "home",
+        "player": "Stavros Pilios",
+        "assist": "Aboubakary Koita",
+        "type": "goal"
+      },
+      {
+        "minute": 78,
+        "team": "Real Madrid",
+        "side": "away",
+        "player": "Kylian Mbappé",
+        "assist": "Denzel Dumfries",
+        "type": "goal"
+      },
+      {
+        "minute": 92,
+        "team": "Real Madrid",
+        "side": "away",
+        "player": "Federico Valverde",
+        "assist": "Brahim Díaz",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_b_dortmund_real_betis",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "B. Dortmund",
+    "away_team": "Real Betis",
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 49,
+        "team": "B. Dortmund",
+        "side": "home",
+        "player": "Fábio Silva",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 67,
+        "team": "Real Betis",
+        "side": "away",
+        "player": "Aitor Ruibal",
+        "assist": "Abde Ezzalzouli",
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "B. Dortmund",
+        "side": "home",
+        "player": "Konstantinos Karetsas",
+        "assist": "Fábio Silva",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_fenerbahce_liverpool",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "Fenerbahçe",
+    "away_team": "Liverpool",
+    "home_goals": 3,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 25,
+        "team": "Liverpool",
+        "side": "away",
+        "player": "Trey Nyoni",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_leipzig_man_city",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "Leipzig",
+    "away_team": "Man City",
+    "home_goals": 2,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 37,
+        "team": "Man City",
+        "side": "away",
+        "player": "Castello Lukeba",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 49,
+        "team": "Leipzig",
+        "side": "home",
+        "player": "Ridle Baku",
+        "assist": "Brajan Gruda",
+        "type": "goal"
+      },
+      {
+        "minute": 61,
+        "team": "Leipzig",
+        "side": "home",
+        "player": "Antonio Nusa",
+        "assist": "Christopher Nkunku",
+        "type": "goal"
+      },
+      {
+        "minute": 78,
+        "team": "Man City",
+        "side": "away",
+        "player": "Erling Haaland",
+        "assist": "Elliot Anderson",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_lens_como",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "Lens",
+    "away_team": "Como",
+    "home_goals": 1,
+    "away_goals": 9,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 32,
+        "team": "Como",
+        "side": "away",
+        "player": "Tasos Douvikas",
+        "assist": "Álex Valle",
+        "type": "goal"
+      },
+      {
+        "minute": 40,
+        "team": "Como",
+        "side": "away",
+        "player": "Nico Paz",
+        "assist": "Tasos Douvikas",
+        "type": "goal"
+      },
+      {
+        "minute": 47,
+        "team": "Como",
+        "side": "away",
+        "player": "Lucas Da Cunha",
+        "assist": "Nico Paz",
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "Como",
+        "side": "away",
+        "player": "Tasos Douvikas",
+        "assist": "Nico Paz",
+        "type": "goal"
+      },
+      {
+        "minute": 62,
+        "team": "Como",
+        "side": "away",
+        "player": "Mattia Liberali",
+        "assist": "Jacobo Ramón",
+        "type": "goal"
+      },
+      {
+        "minute": 69,
+        "team": "Como",
+        "side": "away",
+        "player": "Martin Baturina",
+        "assist": "Mattia Liberali",
+        "type": "goal"
+      },
+      {
+        "minute": 91,
+        "team": "Como",
+        "side": "away",
+        "player": "Matteo Papaccioli",
+        "assist": "Mattia Liberali",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_psv_club_brugge",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "PSV",
+    "away_team": "Club Brugge",
+    "home_goals": 1,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 54,
+        "team": "PSV",
+        "side": "home",
+        "player": "Kodai Sano",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 65,
+        "team": "Club Brugge",
+        "side": "away",
+        "player": "Carlos Forbs",
+        "assist": "Joaquin Seys",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_porto_napoli",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "Porto",
+    "away_team": "Napoli",
+    "home_goals": 4,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 43,
+        "team": "Napoli",
+        "side": "away",
+        "player": "Scott McTominay",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 71,
+        "team": "Porto",
+        "side": "home",
+        "player": "Gabri Veiga",
+        "assist": "Santiago Gimenez",
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Porto",
+        "side": "home",
+        "player": "Samu Aghehowa",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_slavia_prague_arsenal",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "Slavia Prague",
+    "away_team": "Arsenal",
+    "home_goals": 1,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 9,
+        "team": "Arsenal",
+        "side": "away",
+        "player": "Noni Madueke",
+        "assist": "Viktor Gyökeres",
+        "type": "goal"
+      },
+      {
+        "minute": 38,
+        "team": "Arsenal",
+        "side": "away",
+        "player": "Viktor Gyökeres",
+        "assist": "Mikel Merino",
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Slavia Prague",
+        "side": "home",
+        "player": "Wiktor Nowak",
+        "assist": "David Jurásek",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-04_slavia_praha_arsenal",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "Slavia Praha",
+    "away_team": "Arsenal",
+    "home_goals": 1,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-11-04_viking_sabah",
+    "league": "ucl",
+    "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
+    "home_team": "Viking",
+    "away_team": "Sabah",
+    "home_goals": 4,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 11,
+        "team": "Sabah",
+        "side": "away",
+        "player": "Orphé Mbina",
+        "assist": "Umarali Rakhmonaliev",
+        "type": "goal"
+      },
+      {
+        "minute": 27,
+        "team": "Viking",
+        "side": "home",
+        "player": "Erik Botheim",
+        "assist": "Kristoffer Haugen",
+        "type": "goal"
+      },
+      {
+        "minute": 69,
+        "team": "Viking",
+        "side": "home",
+        "player": "Zlatko Tripic",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 94,
+        "team": "Viking",
+        "side": "home",
+        "player": "Erik Botheim",
+        "assist": "Peter Christiansen",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24_arsenal_b_dortmund",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "Arsenal",
+    "away_team": "B. Dortmund",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 10,
+        "team": "Arsenal",
+        "side": "home",
+        "player": "Viktor Gyökeres",
+        "assist": "Noni Madueke",
+        "type": "goal"
+      },
+      {
+        "minute": 55,
+        "team": "B. Dortmund",
+        "side": "away",
+        "player": "Maximilian Beier",
+        "assist": "Kouakou Gadou",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24_bod_glimt_lask",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "Bodø/Glimt",
+    "away_team": "LASK",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 92,
+        "team": "Bodø/Glimt",
+        "side": "home",
+        "player": "Melayro Bogarde",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24_como_aek_athens",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "Como",
+    "away_team": "AEK Athens",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 57,
+        "team": "Como",
+        "side": "home",
+        "player": "Luis Milla",
+        "assist": "Martin Baturina",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24_feyenoord_porto",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "Feyenoord",
+    "away_team": "Porto",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 2,
+        "team": "Porto",
+        "side": "away",
+        "player": "Oussama Targhaline",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24_galatasaray_aston_villa",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "Galatasaray",
+    "away_team": "Aston Villa",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-11-24_leipzig_lens",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "Leipzig",
+    "away_team": "Lens",
+    "home_goals": 3,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 9,
+        "team": "Leipzig",
+        "side": "home",
+        "player": "Antonio Nusa",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 58,
+        "team": "Lens",
+        "side": "away",
+        "player": "Matthieu Udol",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 94,
+        "team": "Leipzig",
+        "side": "home",
+        "player": "Antonio Nusa",
+        "assist": "Christopher Nkunku",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24_man_city_napoli",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "Man City",
+    "away_team": "Napoli",
+    "home_goals": 2,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 55,
+        "team": "Napoli",
+        "side": "away",
+        "player": "Rasmus Højlund",
+        "assist": "Billy Gilmour",
+        "type": "goal"
+      },
+      {
+        "minute": 67,
+        "team": "Man City",
+        "side": "home",
+        "player": "Ayyoub Bouaddi",
+        "assist": "Jérémy Doku",
+        "type": "goal"
+      },
+      {
+        "minute": 76,
+        "team": "Napoli",
+        "side": "away",
+        "player": "Noa Lang",
+        "assist": "Leonardo Spinazzola",
+        "type": "goal"
+      },
+      {
+        "minute": 86,
+        "team": "Man City",
+        "side": "home",
+        "player": "Rayan Cherki",
+        "assist": "Iliman Ndiaye",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24_real_madrid_psv",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "Real Madrid",
+    "away_team": "PSV",
+    "home_goals": 5,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 32,
+        "team": "PSV",
+        "side": "away",
+        "player": "Ivan Perisic",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 50,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Federico Valverde",
+        "assist": "Arda Güler",
+        "type": "goal"
+      },
+      {
+        "minute": 64,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Kylian Mbappé",
+        "assist": "Arda Güler",
+        "type": "goal"
+      },
+      {
+        "minute": 84,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Kylian Mbappé",
+        "assist": "Brahim Díaz",
+        "type": "goal"
+      },
+      {
+        "minute": 87,
+        "team": "Real Madrid",
+        "side": "home",
+        "player": "Vinícius Júnior",
+        "assist": "Jude Bellingham",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-24_s_bratislava_real_betis",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-24",
+    "status": "finished",
+    "home_team": "S. Bratislava",
+    "away_team": "Real Betis",
+    "home_goals": 0,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-11-25_atleti_viking",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Atleti",
+    "away_team": "Viking",
+    "home_goals": 2,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 19,
+        "team": "Atleti",
+        "side": "home",
+        "player": "Alexander Sørloth",
+        "assist": "Alejandro Grimaldo",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25_club_brugge_liverpool",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Club Brugge",
+    "away_team": "Liverpool",
+    "home_goals": 0,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 13,
+        "team": "Liverpool",
+        "side": "away",
+        "player": "Alexander Isak",
+        "assist": "Dominik Szoboszlai",
+        "type": "goal"
+      },
+      {
+        "minute": 79,
+        "team": "Liverpool",
+        "side": "away",
+        "player": "Florian Wirtz",
+        "assist": "Rio Ngumoha",
+        "type": "goal"
+      },
+      {
+        "minute": 82,
+        "team": "Liverpool",
+        "side": "away",
+        "player": "Alexander Isak",
+        "assist": "Alisson Becker",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25_inter_stuttgart",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Inter",
+    "away_team": "Stuttgart",
+    "home_goals": 2,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 57,
+        "team": "Inter",
+        "side": "home",
+        "player": "Petar Sucic",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 74,
+        "team": "Inter",
+        "side": "home",
+        "player": "Lautaro Martínez",
+        "assist": "Federico Dimarco",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25_lille_bayern_munchen",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Lille",
+    "away_team": "Bayern München",
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 62,
+        "team": "Lille",
+        "side": "home",
+        "player": "Ayase Ueda",
+        "assist": "Nathan Ngoy",
+        "type": "goal"
+      },
+      {
+        "minute": 65,
+        "team": "Lille",
+        "side": "home",
+        "player": "Aleksandar Pavlovic",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25_paris_roma",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Paris",
+    "away_team": "Roma",
+    "home_goals": 2,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 5,
+        "team": "Roma",
+        "side": "away",
+        "player": "Mario Hermoso",
+        "assist": "Matìas Soulè",
+        "type": "goal"
+      },
+      {
+        "minute": 62,
+        "team": "Paris",
+        "side": "home",
+        "player": "Ousmane Dembélé",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 78,
+        "team": "Roma",
+        "side": "away",
+        "player": "Donyell Malen",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25_sabah_barcelona",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Sabah",
+    "away_team": "Barcelona",
+    "home_goals": 1,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 31,
+        "team": "Barcelona",
+        "side": "away",
+        "player": "Anthony Gordon",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 55,
+        "team": "Barcelona",
+        "side": "away",
+        "player": "Karim Adeyemi",
+        "assist": "Alejandro Balde",
+        "type": "goal"
+      },
+      {
+        "minute": 60,
+        "team": "Barcelona",
+        "side": "away",
+        "player": "Gabriel Jesus",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 63,
+        "team": "Sabah",
+        "side": "home",
+        "player": "Joy-Lance Mickels",
+        "assist": "Christian Nwachukwu",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25_shakhtar_fenerbahce",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Shakhtar",
+    "away_team": "Fenerbahçe",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 56,
+        "team": "Fenerbahçe",
+        "side": "away",
+        "player": "Vedat Muriqi",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25_slavia_prague_villarreal",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Slavia Prague",
+    "away_team": "Villarreal",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 62,
+        "team": "Villarreal",
+        "side": "away",
+        "player": "Tajon Buchanan",
+        "assist": "Ayoze Pérez",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25_slavia_praha_villarreal",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Slavia Praha",
+    "away_team": "Villarreal",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-11-25_sporting_cp_man_utd",
+    "league": "ucl",
+    "matchday": 5,
+    "date": "2026-11-25",
+    "status": "finished",
+    "home_team": "Sporting CP",
+    "away_team": "Man Utd",
+    "home_goals": 2,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 33,
+        "team": "Sporting CP",
+        "side": "home",
+        "player": "Luis Suárez",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 48,
+        "team": "Man Utd",
+        "side": "away",
+        "player": "Bruno Fernandes",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 50,
+        "team": "Man Utd",
+        "side": "away",
+        "player": "Bruno Fernandes",
+        "assist": "Amad Diallo",
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "Sporting CP",
+        "side": "home",
+        "player": "Luis Suárez",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_aek_athens_galatasaray",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "AEK Athens",
+    "away_team": "Galatasaray",
+    "home_goals": 3,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 25,
+        "team": "AEK Athens",
+        "side": "home",
+        "player": "Luka Jovic",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 49,
+        "team": "Galatasaray",
+        "side": "away",
+        "player": "Baris Alper Yilmaz",
+        "assist": "Davinson Sánchez",
+        "type": "goal"
+      },
+      {
+        "minute": 69,
+        "team": "Galatasaray",
+        "side": "away",
+        "player": "Baris Alper Yilmaz",
+        "assist": "Alexey Batrakov",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_aston_villa_paris",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Aston Villa",
+    "away_team": "Paris",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 35,
+        "team": "Aston Villa",
+        "side": "home",
+        "player": "Leon Goretzka",
+        "assist": "Johan Manzambi",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_barcelona_man_city",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Barcelona",
+    "away_team": "Man City",
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 78,
+        "team": "Barcelona",
+        "side": "home",
+        "player": "Raphinha",
+        "assist": "Dani Olmo",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_bayern_munich_slavia_prague",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Bayern Munich",
+    "away_team": "Slavia Prague",
+    "home_goals": 3,
+    "away_goals": 5,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 5,
+        "team": "Bayern Munich",
+        "side": "home",
+        "player": "Hiroki Ito",
+        "assist": "Aleksandar Pavlovic",
+        "type": "goal"
+      },
+      {
+        "minute": 19,
+        "team": "Slavia Prague",
+        "side": "away",
+        "player": "David Jurásek",
+        "assist": "Wiktor Nowak",
+        "type": "goal"
+      },
+      {
+        "minute": 46,
+        "team": "Slavia Prague",
+        "side": "away",
+        "player": "David Jurásek",
+        "assist": "Michal Sadílek",
+        "type": "goal"
+      },
+      {
+        "minute": 49,
+        "team": "Bayern Munich",
+        "side": "home",
+        "player": "Lennart Karl",
+        "assist": "Aleksandar Pavlovic",
+        "type": "goal"
+      },
+      {
+        "minute": 64,
+        "team": "Slavia Prague",
+        "side": "away",
+        "player": "Oskar Kubiak",
+        "assist": "David Jurásek",
+        "type": "goal"
+      },
+      {
+        "minute": 76,
+        "team": "Bayern Munich",
+        "side": "home",
+        "player": "Michael Olise",
+        "assist": "Joshua Kimmich",
+        "type": "goal"
+      },
+      {
+        "minute": 78,
+        "team": "Slavia Prague",
+        "side": "away",
+        "player": "Mubarak Suleiman",
+        "assist": "Emmanuel Dennis Ayaosi",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_bayern_munchen_slavia_praha",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Bayern München",
+    "away_team": "Slavia Praha",
+    "home_goals": 3,
+    "away_goals": 5,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-12-08_man_utd_leipzig",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Man Utd",
+    "away_team": "Leipzig",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 33,
+        "team": "Man Utd",
+        "side": "home",
+        "player": "Mason Mount",
+        "assist": "Joshua Zirkzee",
+        "type": "goal"
+      },
+      {
+        "minute": 63,
+        "team": "Leipzig",
+        "side": "away",
+        "player": "Ridle Baku",
+        "assist": "Brajan Gruda",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_napoli_club_brugge",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Napoli",
+    "away_team": "Club Brugge",
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 10,
+        "team": "Napoli",
+        "side": "home",
+        "player": "Rasmus Højlund",
+        "assist": "Noa Lang",
+        "type": "goal"
+      },
+      {
+        "minute": 36,
+        "team": "Club Brugge",
+        "side": "away",
+        "player": "Nicolo Tresoldi",
+        "assist": "Carlos Forbs",
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "Napoli",
+        "side": "home",
+        "player": "Kevin De Bruyne",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_roma_sporting_cp",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Roma",
+    "away_team": "Sporting CP",
+    "home_goals": 0,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-12-08_viking_feyenoord",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Viking",
+    "away_team": "Feyenoord",
+    "home_goals": 3,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 13,
+        "team": "Viking",
+        "side": "home",
+        "player": "Kristoffer Askildsen",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 19,
+        "team": "Viking",
+        "side": "home",
+        "player": "Peter Christiansen",
+        "assist": "Henrik Bjørdal",
+        "type": "goal"
+      },
+      {
+        "minute": 25,
+        "team": "Feyenoord",
+        "side": "away",
+        "player": "Givairo Read",
+        "assist": "Jerayno Schaken",
+        "type": "goal"
+      },
+      {
+        "minute": 87,
+        "team": "Feyenoord",
+        "side": "away",
+        "player": "Luciano Valente",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_villarreal_sabah",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-08",
+    "status": "finished",
+    "home_team": "Villarreal",
+    "away_team": "Sabah",
+    "home_goals": 4,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 10,
+        "team": "Villarreal",
+        "side": "home",
+        "player": "Ayoze Pérez",
+        "assist": "Nicolas Pépé",
+        "type": "goal"
+      },
+      {
+        "minute": 12,
+        "team": "Villarreal",
+        "side": "home",
+        "player": "Ayoze Pérez",
+        "assist": "Gerard Moreno",
+        "type": "goal"
+      },
+      {
+        "minute": 27,
+        "team": "Sabah",
+        "side": "away",
+        "player": "Veljko Simic",
+        "assist": "Ivan Lepinjica",
+        "type": "goal"
+      },
+      {
+        "minute": 65,
+        "team": "Sabah",
+        "side": "away",
+        "player": "Steve Solvet",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 71,
+        "team": "Villarreal",
+        "side": "home",
+        "player": "Pape Gueye",
+        "assist": "Georges Mikautadze",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09_arsenal_real_madrid",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "Arsenal",
+    "away_team": "Real Madrid",
+    "home_goals": 2,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 2,
+        "team": "Real Madrid",
+        "side": "away",
+        "player": "Kylian Mbappé",
+        "assist": "Yan Diomande",
+        "type": "goal"
+      },
+      {
+        "minute": 4,
+        "team": "Real Madrid",
+        "side": "away",
+        "player": "Yan Diomande",
+        "assist": "Eduardo Camavinga",
+        "type": "goal"
+      },
+      {
+        "minute": 13,
+        "team": "Arsenal",
+        "side": "home",
+        "player": "Martin Ødegaard",
+        "assist": "Myles Lewis-Skelly",
+        "type": "goal"
+      },
+      {
+        "minute": 19,
+        "team": "Real Madrid",
+        "side": "away",
+        "player": "Kylian Mbappé",
+        "assist": "Federico Valverde",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09_b_dortmund_inter",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "B. Dortmund",
+    "away_team": "Inter",
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 44,
+        "team": "Inter",
+        "side": "away",
+        "player": "Federico Dimarco",
+        "assist": "Lautaro Martínez",
+        "type": "goal"
+      },
+      {
+        "minute": 63,
+        "team": "B. Dortmund",
+        "side": "home",
+        "player": "Serhou Guirassy",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 95,
+        "team": "B. Dortmund",
+        "side": "home",
+        "player": "Maximilian Beier",
+        "assist": "Fábio Silva",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09_lask_fenerbahce",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "LASK",
+    "away_team": "Fenerbahçe",
+    "home_goals": 2,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 26,
+        "team": "Fenerbahçe",
+        "side": "away",
+        "player": "Matteo Guendouzi",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 58,
+        "team": "LASK",
+        "side": "home",
+        "player": "Samuel Adeniran",
+        "assist": "Robert Ljubicic",
+        "type": "goal"
+      },
+      {
+        "minute": 76,
+        "team": "Fenerbahçe",
+        "side": "away",
+        "player": "Mason Greenwood",
+        "assist": "Archie Brown",
+        "type": "goal"
+      },
+      {
+        "minute": 83,
+        "team": "LASK",
+        "side": "home",
+        "player": "Christoph Lang",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09_lens_bod_glimt",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "Lens",
+    "away_team": "Bodø/Glimt",
+    "home_goals": 4,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 20,
+        "team": "Lens",
+        "side": "home",
+        "player": "Florian Thauvin",
+        "assist": "Florian Sotoca",
+        "type": "goal"
+      },
+      {
+        "minute": 61,
+        "team": "Lens",
+        "side": "home",
+        "player": "Andrija Bulatovic",
+        "assist": "Florian Thauvin",
+        "type": "goal"
+      },
+      {
+        "minute": 68,
+        "team": "Lens",
+        "side": "home",
+        "player": "Florian Thauvin",
+        "assist": "Matthieu Udol",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09_liverpool_porto",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "Liverpool",
+    "away_team": "Porto",
+    "home_goals": 1,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 60,
+        "team": "Liverpool",
+        "side": "home",
+        "player": "Florian Wirtz",
+        "assist": "Bradley Barcola",
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "Porto",
+        "side": "away",
+        "player": "Pepê",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09_psv_atleti",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "PSV",
+    "away_team": "Atleti",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 20,
+        "team": "Atleti",
+        "side": "away",
+        "player": "Alejandro Grimaldo",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 85,
+        "team": "PSV",
+        "side": "home",
+        "player": "Ricardo Pepi",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09_real_betis_como",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "Real Betis",
+    "away_team": "Como",
+    "home_goals": 0,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-12-09_s_bratislava_shakhtar",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "S. Bratislava",
+    "away_team": "Shakhtar",
+    "home_goals": 0,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 4,
+        "team": "Shakhtar",
+        "side": "away",
+        "player": "Alisson Santana",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 59,
+        "team": "Shakhtar",
+        "side": "away",
+        "player": "Luca Meirelles",
+        "assist": "Marlon Gomes",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09_stuttgart_lille",
+    "league": "ucl",
+    "matchday": 6,
+    "date": "2026-12-09",
+    "status": "finished",
+    "home_team": "Stuttgart",
+    "away_team": "Lille",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 3,
+        "team": "Lille",
+        "side": "away",
+        "player": "Ayase Ueda",
+        "assist": "Soriba Diaoune",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-19_aek_athens_roma",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "AEK Athens",
+    "away_team": "Roma",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_aston_villa_b_dortmund",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "Aston Villa",
+    "away_team": "B. Dortmund",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_bod_glimt_atleti",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "Bodø/Glimt",
+    "away_team": "Atleti",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_fc_porto_slavia_prague",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "FC Porto",
+    "away_team": "Slavia Prague",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_galatasaray_feyenoord",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "Galatasaray",
+    "away_team": "Feyenoord",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_inter_liverpool",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "Inter",
+    "away_team": "Liverpool",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_lille_s_bratislava",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "Lille",
+    "away_team": "S. Bratislava",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_porto_slavia_praha",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "Porto",
+    "away_team": "Slavia Praha",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_real_madrid_lask",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "Real Madrid",
+    "away_team": "LASK",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-19_stuttgart_club_brugge",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-19",
+    "status": "scheduled",
+    "home_team": "Stuttgart",
+    "away_team": "Club Brugge",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_como_paris",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Como",
+    "away_team": "Paris",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_fenerbahce_villarreal",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Fenerbahçe",
+    "away_team": "Villarreal",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_leipzig_shakhtar",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Leipzig",
+    "away_team": "Shakhtar",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_lens_man_city",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Lens",
+    "away_team": "Man City",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_man_utd_bayern_munchen",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Man Utd",
+    "away_team": "Bayern München",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_real_betis_arsenal",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Real Betis",
+    "away_team": "Arsenal",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_sabah_napoli",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Sabah",
+    "away_team": "Napoli",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_sporting_cp_barcelona",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Sporting CP",
+    "away_team": "Barcelona",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-20_viking_psv",
+    "league": "ucl",
+    "matchday": 7,
+    "date": "2027-01-20",
+    "status": "scheduled",
+    "home_team": "Viking",
+    "away_team": "PSV",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_arsenal_sabah",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Arsenal",
+    "away_team": "Sabah",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_atleti_fenerbahce",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Atleti",
+    "away_team": "Fenerbahçe",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_b_dortmund_aek_athens",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "B. Dortmund",
+    "away_team": "AEK Athens",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_barcelona_como",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Barcelona",
+    "away_team": "Como",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_bayern_munchen_real_betis",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Bayern München",
+    "away_team": "Real Betis",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_club_brugge_bod_glimt",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Club Brugge",
+    "away_team": "Bodø/Glimt",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_feyenoord_leipzig",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Feyenoord",
+    "away_team": "Leipzig",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_lask_porto",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "LASK",
+    "away_team": "Porto",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_liverpool_lens",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Liverpool",
+    "away_team": "Lens",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_man_city_sporting_cp",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Man City",
+    "away_team": "Sporting CP",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_napoli_viking",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Napoli",
+    "away_team": "Viking",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_psv_stuttgart",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "PSV",
+    "away_team": "Stuttgart",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_paris_galatasaray",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Paris",
+    "away_team": "Galatasaray",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_roma_lille",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Roma",
+    "away_team": "Lille",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_s_bratislava_inter",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "S. Bratislava",
+    "away_team": "Inter",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_shakhtar_real_madrid",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Shakhtar",
+    "away_team": "Real Madrid",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_slavia_prague_aston_villa",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Slavia Prague",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_slavia_praha_aston_villa",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Slavia Praha",
+    "away_team": "Aston Villa",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-27_villarreal_man_utd",
+    "league": "ucl",
+    "matchday": 8,
+    "date": "2027-01-27",
+    "status": "scheduled",
+    "home_team": "Villarreal",
+    "away_team": "Man Utd",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  }
+]

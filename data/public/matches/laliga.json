@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-08-15_deportivo_alaves_getafe_cf",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-15",
     "status": "finished",
@@ -37,6 +38,7 @@
   },
   {
     "id": "2026-08-15_sevilla_fc_rayo_vallecano",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-15",
     "status": "finished",
@@ -81,6 +83,7 @@
   },
   {
     "id": "2026-08-16_r_racing_club_villarreal_cf",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-16",
     "status": "finished",
@@ -133,6 +136,7 @@
   },
   {
     "id": "2026-08-16_rcd_espanyol_de_barcelona_levante_ud",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-16",
     "status": "finished",
@@ -177,6 +181,7 @@
   },
   {
     "id": "2026-08-17_rc_deportivo_elche_cf",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-17",
     "status": "finished",
@@ -196,6 +201,7 @@
   },
   {
     "id": "2026-08-19_atletico_de_madrid_malaga_cf",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-19",
     "status": "finished",
@@ -224,6 +230,7 @@
   },
   {
     "id": "2026-08-20_rayo_vallecano_deportivo_alaves",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-20",
     "status": "finished",
@@ -260,6 +267,7 @@
   },
   {
     "id": "2026-08-21_real_betis_real_sociedad",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-21",
     "status": "finished",
@@ -279,6 +287,7 @@
   },
   {
     "id": "2026-08-22_athletic_club_sevilla_fc",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-22",
     "status": "finished",
@@ -323,6 +332,7 @@
   },
   {
     "id": "2026-08-22_rcd_espanyol_de_barcelona_real_madrid",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-22",
     "status": "finished",
@@ -359,6 +369,7 @@
   },
   {
     "id": "2026-08-22_valencia_cf_celta",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-22",
     "status": "finished",
@@ -378,6 +389,7 @@
   },
   {
     "id": "2026-08-23_atletico_de_madrid_villarreal_cf",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-23",
     "status": "finished",
@@ -429,7 +441,8 @@
     ]
   },
   {
-    "id": "2026-08-23_elche_cf_fc_barcelona",
+    "id": "2026-08-23_elche_cf_barcelona",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-23",
     "status": "finished",
@@ -490,6 +503,7 @@
   },
   {
     "id": "2026-08-23_getafe_cf_r_racing_club",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-23",
     "status": "finished",
@@ -518,6 +532,7 @@
   },
   {
     "id": "2026-08-24_ca_osasuna_levante_ud",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-24",
     "status": "finished",
@@ -537,6 +552,7 @@
   },
   {
     "id": "2026-08-24_malaga_cf_rc_deportivo",
+    "league": "laliga",
     "matchday": 2,
     "date": "2026-08-24",
     "status": "finished",
@@ -573,6 +589,7 @@
   },
   {
     "id": "2026-08-25_valencia_cf_real_betis",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-25",
     "status": "finished",
@@ -601,6 +618,7 @@
   },
   {
     "id": "2026-08-26_real_madrid_real_sociedad",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-26",
     "status": "finished",
@@ -661,6 +679,7 @@
   },
   {
     "id": "2026-08-27_celta_ca_osasuna",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-27",
     "status": "finished",
@@ -704,7 +723,8 @@
     ]
   },
   {
-    "id": "2026-08-27_fc_barcelona_athletic_club",
+    "id": "2026-08-27_barcelona_athletic_club",
+    "league": "laliga",
     "matchday": 1,
     "date": "2026-08-27",
     "status": "finished",
@@ -741,6 +761,7 @@
   },
   {
     "id": "2026-08-28_deportivo_alaves_villarreal_cf",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-28",
     "status": "finished",
@@ -769,6 +790,7 @@
   },
   {
     "id": "2026-08-28_r_racing_club_elche_cf",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-28",
     "status": "finished",
@@ -813,6 +835,7 @@
   },
   {
     "id": "2026-08-29_levante_ud_real_betis",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-29",
     "status": "finished",
@@ -857,6 +880,7 @@
   },
   {
     "id": "2026-08-29_real_sociedad_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-29",
     "status": "finished",
@@ -901,6 +925,7 @@
   },
   {
     "id": "2026-08-29_sevilla_fc_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-29",
     "status": "finished",
@@ -945,6 +970,7 @@
   },
   {
     "id": "2026-08-30_celta_athletic_club",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-30",
     "status": "finished",
@@ -981,6 +1007,7 @@
   },
   {
     "id": "2026-08-30_rc_deportivo_valencia_cf",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-30",
     "status": "finished",
@@ -1033,6 +1060,7 @@
   },
   {
     "id": "2026-08-30_real_madrid_malaga_cf",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-30",
     "status": "finished",
@@ -1085,6 +1113,7 @@
   },
   {
     "id": "2026-08-31_ca_osasuna_getafe_cf",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-31",
     "status": "finished",
@@ -1112,7 +1141,8 @@
     ]
   },
   {
-    "id": "2026-08-31_fc_barcelona_rayo_vallecano",
+    "id": "2026-08-31_barcelona_rayo_vallecano",
+    "league": "laliga",
     "matchday": 3,
     "date": "2026-08-31",
     "status": "finished",
@@ -1181,6 +1211,7 @@
   },
   {
     "id": "2026-09-03_real_sociedad_celta",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-03",
     "status": "finished",
@@ -1200,6 +1231,7 @@
   },
   {
     "id": "2026-09-04_real_betis_real_madrid",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-04",
     "status": "finished",
@@ -1228,6 +1260,7 @@
   },
   {
     "id": "2026-09-05_athletic_club_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-05",
     "status": "finished",
@@ -1264,6 +1297,7 @@
   },
   {
     "id": "2026-09-05_rayo_vallecano_r_racing_club",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-05",
     "status": "finished",
@@ -1316,6 +1350,7 @@
   },
   {
     "id": "2026-09-05_villarreal_cf_rc_deportivo",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-05",
     "status": "finished",
@@ -1376,6 +1411,7 @@
   },
   {
     "id": "2026-09-06_deportivo_alaves_ca_osasuna",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-06",
     "status": "finished",
@@ -1428,6 +1464,7 @@
   },
   {
     "id": "2026-09-06_malaga_cf_levante_ud",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-06",
     "status": "finished",
@@ -1447,6 +1484,7 @@
   },
   {
     "id": "2026-09-06_rcd_espanyol_de_barcelona_sevilla_fc",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-06",
     "status": "finished",
@@ -1465,7 +1503,8 @@
     "goals_events": []
   },
   {
-    "id": "2026-09-06_valencia_cf_fc_barcelona",
+    "id": "2026-09-06_valencia_cf_barcelona",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-06",
     "status": "finished",
@@ -1526,6 +1565,7 @@
   },
   {
     "id": "2026-09-07_elche_cf_real_sociedad",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-07",
     "status": "finished",
@@ -1586,6 +1626,7 @@
   },
   {
     "id": "2026-09-07_getafe_cf_celta",
+    "league": "laliga",
     "matchday": 4,
     "date": "2026-09-07",
     "status": "finished",
@@ -1614,6 +1655,7 @@
   },
   {
     "id": "2026-09-11_sevilla_fc_valencia_cf",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-11",
     "status": "finished",
@@ -1633,6 +1675,7 @@
   },
   {
     "id": "2026-09-12_athletic_club_elche_cf",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-12",
     "status": "finished",
@@ -1669,6 +1712,7 @@
   },
   {
     "id": "2026-09-12_ca_osasuna_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-12",
     "status": "finished",
@@ -1705,6 +1749,7 @@
   },
   {
     "id": "2026-09-12_r_racing_club_deportivo_alaves",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-12",
     "status": "finished",
@@ -1749,6 +1794,7 @@
   },
   {
     "id": "2026-09-12_real_madrid_rayo_vallecano",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-12",
     "status": "finished",
@@ -1809,6 +1855,7 @@
   },
   {
     "id": "2026-09-13_celta_malaga_cf",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-13",
     "status": "finished",
@@ -1837,6 +1884,7 @@
   },
   {
     "id": "2026-09-13_getafe_cf_rc_deportivo",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-13",
     "status": "finished",
@@ -1864,7 +1912,8 @@
     ]
   },
   {
-    "id": "2026-09-13_levante_ud_fc_barcelona",
+    "id": "2026-09-13_levante_ud_barcelona",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-13",
     "status": "finished",
@@ -1933,6 +1982,7 @@
   },
   {
     "id": "2026-09-13_real_sociedad_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-13",
     "status": "finished",
@@ -1977,6 +2027,7 @@
   },
   {
     "id": "2026-09-14_villarreal_cf_real_betis",
+    "league": "laliga",
     "matchday": 5,
     "date": "2026-09-14",
     "status": "finished",
@@ -2021,6 +2072,7 @@
   },
   {
     "id": "2026-09-15_deportivo_alaves_valencia_cf",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-15",
     "status": "finished",
@@ -2049,6 +2101,7 @@
   },
   {
     "id": "2026-09-15_elche_cf_real_madrid",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-15",
     "status": "finished",
@@ -2101,6 +2154,7 @@
   },
   {
     "id": "2026-09-15_rayo_vallecano_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-15",
     "status": "finished",
@@ -2145,6 +2199,7 @@
   },
   {
     "id": "2026-09-16_atletico_de_madrid_ca_osasuna",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-16",
     "status": "finished",
@@ -2196,7 +2251,8 @@
     ]
   },
   {
-    "id": "2026-09-16_fc_barcelona_r_racing_club",
+    "id": "2026-09-16_barcelona_r_racing_club",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-16",
     "status": "finished",
@@ -2289,6 +2345,7 @@
   },
   {
     "id": "2026-09-16_rc_deportivo_sevilla_fc",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-16",
     "status": "finished",
@@ -2317,6 +2374,7 @@
   },
   {
     "id": "2026-09-17_malaga_cf_villarreal_cf",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-17",
     "status": "finished",
@@ -2369,6 +2427,7 @@
   },
   {
     "id": "2026-09-17_real_betis_getafe_cf",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-09-17",
     "status": "finished",
@@ -2397,6 +2456,7 @@
   },
   {
     "id": "2026-09-18_rcd_espanyol_de_barcelona_elche_cf",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-18",
     "status": "finished",
@@ -2449,6 +2509,7 @@
   },
   {
     "id": "2026-09-19_athletic_club_deportivo_alaves",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-19",
     "status": "finished",
@@ -2468,6 +2529,7 @@
   },
   {
     "id": "2026-09-19_ca_osasuna_rayo_vallecano",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-19",
     "status": "finished",
@@ -2496,6 +2558,7 @@
   },
   {
     "id": "2026-09-19_celta_r_racing_club",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-19",
     "status": "finished",
@@ -2555,7 +2618,8 @@
     ]
   },
   {
-    "id": "2026-09-19_sevilla_fc_fc_barcelona",
+    "id": "2026-09-19_sevilla_fc_barcelona",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-19",
     "status": "finished",
@@ -2592,6 +2656,7 @@
   },
   {
     "id": "2026-09-20_atletico_de_madrid_real_madrid",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-20",
     "status": "finished",
@@ -2628,6 +2693,7 @@
   },
   {
     "id": "2026-09-20_getafe_cf_malaga_cf",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-20",
     "status": "finished",
@@ -2656,6 +2722,7 @@
   },
   {
     "id": "2026-09-20_rc_deportivo_real_betis",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-20",
     "status": "finished",
@@ -2684,6 +2751,7 @@
   },
   {
     "id": "2026-09-20_valencia_cf_real_sociedad",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-20",
     "status": "finished",
@@ -2744,6 +2812,7 @@
   },
   {
     "id": "2026-09-20_villarreal_cf_levante_ud",
+    "league": "laliga",
     "matchday": 7,
     "date": "2026-09-20",
     "status": "finished",
@@ -2796,6 +2865,7 @@
   },
   {
     "id": "2026-10-09_malaga_cf_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-09",
     "status": "finished",
@@ -2824,6 +2894,7 @@
   },
   {
     "id": "2026-10-10_deportivo_alaves_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-10",
     "status": "finished",
@@ -2859,7 +2930,8 @@
     ]
   },
   {
-    "id": "2026-10-10_fc_barcelona_getafe_cf",
+    "id": "2026-10-10_barcelona_getafe_cf",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-10",
     "status": "finished",
@@ -2904,6 +2976,7 @@
   },
   {
     "id": "2026-10-10_real_madrid_villarreal_cf",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-10",
     "status": "finished",
@@ -2932,6 +3005,7 @@
   },
   {
     "id": "2026-10-11_elche_cf_celta",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-11",
     "status": "finished",
@@ -2951,6 +3025,7 @@
   },
   {
     "id": "2026-10-11_r_racing_club_valencia_cf",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-11",
     "status": "finished",
@@ -2995,6 +3070,7 @@
   },
   {
     "id": "2026-10-11_real_betis_ca_osasuna",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-11",
     "status": "finished",
@@ -3063,6 +3139,7 @@
   },
   {
     "id": "2026-10-11_real_sociedad_rc_deportivo",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-11",
     "status": "finished",
@@ -3115,6 +3192,7 @@
   },
   {
     "id": "2026-10-12_levante_ud_sevilla_fc",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-10-12",
     "status": "finished",
@@ -3183,6 +3261,7 @@
   },
   {
     "id": "2026-10-16_rc_deportivo_levante_ud",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-16",
     "status": "finished",
@@ -3219,6 +3298,7 @@
   },
   {
     "id": "2026-10-17_rcd_espanyol_de_barcelona_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-17",
     "status": "finished",
@@ -3246,7 +3326,8 @@
     ]
   },
   {
-    "id": "2026-10-17_real_betis_fc_barcelona",
+    "id": "2026-10-17_real_betis_barcelona",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-17",
     "status": "finished",
@@ -3307,6 +3388,7 @@
   },
   {
     "id": "2026-10-17_valencia_cf_athletic_club",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-17",
     "status": "finished",
@@ -3326,6 +3408,7 @@
   },
   {
     "id": "2026-10-17_villarreal_cf_elche_cf",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-17",
     "status": "finished",
@@ -3345,6 +3428,7 @@
   },
   {
     "id": "2026-10-18_ca_osasuna_r_racing_club",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-18",
     "status": "finished",
@@ -3373,6 +3457,7 @@
   },
   {
     "id": "2026-10-18_celta_deportivo_alaves",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-18",
     "status": "finished",
@@ -3417,6 +3502,7 @@
   },
   {
     "id": "2026-10-18_malaga_cf_real_sociedad",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-18",
     "status": "finished",
@@ -3485,6 +3571,7 @@
   },
   {
     "id": "2026-10-18_real_madrid_sevilla_fc",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-18",
     "status": "finished",
@@ -3545,6 +3632,7 @@
   },
   {
     "id": "2026-10-19_getafe_cf_rayo_vallecano",
+    "league": "laliga",
     "matchday": 9,
     "date": "2026-10-19",
     "status": "finished",
@@ -3573,6 +3661,7 @@
   },
   {
     "id": "2026-10-21_levante_ud_athletic_club",
+    "league": "laliga",
     "matchday": 6,
     "date": "2026-10-21",
     "status": "finished",
@@ -3625,6 +3714,7 @@
   },
   {
     "id": "2026-10-23_deportivo_alaves_malaga_cf",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-23",
     "status": "finished",
@@ -3661,6 +3751,7 @@
   },
   {
     "id": "2026-10-24_atletico_de_madrid_rc_deportivo",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-24",
     "status": "finished",
@@ -3689,6 +3780,7 @@
   },
   {
     "id": "2026-10-24_r_racing_club_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-24",
     "status": "finished",
@@ -3733,6 +3825,7 @@
   },
   {
     "id": "2026-10-24_rayo_vallecano_elche_cf",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-24",
     "status": "finished",
@@ -3777,6 +3870,7 @@
   },
   {
     "id": "2026-10-24_valencia_cf_villarreal_cf",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-24",
     "status": "finished",
@@ -3813,6 +3907,7 @@
   },
   {
     "id": "2026-10-25_athletic_club_getafe_cf",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-25",
     "status": "finished",
@@ -3849,6 +3944,7 @@
   },
   {
     "id": "2026-10-25_celta_real_betis",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-25",
     "status": "finished",
@@ -3867,7 +3963,8 @@
     "goals_events": []
   },
   {
-    "id": "2026-10-25_fc_barcelona_real_madrid",
+    "id": "2026-10-25_barcelona_real_madrid",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-25",
     "status": "finished",
@@ -3912,6 +4009,7 @@
   },
   {
     "id": "2026-10-25_real_sociedad_levante_ud",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-25",
     "status": "finished",
@@ -3956,6 +4054,7 @@
   },
   {
     "id": "2026-10-26_sevilla_fc_ca_osasuna",
+    "league": "laliga",
     "matchday": 10,
     "date": "2026-10-26",
     "status": "finished",
@@ -3992,6 +4091,7 @@
   },
   {
     "id": "2026-10-30_villarreal_cf_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-10-30",
     "status": "finished",
@@ -4019,7 +4119,8 @@
     ]
   },
   {
-    "id": "2026-10-31_fc_barcelona_deportivo_alaves",
+    "id": "2026-10-31_barcelona_deportivo_alaves",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-10-31",
     "status": "finished",
@@ -4096,6 +4197,7 @@
   },
   {
     "id": "2026-10-31_levante_ud_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-10-31",
     "status": "finished",
@@ -4132,6 +4234,7 @@
   },
   {
     "id": "2026-10-31_rayo_vallecano_celta",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-10-31",
     "status": "finished",
@@ -4176,6 +4279,7 @@
   },
   {
     "id": "2026-10-31_real_betis_malaga_cf",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-10-31",
     "status": "finished",
@@ -4212,6 +4316,7 @@
   },
   {
     "id": "2026-11-01_athletic_club_real_sociedad",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-11-01",
     "status": "finished",
@@ -4248,6 +4353,7 @@
   },
   {
     "id": "2026-11-01_elche_cf_valencia_cf",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-11-01",
     "status": "finished",
@@ -4276,6 +4382,7 @@
   },
   {
     "id": "2026-11-01_getafe_cf_sevilla_fc",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-11-01",
     "status": "finished",
@@ -4320,6 +4427,7 @@
   },
   {
     "id": "2026-11-01_r_racing_club_real_madrid",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-11-01",
     "status": "finished",
@@ -4356,6 +4464,7 @@
   },
   {
     "id": "2026-11-02_rc_deportivo_ca_osasuna",
+    "league": "laliga",
     "matchday": 11,
     "date": "2026-11-02",
     "status": "finished",
@@ -4392,6 +4501,7 @@
   },
   {
     "id": "2026-11-06_sevilla_fc_deportivo_alaves",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-06",
     "status": "finished",
@@ -4411,6 +4521,7 @@
   },
   {
     "id": "2026-11-07_ca_osasuna_athletic_club",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-07",
     "status": "finished",
@@ -4447,6 +4558,7 @@
   },
   {
     "id": "2026-11-07_malaga_cf_r_racing_club",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-07",
     "status": "finished",
@@ -4491,6 +4603,7 @@
   },
   {
     "id": "2026-11-07_rcd_espanyol_de_barcelona_rc_deportivo",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-07",
     "status": "finished",
@@ -4510,6 +4623,7 @@
   },
   {
     "id": "2026-11-07_valencia_cf_real_madrid",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-07",
     "status": "finished",
@@ -4553,7 +4667,8 @@
     ]
   },
   {
-    "id": "2026-11-08_atletico_de_madrid_fc_barcelona",
+    "id": "2026-11-08_atletico_de_madrid_barcelona",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-08",
     "status": "finished",
@@ -4598,6 +4713,7 @@
   },
   {
     "id": "2026-11-08_celta_levante_ud",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-08",
     "status": "finished",
@@ -4617,6 +4733,7 @@
   },
   {
     "id": "2026-11-08_elche_cf_real_betis",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-08",
     "status": "finished",
@@ -4645,6 +4762,7 @@
   },
   {
     "id": "2026-11-08_real_sociedad_rayo_vallecano",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-08",
     "status": "finished",
@@ -4673,6 +4791,7 @@
   },
   {
     "id": "2026-11-08_villarreal_cf_getafe_cf",
+    "league": "laliga",
     "matchday": 12,
     "date": "2026-11-08",
     "status": "finished",
@@ -4709,6 +4828,7 @@
   },
   {
     "id": "2026-11-20_athletic_club_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-20",
     "status": "finished",
@@ -4737,6 +4857,7 @@
   },
   {
     "id": "2026-11-21_deportivo_alaves_rc_deportivo",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-21",
     "status": "finished",
@@ -4781,6 +4902,7 @@
   },
   {
     "id": "2026-11-21_rayo_vallecano_valencia_cf",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-21",
     "status": "finished",
@@ -4800,6 +4922,7 @@
   },
   {
     "id": "2026-11-21_real_madrid_celta",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-21",
     "status": "finished",
@@ -4844,6 +4967,7 @@
   },
   {
     "id": "2026-11-21_sevilla_fc_real_betis",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-21",
     "status": "finished",
@@ -4880,6 +5004,7 @@
   },
   {
     "id": "2026-11-22_ca_osasuna_malaga_cf",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-22",
     "status": "finished",
@@ -4898,7 +5023,8 @@
     "goals_events": []
   },
   {
-    "id": "2026-11-22_fc_barcelona_villarreal_cf",
+    "id": "2026-11-22_barcelona_villarreal_cf",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-22",
     "status": "finished",
@@ -4951,6 +5077,7 @@
   },
   {
     "id": "2026-11-22_getafe_cf_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-22",
     "status": "finished",
@@ -4995,6 +5122,7 @@
   },
   {
     "id": "2026-11-22_r_racing_club_real_sociedad",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-22",
     "status": "finished",
@@ -5055,6 +5183,7 @@
   },
   {
     "id": "2026-11-23_levante_ud_elche_cf",
+    "league": "laliga",
     "matchday": 13,
     "date": "2026-11-23",
     "status": "finished",
@@ -5083,6 +5212,7 @@
   },
   {
     "id": "2026-11-27_levante_ud_r_racing_club",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-27",
     "status": "finished",
@@ -5135,6 +5265,7 @@
   },
   {
     "id": "2026-11-28_elche_cf_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-28",
     "status": "finished",
@@ -5195,6 +5326,7 @@
   },
   {
     "id": "2026-11-28_malaga_cf_athletic_club",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-28",
     "status": "finished",
@@ -5271,6 +5403,7 @@
   },
   {
     "id": "2026-11-28_real_betis_rayo_vallecano",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-28",
     "status": "finished",
@@ -5299,6 +5432,7 @@
   },
   {
     "id": "2026-11-28_real_madrid_deportivo_alaves",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-28",
     "status": "finished",
@@ -5343,6 +5477,7 @@
   },
   {
     "id": "2026-11-29_celta_villarreal_cf",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-29",
     "status": "finished",
@@ -5386,7 +5521,8 @@
     ]
   },
   {
-    "id": "2026-11-29_rc_deportivo_fc_barcelona",
+    "id": "2026-11-29_rc_deportivo_barcelona",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-29",
     "status": "finished",
@@ -5431,6 +5567,7 @@
   },
   {
     "id": "2026-11-29_real_sociedad_sevilla_fc",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-29",
     "status": "finished",
@@ -5491,6 +5628,7 @@
   },
   {
     "id": "2026-11-29_valencia_cf_ca_osasuna",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-29",
     "status": "finished",
@@ -5519,6 +5657,7 @@
   },
   {
     "id": "2026-11-30_rcd_espanyol_de_barcelona_getafe_cf",
+    "league": "laliga",
     "matchday": 14,
     "date": "2026-11-30",
     "status": "finished",
@@ -5537,7 +5676,8 @@
     "goals_events": []
   },
   {
-    "id": "2026-12-02_fc_barcelona_atletico_de_madrid",
+    "id": "2026-12-02_barcelona_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 23,
     "date": "2026-12-02",
     "status": "finished",
@@ -5582,6 +5722,7 @@
   },
   {
     "id": "2026-12-02_real_sociedad_real_madrid",
+    "league": "laliga",
     "matchday": 23,
     "date": "2026-12-02",
     "status": "finished",
@@ -5618,6 +5759,7 @@
   },
   {
     "id": "2026-12-04_deportivo_alaves_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-04",
     "status": "finished",
@@ -5661,7 +5803,8 @@
     ]
   },
   {
-    "id": "2026-12-05_fc_barcelona_celta",
+    "id": "2026-12-05_barcelona_celta",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-05",
     "status": "finished",
@@ -5722,6 +5865,7 @@
   },
   {
     "id": "2026-12-05_r_racing_club_rc_deportivo",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-05",
     "status": "finished",
@@ -5758,6 +5902,7 @@
   },
   {
     "id": "2026-12-05_rayo_vallecano_levante_ud",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-05",
     "status": "finished",
@@ -5794,6 +5939,7 @@
   },
   {
     "id": "2026-12-05_villarreal_cf_real_sociedad",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-05",
     "status": "finished",
@@ -5846,6 +5992,7 @@
   },
   {
     "id": "2026-12-06_athletic_club_real_madrid",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-06",
     "status": "finished",
@@ -5874,6 +6021,7 @@
   },
   {
     "id": "2026-12-06_atletico_de_madrid_real_betis",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-06",
     "status": "finished",
@@ -5982,6 +6130,7 @@
   },
   {
     "id": "2026-12-06_ca_osasuna_elche_cf",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-06",
     "status": "finished",
@@ -6018,6 +6167,7 @@
   },
   {
     "id": "2026-12-06_getafe_cf_valencia_cf",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-06",
     "status": "finished",
@@ -6062,6 +6212,7 @@
   },
   {
     "id": "2026-12-07_sevilla_fc_malaga_cf",
+    "league": "laliga",
     "matchday": 15,
     "date": "2026-12-07",
     "status": "finished",
@@ -6130,6 +6281,7 @@
   },
   {
     "id": "2026-12-09_rayo_vallecano_athletic_club",
+    "league": "laliga",
     "matchday": 8,
     "date": "2026-12-09",
     "status": "finished",
@@ -6174,6 +6326,7 @@
   },
   {
     "id": "2026-12-11_elche_cf_sevilla_fc",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-11",
     "status": "finished",
@@ -6193,6 +6346,7 @@
   },
   {
     "id": "2026-12-12_levante_ud_deportivo_alaves",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-12",
     "status": "finished",
@@ -6252,7 +6406,8 @@
     ]
   },
   {
-    "id": "2026-12-12_malaga_cf_fc_barcelona",
+    "id": "2026-12-12_malaga_cf_barcelona",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-12",
     "status": "finished",
@@ -6313,6 +6468,7 @@
   },
   {
     "id": "2026-12-12_real_betis_r_racing_club",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-12",
     "status": "finished",
@@ -6349,6 +6505,7 @@
   },
   {
     "id": "2026-12-12_villarreal_cf_rayo_vallecano",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-12",
     "status": "finished",
@@ -6385,6 +6542,7 @@
   },
   {
     "id": "2026-12-13_atletico_de_madrid_valencia_cf",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-13",
     "status": "finished",
@@ -6429,6 +6587,7 @@
   },
   {
     "id": "2026-12-13_rc_deportivo_athletic_club",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-13",
     "status": "finished",
@@ -6465,6 +6624,7 @@
   },
   {
     "id": "2026-12-13_real_madrid_ca_osasuna",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-13",
     "status": "finished",
@@ -6525,6 +6685,7 @@
   },
   {
     "id": "2026-12-13_real_sociedad_getafe_cf",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-13",
     "status": "finished",
@@ -6561,6 +6722,7 @@
   },
   {
     "id": "2026-12-14_rcd_espanyol_de_barcelona_celta",
+    "league": "laliga",
     "matchday": 16,
     "date": "2026-12-14",
     "status": "finished",
@@ -6597,6 +6759,7 @@
   },
   {
     "id": "2026-12-19_ca_osasuna_villarreal_cf",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-19",
     "status": "finished",
@@ -6648,7 +6811,8 @@
     ]
   },
   {
-    "id": "2026-12-19_fc_barcelona_real_sociedad",
+    "id": "2026-12-19_barcelona_real_sociedad",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-19",
     "status": "finished",
@@ -6685,6 +6849,7 @@
   },
   {
     "id": "2026-12-19_sevilla_fc_r_racing_club",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-19",
     "status": "finished",
@@ -6737,6 +6902,7 @@
   },
   {
     "id": "2026-12-19_valencia_cf_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-19",
     "status": "finished",
@@ -6773,6 +6939,7 @@
   },
   {
     "id": "2026-12-20_celta_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-20",
     "status": "finished",
@@ -6809,6 +6976,7 @@
   },
   {
     "id": "2026-12-20_deportivo_alaves_elche_cf",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-20",
     "status": "finished",
@@ -6837,6 +7005,7 @@
   },
   {
     "id": "2026-12-20_getafe_cf_levante_ud",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-20",
     "status": "finished",
@@ -6865,6 +7034,7 @@
   },
   {
     "id": "2026-12-20_rc_deportivo_real_madrid",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-20",
     "status": "finished",
@@ -6909,6 +7079,7 @@
   },
   {
     "id": "2026-12-20_rayo_vallecano_malaga_cf",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-20",
     "status": "finished",
@@ -6969,6 +7140,7 @@
   },
   {
     "id": "2026-12-21_athletic_club_real_betis",
+    "league": "laliga",
     "matchday": 17,
     "date": "2026-12-21",
     "status": "finished",
@@ -7005,6 +7177,7 @@
   },
   {
     "id": "2027-01-02_levante_ud_valencia_cf",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -7023,7 +7196,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-02_rcd_espanyol_de_barcelona_fc_barcelona",
+    "id": "2027-01-02_rcd_espanyol_de_barcelona_barcelona",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -7043,6 +7217,7 @@
   },
   {
     "id": "2027-01-02_rayo_vallecano_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -7062,6 +7237,7 @@
   },
   {
     "id": "2027-01-02_real_sociedad_ca_osasuna",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -7081,6 +7257,7 @@
   },
   {
     "id": "2027-01-03_celta_rc_deportivo",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -7100,6 +7277,7 @@
   },
   {
     "id": "2027-01-03_malaga_cf_elche_cf",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -7119,6 +7297,7 @@
   },
   {
     "id": "2027-01-03_r_racing_club_athletic_club",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -7138,6 +7317,7 @@
   },
   {
     "id": "2027-01-03_real_madrid_getafe_cf",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -7157,6 +7337,7 @@
   },
   {
     "id": "2027-01-03_villarreal_cf_sevilla_fc",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -7176,6 +7357,7 @@
   },
   {
     "id": "2027-01-04_real_betis_deportivo_alaves",
+    "league": "laliga",
     "matchday": 18,
     "date": "2027-01-04",
     "status": "scheduled",
@@ -7195,6 +7377,7 @@
   },
   {
     "id": "2027-01-08_elche_cf_getafe_cf",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-08",
     "status": "scheduled",
@@ -7214,6 +7397,7 @@
   },
   {
     "id": "2027-01-09_atletico_de_madrid_r_racing_club",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -7233,6 +7417,7 @@
   },
   {
     "id": "2027-01-09_rc_deportivo_rayo_vallecano",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -7252,6 +7437,7 @@
   },
   {
     "id": "2027-01-09_real_madrid_levante_ud",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -7271,6 +7457,7 @@
   },
   {
     "id": "2027-01-09_valencia_cf_malaga_cf",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -7290,6 +7477,7 @@
   },
   {
     "id": "2027-01-10_athletic_club_villarreal_cf",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -7308,7 +7496,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-10_ca_osasuna_fc_barcelona",
+    "id": "2027-01-10_ca_osasuna_barcelona",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -7328,6 +7517,7 @@
   },
   {
     "id": "2027-01-10_deportivo_alaves_real_sociedad",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -7347,6 +7537,7 @@
   },
   {
     "id": "2027-01-10_rcd_espanyol_de_barcelona_real_betis",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -7366,6 +7557,7 @@
   },
   {
     "id": "2027-01-11_sevilla_fc_celta",
+    "league": "laliga",
     "matchday": 19,
     "date": "2027-01-11",
     "status": "scheduled",
@@ -7385,6 +7577,7 @@
   },
   {
     "id": "2027-01-17_atletico_de_madrid_real_sociedad",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7404,6 +7597,7 @@
   },
   {
     "id": "2027-01-17_celta_valencia_cf",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7422,7 +7616,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-17_fc_barcelona_elche_cf",
+    "id": "2027-01-17_barcelona_elche_cf",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7442,6 +7637,7 @@
   },
   {
     "id": "2027-01-17_getafe_cf_athletic_club",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7461,6 +7657,7 @@
   },
   {
     "id": "2027-01-17_levante_ud_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7480,6 +7677,7 @@
   },
   {
     "id": "2027-01-17_malaga_cf_real_madrid",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7499,6 +7697,7 @@
   },
   {
     "id": "2027-01-17_r_racing_club_ca_osasuna",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7518,6 +7717,7 @@
   },
   {
     "id": "2027-01-17_rayo_vallecano_sevilla_fc",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7537,6 +7737,7 @@
   },
   {
     "id": "2027-01-17_real_betis_rc_deportivo",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7556,6 +7757,7 @@
   },
   {
     "id": "2027-01-17_villarreal_cf_deportivo_alaves",
+    "league": "laliga",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7575,6 +7777,7 @@
   },
   {
     "id": "2027-01-24_athletic_club_levante_ud",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7593,7 +7796,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-24_deportivo_alaves_fc_barcelona",
+    "id": "2027-01-24_deportivo_alaves_barcelona",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7613,6 +7817,7 @@
   },
   {
     "id": "2027-01-24_elche_cf_rayo_vallecano",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7632,6 +7837,7 @@
   },
   {
     "id": "2027-01-24_getafe_cf_ca_osasuna",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7651,6 +7857,7 @@
   },
   {
     "id": "2027-01-24_r_racing_club_celta",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7670,6 +7877,7 @@
   },
   {
     "id": "2027-01-24_rc_deportivo_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7689,6 +7897,7 @@
   },
   {
     "id": "2027-01-24_rcd_espanyol_de_barcelona_villarreal_cf",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7708,6 +7917,7 @@
   },
   {
     "id": "2027-01-24_real_madrid_real_betis",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7727,6 +7937,7 @@
   },
   {
     "id": "2027-01-24_real_sociedad_malaga_cf",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7746,6 +7957,7 @@
   },
   {
     "id": "2027-01-24_valencia_cf_sevilla_fc",
+    "league": "laliga",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7765,6 +7977,7 @@
   },
   {
     "id": "2027-01-31_atletico_de_madrid_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7784,6 +7997,7 @@
   },
   {
     "id": "2027-01-31_ca_osasuna_rc_deportivo",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7803,6 +8017,7 @@
   },
   {
     "id": "2027-01-31_celta_getafe_cf",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7821,7 +8036,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-31_fc_barcelona_valencia_cf",
+    "id": "2027-01-31_barcelona_valencia_cf",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7841,6 +8057,7 @@
   },
   {
     "id": "2027-01-31_levante_ud_real_sociedad",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7860,6 +8077,7 @@
   },
   {
     "id": "2027-01-31_malaga_cf_deportivo_alaves",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7879,6 +8097,7 @@
   },
   {
     "id": "2027-01-31_rayo_vallecano_real_madrid",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7898,6 +8117,7 @@
   },
   {
     "id": "2027-01-31_real_betis_elche_cf",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7917,6 +8137,7 @@
   },
   {
     "id": "2027-01-31_sevilla_fc_athletic_club",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7936,6 +8157,7 @@
   },
   {
     "id": "2027-01-31_villarreal_cf_r_racing_club",
+    "league": "laliga",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7955,6 +8177,7 @@
   },
   {
     "id": "2027-02-07_athletic_club_ca_osasuna",
+    "league": "laliga",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7974,6 +8197,7 @@
   },
   {
     "id": "2027-02-07_deportivo_alaves_celta",
+    "league": "laliga",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7993,6 +8217,7 @@
   },
   {
     "id": "2027-02-07_elche_cf_levante_ud",
+    "league": "laliga",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -8012,6 +8237,7 @@
   },
   {
     "id": "2027-02-07_getafe_cf_villarreal_cf",
+    "league": "laliga",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -8031,6 +8257,7 @@
   },
   {
     "id": "2027-02-07_rc_deportivo_malaga_cf",
+    "league": "laliga",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -8050,6 +8277,7 @@
   },
   {
     "id": "2027-02-07_rcd_espanyol_de_barcelona_rayo_vallecano",
+    "league": "laliga",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -8069,6 +8297,7 @@
   },
   {
     "id": "2027-02-07_real_betis_sevilla_fc",
+    "league": "laliga",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -8088,6 +8317,7 @@
   },
   {
     "id": "2027-02-07_valencia_cf_r_racing_club",
+    "league": "laliga",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -8107,6 +8337,7 @@
   },
   {
     "id": "2027-02-14_ca_osasuna_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8126,6 +8357,7 @@
   },
   {
     "id": "2027-02-14_celta_rayo_vallecano",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8145,6 +8377,7 @@
   },
   {
     "id": "2027-02-14_elche_cf_rc_deportivo",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8164,6 +8397,7 @@
   },
   {
     "id": "2027-02-14_levante_ud_malaga_cf",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8183,6 +8417,7 @@
   },
   {
     "id": "2027-02-14_r_racing_club_getafe_cf",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8202,6 +8437,7 @@
   },
   {
     "id": "2027-02-14_real_madrid_athletic_club",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8221,6 +8457,7 @@
   },
   {
     "id": "2027-02-14_real_sociedad_real_betis",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8240,6 +8477,7 @@
   },
   {
     "id": "2027-02-14_sevilla_fc_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8259,6 +8497,7 @@
   },
   {
     "id": "2027-02-14_valencia_cf_deportivo_alaves",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8277,7 +8516,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-02-14_villarreal_cf_fc_barcelona",
+    "id": "2027-02-14_villarreal_cf_barcelona",
+    "league": "laliga",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -8297,6 +8537,7 @@
   },
   {
     "id": "2027-02-21_athletic_club_celta",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8316,6 +8557,7 @@
   },
   {
     "id": "2027-02-21_atletico_de_madrid_elche_cf",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8335,6 +8577,7 @@
   },
   {
     "id": "2027-02-21_deportivo_alaves_r_racing_club",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8353,7 +8596,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-02-21_fc_barcelona_levante_ud",
+    "id": "2027-02-21_barcelona_levante_ud",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8373,6 +8617,7 @@
   },
   {
     "id": "2027-02-21_malaga_cf_real_betis",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8392,6 +8637,7 @@
   },
   {
     "id": "2027-02-21_rc_deportivo_real_sociedad",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8411,6 +8657,7 @@
   },
   {
     "id": "2027-02-21_rcd_espanyol_de_barcelona_ca_osasuna",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8430,6 +8677,7 @@
   },
   {
     "id": "2027-02-21_rayo_vallecano_getafe_cf",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8449,6 +8697,7 @@
   },
   {
     "id": "2027-02-21_sevilla_fc_real_madrid",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8468,6 +8717,7 @@
   },
   {
     "id": "2027-02-21_villarreal_cf_valencia_cf",
+    "league": "laliga",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8486,7 +8736,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-02-28_athletic_club_fc_barcelona",
+    "id": "2027-02-28_athletic_club_barcelona",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8506,6 +8757,7 @@
   },
   {
     "id": "2027-02-28_ca_osasuna_sevilla_fc",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8525,6 +8777,7 @@
   },
   {
     "id": "2027-02-28_celta_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8544,6 +8797,7 @@
   },
   {
     "id": "2027-02-28_getafe_cf_deportivo_alaves",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8563,6 +8817,7 @@
   },
   {
     "id": "2027-02-28_levante_ud_rc_deportivo",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8582,6 +8837,7 @@
   },
   {
     "id": "2027-02-28_malaga_cf_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8601,6 +8857,7 @@
   },
   {
     "id": "2027-02-28_r_racing_club_rayo_vallecano",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8620,6 +8877,7 @@
   },
   {
     "id": "2027-02-28_real_betis_villarreal_cf",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8639,6 +8897,7 @@
   },
   {
     "id": "2027-02-28_real_madrid_valencia_cf",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8658,6 +8917,7 @@
   },
   {
     "id": "2027-02-28_real_sociedad_elche_cf",
+    "league": "laliga",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8677,6 +8937,7 @@
   },
   {
     "id": "2027-03-07_atletico_de_madrid_celta",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8696,6 +8957,7 @@
   },
   {
     "id": "2027-03-07_deportivo_alaves_athletic_club",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8715,6 +8977,7 @@
   },
   {
     "id": "2027-03-07_elche_cf_malaga_cf",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8733,7 +8996,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-03-07_fc_barcelona_real_betis",
+    "id": "2027-03-07_barcelona_real_betis",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8753,6 +9017,7 @@
   },
   {
     "id": "2027-03-07_rc_deportivo_getafe_cf",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8772,6 +9037,7 @@
   },
   {
     "id": "2027-03-07_rcd_espanyol_de_barcelona_r_racing_club",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8791,6 +9057,7 @@
   },
   {
     "id": "2027-03-07_rayo_vallecano_ca_osasuna",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8810,6 +9077,7 @@
   },
   {
     "id": "2027-03-07_sevilla_fc_real_sociedad",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8829,6 +9097,7 @@
   },
   {
     "id": "2027-03-07_valencia_cf_levante_ud",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8848,6 +9117,7 @@
   },
   {
     "id": "2027-03-07_villarreal_cf_real_madrid",
+    "league": "laliga",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8867,6 +9137,7 @@
   },
   {
     "id": "2027-03-14_athletic_club_valencia_cf",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8886,6 +9157,7 @@
   },
   {
     "id": "2027-03-14_ca_osasuna_celta",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8905,6 +9177,7 @@
   },
   {
     "id": "2027-03-14_deportivo_alaves_sevilla_fc",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8924,6 +9197,7 @@
   },
   {
     "id": "2027-03-14_elche_cf_villarreal_cf",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8942,7 +9216,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-03-14_fc_barcelona_rc_deportivo",
+    "id": "2027-03-14_barcelona_rc_deportivo",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8962,6 +9237,7 @@
   },
   {
     "id": "2027-03-14_getafe_cf_real_sociedad",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8981,6 +9257,7 @@
   },
   {
     "id": "2027-03-14_malaga_cf_rayo_vallecano",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -9000,6 +9277,7 @@
   },
   {
     "id": "2027-03-14_r_racing_club_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -9019,6 +9297,7 @@
   },
   {
     "id": "2027-03-14_real_betis_levante_ud",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -9038,6 +9317,7 @@
   },
   {
     "id": "2027-03-14_real_madrid_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -9057,6 +9337,7 @@
   },
   {
     "id": "2027-03-21_atletico_de_madrid_getafe_cf",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9076,6 +9357,7 @@
   },
   {
     "id": "2027-03-21_celta_real_madrid",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9095,6 +9377,7 @@
   },
   {
     "id": "2027-03-21_levante_ud_ca_osasuna",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9114,6 +9397,7 @@
   },
   {
     "id": "2027-03-21_r_racing_club_real_betis",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9133,6 +9417,7 @@
   },
   {
     "id": "2027-03-21_rcd_espanyol_de_barcelona_athletic_club",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9151,7 +9436,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-03-21_rayo_vallecano_fc_barcelona",
+    "id": "2027-03-21_rayo_vallecano_barcelona",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9171,6 +9457,7 @@
   },
   {
     "id": "2027-03-21_real_sociedad_deportivo_alaves",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9190,6 +9477,7 @@
   },
   {
     "id": "2027-03-21_sevilla_fc_elche_cf",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9209,6 +9497,7 @@
   },
   {
     "id": "2027-03-21_valencia_cf_rc_deportivo",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9228,6 +9517,7 @@
   },
   {
     "id": "2027-03-21_villarreal_cf_malaga_cf",
+    "league": "laliga",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -9247,6 +9537,7 @@
   },
   {
     "id": "2027-04-04_athletic_club_r_racing_club",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9266,6 +9557,7 @@
   },
   {
     "id": "2027-04-04_elche_cf_deportivo_alaves",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9284,7 +9576,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-04-04_fc_barcelona_sevilla_fc",
+    "id": "2027-04-04_barcelona_sevilla_fc",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9304,6 +9597,7 @@
   },
   {
     "id": "2027-04-04_getafe_cf_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9323,6 +9617,7 @@
   },
   {
     "id": "2027-04-04_levante_ud_rayo_vallecano",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9342,6 +9637,7 @@
   },
   {
     "id": "2027-04-04_malaga_cf_ca_osasuna",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9361,6 +9657,7 @@
   },
   {
     "id": "2027-04-04_rc_deportivo_villarreal_cf",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9380,6 +9677,7 @@
   },
   {
     "id": "2027-04-04_real_betis_celta",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9399,6 +9697,7 @@
   },
   {
     "id": "2027-04-04_real_madrid_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9418,6 +9717,7 @@
   },
   {
     "id": "2027-04-04_real_sociedad_valencia_cf",
+    "league": "laliga",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9437,6 +9737,7 @@
   },
   {
     "id": "2027-04-11_atletico_de_madrid_levante_ud",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9456,6 +9757,7 @@
   },
   {
     "id": "2027-04-11_ca_osasuna_real_madrid",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9475,6 +9777,7 @@
   },
   {
     "id": "2027-04-11_celta_elche_cf",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9494,6 +9797,7 @@
   },
   {
     "id": "2027-04-11_deportivo_alaves_real_betis",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9512,7 +9816,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-04-11_r_racing_club_fc_barcelona",
+    "id": "2027-04-11_r_racing_club_barcelona",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9532,6 +9837,7 @@
   },
   {
     "id": "2027-04-11_rcd_espanyol_de_barcelona_malaga_cf",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9551,6 +9857,7 @@
   },
   {
     "id": "2027-04-11_rayo_vallecano_real_sociedad",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9570,6 +9877,7 @@
   },
   {
     "id": "2027-04-11_sevilla_fc_rc_deportivo",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9589,6 +9897,7 @@
   },
   {
     "id": "2027-04-11_valencia_cf_getafe_cf",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9608,6 +9917,7 @@
   },
   {
     "id": "2027-04-11_villarreal_cf_athletic_club",
+    "league": "laliga",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9627,6 +9937,7 @@
   },
   {
     "id": "2027-04-18_atletico_de_madrid_sevilla_fc",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9646,6 +9957,7 @@
   },
   {
     "id": "2027-04-18_deportivo_alaves_rayo_vallecano",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9665,6 +9977,7 @@
   },
   {
     "id": "2027-04-18_elche_cf_ca_osasuna",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9683,7 +9996,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-04-18_fc_barcelona_rcd_espanyol_de_barcelona",
+    "id": "2027-04-18_barcelona_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9703,6 +10017,7 @@
   },
   {
     "id": "2027-04-18_getafe_cf_real_madrid",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9722,6 +10037,7 @@
   },
   {
     "id": "2027-04-18_levante_ud_villarreal_cf",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9741,6 +10057,7 @@
   },
   {
     "id": "2027-04-18_malaga_cf_valencia_cf",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9760,6 +10077,7 @@
   },
   {
     "id": "2027-04-18_rc_deportivo_celta",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9779,6 +10097,7 @@
   },
   {
     "id": "2027-04-18_real_betis_athletic_club",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9798,6 +10117,7 @@
   },
   {
     "id": "2027-04-18_real_sociedad_r_racing_club",
+    "league": "laliga",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9817,6 +10137,7 @@
   },
   {
     "id": "2027-04-21_athletic_club_rc_deportivo",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9836,6 +10157,7 @@
   },
   {
     "id": "2027-04-21_ca_osasuna_deportivo_alaves",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9854,7 +10176,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-04-21_celta_fc_barcelona",
+    "id": "2027-04-21_celta_barcelona",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9874,6 +10197,7 @@
   },
   {
     "id": "2027-04-21_getafe_cf_real_betis",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9893,6 +10217,7 @@
   },
   {
     "id": "2027-04-21_r_racing_club_malaga_cf",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9912,6 +10237,7 @@
   },
   {
     "id": "2027-04-21_rcd_espanyol_de_barcelona_real_sociedad",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9931,6 +10257,7 @@
   },
   {
     "id": "2027-04-21_real_madrid_elche_cf",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9950,6 +10277,7 @@
   },
   {
     "id": "2027-04-21_sevilla_fc_levante_ud",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9969,6 +10297,7 @@
   },
   {
     "id": "2027-04-21_valencia_cf_rayo_vallecano",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -9988,6 +10317,7 @@
   },
   {
     "id": "2027-04-21_villarreal_cf_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 33,
     "date": "2027-04-21",
     "status": "scheduled",
@@ -10007,6 +10337,7 @@
   },
   {
     "id": "2027-05-02_atletico_de_madrid_deportivo_alaves",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10026,6 +10357,7 @@
   },
   {
     "id": "2027-05-02_celta_sevilla_fc",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10045,6 +10377,7 @@
   },
   {
     "id": "2027-05-02_elche_cf_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10063,7 +10396,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-02_fc_barcelona_ca_osasuna",
+    "id": "2027-05-02_barcelona_ca_osasuna",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10083,6 +10417,7 @@
   },
   {
     "id": "2027-05-02_levante_ud_real_madrid",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10102,6 +10437,7 @@
   },
   {
     "id": "2027-05-02_malaga_cf_getafe_cf",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10121,6 +10457,7 @@
   },
   {
     "id": "2027-05-02_rc_deportivo_r_racing_club",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10140,6 +10477,7 @@
   },
   {
     "id": "2027-05-02_rayo_vallecano_villarreal_cf",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10159,6 +10497,7 @@
   },
   {
     "id": "2027-05-02_real_betis_valencia_cf",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10178,6 +10517,7 @@
   },
   {
     "id": "2027-05-02_real_sociedad_athletic_club",
+    "league": "laliga",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -10197,6 +10537,7 @@
   },
   {
     "id": "2027-05-09_athletic_club_malaga_cf",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10216,6 +10557,7 @@
   },
   {
     "id": "2027-05-09_ca_osasuna_real_sociedad",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10235,6 +10577,7 @@
   },
   {
     "id": "2027-05-09_deportivo_alaves_levante_ud",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10254,6 +10597,7 @@
   },
   {
     "id": "2027-05-09_getafe_cf_elche_cf",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10273,6 +10617,7 @@
   },
   {
     "id": "2027-05-09_r_racing_club_sevilla_fc",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10292,6 +10637,7 @@
   },
   {
     "id": "2027-05-09_rayo_vallecano_rc_deportivo",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10311,6 +10657,7 @@
   },
   {
     "id": "2027-05-09_real_betis_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10329,7 +10676,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-09_real_madrid_fc_barcelona",
+    "id": "2027-05-09_real_madrid_barcelona",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10349,6 +10697,7 @@
   },
   {
     "id": "2027-05-09_valencia_cf_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10368,6 +10717,7 @@
   },
   {
     "id": "2027-05-09_villarreal_cf_celta",
+    "league": "laliga",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10387,6 +10737,7 @@
   },
   {
     "id": "2027-05-16_atletico_de_madrid_rayo_vallecano",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10406,6 +10757,7 @@
   },
   {
     "id": "2027-05-16_ca_osasuna_real_betis",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10425,6 +10777,7 @@
   },
   {
     "id": "2027-05-16_elche_cf_athletic_club",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10444,6 +10797,7 @@
   },
   {
     "id": "2027-05-16_levante_ud_getafe_cf",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10463,6 +10817,7 @@
   },
   {
     "id": "2027-05-16_malaga_cf_celta",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10482,6 +10837,7 @@
   },
   {
     "id": "2027-05-16_rc_deportivo_deportivo_alaves",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10501,6 +10857,7 @@
   },
   {
     "id": "2027-05-16_rcd_espanyol_de_barcelona_valencia_cf",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10520,6 +10877,7 @@
   },
   {
     "id": "2027-05-16_real_madrid_r_racing_club",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10538,7 +10896,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-16_real_sociedad_fc_barcelona",
+    "id": "2027-05-16_real_sociedad_barcelona",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10558,6 +10917,7 @@
   },
   {
     "id": "2027-05-16_sevilla_fc_villarreal_cf",
+    "league": "laliga",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10577,6 +10937,7 @@
   },
   {
     "id": "2027-05-23_atletico_de_madrid_athletic_club",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10596,6 +10957,7 @@
   },
   {
     "id": "2027-05-23_celta_real_sociedad",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10615,6 +10977,7 @@
   },
   {
     "id": "2027-05-23_deportivo_alaves_real_madrid",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10633,7 +10996,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-23_fc_barcelona_malaga_cf",
+    "id": "2027-05-23_barcelona_malaga_cf",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10653,6 +11017,7 @@
   },
   {
     "id": "2027-05-23_r_racing_club_levante_ud",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10672,6 +11037,7 @@
   },
   {
     "id": "2027-05-23_rc_deportivo_rcd_espanyol_de_barcelona",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10691,6 +11057,7 @@
   },
   {
     "id": "2027-05-23_rayo_vallecano_real_betis",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10710,6 +11077,7 @@
   },
   {
     "id": "2027-05-23_sevilla_fc_getafe_cf",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10729,6 +11097,7 @@
   },
   {
     "id": "2027-05-23_valencia_cf_elche_cf",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10748,6 +11117,7 @@
   },
   {
     "id": "2027-05-23_villarreal_cf_ca_osasuna",
+    "league": "laliga",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10767,6 +11137,7 @@
   },
   {
     "id": "2027-05-30_athletic_club_rayo_vallecano",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10786,6 +11157,7 @@
   },
   {
     "id": "2027-05-30_ca_osasuna_valencia_cf",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10805,6 +11177,7 @@
   },
   {
     "id": "2027-05-30_elche_cf_r_racing_club",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10823,7 +11196,8 @@
     "goals_events": []
   },
   {
-    "id": "2027-05-30_getafe_cf_fc_barcelona",
+    "id": "2027-05-30_getafe_cf_barcelona",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10843,6 +11217,7 @@
   },
   {
     "id": "2027-05-30_levante_ud_celta",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10862,6 +11237,7 @@
   },
   {
     "id": "2027-05-30_malaga_cf_sevilla_fc",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10881,6 +11257,7 @@
   },
   {
     "id": "2027-05-30_rcd_espanyol_de_barcelona_deportivo_alaves",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10900,6 +11277,7 @@
   },
   {
     "id": "2027-05-30_real_betis_atletico_de_madrid",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10919,6 +11297,7 @@
   },
   {
     "id": "2027-05-30_real_madrid_rc_deportivo",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10938,6 +11317,7 @@
   },
   {
     "id": "2027-05-30_real_sociedad_villarreal_cf",
+    "league": "laliga",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",

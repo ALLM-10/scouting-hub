@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-08-22_genoa_napoli",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-22",
     "status": "finished",
@@ -37,6 +38,7 @@
   },
   {
     "id": "2026-08-22_internazionale_monza",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-22",
     "status": "finished",
@@ -97,6 +99,7 @@
   },
   {
     "id": "2026-08-22_parma_cagliari",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-22",
     "status": "finished",
@@ -125,6 +128,7 @@
   },
   {
     "id": "2026-08-22_udinese_como",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-22",
     "status": "finished",
@@ -153,6 +157,7 @@
   },
   {
     "id": "2026-08-23_atalanta_sassuolo",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-23",
     "status": "finished",
@@ -189,6 +194,7 @@
   },
   {
     "id": "2026-08-23_frosinone_juventus",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-23",
     "status": "finished",
@@ -208,6 +214,7 @@
   },
   {
     "id": "2026-08-23_torino_milan",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-23",
     "status": "finished",
@@ -236,6 +243,7 @@
   },
   {
     "id": "2026-08-23_venezia_lecce",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-23",
     "status": "finished",
@@ -264,6 +272,7 @@
   },
   {
     "id": "2026-08-24_bologna_lazio",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-24",
     "status": "finished",
@@ -292,6 +301,7 @@
   },
   {
     "id": "2026-08-24_roma_fiorentina",
+    "league": "seriea",
     "matchday": 1,
     "date": "2026-08-24",
     "status": "finished",
@@ -344,6 +354,7 @@
   },
   {
     "id": "2026-08-28_milan_venezia",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-28",
     "status": "finished",
@@ -380,6 +391,7 @@
   },
   {
     "id": "2026-08-29_fiorentina_frosinone",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-29",
     "status": "finished",
@@ -408,6 +420,7 @@
   },
   {
     "id": "2026-08-29_juventus_parma",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-29",
     "status": "finished",
@@ -444,6 +457,7 @@
   },
   {
     "id": "2026-08-29_monza_udinese",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-29",
     "status": "finished",
@@ -496,6 +510,7 @@
   },
   {
     "id": "2026-08-29_sassuolo_torino",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-29",
     "status": "finished",
@@ -524,6 +539,7 @@
   },
   {
     "id": "2026-08-30_cagliari_internazionale",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-30",
     "status": "finished",
@@ -552,6 +568,7 @@
   },
   {
     "id": "2026-08-30_lazio_genoa",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-30",
     "status": "finished",
@@ -580,6 +597,7 @@
   },
   {
     "id": "2026-08-30_napoli_como",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-30",
     "status": "finished",
@@ -624,6 +642,7 @@
   },
   {
     "id": "2026-08-31_atalanta_bologna",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-31",
     "status": "finished",
@@ -652,6 +671,7 @@
   },
   {
     "id": "2026-08-31_lecce_roma",
+    "league": "seriea",
     "matchday": 2,
     "date": "2026-08-31",
     "status": "finished",
@@ -704,6 +724,7 @@
   },
   {
     "id": "2026-09-04_genoa_como",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-04",
     "status": "finished",
@@ -764,6 +785,7 @@
   },
   {
     "id": "2026-09-05_fiorentina_torino",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-05",
     "status": "finished",
@@ -800,6 +822,7 @@
   },
   {
     "id": "2026-09-05_internazionale_napoli",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-05",
     "status": "finished",
@@ -852,6 +875,7 @@
   },
   {
     "id": "2026-09-05_roma_atalanta",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-05",
     "status": "finished",
@@ -888,6 +912,7 @@
   },
   {
     "id": "2026-09-06_bologna_sassuolo",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-06",
     "status": "finished",
@@ -932,6 +957,7 @@
   },
   {
     "id": "2026-09-06_frosinone_venezia",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-06",
     "status": "finished",
@@ -984,6 +1010,7 @@
   },
   {
     "id": "2026-09-06_juventus_milan",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-06",
     "status": "finished",
@@ -1012,6 +1039,7 @@
   },
   {
     "id": "2026-09-06_parma_monza",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-06",
     "status": "finished",
@@ -1048,6 +1076,7 @@
   },
   {
     "id": "2026-09-07_cagliari_lecce",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-07",
     "status": "finished",
@@ -1067,6 +1096,7 @@
   },
   {
     "id": "2026-09-07_udinese_lazio",
+    "league": "seriea",
     "matchday": 3,
     "date": "2026-09-07",
     "status": "finished",
@@ -1103,6 +1133,7 @@
   },
   {
     "id": "2026-09-11_venezia_fiorentina",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-11",
     "status": "finished",
@@ -1155,6 +1186,7 @@
   },
   {
     "id": "2026-09-12_atalanta_cagliari",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-12",
     "status": "finished",
@@ -1199,6 +1231,7 @@
   },
   {
     "id": "2026-09-12_genoa_frosinone",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-12",
     "status": "finished",
@@ -1235,6 +1268,7 @@
   },
   {
     "id": "2026-09-12_lazio_milan",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-12",
     "status": "finished",
@@ -1271,6 +1305,7 @@
   },
   {
     "id": "2026-09-13_lecce_monza",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-13",
     "status": "finished",
@@ -1307,6 +1342,7 @@
   },
   {
     "id": "2026-09-13_napoli_bologna",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-13",
     "status": "finished",
@@ -1335,6 +1371,7 @@
   },
   {
     "id": "2026-09-13_sassuolo_juventus",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-13",
     "status": "finished",
@@ -1395,6 +1432,7 @@
   },
   {
     "id": "2026-09-14_como_parma",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-14",
     "status": "finished",
@@ -1439,6 +1477,7 @@
   },
   {
     "id": "2026-09-14_internazionale_udinese",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-14",
     "status": "finished",
@@ -1515,6 +1554,7 @@
   },
   {
     "id": "2026-09-14_torino_roma",
+    "league": "seriea",
     "matchday": 4,
     "date": "2026-09-14",
     "status": "finished",
@@ -1551,6 +1591,7 @@
   },
   {
     "id": "2026-09-18_monza_sassuolo",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-18",
     "status": "finished",
@@ -1579,6 +1620,7 @@
   },
   {
     "id": "2026-09-19_bologna_torino",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-19",
     "status": "finished",
@@ -1615,6 +1657,7 @@
   },
   {
     "id": "2026-09-19_roma_internazionale",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-19",
     "status": "finished",
@@ -1667,6 +1710,7 @@
   },
   {
     "id": "2026-09-19_udinese_cagliari",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-19",
     "status": "finished",
@@ -1695,6 +1739,7 @@
   },
   {
     "id": "2026-09-19_venezia_lazio",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-19",
     "status": "finished",
@@ -1723,6 +1768,7 @@
   },
   {
     "id": "2026-09-20_fiorentina_napoli",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-20",
     "status": "finished",
@@ -1759,6 +1805,7 @@
   },
   {
     "id": "2026-09-20_frosinone_como",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-20",
     "status": "finished",
@@ -1795,6 +1842,7 @@
   },
   {
     "id": "2026-09-20_juventus_atalanta",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-20",
     "status": "finished",
@@ -1823,6 +1871,7 @@
   },
   {
     "id": "2026-09-20_milan_lecce",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-20",
     "status": "finished",
@@ -1867,6 +1916,7 @@
   },
   {
     "id": "2026-09-20_parma_genoa",
+    "league": "seriea",
     "matchday": 5,
     "date": "2026-09-20",
     "status": "finished",
@@ -1911,6 +1961,7 @@
   },
   {
     "id": "2026-10-10_genoa_fiorentina",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-10",
     "status": "finished",
@@ -1955,6 +2006,7 @@
   },
   {
     "id": "2026-10-10_internazionale_parma",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-10",
     "status": "finished",
@@ -1999,6 +2051,7 @@
   },
   {
     "id": "2026-10-10_napoli_frosinone",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-10",
     "status": "finished",
@@ -2043,6 +2096,7 @@
   },
   {
     "id": "2026-10-11_cagliari_juventus",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-11",
     "status": "finished",
@@ -2071,6 +2125,7 @@
   },
   {
     "id": "2026-10-11_como_roma",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-11",
     "status": "finished",
@@ -2090,6 +2145,7 @@
   },
   {
     "id": "2026-10-11_lazio_monza",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-11",
     "status": "finished",
@@ -2134,6 +2190,7 @@
   },
   {
     "id": "2026-10-11_lecce_bologna",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-11",
     "status": "finished",
@@ -2170,6 +2227,7 @@
   },
   {
     "id": "2026-10-11_sassuolo_milan",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-11",
     "status": "finished",
@@ -2206,6 +2264,7 @@
   },
   {
     "id": "2026-10-12_atalanta_venezia",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-12",
     "status": "finished",
@@ -2242,6 +2301,7 @@
   },
   {
     "id": "2026-10-12_torino_udinese",
+    "league": "seriea",
     "matchday": 6,
     "date": "2026-10-12",
     "status": "finished",
@@ -2286,6 +2346,7 @@
   },
   {
     "id": "2026-10-16_frosinone_sassuolo",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-16",
     "status": "finished",
@@ -2354,6 +2415,7 @@
   },
   {
     "id": "2026-10-17_bologna_internazionale",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-17",
     "status": "finished",
@@ -2398,6 +2460,7 @@
   },
   {
     "id": "2026-10-17_roma_genoa",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-17",
     "status": "finished",
@@ -2434,6 +2497,7 @@
   },
   {
     "id": "2026-10-17_venezia_napoli",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-17",
     "status": "finished",
@@ -2462,6 +2526,7 @@
   },
   {
     "id": "2026-10-18_fiorentina_como",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-18",
     "status": "finished",
@@ -2506,6 +2571,7 @@
   },
   {
     "id": "2026-10-18_juventus_lazio",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-18",
     "status": "finished",
@@ -2542,6 +2608,7 @@
   },
   {
     "id": "2026-10-18_milan_atalanta",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-18",
     "status": "finished",
@@ -2594,6 +2661,7 @@
   },
   {
     "id": "2026-10-18_udinese_lecce",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-18",
     "status": "finished",
@@ -2630,6 +2698,7 @@
   },
   {
     "id": "2026-10-19_monza_cagliari",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-19",
     "status": "finished",
@@ -2682,6 +2751,7 @@
   },
   {
     "id": "2026-10-19_parma_torino",
+    "league": "seriea",
     "matchday": 7,
     "date": "2026-10-19",
     "status": "finished",
@@ -2718,6 +2788,7 @@
   },
   {
     "id": "2026-10-23_torino_monza",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-23",
     "status": "finished",
@@ -2778,6 +2849,7 @@
   },
   {
     "id": "2026-10-24_cagliari_bologna",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-24",
     "status": "finished",
@@ -2806,6 +2878,7 @@
   },
   {
     "id": "2026-10-24_como_sassuolo",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-24",
     "status": "finished",
@@ -2842,6 +2915,7 @@
   },
   {
     "id": "2026-10-24_lazio_parma",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-24",
     "status": "finished",
@@ -2886,6 +2960,7 @@
   },
   {
     "id": "2026-10-24_napoli_roma",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-24",
     "status": "finished",
@@ -2938,6 +3013,7 @@
   },
   {
     "id": "2026-10-25_atalanta_frosinone",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-25",
     "status": "finished",
@@ -3022,6 +3098,7 @@
   },
   {
     "id": "2026-10-25_genoa_venezia",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-25",
     "status": "finished",
@@ -3050,6 +3127,7 @@
   },
   {
     "id": "2026-10-25_internazionale_fiorentina",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-25",
     "status": "finished",
@@ -3094,6 +3172,7 @@
   },
   {
     "id": "2026-10-25_lecce_juventus",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-25",
     "status": "finished",
@@ -3130,6 +3209,7 @@
   },
   {
     "id": "2026-10-25_udinese_milan",
+    "league": "seriea",
     "matchday": 8,
     "date": "2026-10-25",
     "status": "finished",
@@ -3166,6 +3246,7 @@
   },
   {
     "id": "2026-10-27_roma_cagliari",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-27",
     "status": "finished",
@@ -3210,6 +3291,7 @@
   },
   {
     "id": "2026-10-27_sassuolo_lazio",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-27",
     "status": "finished",
@@ -3286,6 +3368,7 @@
   },
   {
     "id": "2026-10-27_torino_como",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-27",
     "status": "finished",
@@ -3322,6 +3405,7 @@
   },
   {
     "id": "2026-10-28_genoa_juventus",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-28",
     "status": "finished",
@@ -3358,6 +3442,7 @@
   },
   {
     "id": "2026-10-28_milan_bologna",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-28",
     "status": "finished",
@@ -3426,6 +3511,7 @@
   },
   {
     "id": "2026-10-28_monza_napoli",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-28",
     "status": "finished",
@@ -3470,6 +3556,7 @@
   },
   {
     "id": "2026-10-28_parma_udinese",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-28",
     "status": "finished",
@@ -3489,6 +3576,7 @@
   },
   {
     "id": "2026-10-28_venezia_internazionale",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-28",
     "status": "finished",
@@ -3525,6 +3613,7 @@
   },
   {
     "id": "2026-10-29_fiorentina_atalanta",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-29",
     "status": "finished",
@@ -3569,6 +3658,7 @@
   },
   {
     "id": "2026-10-29_frosinone_lecce",
+    "league": "seriea",
     "matchday": 9,
     "date": "2026-10-29",
     "status": "finished",
@@ -3637,6 +3727,7 @@
   },
   {
     "id": "2026-10-31_bologna_monza",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-10-31",
     "status": "finished",
@@ -3681,6 +3772,7 @@
   },
   {
     "id": "2026-10-31_milan_internazionale",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-10-31",
     "status": "finished",
@@ -3709,6 +3801,7 @@
   },
   {
     "id": "2026-10-31_udinese_roma",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-10-31",
     "status": "finished",
@@ -3769,6 +3862,7 @@
   },
   {
     "id": "2026-11-01_como_venezia",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-11-01",
     "status": "finished",
@@ -3797,6 +3891,7 @@
   },
   {
     "id": "2026-11-01_frosinone_torino",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-11-01",
     "status": "finished",
@@ -3833,6 +3928,7 @@
   },
   {
     "id": "2026-11-01_juventus_napoli",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-11-01",
     "status": "finished",
@@ -3869,6 +3965,7 @@
   },
   {
     "id": "2026-11-01_lazio_cagliari",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-11-01",
     "status": "finished",
@@ -3905,6 +4002,7 @@
   },
   {
     "id": "2026-11-01_lecce_genoa",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-11-01",
     "status": "finished",
@@ -3941,6 +4039,7 @@
   },
   {
     "id": "2026-11-02_atalanta_parma",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-11-02",
     "status": "finished",
@@ -3977,6 +4076,7 @@
   },
   {
     "id": "2026-11-02_sassuolo_fiorentina",
+    "league": "seriea",
     "matchday": 10,
     "date": "2026-11-02",
     "status": "finished",
@@ -4045,6 +4145,7 @@
   },
   {
     "id": "2026-11-06_venezia_udinese",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-06",
     "status": "finished",
@@ -4089,6 +4190,7 @@
   },
   {
     "id": "2026-11-07_cagliari_frosinone",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-07",
     "status": "finished",
@@ -4117,6 +4219,7 @@
   },
   {
     "id": "2026-11-07_parma_bologna",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-07",
     "status": "finished",
@@ -4153,6 +4256,7 @@
   },
   {
     "id": "2026-11-07_roma_sassuolo",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-07",
     "status": "finished",
@@ -4197,6 +4301,7 @@
   },
   {
     "id": "2026-11-07_torino_lecce",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-07",
     "status": "finished",
@@ -4233,6 +4338,7 @@
   },
   {
     "id": "2026-11-08_fiorentina_juventus",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-08",
     "status": "finished",
@@ -4277,6 +4383,7 @@
   },
   {
     "id": "2026-11-08_genoa_milan",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-08",
     "status": "finished",
@@ -4321,6 +4428,7 @@
   },
   {
     "id": "2026-11-08_internazionale_como",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-08",
     "status": "finished",
@@ -4357,6 +4465,7 @@
   },
   {
     "id": "2026-11-08_monza_atalanta",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-08",
     "status": "finished",
@@ -4385,6 +4494,7 @@
   },
   {
     "id": "2026-11-08_napoli_lazio",
+    "league": "seriea",
     "matchday": 11,
     "date": "2026-11-08",
     "status": "finished",
@@ -4421,6 +4531,7 @@
   },
   {
     "id": "2026-11-21_como_cagliari",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-21",
     "status": "finished",
@@ -4440,6 +4551,7 @@
   },
   {
     "id": "2026-11-21_lazio_lecce",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-21",
     "status": "finished",
@@ -4476,6 +4588,7 @@
   },
   {
     "id": "2026-11-21_napoli_torino",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-21",
     "status": "finished",
@@ -4504,6 +4617,7 @@
   },
   {
     "id": "2026-11-21_parma_roma",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-21",
     "status": "finished",
@@ -4572,6 +4686,7 @@
   },
   {
     "id": "2026-11-22_atalanta_internazionale",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-22",
     "status": "finished",
@@ -4640,6 +4755,7 @@
   },
   {
     "id": "2026-11-22_bologna_udinese",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-22",
     "status": "finished",
@@ -4676,6 +4792,7 @@
   },
   {
     "id": "2026-11-22_juventus_venezia",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-22",
     "status": "finished",
@@ -4720,6 +4837,7 @@
   },
   {
     "id": "2026-11-22_milan_frosinone",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-22",
     "status": "finished",
@@ -4788,6 +4906,7 @@
   },
   {
     "id": "2026-11-22_sassuolo_genoa",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-22",
     "status": "finished",
@@ -4824,6 +4943,7 @@
   },
   {
     "id": "2026-11-23_monza_fiorentina",
+    "league": "seriea",
     "matchday": 12,
     "date": "2026-11-23",
     "status": "finished",
@@ -4860,6 +4980,7 @@
   },
   {
     "id": "2026-11-27_venezia_bologna",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-27",
     "status": "finished",
@@ -4879,6 +5000,7 @@
   },
   {
     "id": "2026-11-28_frosinone_parma",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-28",
     "status": "finished",
@@ -4923,6 +5045,7 @@
   },
   {
     "id": "2026-11-28_internazionale_genoa",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-28",
     "status": "finished",
@@ -4975,6 +5098,7 @@
   },
   {
     "id": "2026-11-28_torino_lazio",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-28",
     "status": "finished",
@@ -5003,6 +5127,7 @@
   },
   {
     "id": "2026-11-29_como_juventus",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-29",
     "status": "finished",
@@ -5031,6 +5156,7 @@
   },
   {
     "id": "2026-11-29_roma_monza",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-29",
     "status": "finished",
@@ -5083,6 +5209,7 @@
   },
   {
     "id": "2026-11-29_sassuolo_napoli",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-29",
     "status": "finished",
@@ -5102,6 +5229,7 @@
   },
   {
     "id": "2026-11-29_udinese_fiorentina",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-29",
     "status": "finished",
@@ -5130,6 +5258,7 @@
   },
   {
     "id": "2026-11-30_cagliari_milan",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-30",
     "status": "finished",
@@ -5158,6 +5287,7 @@
   },
   {
     "id": "2026-11-30_lecce_atalanta",
+    "league": "seriea",
     "matchday": 13,
     "date": "2026-11-30",
     "status": "finished",
@@ -5194,6 +5324,7 @@
   },
   {
     "id": "2026-12-04_bologna_roma",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-04",
     "status": "finished",
@@ -5222,6 +5353,7 @@
   },
   {
     "id": "2026-12-05_frosinone_internazionale",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-05",
     "status": "finished",
@@ -5290,6 +5422,7 @@
   },
   {
     "id": "2026-12-05_monza_como",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-05",
     "status": "finished",
@@ -5309,6 +5442,7 @@
   },
   {
     "id": "2026-12-05_napoli_lecce",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-05",
     "status": "finished",
@@ -5337,6 +5471,7 @@
   },
   {
     "id": "2026-12-06_genoa_torino",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-06",
     "status": "finished",
@@ -5373,6 +5508,7 @@
   },
   {
     "id": "2026-12-06_juventus_udinese",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-06",
     "status": "finished",
@@ -5425,6 +5561,7 @@
   },
   {
     "id": "2026-12-06_lazio_atalanta",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-06",
     "status": "finished",
@@ -5469,6 +5606,7 @@
   },
   {
     "id": "2026-12-06_milan_parma",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-06",
     "status": "finished",
@@ -5488,6 +5626,7 @@
   },
   {
     "id": "2026-12-07_fiorentina_cagliari",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-07",
     "status": "finished",
@@ -5532,6 +5671,7 @@
   },
   {
     "id": "2026-12-07_venezia_sassuolo",
+    "league": "seriea",
     "matchday": 14,
     "date": "2026-12-07",
     "status": "finished",
@@ -5568,6 +5708,7 @@
   },
   {
     "id": "2026-12-11_udinese_frosinone",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-11",
     "status": "finished",
@@ -5620,6 +5761,7 @@
   },
   {
     "id": "2026-12-12_cagliari_venezia",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-12",
     "status": "finished",
@@ -5639,6 +5781,7 @@
   },
   {
     "id": "2026-12-12_como_bologna",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-12",
     "status": "finished",
@@ -5675,6 +5818,7 @@
   },
   {
     "id": "2026-12-12_lecce_sassuolo",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-12",
     "status": "finished",
@@ -5703,6 +5847,7 @@
   },
   {
     "id": "2026-12-13_internazionale_torino",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-13",
     "status": "finished",
@@ -5747,6 +5892,7 @@
   },
   {
     "id": "2026-12-13_lazio_roma",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-13",
     "status": "finished",
@@ -5783,6 +5929,7 @@
   },
   {
     "id": "2026-12-13_napoli_milan",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-13",
     "status": "finished",
@@ -5819,6 +5966,7 @@
   },
   {
     "id": "2026-12-13_parma_fiorentina",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-13",
     "status": "finished",
@@ -5838,6 +5986,7 @@
   },
   {
     "id": "2026-12-14_atalanta_genoa",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-14",
     "status": "finished",
@@ -5882,6 +6031,7 @@
   },
   {
     "id": "2026-12-14_juventus_monza",
+    "league": "seriea",
     "matchday": 15,
     "date": "2026-12-14",
     "status": "finished",
@@ -5926,6 +6076,7 @@
   },
   {
     "id": "2026-12-18_frosinone_lazio",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-18",
     "status": "finished",
@@ -6010,6 +6161,7 @@
   },
   {
     "id": "2026-12-18_lecce_internazionale",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-18",
     "status": "finished",
@@ -6062,6 +6214,7 @@
   },
   {
     "id": "2026-12-19_milan_como",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-19",
     "status": "finished",
@@ -6098,6 +6251,7 @@
   },
   {
     "id": "2026-12-19_roma_juventus",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-19",
     "status": "finished",
@@ -6142,6 +6296,7 @@
   },
   {
     "id": "2026-12-19_sassuolo_parma",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-19",
     "status": "finished",
@@ -6202,6 +6357,7 @@
   },
   {
     "id": "2026-12-20_atalanta_napoli",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-20",
     "status": "finished",
@@ -6246,6 +6402,7 @@
   },
   {
     "id": "2026-12-20_fiorentina_bologna",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-20",
     "status": "finished",
@@ -6298,6 +6455,7 @@
   },
   {
     "id": "2026-12-20_genoa_udinese",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-20",
     "status": "finished",
@@ -6334,6 +6492,7 @@
   },
   {
     "id": "2026-12-20_torino_cagliari",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-20",
     "status": "finished",
@@ -6362,6 +6521,7 @@
   },
   {
     "id": "2026-12-20_venezia_monza",
+    "league": "seriea",
     "matchday": 16,
     "date": "2026-12-20",
     "status": "finished",
@@ -6406,6 +6566,7 @@
   },
   {
     "id": "2027-01-02_cagliari_genoa",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -6425,6 +6586,7 @@
   },
   {
     "id": "2027-01-02_fiorentina_lazio",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -6444,6 +6606,7 @@
   },
   {
     "id": "2027-01-02_monza_milan",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -6463,6 +6626,7 @@
   },
   {
     "id": "2027-01-02_roma_frosinone",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -6482,6 +6646,7 @@
   },
   {
     "id": "2027-01-02_torino_venezia",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-02",
     "status": "scheduled",
@@ -6501,6 +6666,7 @@
   },
   {
     "id": "2027-01-03_bologna_juventus",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -6520,6 +6686,7 @@
   },
   {
     "id": "2027-01-03_como_lecce",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -6539,6 +6706,7 @@
   },
   {
     "id": "2027-01-03_internazionale_sassuolo",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -6558,6 +6726,7 @@
   },
   {
     "id": "2027-01-03_parma_napoli",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -6577,6 +6746,7 @@
   },
   {
     "id": "2027-01-03_udinese_atalanta",
+    "league": "seriea",
     "matchday": 17,
     "date": "2027-01-03",
     "status": "scheduled",
@@ -6596,6 +6766,7 @@
   },
   {
     "id": "2027-01-05_genoa_monza",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-05",
     "status": "scheduled",
@@ -6615,6 +6786,7 @@
   },
   {
     "id": "2027-01-05_milan_fiorentina",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-05",
     "status": "scheduled",
@@ -6634,6 +6806,7 @@
   },
   {
     "id": "2027-01-05_venezia_roma",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-05",
     "status": "scheduled",
@@ -6653,6 +6826,7 @@
   },
   {
     "id": "2027-01-06_atalanta_como",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-06",
     "status": "scheduled",
@@ -6672,6 +6846,7 @@
   },
   {
     "id": "2027-01-06_frosinone_bologna",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-06",
     "status": "scheduled",
@@ -6691,6 +6866,7 @@
   },
   {
     "id": "2027-01-06_juventus_torino",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-06",
     "status": "scheduled",
@@ -6710,6 +6886,7 @@
   },
   {
     "id": "2027-01-06_lazio_internazionale",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-06",
     "status": "scheduled",
@@ -6729,6 +6906,7 @@
   },
   {
     "id": "2027-01-06_lecce_parma",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-06",
     "status": "scheduled",
@@ -6748,6 +6926,7 @@
   },
   {
     "id": "2027-01-07_napoli_cagliari",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-07",
     "status": "scheduled",
@@ -6767,6 +6946,7 @@
   },
   {
     "id": "2027-01-07_sassuolo_udinese",
+    "league": "seriea",
     "matchday": 18,
     "date": "2027-01-07",
     "status": "scheduled",
@@ -6786,6 +6966,7 @@
   },
   {
     "id": "2027-01-09_bologna_genoa",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6805,6 +6986,7 @@
   },
   {
     "id": "2027-01-09_monza_frosinone",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6824,6 +7006,7 @@
   },
   {
     "id": "2027-01-09_roma_milan",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6843,6 +7026,7 @@
   },
   {
     "id": "2027-01-10_como_lazio",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -6862,6 +7046,7 @@
   },
   {
     "id": "2027-01-10_fiorentina_lecce",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -6881,6 +7066,7 @@
   },
   {
     "id": "2027-01-10_internazionale_juventus",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -6900,6 +7086,7 @@
   },
   {
     "id": "2027-01-10_parma_venezia",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -6919,6 +7106,7 @@
   },
   {
     "id": "2027-01-10_torino_atalanta",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -6938,6 +7126,7 @@
   },
   {
     "id": "2027-01-11_cagliari_sassuolo",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-11",
     "status": "scheduled",
@@ -6957,6 +7146,7 @@
   },
   {
     "id": "2027-01-11_udinese_napoli",
+    "league": "seriea",
     "matchday": 19,
     "date": "2027-01-11",
     "status": "scheduled",
@@ -6976,6 +7166,7 @@
   },
   {
     "id": "2027-01-15_atalanta_roma",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-15",
     "status": "scheduled",
@@ -6995,6 +7186,7 @@
   },
   {
     "id": "2027-01-15_parma_internazionale",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-15",
     "status": "scheduled",
@@ -7014,6 +7206,7 @@
   },
   {
     "id": "2027-01-16_cagliari_como",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -7033,6 +7226,7 @@
   },
   {
     "id": "2027-01-16_lazio_bologna",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -7052,6 +7246,7 @@
   },
   {
     "id": "2027-01-16_napoli_fiorentina",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -7071,6 +7266,7 @@
   },
   {
     "id": "2027-01-17_juventus_genoa",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7090,6 +7286,7 @@
   },
   {
     "id": "2027-01-17_lecce_udinese",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7109,6 +7306,7 @@
   },
   {
     "id": "2027-01-17_milan_torino",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7128,6 +7326,7 @@
   },
   {
     "id": "2027-01-17_sassuolo_monza",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -7147,6 +7346,7 @@
   },
   {
     "id": "2027-01-18_venezia_frosinone",
+    "league": "seriea",
     "matchday": 20,
     "date": "2027-01-18",
     "status": "scheduled",
@@ -7166,6 +7366,7 @@
   },
   {
     "id": "2027-01-22_bologna_atalanta",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-22",
     "status": "scheduled",
@@ -7185,6 +7386,7 @@
   },
   {
     "id": "2027-01-23_fiorentina_sassuolo",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -7204,6 +7406,7 @@
   },
   {
     "id": "2027-01-23_internazionale_venezia",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -7223,6 +7426,7 @@
   },
   {
     "id": "2027-01-23_lecce_torino",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -7242,6 +7446,7 @@
   },
   {
     "id": "2027-01-23_roma_udinese",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -7261,6 +7466,7 @@
   },
   {
     "id": "2027-01-24_como_napoli",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7280,6 +7486,7 @@
   },
   {
     "id": "2027-01-24_frosinone_milan",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7299,6 +7506,7 @@
   },
   {
     "id": "2027-01-24_genoa_parma",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7318,6 +7526,7 @@
   },
   {
     "id": "2027-01-24_juventus_cagliari",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -7337,6 +7546,7 @@
   },
   {
     "id": "2027-01-25_monza_lazio",
+    "league": "seriea",
     "matchday": 21,
     "date": "2027-01-25",
     "status": "scheduled",
@@ -7356,6 +7566,7 @@
   },
   {
     "id": "2027-01-31_atalanta_fiorentina",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7375,6 +7586,7 @@
   },
   {
     "id": "2027-01-31_cagliari_parma",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7394,6 +7606,7 @@
   },
   {
     "id": "2027-01-31_genoa_lecce",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7413,6 +7626,7 @@
   },
   {
     "id": "2027-01-31_lazio_venezia",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7432,6 +7646,7 @@
   },
   {
     "id": "2027-01-31_milan_juventus",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7451,6 +7666,7 @@
   },
   {
     "id": "2027-01-31_monza_roma",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7470,6 +7686,7 @@
   },
   {
     "id": "2027-01-31_napoli_internazionale",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7489,6 +7706,7 @@
   },
   {
     "id": "2027-01-31_sassuolo_como",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7508,6 +7726,7 @@
   },
   {
     "id": "2027-01-31_torino_frosinone",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7527,6 +7746,7 @@
   },
   {
     "id": "2027-01-31_udinese_bologna",
+    "league": "seriea",
     "matchday": 22,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -7546,6 +7766,7 @@
   },
   {
     "id": "2027-02-07_atalanta_lazio",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7565,6 +7786,7 @@
   },
   {
     "id": "2027-02-07_bologna_milan",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7584,6 +7806,7 @@
   },
   {
     "id": "2027-02-07_como_monza",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7603,6 +7826,7 @@
   },
   {
     "id": "2027-02-07_fiorentina_udinese",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7622,6 +7846,7 @@
   },
   {
     "id": "2027-02-07_internazionale_cagliari",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7641,6 +7866,7 @@
   },
   {
     "id": "2027-02-07_juventus_sassuolo",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7660,6 +7886,7 @@
   },
   {
     "id": "2027-02-07_lecce_napoli",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7679,6 +7906,7 @@
   },
   {
     "id": "2027-02-07_parma_frosinone",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7698,6 +7926,7 @@
   },
   {
     "id": "2027-02-07_roma_torino",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7717,6 +7946,7 @@
   },
   {
     "id": "2027-02-07_venezia_genoa",
+    "league": "seriea",
     "matchday": 23,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7736,6 +7966,7 @@
   },
   {
     "id": "2027-02-14_bologna_como",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7755,6 +7986,7 @@
   },
   {
     "id": "2027-02-14_cagliari_lazio",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7774,6 +8006,7 @@
   },
   {
     "id": "2027-02-14_frosinone_fiorentina",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7793,6 +8026,7 @@
   },
   {
     "id": "2027-02-14_genoa_atalanta",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7812,6 +8046,7 @@
   },
   {
     "id": "2027-02-14_internazionale_milan",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7831,6 +8066,7 @@
   },
   {
     "id": "2027-02-14_monza_lecce",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7850,6 +8086,7 @@
   },
   {
     "id": "2027-02-14_napoli_juventus",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7869,6 +8106,7 @@
   },
   {
     "id": "2027-02-14_roma_parma",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7888,6 +8126,7 @@
   },
   {
     "id": "2027-02-14_torino_sassuolo",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7907,6 +8146,7 @@
   },
   {
     "id": "2027-02-14_udinese_venezia",
+    "league": "seriea",
     "matchday": 24,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7926,6 +8166,7 @@
   },
   {
     "id": "2027-02-21_atalanta_monza",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -7945,6 +8186,7 @@
   },
   {
     "id": "2027-02-21_como_torino",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -7964,6 +8206,7 @@
   },
   {
     "id": "2027-02-21_fiorentina_internazionale",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -7983,6 +8226,7 @@
   },
   {
     "id": "2027-02-21_juventus_bologna",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8002,6 +8246,7 @@
   },
   {
     "id": "2027-02-21_lazio_napoli",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8021,6 +8266,7 @@
   },
   {
     "id": "2027-02-21_lecce_frosinone",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8040,6 +8286,7 @@
   },
   {
     "id": "2027-02-21_milan_genoa",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8059,6 +8306,7 @@
   },
   {
     "id": "2027-02-21_sassuolo_roma",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8078,6 +8326,7 @@
   },
   {
     "id": "2027-02-21_udinese_parma",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8097,6 +8346,7 @@
   },
   {
     "id": "2027-02-21_venezia_cagliari",
+    "league": "seriea",
     "matchday": 25,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -8116,6 +8366,7 @@
   },
   {
     "id": "2027-02-28_bologna_lecce",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8135,6 +8386,7 @@
   },
   {
     "id": "2027-02-28_cagliari_udinese",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8154,6 +8406,7 @@
   },
   {
     "id": "2027-02-28_como_milan",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8173,6 +8426,7 @@
   },
   {
     "id": "2027-02-28_frosinone_napoli",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8192,6 +8446,7 @@
   },
   {
     "id": "2027-02-28_genoa_lazio",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8211,6 +8466,7 @@
   },
   {
     "id": "2027-02-28_internazionale_atalanta",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8230,6 +8486,7 @@
   },
   {
     "id": "2027-02-28_monza_juventus",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8249,6 +8506,7 @@
   },
   {
     "id": "2027-02-28_parma_sassuolo",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8268,6 +8526,7 @@
   },
   {
     "id": "2027-02-28_roma_venezia",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8287,6 +8546,7 @@
   },
   {
     "id": "2027-02-28_torino_fiorentina",
+    "league": "seriea",
     "matchday": 26,
     "date": "2027-02-28",
     "status": "scheduled",
@@ -8306,6 +8566,7 @@
   },
   {
     "id": "2027-03-07_atalanta_torino",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8325,6 +8586,7 @@
   },
   {
     "id": "2027-03-07_fiorentina_venezia",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8344,6 +8606,7 @@
   },
   {
     "id": "2027-03-07_juventus_roma",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8363,6 +8626,7 @@
   },
   {
     "id": "2027-03-07_lazio_frosinone",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8382,6 +8646,7 @@
   },
   {
     "id": "2027-03-07_lecce_como",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8401,6 +8666,7 @@
   },
   {
     "id": "2027-03-07_milan_cagliari",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8420,6 +8686,7 @@
   },
   {
     "id": "2027-03-07_monza_genoa",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8439,6 +8706,7 @@
   },
   {
     "id": "2027-03-07_napoli_parma",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8458,6 +8726,7 @@
   },
   {
     "id": "2027-03-07_sassuolo_bologna",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8477,6 +8746,7 @@
   },
   {
     "id": "2027-03-07_udinese_internazionale",
+    "league": "seriea",
     "matchday": 27,
     "date": "2027-03-07",
     "status": "scheduled",
@@ -8496,6 +8766,7 @@
   },
   {
     "id": "2027-03-14_bologna_napoli",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8515,6 +8786,7 @@
   },
   {
     "id": "2027-03-14_cagliari_fiorentina",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8534,6 +8806,7 @@
   },
   {
     "id": "2027-03-14_como_udinese",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8553,6 +8826,7 @@
   },
   {
     "id": "2027-03-14_frosinone_monza",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8572,6 +8846,7 @@
   },
   {
     "id": "2027-03-14_genoa_roma",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8591,6 +8866,7 @@
   },
   {
     "id": "2027-03-14_lazio_juventus",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8610,6 +8886,7 @@
   },
   {
     "id": "2027-03-14_milan_sassuolo",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8629,6 +8906,7 @@
   },
   {
     "id": "2027-03-14_parma_lecce",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8648,6 +8926,7 @@
   },
   {
     "id": "2027-03-14_torino_internazionale",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8667,6 +8946,7 @@
   },
   {
     "id": "2027-03-14_venezia_atalanta",
+    "league": "seriea",
     "matchday": 28,
     "date": "2027-03-14",
     "status": "scheduled",
@@ -8686,6 +8966,7 @@
   },
   {
     "id": "2027-03-21_atalanta_milan",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8705,6 +8986,7 @@
   },
   {
     "id": "2027-03-21_fiorentina_genoa",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8724,6 +9006,7 @@
   },
   {
     "id": "2027-03-21_internazionale_frosinone",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8743,6 +9026,7 @@
   },
   {
     "id": "2027-03-21_juventus_como",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8762,6 +9046,7 @@
   },
   {
     "id": "2027-03-21_monza_bologna",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8781,6 +9066,7 @@
   },
   {
     "id": "2027-03-21_napoli_venezia",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8800,6 +9086,7 @@
   },
   {
     "id": "2027-03-21_parma_lazio",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8819,6 +9106,7 @@
   },
   {
     "id": "2027-03-21_roma_lecce",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8838,6 +9126,7 @@
   },
   {
     "id": "2027-03-21_sassuolo_cagliari",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8857,6 +9146,7 @@
   },
   {
     "id": "2027-03-21_udinese_torino",
+    "league": "seriea",
     "matchday": 29,
     "date": "2027-03-21",
     "status": "scheduled",
@@ -8876,6 +9166,7 @@
   },
   {
     "id": "2027-04-04_cagliari_napoli",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -8895,6 +9186,7 @@
   },
   {
     "id": "2027-04-04_como_fiorentina",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -8914,6 +9206,7 @@
   },
   {
     "id": "2027-04-04_frosinone_udinese",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -8933,6 +9226,7 @@
   },
   {
     "id": "2027-04-04_genoa_internazionale",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -8952,6 +9246,7 @@
   },
   {
     "id": "2027-04-04_lecce_lazio",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -8971,6 +9266,7 @@
   },
   {
     "id": "2027-04-04_milan_monza",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -8990,6 +9286,7 @@
   },
   {
     "id": "2027-04-04_roma_bologna",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9009,6 +9306,7 @@
   },
   {
     "id": "2027-04-04_sassuolo_atalanta",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9028,6 +9326,7 @@
   },
   {
     "id": "2027-04-04_torino_juventus",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9047,6 +9346,7 @@
   },
   {
     "id": "2027-04-04_venezia_parma",
+    "league": "seriea",
     "matchday": 30,
     "date": "2027-04-04",
     "status": "scheduled",
@@ -9066,6 +9366,7 @@
   },
   {
     "id": "2027-04-11_bologna_venezia",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9085,6 +9386,7 @@
   },
   {
     "id": "2027-04-11_cagliari_atalanta",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9104,6 +9406,7 @@
   },
   {
     "id": "2027-04-11_fiorentina_milan",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9123,6 +9426,7 @@
   },
   {
     "id": "2027-04-11_frosinone_genoa",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9142,6 +9446,7 @@
   },
   {
     "id": "2027-04-11_internazionale_roma",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9161,6 +9466,7 @@
   },
   {
     "id": "2027-04-11_juventus_lecce",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9180,6 +9486,7 @@
   },
   {
     "id": "2027-04-11_lazio_torino",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9199,6 +9506,7 @@
   },
   {
     "id": "2027-04-11_napoli_sassuolo",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9218,6 +9526,7 @@
   },
   {
     "id": "2027-04-11_parma_como",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9237,6 +9546,7 @@
   },
   {
     "id": "2027-04-11_udinese_monza",
+    "league": "seriea",
     "matchday": 31,
     "date": "2027-04-11",
     "status": "scheduled",
@@ -9256,6 +9566,7 @@
   },
   {
     "id": "2027-04-18_atalanta_udinese",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9275,6 +9586,7 @@
   },
   {
     "id": "2027-04-18_bologna_cagliari",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9294,6 +9606,7 @@
   },
   {
     "id": "2027-04-18_como_frosinone",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9313,6 +9626,7 @@
   },
   {
     "id": "2027-04-18_fiorentina_parma",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9332,6 +9646,7 @@
   },
   {
     "id": "2027-04-18_milan_napoli",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9351,6 +9666,7 @@
   },
   {
     "id": "2027-04-18_monza_internazionale",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9370,6 +9686,7 @@
   },
   {
     "id": "2027-04-18_roma_lazio",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9389,6 +9706,7 @@
   },
   {
     "id": "2027-04-18_sassuolo_lecce",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9408,6 +9726,7 @@
   },
   {
     "id": "2027-04-18_torino_genoa",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9427,6 +9746,7 @@
   },
   {
     "id": "2027-04-18_venezia_juventus",
+    "league": "seriea",
     "matchday": 32,
     "date": "2027-04-18",
     "status": "scheduled",
@@ -9446,6 +9766,7 @@
   },
   {
     "id": "2027-04-25_cagliari_monza",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9465,6 +9786,7 @@
   },
   {
     "id": "2027-04-25_frosinone_roma",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9484,6 +9806,7 @@
   },
   {
     "id": "2027-04-25_genoa_sassuolo",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9503,6 +9826,7 @@
   },
   {
     "id": "2027-04-25_internazionale_bologna",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9522,6 +9846,7 @@
   },
   {
     "id": "2027-04-25_juventus_fiorentina",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9541,6 +9866,7 @@
   },
   {
     "id": "2027-04-25_lazio_como",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9560,6 +9886,7 @@
   },
   {
     "id": "2027-04-25_lecce_milan",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9579,6 +9906,7 @@
   },
   {
     "id": "2027-04-25_napoli_udinese",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9598,6 +9926,7 @@
   },
   {
     "id": "2027-04-25_parma_atalanta",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9617,6 +9946,7 @@
   },
   {
     "id": "2027-04-25_venezia_torino",
+    "league": "seriea",
     "matchday": 33,
     "date": "2027-04-25",
     "status": "scheduled",
@@ -9636,6 +9966,7 @@
   },
   {
     "id": "2027-05-02_atalanta_juventus",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9655,6 +9986,7 @@
   },
   {
     "id": "2027-05-02_bologna_fiorentina",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9674,6 +10006,7 @@
   },
   {
     "id": "2027-05-02_como_internazionale",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9693,6 +10026,7 @@
   },
   {
     "id": "2027-05-02_lecce_cagliari",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9712,6 +10046,7 @@
   },
   {
     "id": "2027-05-02_milan_lazio",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9731,6 +10066,7 @@
   },
   {
     "id": "2027-05-02_monza_venezia",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9750,6 +10086,7 @@
   },
   {
     "id": "2027-05-02_roma_napoli",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9769,6 +10106,7 @@
   },
   {
     "id": "2027-05-02_sassuolo_frosinone",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9788,6 +10126,7 @@
   },
   {
     "id": "2027-05-02_torino_parma",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9807,6 +10146,7 @@
   },
   {
     "id": "2027-05-02_udinese_genoa",
+    "league": "seriea",
     "matchday": 34,
     "date": "2027-05-02",
     "status": "scheduled",
@@ -9826,6 +10166,7 @@
   },
   {
     "id": "2027-05-09_fiorentina_roma",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9845,6 +10186,7 @@
   },
   {
     "id": "2027-05-09_frosinone_atalanta",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9864,6 +10206,7 @@
   },
   {
     "id": "2027-05-09_genoa_cagliari",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9883,6 +10226,7 @@
   },
   {
     "id": "2027-05-09_internazionale_lecce",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9902,6 +10246,7 @@
   },
   {
     "id": "2027-05-09_lazio_sassuolo",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9921,6 +10266,7 @@
   },
   {
     "id": "2027-05-09_napoli_monza",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9940,6 +10286,7 @@
   },
   {
     "id": "2027-05-09_parma_milan",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9959,6 +10306,7 @@
   },
   {
     "id": "2027-05-09_torino_bologna",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9978,6 +10326,7 @@
   },
   {
     "id": "2027-05-09_udinese_juventus",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -9997,6 +10346,7 @@
   },
   {
     "id": "2027-05-09_venezia_como",
+    "league": "seriea",
     "matchday": 35,
     "date": "2027-05-09",
     "status": "scheduled",
@@ -10016,6 +10366,7 @@
   },
   {
     "id": "2027-05-16_bologna_frosinone",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10035,6 +10386,7 @@
   },
   {
     "id": "2027-05-16_cagliari_torino",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10054,6 +10406,7 @@
   },
   {
     "id": "2027-05-16_como_atalanta",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10073,6 +10426,7 @@
   },
   {
     "id": "2027-05-16_juventus_internazionale",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10092,6 +10446,7 @@
   },
   {
     "id": "2027-05-16_lazio_udinese",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10111,6 +10466,7 @@
   },
   {
     "id": "2027-05-16_lecce_fiorentina",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10130,6 +10486,7 @@
   },
   {
     "id": "2027-05-16_milan_roma",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10149,6 +10506,7 @@
   },
   {
     "id": "2027-05-16_monza_parma",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10168,6 +10526,7 @@
   },
   {
     "id": "2027-05-16_napoli_genoa",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10187,6 +10546,7 @@
   },
   {
     "id": "2027-05-16_sassuolo_venezia",
+    "league": "seriea",
     "matchday": 36,
     "date": "2027-05-16",
     "status": "scheduled",
@@ -10206,6 +10566,7 @@
   },
   {
     "id": "2027-05-23_atalanta_lecce",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10225,6 +10586,7 @@
   },
   {
     "id": "2027-05-23_fiorentina_monza",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10244,6 +10606,7 @@
   },
   {
     "id": "2027-05-23_frosinone_cagliari",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10263,6 +10626,7 @@
   },
   {
     "id": "2027-05-23_genoa_bologna",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10282,6 +10646,7 @@
   },
   {
     "id": "2027-05-23_internazionale_lazio",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10301,6 +10666,7 @@
   },
   {
     "id": "2027-05-23_parma_juventus",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10320,6 +10686,7 @@
   },
   {
     "id": "2027-05-23_roma_como",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10339,6 +10706,7 @@
   },
   {
     "id": "2027-05-23_torino_napoli",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10358,6 +10726,7 @@
   },
   {
     "id": "2027-05-23_udinese_sassuolo",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10377,6 +10746,7 @@
   },
   {
     "id": "2027-05-23_venezia_milan",
+    "league": "seriea",
     "matchday": 37,
     "date": "2027-05-23",
     "status": "scheduled",
@@ -10396,6 +10766,7 @@
   },
   {
     "id": "2027-05-30_bologna_parma",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10415,6 +10786,7 @@
   },
   {
     "id": "2027-05-30_cagliari_roma",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10434,6 +10806,7 @@
   },
   {
     "id": "2027-05-30_como_genoa",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10453,6 +10826,7 @@
   },
   {
     "id": "2027-05-30_juventus_frosinone",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10472,6 +10846,7 @@
   },
   {
     "id": "2027-05-30_lazio_fiorentina",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10491,6 +10866,7 @@
   },
   {
     "id": "2027-05-30_lecce_venezia",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10510,6 +10886,7 @@
   },
   {
     "id": "2027-05-30_milan_udinese",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10529,6 +10906,7 @@
   },
   {
     "id": "2027-05-30_monza_torino",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10548,6 +10926,7 @@
   },
   {
     "id": "2027-05-30_napoli_atalanta",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",
@@ -10567,6 +10946,7 @@
   },
   {
     "id": "2027-05-30_sassuolo_internazionale",
+    "league": "seriea",
     "matchday": 38,
     "date": "2027-05-30",
     "status": "scheduled",

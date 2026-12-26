@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-08-28_fc_bayern_munchen_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-28",
     "status": "finished",
@@ -69,6 +70,7 @@
   },
   {
     "id": "2026-08-29_1_fc_koln_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-29",
     "status": "finished",
@@ -129,6 +131,7 @@
   },
   {
     "id": "2026-08-29_1_fc_union_berlin_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-29",
     "status": "finished",
@@ -197,6 +200,7 @@
   },
   {
     "id": "2026-08-29_1_fsv_mainz_05_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-29",
     "status": "finished",
@@ -216,6 +220,7 @@
   },
   {
     "id": "2026-08-29_borussia_dortmund_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-29",
     "status": "finished",
@@ -252,6 +257,7 @@
   },
   {
     "id": "2026-08-29_rb_leipzig_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-29",
     "status": "finished",
@@ -296,6 +302,7 @@
   },
   {
     "id": "2026-08-29_sv_07_elversberg_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-29",
     "status": "finished",
@@ -356,6 +363,7 @@
   },
   {
     "id": "2026-08-30_fc_augsburg_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-30",
     "status": "finished",
@@ -400,6 +408,7 @@
   },
   {
     "id": "2026-08-30_sc_freiburg_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 1,
     "date": "2026-08-30",
     "status": "finished",
@@ -460,6 +469,7 @@
   },
   {
     "id": "2026-09-04_vfb_stuttgart_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-04",
     "status": "finished",
@@ -520,6 +530,7 @@
   },
   {
     "id": "2026-09-05_bayer_04_leverkusen_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-05",
     "status": "finished",
@@ -572,6 +583,7 @@
   },
   {
     "id": "2026-09-05_borussia_monchengladbach_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-05",
     "status": "finished",
@@ -648,6 +660,7 @@
   },
   {
     "id": "2026-09-05_fc_schalke_04_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-05",
     "status": "finished",
@@ -667,6 +680,7 @@
   },
   {
     "id": "2026-09-05_sc_paderborn_07_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-05",
     "status": "finished",
@@ -695,6 +709,7 @@
   },
   {
     "id": "2026-09-05_sv_werder_bremen_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-05",
     "status": "finished",
@@ -747,6 +762,7 @@
   },
   {
     "id": "2026-09-05_tsg_hoffenheim_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-05",
     "status": "finished",
@@ -807,6 +823,7 @@
   },
   {
     "id": "2026-09-06_eintracht_frankfurt_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-06",
     "status": "finished",
@@ -867,6 +884,7 @@
   },
   {
     "id": "2026-09-06_hamburger_sv_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 2,
     "date": "2026-09-06",
     "status": "finished",
@@ -927,6 +945,7 @@
   },
   {
     "id": "2026-09-11_1_fc_union_berlin_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-11",
     "status": "finished",
@@ -979,6 +998,7 @@
   },
   {
     "id": "2026-09-12_1_fc_koln_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-12",
     "status": "finished",
@@ -1015,6 +1035,7 @@
   },
   {
     "id": "2026-09-12_1_fsv_mainz_05_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-12",
     "status": "finished",
@@ -1067,6 +1088,7 @@
   },
   {
     "id": "2026-09-12_borussia_dortmund_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-12",
     "status": "finished",
@@ -1111,6 +1133,7 @@
   },
   {
     "id": "2026-09-12_fc_augsburg_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-12",
     "status": "finished",
@@ -1163,6 +1186,7 @@
   },
   {
     "id": "2026-09-12_sc_freiburg_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-12",
     "status": "finished",
@@ -1223,6 +1247,7 @@
   },
   {
     "id": "2026-09-12_tsg_hoffenheim_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-12",
     "status": "finished",
@@ -1267,6 +1292,7 @@
   },
   {
     "id": "2026-09-13_rb_leipzig_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-13",
     "status": "finished",
@@ -1327,6 +1353,7 @@
   },
   {
     "id": "2026-09-13_sv_07_elversberg_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 3,
     "date": "2026-09-13",
     "status": "finished",
@@ -1371,6 +1398,7 @@
   },
   {
     "id": "2026-09-18_fc_bayern_munchen_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-18",
     "status": "finished",
@@ -1447,6 +1475,7 @@
   },
   {
     "id": "2026-09-19_borussia_monchengladbach_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-19",
     "status": "finished",
@@ -1523,6 +1552,7 @@
   },
   {
     "id": "2026-09-19_eintracht_frankfurt_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-19",
     "status": "finished",
@@ -1575,6 +1605,7 @@
   },
   {
     "id": "2026-09-19_hamburger_sv_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-19",
     "status": "finished",
@@ -1619,6 +1650,7 @@
   },
   {
     "id": "2026-09-19_sv_werder_bremen_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-19",
     "status": "finished",
@@ -1679,6 +1711,7 @@
   },
   {
     "id": "2026-09-19_vfb_stuttgart_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-19",
     "status": "finished",
@@ -1707,6 +1740,7 @@
   },
   {
     "id": "2026-09-20_bayer_04_leverkusen_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-20",
     "status": "finished",
@@ -1743,6 +1777,7 @@
   },
   {
     "id": "2026-09-20_fc_schalke_04_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-20",
     "status": "finished",
@@ -1762,6 +1797,7 @@
   },
   {
     "id": "2026-09-20_sc_paderborn_07_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 4,
     "date": "2026-09-20",
     "status": "finished",
@@ -1814,6 +1850,7 @@
   },
   {
     "id": "2026-10-09_borussia_dortmund_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-09",
     "status": "finished",
@@ -1866,6 +1903,7 @@
   },
   {
     "id": "2026-10-10_1_fc_union_berlin_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-10",
     "status": "finished",
@@ -1894,6 +1932,7 @@
   },
   {
     "id": "2026-10-10_1_fsv_mainz_05_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-10",
     "status": "finished",
@@ -1970,6 +2009,7 @@
   },
   {
     "id": "2026-10-10_fc_augsburg_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-10",
     "status": "finished",
@@ -2022,6 +2062,7 @@
   },
   {
     "id": "2026-10-10_rb_leipzig_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-10",
     "status": "finished",
@@ -2090,6 +2131,7 @@
   },
   {
     "id": "2026-10-10_sc_paderborn_07_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-10",
     "status": "finished",
@@ -2126,6 +2168,7 @@
   },
   {
     "id": "2026-10-10_tsg_hoffenheim_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-10",
     "status": "finished",
@@ -2186,6 +2229,7 @@
   },
   {
     "id": "2026-10-11_1_fc_koln_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-11",
     "status": "finished",
@@ -2230,6 +2274,7 @@
   },
   {
     "id": "2026-10-11_sc_freiburg_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 5,
     "date": "2026-10-11",
     "status": "finished",
@@ -2274,6 +2319,7 @@
   },
   {
     "id": "2026-10-16_eintracht_frankfurt_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-16",
     "status": "finished",
@@ -2302,6 +2348,7 @@
   },
   {
     "id": "2026-10-17_1_fc_union_berlin_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-17",
     "status": "finished",
@@ -2321,6 +2368,7 @@
   },
   {
     "id": "2026-10-17_fc_bayern_munchen_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-17",
     "status": "finished",
@@ -2397,6 +2445,7 @@
   },
   {
     "id": "2026-10-17_fc_schalke_04_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-17",
     "status": "finished",
@@ -2425,6 +2474,7 @@
   },
   {
     "id": "2026-10-17_hamburger_sv_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-17",
     "status": "finished",
@@ -2453,6 +2503,7 @@
   },
   {
     "id": "2026-10-17_sv_07_elversberg_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-17",
     "status": "finished",
@@ -2529,6 +2580,7 @@
   },
   {
     "id": "2026-10-17_sv_werder_bremen_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-17",
     "status": "finished",
@@ -2581,6 +2633,7 @@
   },
   {
     "id": "2026-10-18_bayer_04_leverkusen_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-18",
     "status": "finished",
@@ -2625,6 +2678,7 @@
   },
   {
     "id": "2026-10-18_borussia_monchengladbach_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 6,
     "date": "2026-10-18",
     "status": "finished",
@@ -2669,6 +2723,7 @@
   },
   {
     "id": "2026-10-23_vfb_stuttgart_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-23",
     "status": "finished",
@@ -2729,6 +2784,7 @@
   },
   {
     "id": "2026-10-24_1_fc_koln_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-24",
     "status": "finished",
@@ -2748,6 +2804,7 @@
   },
   {
     "id": "2026-10-24_1_fsv_mainz_05_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-24",
     "status": "finished",
@@ -2808,6 +2865,7 @@
   },
   {
     "id": "2026-10-24_borussia_dortmund_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-24",
     "status": "finished",
@@ -2836,6 +2894,7 @@
   },
   {
     "id": "2026-10-24_fc_augsburg_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-24",
     "status": "finished",
@@ -2872,6 +2931,7 @@
   },
   {
     "id": "2026-10-24_rb_leipzig_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-24",
     "status": "finished",
@@ -2924,6 +2984,7 @@
   },
   {
     "id": "2026-10-24_sc_paderborn_07_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-24",
     "status": "finished",
@@ -2952,6 +3013,7 @@
   },
   {
     "id": "2026-10-25_sc_freiburg_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-25",
     "status": "finished",
@@ -3004,6 +3066,7 @@
   },
   {
     "id": "2026-10-25_tsg_hoffenheim_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 7,
     "date": "2026-10-25",
     "status": "finished",
@@ -3048,6 +3111,7 @@
   },
   {
     "id": "2026-10-30_sv_07_elversberg_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-10-30",
     "status": "finished",
@@ -3108,6 +3172,7 @@
   },
   {
     "id": "2026-10-31_bayer_04_leverkusen_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-10-31",
     "status": "finished",
@@ -3176,6 +3241,7 @@
   },
   {
     "id": "2026-10-31_borussia_monchengladbach_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-10-31",
     "status": "finished",
@@ -3195,6 +3261,7 @@
   },
   {
     "id": "2026-10-31_fc_augsburg_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-10-31",
     "status": "finished",
@@ -3239,6 +3306,7 @@
   },
   {
     "id": "2026-10-31_fc_bayern_munchen_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-10-31",
     "status": "finished",
@@ -3291,6 +3359,7 @@
   },
   {
     "id": "2026-10-31_fc_schalke_04_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-10-31",
     "status": "finished",
@@ -3327,6 +3396,7 @@
   },
   {
     "id": "2026-10-31_sv_werder_bremen_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-10-31",
     "status": "finished",
@@ -3363,6 +3433,7 @@
   },
   {
     "id": "2026-11-01_1_fc_union_berlin_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-11-01",
     "status": "finished",
@@ -3399,6 +3470,7 @@
   },
   {
     "id": "2026-11-01_eintracht_frankfurt_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 8,
     "date": "2026-11-01",
     "status": "finished",
@@ -3451,6 +3523,7 @@
   },
   {
     "id": "2026-11-06_hamburger_sv_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-06",
     "status": "finished",
@@ -3503,6 +3576,7 @@
   },
   {
     "id": "2026-11-07_1_fsv_mainz_05_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-07",
     "status": "finished",
@@ -3547,6 +3621,7 @@
   },
   {
     "id": "2026-11-07_borussia_dortmund_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-07",
     "status": "finished",
@@ -3591,6 +3666,7 @@
   },
   {
     "id": "2026-11-07_rb_leipzig_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-07",
     "status": "finished",
@@ -3667,6 +3743,7 @@
   },
   {
     "id": "2026-11-07_sc_paderborn_07_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-07",
     "status": "finished",
@@ -3719,6 +3796,7 @@
   },
   {
     "id": "2026-11-07_vfb_stuttgart_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-07",
     "status": "finished",
@@ -3747,6 +3825,7 @@
   },
   {
     "id": "2026-11-08_1_fc_koln_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-08",
     "status": "finished",
@@ -3791,6 +3870,7 @@
   },
   {
     "id": "2026-11-08_sc_freiburg_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-08",
     "status": "finished",
@@ -3827,6 +3907,7 @@
   },
   {
     "id": "2026-11-08_tsg_hoffenheim_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 9,
     "date": "2026-11-08",
     "status": "finished",
@@ -3871,6 +3952,7 @@
   },
   {
     "id": "2026-11-20_fc_bayern_munchen_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-20",
     "status": "finished",
@@ -3907,6 +3989,7 @@
   },
   {
     "id": "2026-11-21_1_fc_union_berlin_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-21",
     "status": "finished",
@@ -3975,6 +4058,7 @@
   },
   {
     "id": "2026-11-21_bayer_04_leverkusen_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-21",
     "status": "finished",
@@ -4027,6 +4111,7 @@
   },
   {
     "id": "2026-11-21_borussia_monchengladbach_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-21",
     "status": "finished",
@@ -4055,6 +4140,7 @@
   },
   {
     "id": "2026-11-21_eintracht_frankfurt_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-21",
     "status": "finished",
@@ -4083,6 +4169,7 @@
   },
   {
     "id": "2026-11-21_fc_schalke_04_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-21",
     "status": "finished",
@@ -4102,6 +4189,7 @@
   },
   {
     "id": "2026-11-21_sv_07_elversberg_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-21",
     "status": "finished",
@@ -4130,6 +4218,7 @@
   },
   {
     "id": "2026-11-22_fc_augsburg_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-22",
     "status": "finished",
@@ -4182,6 +4271,7 @@
   },
   {
     "id": "2026-11-22_sv_werder_bremen_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 10,
     "date": "2026-11-22",
     "status": "finished",
@@ -4234,6 +4324,7 @@
   },
   {
     "id": "2026-11-27_sv_werder_bremen_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-27",
     "status": "finished",
@@ -4302,6 +4393,7 @@
   },
   {
     "id": "2026-11-28_1_fc_koln_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-28",
     "status": "finished",
@@ -4362,6 +4454,7 @@
   },
   {
     "id": "2026-11-28_1_fsv_mainz_05_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-28",
     "status": "finished",
@@ -4406,6 +4499,7 @@
   },
   {
     "id": "2026-11-28_hamburger_sv_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-28",
     "status": "finished",
@@ -4425,6 +4519,7 @@
   },
   {
     "id": "2026-11-28_sc_paderborn_07_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-28",
     "status": "finished",
@@ -4517,6 +4612,7 @@
   },
   {
     "id": "2026-11-28_vfb_stuttgart_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-28",
     "status": "finished",
@@ -4569,6 +4665,7 @@
   },
   {
     "id": "2026-11-29_borussia_dortmund_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-29",
     "status": "finished",
@@ -4613,6 +4710,7 @@
   },
   {
     "id": "2026-11-29_sc_freiburg_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-29",
     "status": "finished",
@@ -4665,6 +4763,7 @@
   },
   {
     "id": "2026-11-29_tsg_hoffenheim_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 11,
     "date": "2026-11-29",
     "status": "finished",
@@ -4717,6 +4816,7 @@
   },
   {
     "id": "2026-12-04_fc_bayern_munchen_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-04",
     "status": "finished",
@@ -4745,6 +4845,7 @@
   },
   {
     "id": "2026-12-05_1_fc_union_berlin_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-05",
     "status": "finished",
@@ -4789,6 +4890,7 @@
   },
   {
     "id": "2026-12-05_bayer_04_leverkusen_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-05",
     "status": "finished",
@@ -4841,6 +4943,7 @@
   },
   {
     "id": "2026-12-05_eintracht_frankfurt_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-05",
     "status": "finished",
@@ -4885,6 +4988,7 @@
   },
   {
     "id": "2026-12-05_fc_augsburg_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-05",
     "status": "finished",
@@ -4921,6 +5025,7 @@
   },
   {
     "id": "2026-12-05_rb_leipzig_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-05",
     "status": "finished",
@@ -4973,6 +5078,7 @@
   },
   {
     "id": "2026-12-05_sc_freiburg_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-05",
     "status": "finished",
@@ -5009,6 +5115,7 @@
   },
   {
     "id": "2026-12-06_fc_schalke_04_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-06",
     "status": "finished",
@@ -5037,6 +5144,7 @@
   },
   {
     "id": "2026-12-06_sv_07_elversberg_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 12,
     "date": "2026-12-06",
     "status": "finished",
@@ -5113,6 +5221,7 @@
   },
   {
     "id": "2026-12-11_hamburger_sv_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-11",
     "status": "finished",
@@ -5165,6 +5274,7 @@
   },
   {
     "id": "2026-12-12_1_fc_koln_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-12",
     "status": "finished",
@@ -5225,6 +5335,7 @@
   },
   {
     "id": "2026-12-12_borussia_dortmund_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-12",
     "status": "finished",
@@ -5293,6 +5404,7 @@
   },
   {
     "id": "2026-12-12_borussia_monchengladbach_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-12",
     "status": "finished",
@@ -5345,6 +5457,7 @@
   },
   {
     "id": "2026-12-12_sc_paderborn_07_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-12",
     "status": "finished",
@@ -5405,6 +5518,7 @@
   },
   {
     "id": "2026-12-12_vfb_stuttgart_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-12",
     "status": "finished",
@@ -5449,6 +5563,7 @@
   },
   {
     "id": "2026-12-13_1_fsv_mainz_05_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-13",
     "status": "finished",
@@ -5509,6 +5624,7 @@
   },
   {
     "id": "2026-12-13_sv_werder_bremen_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-13",
     "status": "finished",
@@ -5553,6 +5669,7 @@
   },
   {
     "id": "2026-12-13_tsg_hoffenheim_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 13,
     "date": "2026-12-13",
     "status": "finished",
@@ -5605,6 +5722,7 @@
   },
   {
     "id": "2026-12-18_fc_bayern_munchen_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-18",
     "status": "finished",
@@ -5641,6 +5759,7 @@
   },
   {
     "id": "2026-12-19_1_fsv_mainz_05_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-19",
     "status": "finished",
@@ -5693,6 +5812,7 @@
   },
   {
     "id": "2026-12-19_bayer_04_leverkusen_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-19",
     "status": "finished",
@@ -5753,6 +5873,7 @@
   },
   {
     "id": "2026-12-19_fc_augsburg_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-19",
     "status": "finished",
@@ -5813,6 +5934,7 @@
   },
   {
     "id": "2026-12-19_rb_leipzig_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-19",
     "status": "finished",
@@ -5849,6 +5971,7 @@
   },
   {
     "id": "2026-12-19_sv_07_elversberg_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-19",
     "status": "finished",
@@ -5885,6 +6008,7 @@
   },
   {
     "id": "2026-12-20_1_fc_union_berlin_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-20",
     "status": "finished",
@@ -5953,6 +6077,7 @@
   },
   {
     "id": "2026-12-20_fc_schalke_04_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-20",
     "status": "finished",
@@ -5997,6 +6122,7 @@
   },
   {
     "id": "2026-12-20_sc_freiburg_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 14,
     "date": "2026-12-20",
     "status": "finished",
@@ -6041,6 +6167,7 @@
   },
   {
     "id": "2027-01-08_borussia_dortmund_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-08",
     "status": "scheduled",
@@ -6060,6 +6187,7 @@
   },
   {
     "id": "2027-01-09_1_fc_koln_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6079,6 +6207,7 @@
   },
   {
     "id": "2027-01-09_borussia_monchengladbach_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6098,6 +6227,7 @@
   },
   {
     "id": "2027-01-09_eintracht_frankfurt_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6117,6 +6247,7 @@
   },
   {
     "id": "2027-01-09_sc_paderborn_07_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6136,6 +6267,7 @@
   },
   {
     "id": "2027-01-09_tsg_hoffenheim_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6155,6 +6287,7 @@
   },
   {
     "id": "2027-01-09_vfb_stuttgart_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-09",
     "status": "scheduled",
@@ -6174,6 +6307,7 @@
   },
   {
     "id": "2027-01-10_hamburger_sv_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -6193,6 +6327,7 @@
   },
   {
     "id": "2027-01-10_sv_werder_bremen_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 15,
     "date": "2027-01-10",
     "status": "scheduled",
@@ -6212,6 +6347,7 @@
   },
   {
     "id": "2027-01-12_1_fc_koln_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-12",
     "status": "scheduled",
@@ -6231,6 +6367,7 @@
   },
   {
     "id": "2027-01-12_1_fsv_mainz_05_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-12",
     "status": "scheduled",
@@ -6250,6 +6387,7 @@
   },
   {
     "id": "2027-01-12_fc_augsburg_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-12",
     "status": "scheduled",
@@ -6269,6 +6407,7 @@
   },
   {
     "id": "2027-01-12_rb_leipzig_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-12",
     "status": "scheduled",
@@ -6288,6 +6427,7 @@
   },
   {
     "id": "2027-01-13_1_fc_union_berlin_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-13",
     "status": "scheduled",
@@ -6307,6 +6447,7 @@
   },
   {
     "id": "2027-01-13_fc_bayern_munchen_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-13",
     "status": "scheduled",
@@ -6326,6 +6467,7 @@
   },
   {
     "id": "2027-01-13_sc_freiburg_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-13",
     "status": "scheduled",
@@ -6345,6 +6487,7 @@
   },
   {
     "id": "2027-01-13_sv_07_elversberg_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-13",
     "status": "scheduled",
@@ -6364,6 +6507,7 @@
   },
   {
     "id": "2027-01-14_fc_schalke_04_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 16,
     "date": "2027-01-14",
     "status": "scheduled",
@@ -6383,6 +6527,7 @@
   },
   {
     "id": "2027-01-15_vfb_stuttgart_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-15",
     "status": "scheduled",
@@ -6402,6 +6547,7 @@
   },
   {
     "id": "2027-01-16_borussia_dortmund_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -6421,6 +6567,7 @@
   },
   {
     "id": "2027-01-16_borussia_monchengladbach_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -6440,6 +6587,7 @@
   },
   {
     "id": "2027-01-16_eintracht_frankfurt_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -6459,6 +6607,7 @@
   },
   {
     "id": "2027-01-16_hamburger_sv_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -6478,6 +6627,7 @@
   },
   {
     "id": "2027-01-16_sc_paderborn_07_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -6497,6 +6647,7 @@
   },
   {
     "id": "2027-01-16_tsg_hoffenheim_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-16",
     "status": "scheduled",
@@ -6516,6 +6667,7 @@
   },
   {
     "id": "2027-01-17_bayer_04_leverkusen_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -6535,6 +6687,7 @@
   },
   {
     "id": "2027-01-17_sv_werder_bremen_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 17,
     "date": "2027-01-17",
     "status": "scheduled",
@@ -6554,6 +6707,7 @@
   },
   {
     "id": "2027-01-22_sv_werder_bremen_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-22",
     "status": "scheduled",
@@ -6573,6 +6727,7 @@
   },
   {
     "id": "2027-01-23_borussia_monchengladbach_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -6592,6 +6747,7 @@
   },
   {
     "id": "2027-01-23_fc_schalke_04_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -6611,6 +6767,7 @@
   },
   {
     "id": "2027-01-23_hamburger_sv_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -6630,6 +6787,7 @@
   },
   {
     "id": "2027-01-23_sc_paderborn_07_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -6649,6 +6807,7 @@
   },
   {
     "id": "2027-01-23_vfb_stuttgart_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-23",
     "status": "scheduled",
@@ -6668,6 +6827,7 @@
   },
   {
     "id": "2027-01-24_bayer_04_leverkusen_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -6687,6 +6847,7 @@
   },
   {
     "id": "2027-01-24_eintracht_frankfurt_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -6706,6 +6867,7 @@
   },
   {
     "id": "2027-01-24_tsg_hoffenheim_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 18,
     "date": "2027-01-24",
     "status": "scheduled",
@@ -6725,6 +6887,7 @@
   },
   {
     "id": "2027-01-29_fc_augsburg_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-29",
     "status": "scheduled",
@@ -6744,6 +6907,7 @@
   },
   {
     "id": "2027-01-30_1_fsv_mainz_05_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-30",
     "status": "scheduled",
@@ -6763,6 +6927,7 @@
   },
   {
     "id": "2027-01-30_fc_bayern_munchen_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-30",
     "status": "scheduled",
@@ -6782,6 +6947,7 @@
   },
   {
     "id": "2027-01-30_rb_leipzig_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-30",
     "status": "scheduled",
@@ -6801,6 +6967,7 @@
   },
   {
     "id": "2027-01-30_sc_freiburg_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-30",
     "status": "scheduled",
@@ -6820,6 +6987,7 @@
   },
   {
     "id": "2027-01-30_sv_07_elversberg_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-30",
     "status": "scheduled",
@@ -6839,6 +7007,7 @@
   },
   {
     "id": "2027-01-31_1_fc_koln_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -6858,6 +7027,7 @@
   },
   {
     "id": "2027-01-31_1_fc_union_berlin_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -6877,6 +7047,7 @@
   },
   {
     "id": "2027-01-31_borussia_dortmund_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 19,
     "date": "2027-01-31",
     "status": "scheduled",
@@ -6896,6 +7067,7 @@
   },
   {
     "id": "2027-02-05_sv_werder_bremen_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-05",
     "status": "scheduled",
@@ -6915,6 +7087,7 @@
   },
   {
     "id": "2027-02-06_bayer_04_leverkusen_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-06",
     "status": "scheduled",
@@ -6934,6 +7107,7 @@
   },
   {
     "id": "2027-02-06_borussia_monchengladbach_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-06",
     "status": "scheduled",
@@ -6953,6 +7127,7 @@
   },
   {
     "id": "2027-02-06_eintracht_frankfurt_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-06",
     "status": "scheduled",
@@ -6972,6 +7147,7 @@
   },
   {
     "id": "2027-02-06_fc_schalke_04_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-06",
     "status": "scheduled",
@@ -6991,6 +7167,7 @@
   },
   {
     "id": "2027-02-06_hamburger_sv_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-06",
     "status": "scheduled",
@@ -7010,6 +7187,7 @@
   },
   {
     "id": "2027-02-06_vfb_stuttgart_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-06",
     "status": "scheduled",
@@ -7029,6 +7207,7 @@
   },
   {
     "id": "2027-02-07_fc_bayern_munchen_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7048,6 +7227,7 @@
   },
   {
     "id": "2027-02-07_sc_paderborn_07_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 20,
     "date": "2027-02-07",
     "status": "scheduled",
@@ -7067,6 +7247,7 @@
   },
   {
     "id": "2027-02-12_sv_07_elversberg_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-12",
     "status": "scheduled",
@@ -7086,6 +7267,7 @@
   },
   {
     "id": "2027-02-13_1_fc_koln_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-13",
     "status": "scheduled",
@@ -7105,6 +7287,7 @@
   },
   {
     "id": "2027-02-13_1_fc_union_berlin_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-13",
     "status": "scheduled",
@@ -7124,6 +7307,7 @@
   },
   {
     "id": "2027-02-13_1_fsv_mainz_05_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-13",
     "status": "scheduled",
@@ -7143,6 +7327,7 @@
   },
   {
     "id": "2027-02-13_borussia_dortmund_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-13",
     "status": "scheduled",
@@ -7162,6 +7347,7 @@
   },
   {
     "id": "2027-02-13_rb_leipzig_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-13",
     "status": "scheduled",
@@ -7181,6 +7367,7 @@
   },
   {
     "id": "2027-02-13_tsg_hoffenheim_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-13",
     "status": "scheduled",
@@ -7200,6 +7387,7 @@
   },
   {
     "id": "2027-02-14_fc_augsburg_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7219,6 +7407,7 @@
   },
   {
     "id": "2027-02-14_sc_freiburg_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 21,
     "date": "2027-02-14",
     "status": "scheduled",
@@ -7238,6 +7427,7 @@
   },
   {
     "id": "2027-02-19_fc_schalke_04_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-19",
     "status": "scheduled",
@@ -7257,6 +7447,7 @@
   },
   {
     "id": "2027-02-20_eintracht_frankfurt_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-20",
     "status": "scheduled",
@@ -7276,6 +7467,7 @@
   },
   {
     "id": "2027-02-20_fc_bayern_munchen_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-20",
     "status": "scheduled",
@@ -7295,6 +7487,7 @@
   },
   {
     "id": "2027-02-20_sv_07_elversberg_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-20",
     "status": "scheduled",
@@ -7314,6 +7507,7 @@
   },
   {
     "id": "2027-02-20_sv_werder_bremen_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-20",
     "status": "scheduled",
@@ -7333,6 +7527,7 @@
   },
   {
     "id": "2027-02-20_vfb_stuttgart_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-20",
     "status": "scheduled",
@@ -7352,6 +7547,7 @@
   },
   {
     "id": "2027-02-21_bayer_04_leverkusen_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -7371,6 +7567,7 @@
   },
   {
     "id": "2027-02-21_borussia_monchengladbach_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -7390,6 +7587,7 @@
   },
   {
     "id": "2027-02-21_hamburger_sv_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 22,
     "date": "2027-02-21",
     "status": "scheduled",
@@ -7409,6 +7607,7 @@
   },
   {
     "id": "2027-02-27_1_fc_koln_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7428,6 +7627,7 @@
   },
   {
     "id": "2027-02-27_1_fsv_mainz_05_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7447,6 +7647,7 @@
   },
   {
     "id": "2027-02-27_borussia_dortmund_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7466,6 +7667,7 @@
   },
   {
     "id": "2027-02-27_fc_augsburg_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7485,6 +7687,7 @@
   },
   {
     "id": "2027-02-27_rb_leipzig_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7504,6 +7707,7 @@
   },
   {
     "id": "2027-02-27_sc_freiburg_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7523,6 +7727,7 @@
   },
   {
     "id": "2027-02-27_sc_paderborn_07_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7542,6 +7747,7 @@
   },
   {
     "id": "2027-02-27_tsg_hoffenheim_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7561,6 +7767,7 @@
   },
   {
     "id": "2027-02-27_vfb_stuttgart_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 23,
     "date": "2027-02-27",
     "status": "scheduled",
@@ -7580,6 +7787,7 @@
   },
   {
     "id": "2027-03-02_1_fc_union_berlin_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7599,6 +7807,7 @@
   },
   {
     "id": "2027-03-02_bayer_04_leverkusen_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7618,6 +7827,7 @@
   },
   {
     "id": "2027-03-02_borussia_monchengladbach_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7637,6 +7847,7 @@
   },
   {
     "id": "2027-03-02_eintracht_frankfurt_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7656,6 +7867,7 @@
   },
   {
     "id": "2027-03-02_fc_bayern_munchen_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7675,6 +7887,7 @@
   },
   {
     "id": "2027-03-02_fc_schalke_04_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7694,6 +7907,7 @@
   },
   {
     "id": "2027-03-02_hamburger_sv_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7713,6 +7927,7 @@
   },
   {
     "id": "2027-03-02_sv_07_elversberg_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7732,6 +7947,7 @@
   },
   {
     "id": "2027-03-02_sv_werder_bremen_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 24,
     "date": "2027-03-02",
     "status": "scheduled",
@@ -7751,6 +7967,7 @@
   },
   {
     "id": "2027-03-06_1_fc_koln_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7770,6 +7987,7 @@
   },
   {
     "id": "2027-03-06_1_fsv_mainz_05_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7789,6 +8007,7 @@
   },
   {
     "id": "2027-03-06_borussia_dortmund_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7808,6 +8027,7 @@
   },
   {
     "id": "2027-03-06_hamburger_sv_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7827,6 +8047,7 @@
   },
   {
     "id": "2027-03-06_rb_leipzig_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7846,6 +8067,7 @@
   },
   {
     "id": "2027-03-06_sc_freiburg_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7865,6 +8087,7 @@
   },
   {
     "id": "2027-03-06_sc_paderborn_07_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7884,6 +8107,7 @@
   },
   {
     "id": "2027-03-06_tsg_hoffenheim_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7903,6 +8127,7 @@
   },
   {
     "id": "2027-03-06_vfb_stuttgart_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 25,
     "date": "2027-03-06",
     "status": "scheduled",
@@ -7922,6 +8147,7 @@
   },
   {
     "id": "2027-03-13_1_fc_union_berlin_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -7941,6 +8167,7 @@
   },
   {
     "id": "2027-03-13_bayer_04_leverkusen_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -7960,6 +8187,7 @@
   },
   {
     "id": "2027-03-13_borussia_monchengladbach_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -7979,6 +8207,7 @@
   },
   {
     "id": "2027-03-13_eintracht_frankfurt_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -7998,6 +8227,7 @@
   },
   {
     "id": "2027-03-13_fc_augsburg_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -8017,6 +8247,7 @@
   },
   {
     "id": "2027-03-13_fc_bayern_munchen_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -8036,6 +8267,7 @@
   },
   {
     "id": "2027-03-13_fc_schalke_04_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -8055,6 +8287,7 @@
   },
   {
     "id": "2027-03-13_sv_07_elversberg_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -8074,6 +8307,7 @@
   },
   {
     "id": "2027-03-13_sv_werder_bremen_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 26,
     "date": "2027-03-13",
     "status": "scheduled",
@@ -8093,6 +8327,7 @@
   },
   {
     "id": "2027-03-20_1_fc_koln_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8112,6 +8347,7 @@
   },
   {
     "id": "2027-03-20_1_fsv_mainz_05_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8131,6 +8367,7 @@
   },
   {
     "id": "2027-03-20_borussia_dortmund_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8150,6 +8387,7 @@
   },
   {
     "id": "2027-03-20_hamburger_sv_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8169,6 +8407,7 @@
   },
   {
     "id": "2027-03-20_rb_leipzig_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8188,6 +8427,7 @@
   },
   {
     "id": "2027-03-20_sc_freiburg_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8207,6 +8447,7 @@
   },
   {
     "id": "2027-03-20_sc_paderborn_07_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8226,6 +8467,7 @@
   },
   {
     "id": "2027-03-20_tsg_hoffenheim_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8245,6 +8487,7 @@
   },
   {
     "id": "2027-03-20_vfb_stuttgart_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 27,
     "date": "2027-03-20",
     "status": "scheduled",
@@ -8264,6 +8507,7 @@
   },
   {
     "id": "2027-04-03_1_fc_union_berlin_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8283,6 +8527,7 @@
   },
   {
     "id": "2027-04-03_bayer_04_leverkusen_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8302,6 +8547,7 @@
   },
   {
     "id": "2027-04-03_borussia_monchengladbach_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8321,6 +8567,7 @@
   },
   {
     "id": "2027-04-03_eintracht_frankfurt_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8340,6 +8587,7 @@
   },
   {
     "id": "2027-04-03_fc_augsburg_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8359,6 +8607,7 @@
   },
   {
     "id": "2027-04-03_fc_bayern_munchen_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8378,6 +8627,7 @@
   },
   {
     "id": "2027-04-03_fc_schalke_04_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8397,6 +8647,7 @@
   },
   {
     "id": "2027-04-03_rb_leipzig_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8416,6 +8667,7 @@
   },
   {
     "id": "2027-04-03_sv_07_elversberg_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 28,
     "date": "2027-04-03",
     "status": "scheduled",
@@ -8435,6 +8687,7 @@
   },
   {
     "id": "2027-04-10_1_fc_koln_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8454,6 +8707,7 @@
   },
   {
     "id": "2027-04-10_1_fsv_mainz_05_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8473,6 +8727,7 @@
   },
   {
     "id": "2027-04-10_borussia_dortmund_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8492,6 +8747,7 @@
   },
   {
     "id": "2027-04-10_borussia_monchengladbach_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8511,6 +8767,7 @@
   },
   {
     "id": "2027-04-10_hamburger_sv_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8530,6 +8787,7 @@
   },
   {
     "id": "2027-04-10_sc_paderborn_07_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8549,6 +8807,7 @@
   },
   {
     "id": "2027-04-10_sv_werder_bremen_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8568,6 +8827,7 @@
   },
   {
     "id": "2027-04-10_tsg_hoffenheim_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8587,6 +8847,7 @@
   },
   {
     "id": "2027-04-10_vfb_stuttgart_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 29,
     "date": "2027-04-10",
     "status": "scheduled",
@@ -8606,6 +8867,7 @@
   },
   {
     "id": "2027-04-17_1_fc_union_berlin_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8625,6 +8887,7 @@
   },
   {
     "id": "2027-04-17_bayer_04_leverkusen_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8644,6 +8907,7 @@
   },
   {
     "id": "2027-04-17_eintracht_frankfurt_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8663,6 +8927,7 @@
   },
   {
     "id": "2027-04-17_fc_augsburg_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8682,6 +8947,7 @@
   },
   {
     "id": "2027-04-17_fc_bayern_munchen_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8701,6 +8967,7 @@
   },
   {
     "id": "2027-04-17_fc_schalke_04_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8720,6 +8987,7 @@
   },
   {
     "id": "2027-04-17_rb_leipzig_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8739,6 +9007,7 @@
   },
   {
     "id": "2027-04-17_sc_freiburg_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8758,6 +9027,7 @@
   },
   {
     "id": "2027-04-17_sv_07_elversberg_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 30,
     "date": "2027-04-17",
     "status": "scheduled",
@@ -8777,6 +9047,7 @@
   },
   {
     "id": "2027-04-24_1_fc_koln_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8796,6 +9067,7 @@
   },
   {
     "id": "2027-04-24_borussia_dortmund_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8815,6 +9087,7 @@
   },
   {
     "id": "2027-04-24_borussia_monchengladbach_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8834,6 +9107,7 @@
   },
   {
     "id": "2027-04-24_eintracht_frankfurt_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8853,6 +9127,7 @@
   },
   {
     "id": "2027-04-24_hamburger_sv_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8872,6 +9147,7 @@
   },
   {
     "id": "2027-04-24_sc_paderborn_07_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8891,6 +9167,7 @@
   },
   {
     "id": "2027-04-24_sv_werder_bremen_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8910,6 +9187,7 @@
   },
   {
     "id": "2027-04-24_tsg_hoffenheim_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8929,6 +9207,7 @@
   },
   {
     "id": "2027-04-24_vfb_stuttgart_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 31,
     "date": "2027-04-24",
     "status": "scheduled",
@@ -8948,6 +9227,7 @@
   },
   {
     "id": "2027-05-08_1_fc_union_berlin_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -8967,6 +9247,7 @@
   },
   {
     "id": "2027-05-08_1_fsv_mainz_05_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -8986,6 +9267,7 @@
   },
   {
     "id": "2027-05-08_bayer_04_leverkusen_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -9005,6 +9287,7 @@
   },
   {
     "id": "2027-05-08_fc_augsburg_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -9024,6 +9307,7 @@
   },
   {
     "id": "2027-05-08_fc_bayern_munchen_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -9043,6 +9327,7 @@
   },
   {
     "id": "2027-05-08_fc_schalke_04_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -9062,6 +9347,7 @@
   },
   {
     "id": "2027-05-08_rb_leipzig_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -9081,6 +9367,7 @@
   },
   {
     "id": "2027-05-08_sc_freiburg_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -9100,6 +9387,7 @@
   },
   {
     "id": "2027-05-08_sv_07_elversberg_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 32,
     "date": "2027-05-08",
     "status": "scheduled",
@@ -9119,6 +9407,7 @@
   },
   {
     "id": "2027-05-15_bayer_04_leverkusen_fc_bayern_munchen",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9138,6 +9427,7 @@
   },
   {
     "id": "2027-05-15_borussia_dortmund_1_fc_koln",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9157,6 +9447,7 @@
   },
   {
     "id": "2027-05-15_borussia_monchengladbach_fc_augsburg",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9176,6 +9467,7 @@
   },
   {
     "id": "2027-05-15_eintracht_frankfurt_sv_07_elversberg",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9195,6 +9487,7 @@
   },
   {
     "id": "2027-05-15_hamburger_sv_sc_freiburg",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9214,6 +9507,7 @@
   },
   {
     "id": "2027-05-15_sc_paderborn_07_1_fc_union_berlin",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9233,6 +9527,7 @@
   },
   {
     "id": "2027-05-15_sv_werder_bremen_fc_schalke_04",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9252,6 +9547,7 @@
   },
   {
     "id": "2027-05-15_tsg_hoffenheim_1_fsv_mainz_05",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9271,6 +9567,7 @@
   },
   {
     "id": "2027-05-15_vfb_stuttgart_rb_leipzig",
+    "league": "bundesliga",
     "matchday": 33,
     "date": "2027-05-15",
     "status": "scheduled",
@@ -9290,6 +9587,7 @@
   },
   {
     "id": "2027-05-22_1_fc_koln_sc_paderborn_07",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
@@ -9309,6 +9607,7 @@
   },
   {
     "id": "2027-05-22_1_fc_union_berlin_borussia_monchengladbach",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
@@ -9328,6 +9627,7 @@
   },
   {
     "id": "2027-05-22_1_fsv_mainz_05_vfb_stuttgart",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
@@ -9347,6 +9647,7 @@
   },
   {
     "id": "2027-05-22_fc_augsburg_hamburger_sv",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
@@ -9366,6 +9667,7 @@
   },
   {
     "id": "2027-05-22_fc_bayern_munchen_eintracht_frankfurt",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
@@ -9385,6 +9687,7 @@
   },
   {
     "id": "2027-05-22_fc_schalke_04_bayer_04_leverkusen",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
@@ -9404,6 +9707,7 @@
   },
   {
     "id": "2027-05-22_rb_leipzig_tsg_hoffenheim",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
@@ -9423,6 +9727,7 @@
   },
   {
     "id": "2027-05-22_sc_freiburg_borussia_dortmund",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
@@ -9442,6 +9747,7 @@
   },
   {
     "id": "2027-05-22_sv_07_elversberg_sv_werder_bremen",
+    "league": "bundesliga",
     "matchday": 34,
     "date": "2027-05-22",
     "status": "scheduled",
