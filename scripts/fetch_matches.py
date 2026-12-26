@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import time
 from io import StringIO
 from pathlib import Path
 
@@ -8,6 +9,7 @@ import pandas as pd
 import requests
 
 BASE_RAW_URL = "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data"
+RETRYABLE_STATUS = {429, 500, 502, 503, 504}
 
 LEAGUE_PATHS: dict[str, str] = {
     "ligue1": "FRA_1_ligue-1",
@@ -21,16 +23,28 @@ LEAGUE_PATHS: dict[str, str] = {
 }
 
 
-def download_csv(url: str) -> pd.DataFrame | None:
-    try:
-        resp = requests.get(url, timeout=30)
-        if resp.status_code == 404:
-            return None
-        resp.raise_for_status()
-        return pd.read_csv(StringIO(resp.text))
-    except Exception as exc:
-        print(f"Avertissement telechargement ({url}) : {exc}")
-        return None
+def download_csv(url: str, retries: int = 4, backoff: float = 1.5) -> pd.DataFrame | None:
+    last_exc: Exception | None = None
+    for attempt in range(retries + 1):
+        try:
+            resp = requests.get(url, timeout=30)
+            if resp.status_code == 404:
+                return None
+            if resp.status_code in RETRYABLE_STATUS:
+                raise requests.HTTPError(
+                    f"{resp.status_code} Server Error for url: {url}",
+                    response=resp,
+                )
+            resp.raise_for_status()
+            return pd.read_csv(StringIO(resp.text))
+        except Exception as exc:
+            last_exc = exc
+            if attempt < retries:
+                sleep_s = backoff * (2**attempt)
+                time.sleep(sleep_s)
+                continue
+    print(f"Avertissement telechargement ({url}) : {last_exc}")
+    return None
 
 
 def normalize_matches(df: pd.DataFrame, default_status: str) -> pd.DataFrame:
