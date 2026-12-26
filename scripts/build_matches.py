@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""
-Construit data/public/matches/{league}.json à partir de :
-  - data/raw/{league}.csv        (résultats)
-  - data/raw/{league}_goals.csv  (buts horodatés)
-Sources : open-matchday.
-"""
-
 from __future__ import annotations
 
 import csv
@@ -17,13 +10,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 OUT_DIR = ROOT / "data" / "public" / "matches"
-LEAGUES = ("ligue1", "epl", "laliga", "seriea", "bundesliga")
+LEAGUES = ("ligue1", "epl", "laliga", "seriea", "bundesliga", "ucl", "uel", "uecl")
 
 CLUB_ALIASES = {
     "le havre": "havre athletic club",
     "le havre ac": "havre athletic club",
     "havre athletic club": "havre athletic club",
     "hac": "havre athletic club",
+    "real madrid cf": "real madrid",
+    "fc barcelona": "barcelona",
 }
 
 
@@ -61,18 +56,14 @@ def to_int(value) -> int | None:
 def to_minute(value) -> int | None:
     if value is None or value == "":
         return None
-    s = str(value).strip().replace("'", "")
-    m = re.search(r"(\d+)", s)
-    if not m:
-        return None
-    return int(m.group(1))
+    m = re.search(r"(\d+)", str(value).strip().replace("'", ""))
+    return int(m.group(1)) if m else None
 
 
 def norm_date(value) -> str:
-    s = str(value or "").strip()
+    s = str(value or "").strip().replace("/", "-").replace(".", "-")
     if not s:
         return ""
-    s = s.replace("/", "-").replace(".", "-")
     m = re.match(r"^(\d{1,2})-(\d{1,2})-(\d{4})$", s)
     if m:
         return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
@@ -107,7 +98,7 @@ def build_match_id(date: str, home: str, away: str) -> str:
     return f"{date or 'na'}_{club_key(home)}_{club_key(away)}".replace(" ", "_")
 
 
-def parse_results(rows: list[dict]) -> list[dict]:
+def parse_results(rows: list[dict], league: str) -> list[dict]:
     matches: list[dict] = []
     for row in rows:
         home = clean_team(pick(row, "home_team", "home", "HomeTeam", "team_home", "Home"))
@@ -121,15 +112,16 @@ def parse_results(rows: list[dict]) -> list[dict]:
         away_goals = to_int(pick(row, "away_goals", "away_score", "ftag", "AG", "away_goals_ft", "FTAG"))
 
         status_raw = str(pick(row, "status", "Status") or "").strip().lower()
-        if status_raw in ("finished", "ft", "full time", "terminé", "termine", "played"):
-            status = "finished"
-        elif home_goals is not None and away_goals is not None:
+        if status_raw in ("finished", "ft", "full time", "termine", "played") or (
+            home_goals is not None and away_goals is not None
+        ):
             status = "finished"
         else:
             status = "scheduled"
 
         item = {
             "id": build_match_id(date, home, away),
+            "league": league,
             "matchday": to_int(matchday) if matchday is not None else None,
             "date": date,
             "status": status,
@@ -147,12 +139,6 @@ def parse_results(rows: list[dict]) -> list[dict]:
             "away_sot": to_int(pick(row, "away_sot", "away_shots_on_target", "AST")),
             "goals_events": [],
         }
-
-        poss_home = to_int(pick(row, "possession_home", "home_possession", "poss_home", "H_POSS"))
-        poss_away = to_int(pick(row, "possession_away", "away_possession", "poss_away", "A_POSS"))
-        if poss_home is not None or poss_away is not None:
-            item["possession"] = {"home": poss_home, "away": poss_away}
-
         matches.append(item)
     return matches
 
@@ -213,10 +199,9 @@ def build_league(league: str) -> list[dict]:
     results_path = RAW_DIR / f"{league}.csv"
     goals_path = RAW_DIR / f"{league}_goals.csv"
 
-    results = parse_results(read_csv_rows(results_path)) if results_path.exists() else []
+    results = parse_results(read_csv_rows(results_path), league) if results_path.exists() else []
     if goals_path.exists():
-        by_pair = parse_goals(read_csv_rows(goals_path))
-        attach_goals(results, by_pair)
+        attach_goals(results, parse_goals(read_csv_rows(goals_path)))
 
     results.sort(key=lambda m: (m.get("date") or "", m.get("matchday") or 0))
     return results

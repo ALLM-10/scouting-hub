@@ -1,4 +1,13 @@
-const LEAGUES = { ligue1: "Ligue 1", epl: "Premier League", laliga: "La Liga", seriea: "Serie A", bundesliga: "Bundesliga" };
+const LEAGUES = {
+  ligue1: "Ligue 1",
+  epl: "Premier League",
+  laliga: "La Liga",
+  seriea: "Serie A",
+  bundesliga: "Bundesliga",
+  ucl: "Ligue des Champions",
+  uel: "Europa League",
+  uecl: "Conference League",
+};
 const PAGE = document.body.dataset.page;
 const params = new URLSearchParams(location.search);
 const league = LEAGUES[params.get("l")] ? params.get("l") : "ligue1";
@@ -39,17 +48,12 @@ const CLUB_ALIASES = {
   "paris saint germain": "paris saint germain",
   "ol": "olympique lyonnais",
   "om": "olympique de marseille",
-  "racing santander": "racing santander",
-  "real racing club": "racing santander",
-  "racing club de lens": "racing club de lens",
-  "rc lens": "racing club de lens",
-  "rc strasbourg alsace": "rc strasbourg alsace",
-  "strasbourg": "rc strasbourg alsace",
-  "chelsea": "chelsea",
+  "real madrid cf": "real madrid",
+  "fc barcelona": "barcelona",
 };
-
 const clubKey = (name) => {
   const k = normKey(name);
+  if (!k) return "";
   return CLUB_ALIASES[k] || k;
 };
 
@@ -132,6 +136,12 @@ async function load(type, fallback) {
   }
 }
 
+function scopeLeaguePlayers(players) {
+  if (!Array.isArray(players)) return [];
+  const scoped = players.filter((row) => !row.league || row.league === league);
+  return scoped.length ? scoped : players;
+}
+
 function table(cols, rows, rowClass = () => "") {
   if (!rows.length) return empty("Aucune donnée disponible pour cette ligue.");
   const cls = (c) => c[2] || "";
@@ -159,7 +169,7 @@ function renderHeader() {
 }
 
 function pageAccueil() {
-  app.innerHTML = `<h1>Choisis un championnat</h1><div class="home-grid">${Object.entries(LEAGUES).map(([id, label]) => `<a href="index.html?l=${id}">${label}</a>`).join("")}</div>`;
+  app.innerHTML = `<h1>Choisis une compétition</h1><div class="home-grid">${Object.entries(LEAGUES).map(([id, label]) => `<a href="index.html?l=${id}">${label}</a>`).join("")}</div>`;
 }
 
 const num = (title, key, cls = "") => [title, (r) => esc(r[key]), cls];
@@ -482,7 +492,7 @@ function dedupeSquadClient(squad) {
 }
 
 function squadByPosition(squad) {
-  if (!squad.length) return empty("Effectif non disponible pour ce club.");
+  if (!squad.length) return empty("Effectif non disponible pour cette compétition.");
   const cols = [
     ["Joueur", (p) => playerLink(p.player, p.team)],
     ["Poste", (p) => esc(formatPosition(p))],
@@ -543,7 +553,8 @@ function computeTeamMetrics(team, standing, matches, squad) {
 
 async function pageEquipe() {
   const team = params.get("c");
-  const [standings, matches, players] = await Promise.all([load("standings", []), load("matches", []), load("players", [])]);
+  const [standings, matches, rawPlayers] = await Promise.all([load("standings", []), load("matches", []), load("players", [])]);
+  const players = scopeLeaguePlayers(rawPlayers);
   const s = team ? standings.find((r) => sameClub(r.team, team)) : null;
   const rawSquad = team ? players.filter((p) => sameClub(p.team, team)) : [];
   const squad = dedupeSquadClient(rawSquad)
@@ -552,10 +563,10 @@ async function pageEquipe() {
 
   CURRENT_MATCHES = [...m.finished, ...m.upcoming];
 
-  document.title = `${team || "Club"} — Scouting Hub`;
+  document.title = `${team || "Club"} — ${LEAGUES[league]} — Scouting Hub`;
   app.innerHTML = `
     <h1>${esc(team || "Club introuvable")}</h1>
-    ${s ? `<p class="meta">${esc(s.rank)}<sup>e</sup> · ${esc(s.points)} pts en ${esc(s.played)} MJ · DB ${signed(s.gd)} · Forme : ${(s.form || []).join(" ")}</p>` : ""}
+    <p class="meta">${esc(LEAGUES[league])}${s ? ` · ${esc(s.rank)}<sup>e</sup> · ${esc(s.points)} pts en ${esc(s.played)} MJ · DB ${signed(s.gd)} · Forme : ${(s.form || []).join(" ")}` : ""}</p>
     <div class="kpi-grid">
       <div class="kpi"><span>Valeur effectif (TM)</span><b>${esc(formatMarketValue(m.totalValue))}</b></div>
       <div class="kpi"><span>Âge moyen</span><b>${esc(m.avgAge)}</b></div>
@@ -568,7 +579,7 @@ async function pageEquipe() {
     </div>
     <h2>Derniers résultats</h2>${matchList(m.finished.slice(-5).reverse())}
     <h2>Prochains matchs</h2>${matchList(m.upcoming.slice(0, 5))}
-    <h2>Effectif</h2>${squadByPosition(squad)}
+    <h2>Effectif (${esc(LEAGUES[league])})</h2>${squadByPosition(squad)}
   `;
   bindMatchClicks(app);
 }
@@ -673,7 +684,7 @@ function percentilePieSvg(player, allPlayers = []) {
   return `<div class="scout-card">
     <div class="scout-head">${photo}<div>
       <strong>${esc(shortName)}</strong>
-      <span>${esc(player.team)}${player.age != null ? ` - ${esc(player.age)} ans` : ""}</span>
+      <span>${esc(player.team)} · ${esc(LEAGUES[league])}${player.age != null ? ` - ${esc(player.age)} ans` : ""}</span>
     </div></div>
     <svg viewBox="0 0 ${size} ${size}" role="img" aria-label="Graphique des centiles par poste">
       ${slices}${spokes}
@@ -681,29 +692,30 @@ function percentilePieSvg(player, allPlayers = []) {
       <circle cx="${c}" cy="${c}" r="7" class="pie-core"/>
       ${labels}
     </svg>
-    <p>Un 85 signifie que le joueur est meilleur que 85% des joueurs à son poste en championnat.</p>
+    <p>Un 85 signifie que le joueur est meilleur que 85% des joueurs à son poste dans cette compétition.</p>
   </div>`;
 }
 
 async function pageJoueur() {
   const targetName = params.get("p") || "";
   const targetTeam = params.get("c") || "";
-  const players = await load("players", []);
+  const players = scopeLeaguePlayers(await load("players", []));
   const p =
     players.find((row) => playerDedupeKey(row.player) === playerDedupeKey(targetName) && (!targetTeam || sameClub(row.team, targetTeam))) ||
     players.find((row) => playerDedupeKey(row.player) === playerDedupeKey(targetName));
 
   if (!p) {
-    app.innerHTML = `<h1>Joueur introuvable</h1>${empty("Aucun profil trouvé pour ce joueur.")}`;
+    app.innerHTML = `<h1>Joueur introuvable</h1>${empty("Aucun profil trouvé pour ce joueur dans cette compétition.")}`;
     return;
   }
 
-  document.title = `${p.player} — Scouting Hub`;
+  document.title = `${p.player} — ${LEAGUES[league]} — Scouting Hub`;
   const nationalities = [p.nationality, p.second_nationality].filter(Boolean).join(" / ") || "-";
   const safeUrl = /^https?:\/\//i.test(p.url || "") ? p.url : "";
 
   const metaParts = [
     club(p.team),
+    esc(LEAGUES[league]),
     p.shirt_number ? `#${esc(p.shirt_number)}` : "",
     esc(formatPosition(p)),
     `Groupe : ${esc(p.position_group)}`,
@@ -744,7 +756,7 @@ async function pageJoueur() {
       <div class="kpi"><span>Arrêts / CS</span><b>${esc(p.saves)} / ${esc(p.clean_sheets)}</b></div>
     </div>
 
-    <h2>Centiles par poste</h2>
+    <h2>Centiles par poste (${esc(LEAGUES[league])})</h2>
     ${percentilePieSvg(p, players)}
   `;
 }

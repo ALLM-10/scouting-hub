@@ -75,6 +75,12 @@ TEAM_ALIASES: dict[str, str] = {
     "Köln": "FC Koln",
     "FC Köln": "FC Koln",
     "Schalke": "FC Schalke 04",
+        # Coupes UEFA
+    "Real Madrid CF": "Real Madrid",
+    "FC Barcelona": "Barcelona",
+    "Atlético de Madrid": "Atletico Madrid",
+    "Inter": "Inter Milan",
+    "AC Milan": "Milan",
 }
 
 POINT_PENALTIES: dict[str, dict[str, int]] = {

@@ -26,40 +26,29 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           python -c "import requests, pandas" 2>/dev/null || pip install requests pandas
 
-      - name: Download latest open-matchday CSVs
+      - name: Fetch open-matchday data (leagues + UEFA)
         run: |
-          python3 - <<'EOF'
-          from pathlib import Path
-          import requests
+          for lg in ligue1 epl laliga seriea bundesliga ucl uel uecl; do
+            python3 scripts/fetch_matches.py --league "$lg" || true
+          done
 
-          BASE = "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data"
-          COMPETITIONS = {
-              "ligue1": "FRA_1_ligue-1",
-              "epl": "ENG_1_premier-league",
-              "laliga": "ESP_1_la-liga",
-              "seriea": "ITA_1_serie-a",
-              "bundesliga": "GER_1_bundesliga",
-          }
-          FILES = ("results_2627.csv", "goals_2627.csv", "fixtures_2627.csv")
-
-          for league, folder in COMPETITIONS.items():
-              out_dir = Path("data/raw") / league
-              out_dir.mkdir(parents=True, exist_ok=True)
-              for fname in FILES:
-                  url = f"{BASE}/{folder}/{fname}"
-                  r = requests.get(url, timeout=30)
-                  if r.status_code == 200:
-                      (out_dir / fname).write_bytes(r.content)
-                      print(f"OK {league}/{fname}")
-                  else:
-                      print(f"SKIP {league}/{fname} (HTTP {r.status_code})")
-          EOF
+      - name: Fetch ESPN UEFA squads and athletes
+        run: |
+          for lg in ucl uel uecl; do
+            python3 scripts/fetch_espn_europe.py --league "$lg" || true
+          done
 
       - name: Build public JSON files
         run: |
           if [ -f scripts/build_matches.py ]; then python3 scripts/build_matches.py; fi
-          if [ -f scripts/build_standings.py ]; then python3 scripts/build_standings.py; fi
-          if [ -f scripts/build_players.py ]; then python3 scripts/build_players.py; fi
+          for lg in ligue1 epl laliga seriea bundesliga ucl uel uecl; do
+            if [ -f "data/raw/${lg}.csv" ] && [ -f scripts/build_standings.py ]; then
+              python3 scripts/build_standings.py --league "$lg" || true
+            fi
+            if [ -f scripts/build_players.py ]; then
+              python3 scripts/build_players.py --league "$lg" || true
+            fi
+          done
 
       - name: Commit and push updated data
         run: |

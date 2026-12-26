@@ -15,6 +15,9 @@ LEAGUE_PATHS: dict[str, str] = {
     "laliga": "ESP_1_la-liga",
     "seriea": "ITA_1_serie-a",
     "bundesliga": "GER_1_bundesliga",
+    "ucl": "UEFA_1_champions-league",
+    "uel": "UEFA_1_europa-league",
+    "uecl": "UEFA_1_conference-league",
 }
 
 
@@ -26,7 +29,7 @@ def download_csv(url: str) -> pd.DataFrame | None:
         resp.raise_for_status()
         return pd.read_csv(StringIO(resp.text))
     except Exception as exc:
-        print(f"Avertissement téléchargement ({url}) : {exc}")
+        print(f"Avertissement telechargement ({url}) : {exc}")
         return None
 
 
@@ -72,12 +75,12 @@ def fetch_league(league: str, root: Path) -> None:
     raw_dir.mkdir(parents=True, exist_ok=True)
 
     out_matches = raw_dir / f"{league}.csv"
+    out_goals = raw_dir / f"{league}_goals.csv"
     out_players = raw_dir / f"{league}_players.csv"
 
     if not folder:
-        raise ValueError(f"Ligue non supportée : {league}")
+        raise ValueError(f"Ligue non supportee : {league}")
 
-    # 1. Matchs (résultats + calendrier)
     frames: list[pd.DataFrame] = []
     results_df = download_csv(f"{BASE_RAW_URL}/{folder}/results_2627.csv")
     if results_df is not None and not results_df.empty:
@@ -96,21 +99,21 @@ def fetch_league(league: str, root: Path) -> None:
     elif out_matches.exists():
         print(f"Info matchs : conservation de {out_matches}")
     else:
-        raise RuntimeError(f"Impossible de récupérer les matchs pour {league}.")
+        print(f"Avertissement matchs : aucun CSV pour {league}")
 
-    # 2. Joueurs
+    goals_df = download_csv(f"{BASE_RAW_URL}/{folder}/goals_2627.csv")
+    if goals_df is not None and not goals_df.empty:
+        goals_df.to_csv(out_goals, index=False)
+        print(f"OK fetch buts : {league} -> {len(goals_df)} lignes ({out_goals})")
+
     players_df = download_csv(f"{BASE_RAW_URL}/{folder}/players_2627.csv")
     if players_df is not None and not players_df.empty:
         players_df.to_csv(out_players, index=False)
         print(f"OK fetch joueurs : {league} -> {len(players_df)} lignes ({out_players})")
-    elif out_players.exists():
-        print(f"Info joueurs : conservation de {out_players}")
-    else:
-        print(f"Avertissement joueurs : aucun players_2627.csv pour {league}")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Télécharge matchs et joueurs open-matchday.")
+    parser = argparse.ArgumentParser(description="Telecharge matchs, buts et joueurs open-matchday.")
     parser.add_argument("--league", default="ligue1")
     args = parser.parse_args()
 
