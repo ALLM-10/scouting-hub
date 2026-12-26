@@ -1,0 +1,81 @@
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+LEAGUES = ["ligue1", "epl", "laliga", "seriea", "bundesliga", "ucl", "uel", "uecl"]
+FOOTY_11_LEAGUES = {"ligue1", "epl", "laliga", "seriea", "bundesliga"}
+ESPN_LEAGUES = {"ucl", "uel", "uecl"}
+
+
+def run_step(cmd: list[str], cwd: Path, dry_run: bool) -> subprocess.CompletedProcess[str] | None:
+    print("->", " ".join(cmd))
+    if dry_run:
+        return None
+    return subprocess.run(cmd, cwd=cwd, check=True, text=True, capture_output=True)
+
+
+def validate_outputs(root: Path, leagues: list[str]) -> None:
+    for lg in leagues:
+        for folder in ("players", "leaderboards", "matches"):
+            path = root / "data" / "public" / folder / f"{lg}.json"
+            if not path.exists():
+                raise RuntimeError(f"Fichier manquant : {path}")
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if not data:
+                raise RuntimeError(f"JSON vide : {path}")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--leagues", nargs="*", default=LEAGUES)
+    parser.add_argument("--dataset-dir", default="")
+    parser.add_argument("--skip-ingest", action="store_true")
+    parser.add_argument("--skip-11footy", action="store_true")
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+
+    root = Path(__file__).resolve().parent.parent
+    py = sys.executable
+
+    dataset_dir = args.dataset_dir
+    domestic_targets = [lg for lg in args.leagues if lg in FOOTY_11_LEAGUES]
+    if not dataset_dir and not args.skip_11footy and domestic_targets:
+        dl_script = root / "scripts" / "download_11footy.py"
+        if dl_script.exists():
+            try:
+                res = run_step([py, str(dl_script), "--leagues", *domestic_targets], root, args.dry_run)
+                if res and res.stdout:
+                    print(res.stdout.strip())
+                    dataset_dir = res.stdout.strip().splitlines()[-1]
+            except Exception as exc:
+                print(f"[11footy] Avertissement téléchargement auto : {exc}")
+
+    for lg in args.leagues:
+        if not args.skip_ingest:
+            run_step([py, str(root / "scripts" / "fetch_matches.py"), "--league", lg], root, args.dry_run)
+            if lg in ESPN_LEAGUES:
+                run_step([py, str(root / "scripts" / "fetch_espn_europe.py"), "--league", lg], root, args.dry_run)
+
+        build_standings = root / "scripts" / "build_standings.py"
+        if build_standings.exists():
+            run_step([py, str(build_standings), "--league", lg], root, args.dry_run)
+
+        run_step([py, str(root / "scripts" / "build_players.py"), "--league", lg], root, args.dry_run)
+
+        if lg in FOOTY_11_LEAGUES:
+            cmd = [py, str(root / "scripts" / "build_11footy_scouting.py"), "--league", lg]
+            if dataset_dir:
+                cmd.extend(["--dataset-dir", dataset_dir])
+            run_step(cmd, root, args.dry_run)
+
+    if not args.dry_run:
+        validate_outputs(root, args.leagues)
+    print("OK mise à jour terminée.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,7 @@
+
+# Gros dumps externes / cache local
+data/external/
+data/raw/*_espn.json
+data/raw/transfermarkt_players.csv
+scripts/__pycache__/
+*.pyc
