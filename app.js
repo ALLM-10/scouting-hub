@@ -459,7 +459,6 @@ function squadByPosition(squad) {
 function computeTeamMetrics(team, standing, matches, squad) {
   const mine = matches.filter((m) => sameClub(m.home_team, team) || sameClub(m.away_team, team));
   const finished = mine.filter(done).sort((a, b) => a.date.localeCompare(b.date));
-  const upcoming = mine.filter((m) => !done(m)).sort((a, b) => a.date.localeCompare(b.date));
 
   let homeW = 0, homePts = 0, homePlayed = 0, awayW = 0, awayPts = 0, awayPlayed = 0, csCount = 0;
   finished.forEach((m) => {
@@ -477,7 +476,7 @@ function computeTeamMetrics(team, standing, matches, squad) {
   const avgAge = ages.length ? (ages.reduce((a, b) => a + b, 0) / ages.length).toFixed(1) : "-";
   const played = standing?.played || finished.length || 1;
   return {
-    mine, finished, upcoming, totalValue, avgAge, csCount,
+    mine, totalValue, avgAge, csCount,
     ppg: ((standing?.points ?? 0) / played).toFixed(2),
     gfPerMatch: ((standing?.gf ?? 0) / played).toFixed(2),
     gaPerMatch: ((standing?.ga ?? 0) / played).toFixed(2),
@@ -575,8 +574,6 @@ async function pageEquipe() {
       <div class="kpi"><span>Domicile</span><b>${esc(m.homeSummary)}</b></div>
       <div class="kpi"><span>Extérieur</span><b>${esc(m.awaySummary)}</b></div>
     </div>
-    <h2>Derniers résultats</h2>${matchList(m.finished.slice(-5).reverse())}
-    <h2>Prochains matchs</h2>${matchList(m.upcoming.slice(0, 5))}
     <h2>Tous les matchs (${m.mine.length})</h2>
     <div id="team-all-matches"></div>
     <h2>Effectif (${esc(LEAGUES[league])})</h2>${squadByPosition(squad)}
