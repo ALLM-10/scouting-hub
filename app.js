@@ -9,15 +9,19 @@ const LEAGUES = {
   uecl: "Conference League",
 };
 const FOOTY_11_LEAGUES = new Set(["ligue1", "epl", "laliga", "seriea", "bundesliga"]);
+const EURO_LEAGUES = new Set(["ucl", "uel", "uecl"]);
+const ALL_LEAGUE_IDS = Object.keys(LEAGUES);
 const MIN_MINUTES_RELIABILITY = 270;
 const PAGE = document.body.dataset.page;
 const params = new URLSearchParams(location.search);
 const league = LEAGUES[params.get("l")] ? params.get("l") : "ligue1";
 const has11Footy = FOOTY_11_LEAGUES.has(league);
+const isCombinedMode = params.get("mode") === "combined";
 const app = document.querySelector("#app");
 
 const esc = (v) => String(v ?? "-").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const url = (page, extra = {}) => `${page}?${new URLSearchParams({ l: league, ...extra })}`;
+const urlFor = (lg, page, extra = {}) => `${page}?${new URLSearchParams({ l: lg, ...extra })}`;
 const club = (name) => `<a href="${esc(url("equipe.html", { c: name }))}">${esc(name)}</a>`;
 const playerLink = (name, team) => `<a href="${esc(url("joueur.html", { p: name, c: team }))}">${esc(name)}</a>`;
 const signed = (n) => (n > 0 ? `+${n}` : n);
@@ -165,6 +169,28 @@ function positionKey(p) {
   return k;
 }
 
+function formatAge(age) {
+  const n = Number(age);
+  if (!Number.isFinite(n) || n <= 0) return "-";
+  return String(Math.round(n));
+}
+
+function getBirthDateRaw(p) {
+  return p?.birth_date || p?.date_of_birth || p?.dob || p?.born || p?.birthdate || "";
+}
+
+function formatBirthDate(raw) {
+  if (!raw) return "";
+  const s = String(raw).trim();
+  if (/^\d{4}-\d{2}-\d{2}/.test(s)) {
+    const [y, m, d] = s.slice(0, 10).split("-");
+    const months = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+    const mo = months[Number(m) - 1];
+    if (mo) return `${Number(d)} ${mo} ${y}`;
+  }
+  return s;
+}
+
 function formatMarketValue(eur) {
   if (!eur || Number(eur) <= 0) return "Non renseignée";
   const v = Number(eur);
@@ -181,23 +207,27 @@ function formatChangePct(pct) {
   return `<span class="chg ${cls}">${sign}${esc(n)}%</span>`;
 }
 
-async function load(type, fallback) {
+async function loadFrom(lg, type, fallback) {
   try {
-    const res = await fetch(`data/public/${type}/${league}.json?v=${Date.now()}`);
+    const res = await fetch(`data/public/${type}/${lg}.json?v=${Date.now()}`);
     return res.ok ? await res.json() : fallback;
   } catch {
     return fallback;
   }
 }
 
-async function loadScouting() {
-  if (!has11Footy) return {};
-  return load("scouting", {});
+async function load(type, fallback) {
+  return loadFrom(league, type, fallback);
 }
 
-function buildScoutingIndex(rawMap) {
+async function loadScouting(lg = league) {
+  if (!FOOTY_11_LEAGUES.has(lg)) return {};
+  return loadFrom(lg, "scouting", {});
+}
+
+function buildScoutingIndex(rawMap, lg = league) {
   const idx = new Map();
-  if (!has11Footy || !rawMap || typeof rawMap !== "object") return idx;
+  if (!FOOTY_11_LEAGUES.has(lg) || !rawMap || typeof rawMap !== "object") return idx;
   for (const [k, entry] of Object.entries(rawMap)) {
     if (!entry || typeof entry !== "object") continue;
     const nk = normKey(entry.player || k);
@@ -208,17 +238,17 @@ function buildScoutingIndex(rawMap) {
   return idx;
 }
 
-function findScoutingEntry(scoutingIndex, player) {
-  if (!has11Footy || !scoutingIndex || !player) return null;
+function findScoutingEntry(scoutingIndex, player, lg = league) {
+  if (!FOOTY_11_LEAGUES.has(lg) || !scoutingIndex || !player) return null;
   if (scoutingIndex instanceof Map) {
     return scoutingIndex.get(normKey(player.player)) || scoutingIndex.get(playerDedupeKey(player.player)) || null;
   }
   return scoutingIndex[normKey(player.player)] || scoutingIndex[playerDedupeKey(player.player)] || null;
 }
 
-function scopeLeaguePlayers(players) {
+function scopeLeaguePlayers(players, lg = league) {
   if (!Array.isArray(players)) return [];
-  const scoped = players.filter((row) => !row.league || row.league === league);
+  const scoped = players.filter((row) => !row.league || row.league === lg);
   return scoped.length ? scoped : players;
 }
 
@@ -233,6 +263,98 @@ function table(cols, rows, rowClass = () => "") {
 
 const isHome = PAGE === "classement" && !params.has("l");
 
+let GLOBAL_SEARCH_PROMISE = null;
+async function loadGlobalSearchIndex() {
+  if (GLOBAL_SEARCH_PROMISE) return GLOBAL_SEARCH_PROMISE;
+  GLOBAL_SEARCH_PROMISE = (async () => {
+    const clubsMap = new Map();
+    const playersMap = new Map();
+    await Promise.all(
+      ALL_LEAGUE_IDS.map(async (lg) => {
+        const [standings, rawPlayers] = await Promise.all([
+          loadFrom(lg, "standings", []),
+          loadFrom(lg, "players", []),
+        ]);
+        for (const s of standings || []) {
+          const ck = clubKey(s.team);
+          if (!ck) continue;
+          if (!clubsMap.has(ck)) clubsMap.set(ck, { type: "club", name: s.team, leagues: new Set(), primaryLeague: lg });
+          const item = clubsMap.get(ck);
+          item.leagues.add(lg);
+          if (FOOTY_11_LEAGUES.has(lg)) item.primaryLeague = lg;
+        }
+        const players = scopeLeaguePlayers(rawPlayers, lg);
+        for (const p of players || []) {
+          const pk = playerDedupeKey(p.player);
+          if (!pk) continue;
+          const ck = clubKey(p.team);
+          const id = `${pk}::${ck}`;
+          if (!playersMap.has(id)) {
+            playersMap.set(id, { type: "player", name: p.player, team: p.team, leagues: new Set(), primaryLeague: lg });
+          }
+          const item = playersMap.get(id);
+          item.leagues.add(lg);
+          if (FOOTY_11_LEAGUES.has(lg)) item.primaryLeague = lg;
+        }
+      })
+    );
+    return {
+      clubs: [...clubsMap.values()],
+      players: [...playersMap.values()],
+    };
+  })();
+  return GLOBAL_SEARCH_PROMISE;
+}
+
+function mountGlobalSearch(container) {
+  const input = container.querySelector("#global-search-input");
+  const resultsEl = container.querySelector("#global-search-results");
+  if (!input || !resultsEl) return;
+
+  const renderResults = async () => {
+    const q = normKey(input.value);
+    if (q.length < 2) {
+      resultsEl.innerHTML = "";
+      resultsEl.hidden = true;
+      return;
+    }
+    resultsEl.hidden = false;
+    resultsEl.innerHTML = `<div class="search-loading">Recherche…</div>`;
+    const idx = await loadGlobalSearchIndex();
+    const clubHits = idx.clubs.filter((c) => normKey(c.name).includes(q)).slice(0, 6);
+    const playerHits = idx.players.filter((p) => normKey(p.name).includes(q) || normKey(p.team).includes(q)).slice(0, 8);
+    if (!clubHits.length && !playerHits.length) {
+      resultsEl.innerHTML = `<div class="search-empty">Aucun résultat pour « ${esc(input.value)} ».</div>`;
+      return;
+    }
+    const formatLgs = (set) => [...set].map((lg) => LEAGUES[lg]).join(" · ");
+    const clubHtml = clubHits.length
+      ? `<div class="search-group">Clubs</div>${clubHits
+          .map((c) => `<a class="search-item" href="${esc(urlFor(c.primaryLeague, "equipe.html", { c: c.name, mode: "combined" }))}"><b>${esc(c.name)}</b><span>${esc(formatLgs(c.leagues))}</span></a>`)
+          .join("")}`
+      : "";
+    const playerHtml = playerHits.length
+      ? `<div class="search-group">Joueurs</div>${playerHits
+          .map((p) => `<a class="search-item" href="${esc(urlFor(p.primaryLeague, "joueur.html", { p: p.name, c: p.team, mode: "combined" }))}"><b>${esc(p.name)}</b><span>${esc(p.team)} · ${esc(formatLgs(p.leagues))}</span></a>`)
+          .join("")}`
+      : "";
+    resultsEl.innerHTML = clubHtml + playerHtml;
+  };
+
+  let timer = null;
+  input.addEventListener("input", () => {
+    clearTimeout(timer);
+    timer = setTimeout(renderResults, 120);
+  });
+  input.addEventListener("focus", () => {
+    loadGlobalSearchIndex();
+    if (normKey(input.value).length >= 2) renderResults();
+  });
+  document.addEventListener("click", (e) => {
+    if (!container.contains(e.target)) resultsEl.hidden = true;
+  });
+}
+
 function renderHeader() {
   const nav = [
     ["index.html", "classement", "Classement"],
@@ -243,9 +365,14 @@ function renderHeader() {
   document.querySelector("#top").innerHTML = `
     <div class="bar">
       <a class="brand" href="index.html">ScouTim<small>2026/27</small></a>
+      <div class="global-search">
+        <input id="global-search-input" type="search" placeholder="Rechercher un club ou un joueur…" aria-label="Rechercher un club ou un joueur" autocomplete="off">
+        <div id="global-search-results" class="search-results" hidden></div>
+      </div>
       <div class="leagues">${Object.entries(LEAGUES).map(([id, label]) => `<a href="${target}?l=${id}" class="${!isHome && id === league ? "on" : ""}">${label}</a>`).join("")}</div>
     </div>
     ${isHome ? "" : `<nav>${nav.map(([href, id, label]) => `<a href="${url(href)}" class="${PAGE === id ? "on" : ""}">${label}</a>`).join("")}</nav>`}`;
+  mountGlobalSearch(document.querySelector(".global-search"));
 }
 
 function pageAccueil() {
@@ -303,17 +430,18 @@ async function pageClassement() {
 }
 
 let CURRENT_MATCHES = [];
-const matchKey = (m) => (m.id ? String(m.id) : `${m.date || ""}|${clubKey(m.home_team)}|${clubKey(m.away_team)}`);
+const matchKey = (m) => (m.id ? String(m.id) : `${m._league || league}|${m.date || ""}|${clubKey(m.home_team)}|${clubKey(m.away_team)}`);
 const matchById = (id) => CURRENT_MATCHES.find((m) => matchKey(m) === String(id));
 
-function matchList(matches, { showMatchday = false } = {}) {
+function matchList(matches, { showMatchday = false, showComp = false } = {}) {
   if (!matches.length) return empty("Aucun match trouvé.");
   return `<ul class="matches">${matches
     .map((m) => {
       const id = esc(matchKey(m));
       const md = showMatchday && m.matchday != null ? ` <small>J${esc(m.matchday)}</small>` : "";
+      const comp = showComp && m._leagueLabel ? ` <small class="comp-tag">${esc(m._leagueLabel)}</small>` : "";
       return `<li class="match-item" data-match-id="${id}">
-        <time>${esc(m.date)}${md}</time>
+        <time>${esc(m.date)}${md}${comp}</time>
         <span class="home">${club(m.home_team)}</span>
         <span class="score ${done(m) ? "" : "todo"}">${done(m) ? `${esc(m.home_goals)} - ${esc(m.away_goals)}` : "à venir"}</span>
         <span>${club(m.away_team)}</span>
@@ -349,13 +477,14 @@ function openMatchPanel(m) {
     ? `<p class="goal-empty">Chronologie partielle : ${goals.length}/${expectedTotal} buts enregistrés dans le flux.</p>`
     : "";
   const buildCol = (list, sideClass) => (list.length ? list.map((g) => goalRowHtml(g, sideClass)).join("") : `<p class="goal-empty">Aucun but</p>`);
+  const compTitle = m._leagueLabel || LEAGUES[league];
   const overlay = document.createElement("div");
   overlay.className = "match-detail-overlay";
   overlay.innerHTML = `
     <div class="match-detail-panel" role="dialog" aria-modal="true">
       <header class="match-detail-head">
         <div>
-          <small>${esc(LEAGUES[league])}${m.matchday ? ` · Journée ${esc(m.matchday)}` : ""} · ${esc(m.date || "")}</small>
+          <small>${esc(compTitle)}${m.matchday ? ` · Journée ${esc(m.matchday)}` : ""} · ${esc(m.date || "")}</small>
           <div class="match-detail-scoreline">
             <span class="md-team">${esc(m.home_team)}</span>
             <span class="md-score">${done(m) ? `${esc(m.home_goals)} - ${esc(m.away_goals)}` : "vs"}</span>
@@ -511,7 +640,7 @@ function dedupeSquadClient(squad) {
     for (const s of ["matches", "minutes", "goals", "assists", "yellow_cards", "red_cards", "saves", "clean_sheets"]) {
       cur[s] = Math.max(Number(cur[s] || 0), Number(p[s] || 0));
     }
-    for (const f of ["market_value_eur", "foot", "age", "height_cm", "nationality", "position_group", "position", "url"]) {
+    for (const f of ["market_value_eur", "foot", "age", "height_cm", "nationality", "position_group", "position", "url", "birth_date", "date_of_birth", "dob", "born"]) {
       if ((cur[f] == null || cur[f] === "" || cur[f] === 0 || cur[f] === "Poste non précisé") && p[f] != null && p[f] !== "" && p[f] !== 0) {
         cur[f] = p[f];
       }
@@ -525,6 +654,7 @@ function squadByPosition(squad) {
   const cols = [
     ["Joueur", (p) => playerLink(p.player, p.team)],
     ["Poste", (p) => esc(formatPosition(p))],
+    ["Âge", (p) => esc(formatAge(p.age))],
     ["Pied", (p) => esc(p.foot || "-")],
     ["Valeur", (p) => esc(formatMarketValue(p.market_value_eur))],
     num("MJ", "matches"), min, num("Buts", "goals"), num("PD", "assists"),
@@ -541,31 +671,42 @@ function computeTeamMetrics(team, standing, matches, squad) {
   const finished = mine.filter(done).sort((a, b) => a.date.localeCompare(b.date));
 
   let homeW = 0, homePts = 0, homePlayed = 0, awayW = 0, awayPts = 0, awayPlayed = 0, csCount = 0;
+  let totalPts = 0, totalGf = 0, totalGa = 0;
   finished.forEach((m) => {
     const isHome = sameClub(m.home_team, team);
     const gf = Number(isHome ? m.home_goals : m.away_goals);
     const ga = Number(isHome ? m.away_goals : m.home_goals);
+    totalGf += gf;
+    totalGa += ga;
     if (ga === 0) csCount++;
     const pts = gf > ga ? 3 : gf === ga ? 1 : 0;
+    totalPts += pts;
     if (isHome) { homePlayed++; homePts += pts; if (gf > ga) homeW++; }
     else { awayPlayed++; awayPts += pts; if (gf > ga) awayW++; }
   });
 
   const totalValue = squad.reduce((acc, p) => acc + (Number(p.market_value_eur) || 0), 0);
   const ages = squad.map((p) => Number(p.age)).filter((a) => Number.isFinite(a) && a > 0);
-  const avgAge = ages.length ? (ages.reduce((a, b) => a + b, 0) / ages.length).toFixed(1) : "-";
-  const played = standing?.played || finished.length || 1;
+  const avgAge = ages.length ? String(Math.round(ages.reduce((a, b) => a + b, 0) / ages.length)) : "-";
+  const played = standing?.played ?? finished.length;
+  const ptsUsed = standing?.points ?? totalPts;
+  const gfUsed = standing?.gf ?? totalGf;
+  const gaUsed = standing?.ga ?? totalGa;
+  const denom = played > 0 ? played : 1;
   return {
     mine, totalValue, avgAge, csCount,
-    ppg: ((standing?.points ?? 0) / played).toFixed(2),
-    gfPerMatch: ((standing?.gf ?? 0) / played).toFixed(2),
-    gaPerMatch: ((standing?.ga ?? 0) / played).toFixed(2),
+    played, totalPts: ptsUsed, totalGf: gfUsed, totalGa: gaUsed,
+    homePts, homeW, homePlayed,
+    awayPts, awayW, awayPlayed,
+    ppg: (ptsUsed / denom).toFixed(2),
+    gfPerMatch: (gfUsed / denom).toFixed(2),
+    gaPerMatch: (gaUsed / denom).toFixed(2),
     homeSummary: `${homePts} pts (${homeW}V / ${homePlayed} MJ)`,
     awaySummary: `${awayPts} pts (${awayW}V / ${awayPlayed} MJ)`,
   };
 }
 
-function mountTeamMatchesHistory(container, teamName, allMatches) {
+function mountTeamMatchesHistory(container, teamName, allMatches, { showComp = false } = {}) {
   let statusFilter = "all";
   let venueFilter = "all";
   let sortMode = "asc";
@@ -582,23 +723,18 @@ function mountTeamMatchesHistory(container, teamName, allMatches) {
         if (venueFilter === "away" && isHome) return false;
         if (q) {
           const opp = isHome ? m.away_team : m.home_team;
-          const hay = normKey(`${opp} ${m.date || ""} ${m.matchday || ""}`);
+          const hay = normKey(`${opp} ${m.date || ""} ${m.matchday || ""} ${m._leagueLabel || ""}`);
           if (!hay.includes(q)) return false;
         }
         return true;
       })
       .sort((a, b) => {
         const cmpDate = String(a.date || "").localeCompare(String(b.date || "")) || (Number(a.matchday) || 0) - (Number(b.matchday) || 0);
-        if (sortMode === "asc") return cmpDate;
-        if (sortMode === "desc") return -cmpDate;
-        const aDone = done(a) ? 0 : 1;
-        const bDone = done(b) ? 0 : 1;
-        if (aDone !== bDone) return aDone - bDone;
-        return aDone === 0 ? -cmpDate : cmpDate;
+        return sortMode === "desc" ? -cmpDate : cmpDate;
       });
 
     const listEl = container.querySelector("#team-all-matches-list");
-    listEl.innerHTML = matchList(filtered, { showMatchday: true });
+    listEl.innerHTML = matchList(filtered, { showMatchday: true, showComp });
     bindMatchClicks(listEl);
   };
 
@@ -615,7 +751,6 @@ function mountTeamMatchesHistory(container, teamName, allMatches) {
       <select id="team-sort-dir" aria-label="Ordre">
         <option value="asc" selected>Plus anciens d'abord</option>
         <option value="desc">Plus récents d'abord</option>
-        <option value="played_first">Joués puis à venir</option>
       </select>
       <input id="team-match-search" type="search" placeholder="Filtrer adversaire / journée…" aria-label="Filtrer les matchs">
     </div>
@@ -635,8 +770,74 @@ function mountTeamMatchesHistory(container, teamName, allMatches) {
   draw();
 }
 
+function standingBannerLine(lgId, s) {
+  if (!s) return `<p class="meta">${esc(LEAGUES[lgId])}</p>`;
+  return `<p class="meta">${esc(LEAGUES[lgId])} · ${esc(s.rank)}<sup>e</sup> · ${esc(s.points)} pts en ${esc(s.played)} MJ · DB ${signed(s.gd)} · Forme : ${(s.form || []).join(" ")}</p>`;
+}
+
+async function fetchClubAllCompetitions(teamName) {
+  const entries = [];
+  await Promise.all(
+    ALL_LEAGUE_IDS.map(async (lg) => {
+      const [standings, matches, rawPlayers] = await Promise.all([
+        loadFrom(lg, "standings", []),
+        loadFrom(lg, "matches", []),
+        loadFrom(lg, "players", []),
+      ]);
+      const s = standings.find((r) => sameClub(r.team, teamName)) || null;
+      const mine = matches
+        .filter((m) => sameClub(m.home_team, teamName) || sameClub(m.away_team, teamName))
+        .map((m) => ({ ...m, _league: lg, _leagueLabel: LEAGUES[lg] }));
+      const players = scopeLeaguePlayers(rawPlayers, lg).filter((p) => sameClub(p.team, teamName));
+      if (s || mine.length || players.length) {
+        entries.push({ league: lg, label: LEAGUES[lg], isEuro: EURO_LEAGUES.has(lg), standing: s, matches: mine, players });
+      }
+    })
+  );
+  entries.sort((a, b) => (a.isEuro === b.isEuro ? 0 : a.isEuro ? 1 : -1));
+  return entries;
+}
+
 async function pageEquipe() {
   const team = params.get("c");
+  if (isCombinedMode && team) {
+    const comps = await fetchClubAllCompetitions(team);
+    if (comps.length >= 2) {
+      const canonicalName = comps[0].standing?.team || team;
+      const allMatches = comps.flatMap((c) => c.matches);
+      const allPlayersRaw = comps.flatMap((c) => c.players);
+      const totalSquad = dedupeSquadClient(allPlayersRaw).sort((a, b) => (b.market_value_eur || 0) - (a.market_value_eur || 0) || b.minutes - a.minutes);
+      const dom = comps.find((c) => !c.isEuro) || comps[0];
+      const euro = comps.find((c) => c.isEuro) || comps[1];
+      const domM = computeTeamMetrics(canonicalName, dom.standing, dom.matches, dom.players);
+      const euroM = computeTeamMetrics(canonicalName, euro.standing, euro.matches, euro.players);
+      const totM = computeTeamMetrics(canonicalName, null, allMatches, totalSquad);
+
+      CURRENT_MATCHES = allMatches;
+      document.title = `${canonicalName} — Profil combiné — ScouTim`;
+      app.innerHTML = `
+        <h1>${esc(canonicalName)}</h1>
+        ${comps.map((c) => standingBannerLine(c.league, c.standing)).join("")}
+        <div class="kpi-grid">
+          <div class="kpi"><span>Valeur effectif (TM)</span><b>${esc(formatMarketValue(totM.totalValue))}</b></div>
+          <div class="kpi"><span>Âge moyen</span><b>${esc(totM.avgAge)} ans</b></div>
+          <div class="kpi"><span>Pts / match (total)</span><b>${esc(totM.ppg)}</b><small>${esc(dom.label)} : ${esc(domM.ppg)} · ${esc(euro.label)} : ${esc(euroM.ppg)}</small></div>
+          <div class="kpi"><span>Buts / match (total)</span><b>${esc(totM.gfPerMatch)}</b><small>${esc(dom.label)} : ${esc(domM.gfPerMatch)} · ${esc(euro.label)} : ${esc(euroM.gfPerMatch)}</small></div>
+          <div class="kpi"><span>Encaissés / match (total)</span><b>${esc(totM.gaPerMatch)}</b><small>${esc(dom.label)} : ${esc(domM.gaPerMatch)} · ${esc(euro.label)} : ${esc(euroM.gaPerMatch)}</small></div>
+          <div class="kpi"><span>Clean sheets</span><b>${esc(totM.csCount)}</b><small>${esc(dom.label)} : ${esc(domM.csCount)} · ${esc(euro.label)} : ${esc(euroM.csCount)}</small></div>
+          <div class="kpi"><span>Domicile (total)</span><b>${esc(totM.homeSummary)}</b><small>${esc(dom.label)} : ${esc(domM.homeSummary)} · ${esc(euro.label)} : ${esc(euroM.homeSummary)}</small></div>
+          <div class="kpi"><span>Extérieur (total)</span><b>${esc(totM.awaySummary)}</b><small>${esc(dom.label)} : ${esc(domM.awaySummary)} · ${esc(euro.label)} : ${esc(euroM.awaySummary)}</small></div>
+        </div>
+        <h2>Tous les matchs cumulés (${allMatches.length})</h2>
+        <div id="team-all-matches"></div>
+        <h2>Effectif total (${totalSquad.length} joueurs)</h2>${squadByPosition(totalSquad)}
+      `;
+      mountTeamMatchesHistory(app.querySelector("#team-all-matches"), canonicalName, allMatches, { showComp: true });
+      bindMatchClicks(app);
+      return;
+    }
+  }
+
   const [standings, matches, rawPlayers] = await Promise.all([load("standings", []), load("matches", []), load("players", [])]);
   const players = scopeLeaguePlayers(rawPlayers);
   const s = team ? standings.find((r) => sameClub(r.team, team)) : null;
@@ -649,10 +850,10 @@ async function pageEquipe() {
   document.title = `${canonicalName || "Club"} — ${LEAGUES[league]} — ScouTim`;
   app.innerHTML = `
     <h1>${esc(canonicalName || "Club introuvable")}</h1>
-    <p class="meta">${esc(LEAGUES[league])}${s ? ` · ${esc(s.rank)}<sup>e</sup> · ${esc(s.points)} pts en ${esc(s.played)} MJ · DB ${signed(s.gd)} · Forme : ${(s.form || []).join(" ")}` : ""}</p>
+    ${standingBannerLine(league, s)}
     <div class="kpi-grid">
       <div class="kpi"><span>Valeur effectif (TM)</span><b>${esc(formatMarketValue(m.totalValue))}</b></div>
-      <div class="kpi"><span>Âge moyen</span><b>${esc(m.avgAge)}</b></div>
+      <div class="kpi"><span>Âge moyen</span><b>${esc(m.avgAge)} ans</b></div>
       <div class="kpi"><span>Pts / match</span><b>${esc(m.ppg)}</b></div>
       <div class="kpi"><span>Buts / match</span><b>${esc(m.gfPerMatch)}</b></div>
       <div class="kpi"><span>Encaissés / match</span><b>${esc(m.gaPerMatch)}</b></div>
@@ -693,8 +894,8 @@ const FOOTY_11_ONLY_KEYS = new Set([
   "xg_prevented",
 ]);
 
-function hasMetricData(p, sc, key) {
-  if (!has11Footy && FOOTY_11_ONLY_KEYS.has(key)) return false;
+function hasMetricData(p, sc, key, lg = league) {
+  if (!FOOTY_11_LEAGUES.has(lg) && FOOTY_11_ONLY_KEYS.has(key)) return false;
   if (sc && Object.prototype.hasOwnProperty.call(sc, key) && sc[key] != null) return true;
   if (p && Object.prototype.hasOwnProperty.call(p, key) && p[key] != null) return true;
   return [
@@ -859,7 +1060,7 @@ const EURO_GK_CHART_GROUPS = [
       { key: "clean_sheets", label: "Clean sheets", fmt: (v) => String(Math.round(v)), desc: "Matchs sans encaisser de but." },
       { key: "goals_conceded", label: "Buts encaissés", fmt: (v) => String(Math.round(v)), desc: "Total de buts encaissés." },
       { key: "ga_per_90", label: "BC / 90", fmt: (v) => v.toFixed(2), desc: "Buts encaissés par 90 minutes." },
-      { key: "gk_score", label: "Score GK", fmt: (v) => v.toFixed(1), desc: "Indice composite gardien calculé par le pipeline." },
+      { key: "gk_score", label: "Score GK", fmt: (v) => v.toFixed(1), desc: "Note globale du gardien combinant volume d'arrêts, efficacité (% d'arrêts), clean sheets et maîtrise des buts encaissés." },
     ],
   },
   {
@@ -886,18 +1087,18 @@ function averageRankPctClient(values, target) {
   return Math.round(((below + 0.5 * equal) / n) * 100);
 }
 
-function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel) {
-  const targetSc = has11Footy ? findScoutingEntry(scoutingIndex, target) : null;
+function buildCategoryPieCard(group, target, pool, scoutingIndex, poolLabel, lg = league) {
+  const targetSc = FOOTY_11_LEAGUES.has(lg) ? findScoutingEntry(scoutingIndex, target, lg) : null;
   const nPool = pool.length || 1;
 
   const items = group.metrics.map((m) => {
-    const available = hasMetricData(target, targetSc, m.key);
+    const available = hasMetricData(target, targetSc, m.key, lg);
     if (!available) {
       return { ...m, available: false, pct: 0, valueText: "—" };
     }
     const raw = getMetricValue(target, targetSc, m.key);
     const vals = pool
-      .map((p) => getMetricValue(p, has11Footy ? findScoutingEntry(scoutingIndex, p) : null, m.key))
+      .map((p) => getMetricValue(p, FOOTY_11_LEAGUES.has(lg) ? findScoutingEntry(scoutingIndex, p, lg) : null, m.key))
       .filter((v) => Number.isFinite(v));
     const pctVal = averageRankPctClient(vals, raw);
     return { ...m, available: true, raw, pct: pctVal, valueText: m.fmt(raw) };
@@ -967,10 +1168,11 @@ function buildPositionPool(player, allPlayers = []) {
   return { pool: gkPool.length ? gkPool : [player], poolLabel: gk ? "Gardiens" : "Joueurs de champ" };
 }
 
-function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = new Map()) {
+function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = new Map(), lg = league, headingText = "Profil de centiles par catégorie") {
   const gk = isGkPlayer(player);
   const { pool, poolLabel } = buildPositionPool(player, allPlayers);
-  const groups = has11Footy
+  const lgHas11 = FOOTY_11_LEAGUES.has(lg);
+  const groups = lgHas11
     ? (gk ? GK_CHART_GROUPS : OUTFIELD_CHART_GROUPS)
     : (gk ? EURO_GK_CHART_GROUPS : EURO_OUTFIELD_CHART_GROUPS);
 
@@ -980,17 +1182,93 @@ function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = n
     : "";
 
   return `
-    <h2>Profil de centiles par catégorie</h2>
+    <h2>${esc(headingText)}</h2>
     ${warningHtml}
     <div class="scout-grid">
-      ${groups.map((grp) => buildCategoryPieCard(grp, player, pool, scoutingIndex, poolLabel)).join("")}
+      ${groups.map((grp) => buildCategoryPieCard(grp, player, pool, scoutingIndex, poolLabel, lg)).join("")}
     </div>
   `;
+}
+
+async function fetchPlayerAllCompetitions(targetName, targetTeam) {
+  const pk = playerDedupeKey(targetName);
+  const entries = [];
+  await Promise.all(
+    ALL_LEAGUE_IDS.map(async (lg) => {
+      const [rawPlayers, scoutingMap] = await Promise.all([
+        loadFrom(lg, "players", []),
+        loadScouting(lg),
+      ]);
+      const players = scopeLeaguePlayers(rawPlayers, lg);
+      const p = players.find((row) => playerDedupeKey(row.player) === pk && (!targetTeam || sameClub(row.team, targetTeam)))
+        || players.find((row) => playerDedupeKey(row.player) === pk);
+      if (p) {
+        entries.push({
+          league: lg,
+          label: LEAGUES[lg],
+          isEuro: EURO_LEAGUES.has(lg),
+          player: p,
+          allPlayers: players,
+          scoutingIndex: buildScoutingIndex(scoutingMap, lg),
+        });
+      }
+    })
+  );
+  entries.sort((a, b) => (a.isEuro === b.isEuro ? 0 : a.isEuro ? 1 : -1));
+  return entries;
+}
+
+function renderAgeDetailBox(p) {
+  const dob = formatBirthDate(getBirthDateRaw(p));
+  return `<div class="detail-box"><span>Âge</span><b>${esc(formatAge(p.age))}${p.age ? " ans" : ""}</b>${dob ? `<small>${esc(dob)}</small>` : ""}</div>`;
 }
 
 async function pageJoueur() {
   const targetName = params.get("p") || "";
   const targetTeam = params.get("c") || "";
+
+  if (isCombinedMode && targetName) {
+    const comps = await fetchPlayerAllCompetitions(targetName, targetTeam);
+    if (comps.length >= 2) {
+      const dom = comps.find((c) => !c.isEuro) || comps[0];
+      const euro = comps.find((c) => c.isEuro) || comps[1];
+      const p = dom.player;
+      const safeUrl = /^https?:\/\//i.test(p.url || "") ? p.url : "";
+      const totMatches = (Number(dom.player.matches) || 0) + (Number(euro.player.matches) || 0);
+      const totMins = (Number(dom.player.minutes) || 0) + (Number(euro.player.minutes) || 0);
+      const totGoals = (Number(dom.player.goals) || 0) + (Number(euro.player.goals) || 0);
+      const totAssists = (Number(dom.player.assists) || 0) + (Number(euro.player.assists) || 0);
+
+      document.title = `${p.player} — Profil combiné — ScouTim`;
+      app.innerHTML = `
+        <div class="player-head">
+          <div>
+            <h1>${esc(p.player)}</h1>
+            <p class="meta">${club(p.team)} · ${esc(dom.label)} &amp; ${esc(euro.label)} · ${esc(formatPosition(p))}</p>
+          </div>
+          <div class="value-badge">Valeur : <b>${esc(formatMarketValue(p.market_value_eur))}</b></div>
+        </div>
+        <div class="detail-grid">
+          <div class="detail-box"><span>Nationalité</span><b>${esc(p.nationality || "-")}</b></div>
+          ${renderAgeDetailBox(p)}
+          <div class="detail-box"><span>Variation</span><b>${formatChangePct(p.market_value_change_pct)}</b></div>
+          <div class="detail-box"><span>Fiche</span><b>${safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">Transfermarkt</a>` : "-"}</b></div>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi"><span>Matchs (total)</span><b>${esc(totMatches)}</b><small>${esc(dom.label)} : ${esc(dom.player.matches || 0)} · ${esc(euro.label)} : ${esc(euro.player.matches || 0)}</small></div>
+          <div class="kpi"><span>Minutes (total)</span><b>${esc(totMins)}</b><small>${esc(dom.label)} : ${esc(dom.player.minutes || 0)} · ${esc(euro.label)} : ${esc(euro.player.minutes || 0)}</small></div>
+          <div class="kpi"><span>Buts (total)</span><b>${esc(totGoals)}</b><small>${esc(dom.label)} : ${esc(dom.player.goals || 0)} · ${esc(euro.label)} : ${esc(euro.player.goals || 0)}</small></div>
+          <div class="kpi"><span>Passes D (total)</span><b>${esc(totAssists)}</b><small>${esc(dom.label)} : ${esc(dom.player.assists || 0)} · ${esc(euro.label)} : ${esc(euro.player.assists || 0)}</small></div>
+        </div>
+        <div class="dual-charts">
+          <div class="dual-col">${renderPlayerPercentileCharts(dom.player, dom.allPlayers, dom.scoutingIndex, dom.league, dom.label)}</div>
+          <div class="dual-col">${renderPlayerPercentileCharts(euro.player, euro.allPlayers, euro.scoutingIndex, euro.league, euro.label)}</div>
+        </div>
+      `;
+      return;
+    }
+  }
+
   const [rawPlayers, scoutingMap] = await Promise.all([load("players", []), loadScouting()]);
   const scoutingIndex = buildScoutingIndex(scoutingMap);
   const players = scopeLeaguePlayers(rawPlayers);
@@ -1001,7 +1279,7 @@ async function pageJoueur() {
     <div class="player-head"><div><h1>${esc(p.player)}</h1><p class="meta">${club(p.team)} · ${esc(LEAGUES[league])} · ${esc(formatPosition(p))}</p></div><div class="value-badge">Valeur : <b>${esc(formatMarketValue(p.market_value_eur))}</b></div></div>
     <div class="detail-grid">
       <div class="detail-box"><span>Nationalité</span><b>${esc(p.nationality || "-")}</b></div>
-      <div class="detail-box"><span>Âge</span><b>${esc(p.age ?? "-")}</b></div>
+      ${renderAgeDetailBox(p)}
       <div class="detail-box"><span>Variation</span><b>${formatChangePct(p.market_value_change_pct)}</b></div>
       <div class="detail-box"><span>Fiche</span><b>${safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">Transfermarkt</a>` : "-"}</b></div>
     </div>
