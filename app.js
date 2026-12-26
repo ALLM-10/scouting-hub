@@ -588,94 +588,206 @@ async function pageEquipe() {
 
 function isGkPlayer(p) { return Boolean(p?.is_gk || tmGroup(p) === "Gardiens"); }
 
-function metricScoreAndRaw(p, key) {
-  if (key === "cards_total") { const v = (Number(p.yellow_cards) || 0) + (Number(p.red_cards) || 0) * 2; return { score: v, raw: v }; }
-  if (key === "goals_conceded_inv") { const gc = Number(p.goals_conceded) || 0; return { score: -gc, raw: gc }; }
-  if (key === "ga_per_90_inv") { const ga = p.ga_per_90; if (ga == null || Number.isNaN(Number(ga))) return { score: 0, raw: null }; return { score: -Number(ga), raw: Number(ga) }; }
-  const v = Number(p[key] ?? 0);
-  return { score: v, raw: v };
+function safeDiv(a, b) {
+  const numA = Number(a);
+  const numB = Number(b);
+  if (!Number.isFinite(numA) || !Number.isFinite(numB) || numB <= 0) return 0;
+  return numA / numB;
 }
 
-function computeRolePercentiles(players, target, scoutingMap = {}) {
-  const gk = isGkPlayer(target);
-  const scEntry = scoutingMap[normKey(target.player)] || null;
-  const has11footy = !gk && scEntry && scEntry.percentiles_11footy && (Number(target.minutes) || 0) >= 270;
+function getMetricValue(p, sc, key) {
+  const mins = Number(p.minutes) || 0;
+  const matches = Number(p.matches) || 0;
+  const goals = Number(p.goals) || 0;
+  const assists = Number(p.assists) || 0;
+  const yc = Number(p.yellow_cards) || 0;
+  const rc = Number(p.red_cards) || 0;
+  const saves = Number(p.saves) || 0;
+  const cs = Number(p.clean_sheets) || 0;
+  const gc = Number(p.goals_conceded) || 0;
+  const gkScore = Number(p.gk_score) || 0;
+  const savePct = p.save_pct != null && !Number.isNaN(Number(p.save_pct)) ? Number(p.save_pct) : safeDiv(saves, saves + gc) * 100;
 
-  if (has11footy) {
-    const pcts = scEntry.percentiles_11footy;
-    const defs11 = [
-      { key: "xg_per_90", label: "xG / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
-      { key: "shots_per_90", label: "Tirs / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
-      { key: "sot_per_90", label: "Cadrés / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
-      { key: "key_passes_per_90", label: "Passes clés / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
-      { key: "assists_per_90", label: "PD / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
-      { key: "big_chances_per_90", label: "Grosses occ. / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
-      { key: "xg_diff_per_90", label: "Buts-xG / 90", fmt: (v) => signed(Number(Number(v ?? 0).toFixed(2))) },
-    ];
-    return {
-      source: "11footy",
-      poolSize: scEntry.pool_size || null,
-      items: defs11.map((d) => ({
-        key: d.key,
-        label: d.label,
-        pct: Math.max(0, Math.min(100, Number(pcts[d.key] ?? 50))),
-        valueText: d.fmt(scEntry[d.key]),
-      })),
-    };
+  switch (key) {
+    // Offensif (base + 11footy)
+    case "goals": return goals;
+    case "goals_per_match": return p.goals_per_match != null ? Number(p.goals_per_match) : safeDiv(goals, matches);
+    case "goals_per_90": return p.goals_per_90 != null ? Number(p.goals_per_90) : safeDiv(goals * 90, mins);
+    case "xg": return Number(sc?.xg ?? p.xg ?? 0);
+    case "xg_per_90": return Number(sc?.xg_per_90 ?? safeDiv((sc?.xg ?? p.xg ?? 0) * 90, mins));
+    case "shots_per_90": return Number(sc?.shots_per_90 ?? safeDiv((sc?.shots ?? p.shots ?? 0) * 90, mins));
+    case "sot_per_90": return Number(sc?.sot_per_90 ?? safeDiv((sc?.shots_on_target ?? p.shots_on_target ?? 0) * 90, mins));
+    case "big_chances_per_90": return Number(sc?.big_chances_per_90 ?? 0);
+    case "attempts_inside_box_per_90": return Number(sc?.attempts_inside_box_per_90 ?? 0);
+    case "headed_attempts_per_90": return Number(sc?.headed_attempts_per_90 ?? 0);
+    case "xg_diff_per_90": return Number(sc?.xg_diff_per_90 ?? (safeDiv(goals * 90, mins) - Number(sc?.xg_per_90 ?? 0)));
+
+    // Passes & Création
+    case "assists": return assists;
+    case "assists_per_match": return p.assists_per_match != null ? Number(p.assists_per_match) : safeDiv(assists, matches);
+    case "assists_per_90": return p.assists_per_90 != null ? Number(p.assists_per_90) : safeDiv(assists * 90, mins);
+    case "key_passes_per_90": return Number(sc?.key_passes_per_90 ?? 0);
+    case "fouls_suffered_per_90": return Number(sc?.fouls_suffered_per_90 ?? 0);
+
+    // Temps de jeu & Discipline
+    case "matches": return matches;
+    case "minutes": return mins;
+    case "starts": return Number(sc?.starts ?? p.starts ?? 0);
+    case "yellow_cards": return yc;
+    case "red_cards": return rc;
+    case "cards_total": return yc + rc * 2;
+    case "fouls_committed_per_90": return Number(sc?.fouls_committed_per_90 ?? 0);
+
+    // Gardiens
+    case "saves": return saves;
+    case "save_pct": return savePct;
+    case "clean_sheets": return cs;
+    case "goals_conceded": return gc;
+    case "ga_per_90": return p.ga_per_90 != null ? Number(p.ga_per_90) : safeDiv(gc * 90, mins);
+    case "gk_score": return gkScore;
+    case "xg_prevented": return Number(sc?.xg_prevented ?? 0);
+    default: return Number(p[key] ?? sc?.[key] ?? 0);
   }
-
-  const defs = gk
-    ? [
-        { key: "saves", label: "Arrêts", fmt: (_s, r) => String(Math.round(r)) },
-        { key: "save_pct", label: "% Arrêts", fmt: (_s, r) => `${Number(r).toFixed(1)}%` },
-        { key: "minutes", label: "Minutes", fmt: (_s, r) => String(Math.round(r)) },
-        { key: "ga_per_90_inv", label: "BC / 90", fmt: (_s, r) => (r == null ? "-" : Number(r).toFixed(2)) },
-        { key: "goals_conceded_inv", label: "BC", fmt: (_s, r) => String(Math.round(r ?? 0)) },
-        { key: "clean_sheets", label: "CS", fmt: (_s, r) => String(Math.round(r)) },
-        { key: "gk_score", label: "Score", fmt: (_s, r) => Number(r).toFixed(1) },
-      ]
-    : [
-        { key: "goals_per_match", label: "Buts / MJ", fmt: (_s, r) => Number(r).toFixed(2) },
-        { key: "goals_per_90", label: "Buts / 90", fmt: (_s, r) => Number(r).toFixed(2) },
-        { key: "assists_per_match", label: "PD / MJ", fmt: (_s, r) => Number(r).toFixed(2) },
-        { key: "assists_per_90", label: "PD / 90", fmt: (_s, r) => Number(r).toFixed(2) },
-        { key: "goals", label: "Buts", fmt: (_s, r) => String(Math.round(r)) },
-        { key: "assists", label: "Passes D", fmt: (_s, r) => String(Math.round(r)) },
-        { key: "minutes", label: "Minutes", fmt: (_s, r) => String(Math.round(r)) },
-        { key: "cards_total", label: "Cartons", fmt: (_s, r) => Number(r).toFixed(1) },
-      ];
-  let pool = (players || []).filter((p) => isGkPlayer(p) === gk && tmGroup(p) === tmGroup(target) && (Number(p.minutes) || 0) > 0);
-  if (pool.length < 5) pool = (players || []).filter((p) => isGkPlayer(p) === gk && (Number(p.minutes) || 0) > 0);
-  if (!pool.length) pool = [target];
-  return {
-    source: "base",
-    poolSize: pool.length,
-    items: defs.map((d) => {
-      const t = metricScoreAndRaw(target, d.key);
-      const vals = pool.map((p) => metricScoreAndRaw(p, d.key).score).sort((a, b) => a - b);
-      const le = vals.filter((x) => x <= t.score).length;
-      return { ...d, pct: vals.length > 1 ? Math.round((le / vals.length) * 100) : t.score > 0 ? 50 : 0, valueText: d.fmt(t.score, t.raw) };
-    }),
-  };
 }
 
-function percentilePieSvg(player, allPlayers = [], scoutingMap = {}) {
-  const { items, source, poolSize } = computeRolePercentiles(allPlayers, player, scoutingMap);
-  const R = 200, size = 510, c = size / 2, sector = (2 * Math.PI) / items.length;
+const OUTFIELD_CHART_GROUPS = [
+  {
+    title: "Offensif & Finition",
+    metrics: [
+      { key: "goals", label: "Buts", fmt: (v) => String(Math.round(v)), desc: "Total de buts inscrits sur la saison." },
+      { key: "goals_per_match", label: "Buts / MJ", fmt: (v) => v.toFixed(2), desc: "Moyenne de buts marqués par match joué." },
+      { key: "goals_per_90", label: "Buts / 90", fmt: (v) => v.toFixed(2), desc: "Rythme de buts rapporté à 90 minutes." },
+      { key: "xg", label: "xG total", fmt: (v) => v.toFixed(2), desc: "Buts attendus cumulés selon la qualité des tirs (11footy)." },
+      { key: "xg_per_90", label: "xG / 90", fmt: (v) => v.toFixed(2), desc: "Qualité d'occasions créées/conclues par 90 min." },
+      { key: "shots_per_90", label: "Tirs / 90", fmt: (v) => v.toFixed(2), desc: "Volume de tirs tentés par 90 minutes." },
+      { key: "sot_per_90", label: "Cadrés / 90", fmt: (v) => v.toFixed(2), desc: "Tirs cadrés par 90 minutes." },
+      { key: "big_chances_per_90", label: "Grosses occ. / 90", fmt: (v) => v.toFixed(2), desc: "Grosses occasions franches par 90 min (11footy)." },
+      { key: "attempts_inside_box_per_90", label: "Tirs surface / 90", fmt: (v) => v.toFixed(2), desc: "Frappes dans la surface par 90 min (11footy)." },
+      { key: "headed_attempts_per_90", label: "Têtes / 90", fmt: (v) => v.toFixed(2), desc: "Tentatives de la tête par 90 min (11footy)." },
+      { key: "xg_diff_per_90", label: "Buts - xG / 90", fmt: (v) => signed(Number(v.toFixed(2))), desc: "Écart de finition par 90 min (positif = surperformance)." },
+    ],
+  },
+  {
+    title: "Passes, Création & Impact",
+    metrics: [
+      { key: "assists", label: "Passes D", fmt: (v) => String(Math.round(v)), desc: "Total de passes décisives." },
+      { key: "assists_per_match", label: "PD / MJ", fmt: (v) => v.toFixed(2), desc: "Passes décisives par match joué." },
+      { key: "assists_per_90", label: "PD / 90", fmt: (v) => v.toFixed(2), desc: "Passes décisives par 90 minutes." },
+      { key: "key_passes_per_90", label: "Passes clés / 90", fmt: (v) => v.toFixed(2), desc: "Passes menant à un tir par 90 min (11footy)." },
+      { key: "fouls_suffered_per_90", label: "Fautes subies / 90", fmt: (v) => v.toFixed(2), desc: "Capacité à fixer et obtenir des fautes par 90 min." },
+    ],
+  },
+  {
+    title: "Temps de jeu, Volume & Discipline",
+    metrics: [
+      { key: "matches", label: "Matchs", fmt: (v) => String(Math.round(v)), desc: "Nombre de matchs disputés." },
+      { key: "minutes", label: "Minutes", fmt: (v) => String(Math.round(v)), desc: "Temps de jeu total cumulé." },
+      { key: "starts", label: "Titularisations", fmt: (v) => String(Math.round(v)), desc: "Nombre de matchs débutés comme titulaire." },
+      { key: "yellow_cards", label: "Cartons jaunes", fmt: (v) => String(Math.round(v)), desc: "Volume de cartons jaunes reçus." },
+      { key: "red_cards", label: "Cartons rouges", fmt: (v) => String(Math.round(v)), desc: "Volume de cartons rouges reçus." },
+      { key: "cards_total", label: "Indice cartons", fmt: (v) => v.toFixed(1), desc: "Score pondéré (jaune = 1, rouge = 2)." },
+      { key: "fouls_committed_per_90", label: "Fautes commises / 90", fmt: (v) => v.toFixed(2), desc: "Engagement / fautes sifflées contre par 90 min." },
+    ],
+  },
+];
+
+const GK_CHART_GROUPS = [
+  {
+    title: "Gardiennage, Arrêts & Buts évités",
+    metrics: [
+      { key: "saves", label: "Arrêts", fmt: (v) => String(Math.round(v)), desc: "Total d'arrêts effectués." },
+      { key: "save_pct", label: "% Arrêts", fmt: (v) => `${v.toFixed(1)}%`, desc: "Pourcentage de tirs cadrés repoussés." },
+      { key: "clean_sheets", label: "Clean sheets", fmt: (v) => String(Math.round(v)), desc: "Matchs sans encaisser de but." },
+      { key: "goals_conceded", label: "Buts encaissés", fmt: (v) => String(Math.round(v)), desc: "Total de buts encaissés." },
+      { key: "ga_per_90", label: "BC / 90", fmt: (v) => v.toFixed(2), desc: "Buts encaissés par 90 minutes." },
+      { key: "gk_score", label: "Score GK", fmt: (v) => v.toFixed(1), desc: "Indice composite gardien calculé par le pipeline." },
+      { key: "xg_prevented", label: "xG évités", fmt: (v) => signed(Number(v.toFixed(2))), desc: "Différence entre xG adverses et buts encaissés (11footy)." },
+    ],
+  },
+  {
+    title: "Temps de jeu & Discipline",
+    metrics: [
+      { key: "matches", label: "Matchs", fmt: (v) => String(Math.round(v)), desc: "Nombre de matchs disputés." },
+      { key: "minutes", label: "Minutes", fmt: (v) => String(Math.round(v)), desc: "Temps de jeu total cumulé." },
+      { key: "starts", label: "Titularisations", fmt: (v) => String(Math.round(v)), desc: "Nombre de matchs débutés comme titulaire." },
+      { key: "yellow_cards", label: "Cartons jaunes", fmt: (v) => String(Math.round(v)), desc: "Volume de cartons jaunes reçus." },
+      { key: "red_cards", label: "Cartons rouges", fmt: (v) => String(Math.round(v)), desc: "Volume de cartons rouges reçus." },
+      { key: "cards_total", label: "Indice cartons", fmt: (v) => v.toFixed(1), desc: "Score pondéré (jaune = 1, rouge = 2)." },
+    ],
+  },
+];
+
+function buildCategoryPieCard(group, target, pool, scoutingMap) {
+  const prePct = scoutingMap[normKey(target.player)]?.percentiles_11footy || {};
+  const nPool = pool.length || 1;
+  const items = group.metrics.map((m) => {
+    const raw = getMetricValue(target, scoutingMap[normKey(target.player)], m.key);
+    let pctVal;
+    if (Object.prototype.hasOwnProperty.call(prePct, m.key) && Number.isFinite(Number(prePct[m.key]))) {
+      pctVal = Math.max(0, Math.min(100, Number(prePct[m.key])));
+    } else {
+      const vals = pool.map((p) => getMetricValue(p, scoutingMap[normKey(p.player)], m.key)).sort((a, b) => a - b);
+      const le = vals.filter((x) => x <= raw).length;
+      pctVal = vals.length > 1 ? Math.round((le / vals.length) * 100) : raw > 0 ? 50 : 0;
+    }
+    return { ...m, raw, pct: pctVal, valueText: m.fmt(raw) };
+  });
+
+  const R = 185, size = 490, c = size / 2, sector = (2 * Math.PI) / items.length;
   const P = (r, a) => [c + Math.cos(a) * r, c + Math.sin(a) * r].map((v) => v.toFixed(1));
   const colorFor = (v) => (v >= 90 ? "#10b981" : v >= 80 ? "#22c55e" : v >= 65 ? "#84cc16" : v >= 50 ? "#eab308" : v >= 35 ? "#f97316" : "#ef4444");
-  const poolSuffix = poolSize ? ` · n=${poolSize}` : "";
+
   const slices = items.map((it, i) => {
-    const start = -Math.PI / 2 + i * sector, end = start + sector, mid = start + sector / 2, r = R * Math.max(0.08, it.pct / 100);
-    const [tx, ty] = P(Math.max(32, r * 0.64), mid);
-    return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct)}"><title>${esc(it.label)} : ${esc(it.valueText)} (P${it.pct}${poolSuffix})</title></path><text x="${tx}" y="${ty}" class="pie-value">${it.pct}</text>`;
+    const start = -Math.PI / 2 + i * sector;
+    const end = start + sector;
+    const mid = start + sector / 2;
+    const r = R * Math.max(0.1, it.pct / 100);
+    const [tx, ty] = P(Math.max(30, r * 0.64), mid);
+    return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct)}"><title>${esc(it.label)} : ${esc(it.valueText)} (P${it.pct} · n=${nPool})</title></path><text x="${tx}" y="${ty}" class="pie-value">${it.pct}</text>`;
   }).join("");
-  const spokes = items.map((_, i) => { const [x, y] = P(R, -Math.PI / 2 + i * sector); return `<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" class="pie-spoke"/>`; }).join("");
-  const labels = items.map((it, i) => { const a = -Math.PI / 2 + (i + 0.5) * sector; const [x, y] = P(R + 26, a); const turn = (a * 180) / Math.PI + (Math.sin(a) > 0.01 ? -90 : 90); return `<text transform="translate(${x} ${y}) rotate(${turn.toFixed(1)})" class="pie-label">${esc(it.label)}</text>`; }).join("");
-  const caption = source === "11footy"
-    ? `<p class="meta">Centiles 11footy (xG / tirs / création${poolSize ? `, n=${poolSize}` : ""})</p>`
-    : `<p class="meta">Centiles stats de base${poolSize ? ` (n=${poolSize})` : ""}</p>`;
-  return `<div class="scout-card"><svg viewBox="0 0 ${size} ${size}" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg>${caption}</div>`;
+
+  const spokes = items.map((_, i) => {
+    const [x, y] = P(R, -Math.PI / 2 + i * sector);
+    return `<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" class="pie-spoke"/>`;
+  }).join("");
+
+  const labels = items.map((it, i) => {
+    const a = -Math.PI / 2 + (i + 0.5) * sector;
+    const [x, y] = P(R + 28, a);
+    const turn = (a * 180) / Math.PI + (Math.sin(a) > 0.01 ? -90 : 90);
+    return `<text transform="translate(${x} ${y}) rotate(${turn.toFixed(1)})" class="pie-label">${esc(it.label)}</text>`;
+  }).join("");
+
+  const defsHtml = `<ul class="metric-defs">${items.map((it) => `<li><b>${esc(it.label)}</b> (${esc(it.valueText)}, P${it.pct}) — ${esc(it.desc)}</li>`).join("")}</ul>`;
+
+  return `
+    <section class="scout-card">
+      <h3>${esc(group.title)} <small>(n=${nPool})</small></h3>
+      <svg viewBox="0 0 ${size} ${size}" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg>
+      ${defsHtml}
+    </section>
+  `;
+}
+
+function renderPlayerPercentileCharts(player, allPlayers = [], scoutingMap = {}) {
+  const gk = isGkPlayer(player);
+  let pool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk && tmGroup(p) === tmGroup(player));
+  if (pool.length < 3) pool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk);
+  if (!pool.length) pool = [player];
+
+  const groups = gk ? GK_CHART_GROUPS : OUTFIELD_CHART_GROUPS;
+  const scEntry = scoutingMap[normKey(player.player)];
+  const coverageNote = scEntry?.coverage_through
+    ? ` · Couverture 11footy jusqu'au ${esc(scEntry.coverage_through)}`
+    : " · Fallback stats de base si 11footy absent";
+
+  return `
+    <h2>Profil de centiles par catégorie</h2>
+    <p class="meta">Comparaison ${gk ? "gardiens" : "joueurs de champ"} · affichage forcé sans restriction de minutes${coverageNote}</p>
+    <div class="scout-grid">
+      ${groups.map((grp) => buildCategoryPieCard(grp, player, pool, scoutingMap)).join("")}
+    </div>
+  `;
 }
 
 async function pageJoueur() {
@@ -700,7 +812,7 @@ async function pageJoueur() {
       <div class="kpi"><span>Buts</span><b>${esc(p.goals)}</b></div>
       <div class="kpi"><span>Passes D</span><b>${esc(p.assists)}</b></div>
     </div>
-    ${percentilePieSvg(p, players, scoutingMap)}
+    ${renderPlayerPercentileCharts(p, players, scoutingMap)}
   `;
 }
 
