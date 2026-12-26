@@ -1,8 +1,9 @@
 {
   "top_scorers": [
     {
+      "league": "uecl",
       "player": "Ibrahim Adel",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "CF-R",
       "position_group": "Attaquants",
       "foot": "",
@@ -54,6 +55,7 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Edan Diop",
       "team": "AS Monaco",
       "position": "Central Midfield",
@@ -107,6 +109,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Niklas Castro",
       "team": "SK Brann",
       "position": "LF",
@@ -160,6 +163,7 @@
       "rank": 3
     },
     {
+      "league": "uecl",
       "player": "Andreas Cornelius",
       "team": "F.C. København",
       "position": "F",
@@ -213,6 +217,7 @@
       "rank": 4
     },
     {
+      "league": "uecl",
       "player": "Cyriel Dessers",
       "team": "Panathinaikos",
       "position": "F",
@@ -266,6 +271,7 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Franculino Djú",
       "team": "Trabzonspor",
       "position": "F",
@@ -319,6 +325,7 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Samed Bazdar",
       "team": "Sint-Truidense",
       "position": "F",
@@ -372,8 +379,9 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Albian Ajeti",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "F",
       "position_group": "Attaquants",
       "foot": "",
@@ -425,6 +433,7 @@
       "rank": 8
     },
     {
+      "league": "uecl",
       "player": "Mohamed Salah",
       "team": "Trabzonspor",
       "position": "RF",
@@ -478,6 +487,7 @@
       "rank": 9
     },
     {
+      "league": "uecl",
       "player": "Folarin Balogun",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -531,6 +541,7 @@
       "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Elmin Rastoder",
       "team": "Panathinaikos",
       "position": "F",
@@ -584,6 +595,7 @@
       "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Ibrahim Osman",
       "team": "Brighton & Hove Albion",
       "position": "Left Winger",
@@ -637,6 +649,7 @@
       "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Tolu Arokodare",
       "team": "Ajax Amsterdam",
       "position": "F",
@@ -690,6 +703,7 @@
       "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Mohamed Elyounoussi",
       "team": "F.C. København",
       "position": "CF-L",
@@ -743,6 +757,7 @@
       "rank": 14
     },
     {
+      "league": "uecl",
       "player": "Ildi Gruda",
       "team": "Egnatia",
       "position": "CF-L",
@@ -796,28 +811,29 @@
       "rank": 15
     },
     {
+      "league": "uecl",
       "player": "Gianluca Scamacca",
       "team": "Atalanta",
-      "position": "Centre-Forward",
+      "position": "F",
       "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 25000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 195,
-      "age": 28.0,
-      "nationality": "Italy",
-      "shirt_number": "9",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1999-01-01",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2023-08-07",
-      "previous_market_value_eur": 25000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 35000000,
-      "highest_market_value_date": "2024-06-05",
-      "url": "https://www.transfermarkt.com/gianluca-scamacca/profil/spieler/315867",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 381,
@@ -849,28 +865,29 @@
       "rank": 16
     },
     {
+      "league": "uecl",
       "player": "Éderson",
       "team": "Atalanta",
-      "position": "Central Midfield",
-      "position_group": "Milieux",
-      "foot": "Droite",
-      "market_value_eur": 40000000,
-      "market_value_date": "2026-09-22",
-      "height_cm": 183,
-      "age": 27.5,
-      "nationality": "Brazil",
-      "shirt_number": "13",
-      "tm_league": "Serie A",
+      "position": "LM",
+      "position_group": "Poste non précisé",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1999-07-07",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2022-07-06",
-      "previous_market_value_eur": 45000000,
-      "previous_market_value_date": "2026-05-29",
-      "market_value_change_pct": -11.1,
-      "highest_market_value_eur": 50000000,
-      "highest_market_value_date": "2025-06-17",
-      "url": "https://www.transfermarkt.com/ederson/profil/spieler/607854",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 383,
@@ -902,6 +919,7 @@
       "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Santiago Godoy",
       "team": "CSKA Sofia",
       "position": "F",
@@ -955,6 +973,7 @@
       "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Noah Holm",
       "team": "SK Brann",
       "position": "F",
@@ -1008,8 +1027,9 @@
       "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Thomas van den Belt",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "CM-L",
       "position_group": "Milieux",
       "foot": "",
@@ -1061,6 +1081,7 @@
       "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Ansu Fati",
       "team": "AS Monaco",
       "position": "Left Winger",
@@ -1114,28 +1135,29 @@
       "rank": 21
     },
     {
-      "player": "Nikola Krstović",
+      "league": "uecl",
+      "player": "Nikola Krstovic",
       "team": "Atalanta",
-      "position": "Centre-Forward",
-      "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 30000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 185,
-      "age": 26.7,
-      "nationality": "Montenegro",
-      "shirt_number": "90",
-      "tm_league": "Serie A",
+      "position": "Non précisé",
+      "position_group": "Poste non précisé",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2000-04-05",
-      "second_nationality": "Serbia",
-      "joined_club": "2025-08-20",
-      "previous_market_value_eur": 25000000,
-      "previous_market_value_date": "2026-03-24",
-      "market_value_change_pct": 20.0,
-      "highest_market_value_eur": 30000000,
-      "highest_market_value_date": "2026-05-29",
-      "url": "https://www.transfermarkt.com/nikola-krstovic/profil/spieler/434433",
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 4,
       "minutes": 87,
@@ -1167,8 +1189,9 @@
       "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Dereck Moncada",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "CF-L",
       "position_group": "Attaquants",
       "foot": "",
@@ -1220,6 +1243,7 @@
       "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Charalampos Kostoulas",
       "team": "Brighton & Hove Albion",
       "position": "Centre-Forward",
@@ -1273,6 +1297,7 @@
       "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Caio Martins",
       "team": "Riga FC",
       "position": "RM",
@@ -1326,6 +1351,7 @@
       "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Joël Zwarts",
       "team": "CSKA Sofia",
       "position": "F",
@@ -1379,28 +1405,29 @@
       "rank": 26
     },
     {
-      "player": "Lazar Samardžić",
+      "league": "uecl",
+      "player": "Lazar Samardzic",
       "team": "Atalanta",
-      "position": "Attacking Midfield",
+      "position": "AM",
       "position_group": "Milieux",
-      "foot": "Gauche",
-      "market_value_eur": 16000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 184,
-      "age": 24.8,
-      "nationality": "Serbia",
-      "shirt_number": "10",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2002-02-24",
-      "second_nationality": "Germany",
-      "joined_club": "2025-07-01",
-      "previous_market_value_eur": 17000000,
-      "previous_market_value_date": "2026-03-24",
-      "market_value_change_pct": -5.9,
-      "highest_market_value_eur": 20000000,
-      "highest_market_value_date": "2024-12-18",
-      "url": "https://www.transfermarkt.com/lazar-samardzic/profil/spieler/528833",
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 5,
       "minutes": 156,
@@ -1432,6 +1459,7 @@
       "rank": 27
     },
     {
+      "league": "uecl",
       "player": "Borja Arellano Monedero",
       "team": "Inter D'Escaldes",
       "position": "Non précisé",
@@ -1485,6 +1513,7 @@
       "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Matthis Abline",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -1538,8 +1567,9 @@
       "rank": 29
     },
     {
+      "league": "uecl",
       "player": "Yanis Cimignani",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "CM-R",
       "position_group": "Milieux",
       "foot": "",
@@ -1593,6 +1623,7 @@
   ],
   "top_assists": [
     {
+      "league": "uecl",
       "player": "Stefano Sensi",
       "team": "CSKA Sofia",
       "position": "LM",
@@ -1646,28 +1677,29 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Charles De Ketelaere",
       "team": "Atalanta",
-      "position": "Attacking Midfield",
+      "position": "AM",
       "position_group": "Milieux",
-      "foot": "Gauche",
-      "market_value_eur": 35000000,
-      "market_value_date": "2026-07-22",
-      "height_cm": 192,
-      "age": 25.8,
-      "nationality": "Belgium",
-      "shirt_number": "17",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2001-03-10",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2024-07-01",
-      "previous_market_value_eur": 30000000,
-      "previous_market_value_date": "2026-05-29",
-      "market_value_change_pct": 16.7,
-      "highest_market_value_eur": 38000000,
-      "highest_market_value_date": "2024-12-18",
-      "url": "https://www.transfermarkt.com/charles-de-ketelaere/profil/spieler/435772",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 5,
       "minutes": 248,
@@ -1699,6 +1731,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Mohamed Salah",
       "team": "Trabzonspor",
       "position": "RF",
@@ -1752,6 +1785,7 @@
       "rank": 3
     },
     {
+      "league": "uecl",
       "player": "Andrews Tetteh",
       "team": "Panathinaikos",
       "position": "AM",
@@ -1805,6 +1839,7 @@
       "rank": 4
     },
     {
+      "league": "uecl",
       "player": "Ibrahim Osman",
       "team": "Brighton & Hove Albion",
       "position": "Left Winger",
@@ -1858,6 +1893,7 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Alexandru Cicaldau",
       "team": "Universitatea Craiova",
       "position": "CM-L",
@@ -1911,6 +1947,7 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Vladimir Lucic",
       "team": "Red Star Belgrade",
       "position": "LM",
@@ -1964,8 +2001,9 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Ibrahim Adel",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "CF-R",
       "position_group": "Attaquants",
       "foot": "",
@@ -2017,28 +2055,29 @@
       "rank": 8
     },
     {
-      "player": "Valentín Gómez",
+      "league": "uecl",
+      "player": "Víctor Gómez",
       "team": "Braga",
-      "position": "Centre-Back",
+      "position": "RB",
       "position_group": "Défenseurs",
-      "foot": "Gauche",
-      "market_value_eur": 12000000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 181,
-      "age": 23.5,
-      "nationality": "Argentina",
-      "shirt_number": "16",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
-      "date_of_birth": "2003-06-26",
-      "second_nationality": "Spain",
-      "joined_club": "2025-07-26",
-      "previous_market_value_eur": 12000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 12000000,
-      "highest_market_value_date": "2026-06-05",
-      "url": "https://www.transfermarkt.com/valentin-gomez/profil/spieler/985383",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 5,
       "minutes": 375,
@@ -2070,6 +2109,7 @@
       "rank": 9
     },
     {
+      "league": "uecl",
       "player": "Carlos Mora",
       "team": "Universitatea Craiova",
       "position": "RM",
@@ -2123,6 +2163,7 @@
       "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Pau Víctor",
       "team": "Braga",
       "position": "AM",
@@ -2176,8 +2217,9 @@
       "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Thomas van den Belt",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "CM-L",
       "position_group": "Milieux",
       "foot": "",
@@ -2229,6 +2271,7 @@
       "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Tom Strannegard",
       "team": "FC Thun",
       "position": "LB",
@@ -2282,6 +2325,7 @@
       "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Adriano Jagusic",
       "team": "Panathinaikos",
       "position": "AM",
@@ -2335,6 +2379,7 @@
       "rank": 14
     },
     {
+      "league": "uecl",
       "player": "Matthis Abline",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -2388,8 +2433,9 @@
       "rank": 15
     },
     {
+      "league": "uecl",
       "player": "Hjalte Boe Rasmussen",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "F",
       "position_group": "Attaquants",
       "foot": "",
@@ -2441,6 +2487,7 @@
       "rank": 16
     },
     {
+      "league": "uecl",
       "player": "Oscar Gloukh",
       "team": "Ajax Amsterdam",
       "position": "LF",
@@ -2494,8 +2541,9 @@
       "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Daniel Correia",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "CM-L",
       "position_group": "Milieux",
       "foot": "",
@@ -2547,6 +2595,7 @@
       "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Luka Juricic",
       "team": "Borac Banja Luka",
       "position": "RCF",
@@ -2600,6 +2649,7 @@
       "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Abdellah Ouazane",
       "team": "Ajax Amsterdam",
       "position": "AM-L",
@@ -2653,6 +2703,7 @@
       "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Tolu Arokodare",
       "team": "Ajax Amsterdam",
       "position": "F",
@@ -2706,6 +2757,7 @@
       "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Guillem Jaime",
       "team": "Egnatia",
       "position": "RB",
@@ -2759,6 +2811,7 @@
       "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Georginio Rutter",
       "team": "Brighton & Hove Albion",
       "position": "Centre-Forward",
@@ -2812,8 +2865,9 @@
       "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Daouda Weidmann",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "LM",
       "position_group": "Poste non précisé",
       "foot": "",
@@ -2865,28 +2919,29 @@
       "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Andrés García",
       "team": "Getafe",
-      "position": "Right-Back",
+      "position": "RB",
       "position_group": "Défenseurs",
-      "foot": "Droite",
-      "market_value_eur": 7000000,
-      "market_value_date": "2026-10-05",
-      "height_cm": 185,
-      "age": 23.9,
-      "nationality": "Spain",
-      "shirt_number": "21",
-      "tm_league": "LaLiga",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2003-02-07",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2026-07-16",
-      "previous_market_value_eur": 6000000,
-      "previous_market_value_date": "2026-06-03",
-      "market_value_change_pct": 16.7,
-      "highest_market_value_eur": 7000000,
-      "highest_market_value_date": "2026-10-05",
-      "url": "https://www.transfermarkt.com/andres-garcia/profil/spieler/1063329",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 396,
@@ -2918,8 +2973,9 @@
       "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Younes Taha",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "AM",
       "position_group": "Milieux",
       "foot": "",
@@ -2971,6 +3027,7 @@
       "rank": 26
     },
     {
+      "league": "uecl",
       "player": "Pascal Groß",
       "team": "Brighton & Hove Albion",
       "position": "Central Midfield",
@@ -3024,8 +3081,9 @@
       "rank": 27
     },
     {
+      "league": "uecl",
       "player": "Juho Lähteenmäki",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "LM",
       "position_group": "Poste non précisé",
       "foot": "",
@@ -3077,6 +3135,7 @@
       "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Rade Krunic",
       "team": "Red Star Belgrade",
       "position": "CM-R",
@@ -3130,6 +3189,7 @@
       "rank": 29
     },
     {
+      "league": "uecl",
       "player": "Pablo Molina",
       "team": "Inter D'Escaldes",
       "position": "AM",
@@ -3185,6 +3245,7 @@
   ],
   "best_goalkeepers": [
     {
+      "league": "uecl",
       "player": "Mads Hedenstad Christiansen",
       "team": "AGF",
       "position": "G",
@@ -3238,6 +3299,7 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Leo Brian Kokubo",
       "team": "Sint-Truidense",
       "position": "G",
@@ -3291,8 +3353,9 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Elias Ólafsson",
-      "team": "Midtjylland",
+      "team": "FC Midtjylland",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -3344,6 +3407,7 @@
       "rank": 3
     },
     {
+      "league": "uecl",
       "player": "Javier Díaz",
       "team": "Inter D'Escaldes",
       "position": "G",
@@ -3397,6 +3461,7 @@
       "rank": 4
     },
     {
+      "league": "uecl",
       "player": "Radoslaw Majecki",
       "team": "Pafos",
       "position": "G",
@@ -3450,6 +3515,7 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Georgi Makaridze",
       "team": "Iberia 1999",
       "position": "G",
@@ -3503,6 +3569,7 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Marc-André ter Stegen",
       "team": "Ajax Amsterdam",
       "position": "G",
@@ -3556,6 +3623,61 @@
       "rank": 7
     },
     {
+      "league": "uecl",
+      "player": "André Onana",
+      "team": "Trabzonspor",
+      "position": "G",
+      "position_group": "Gardiens",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": true,
+      "matches": 6,
+      "minutes": 540,
+      "goals": 0,
+      "assists": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 22,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 78.6,
+      "shots": 0,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.0,
+      "ga_per_90": 1.0,
+      "gk_score": 25.35,
+      "percentiles": {
+        "goals_per_90": 73,
+        "assists_per_90": 79,
+        "minutes": 100,
+        "matches": 100,
+        "saves": 99,
+        "clean_sheets": 100,
+        "save_pct": 99
+      },
+      "rank": 8
+    },
+    {
+      "league": "uecl",
       "player": "Klemen Mihelak",
       "team": "Jablonec",
       "position": "G",
@@ -3606,11 +3728,12 @@
         "clean_sheets": 100,
         "save_pct": 99
       },
-      "rank": 8
+      "rank": 9
     },
     {
+      "league": "uecl",
       "player": "David Von Ballmoos",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -3659,9 +3782,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 9
+      "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -3712,9 +3836,10 @@
         "clean_sheets": 100,
         "save_pct": 99
       },
-      "rank": 10
+      "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Kenan Piric",
       "team": "Riga FC",
       "position": "G",
@@ -3765,9 +3890,10 @@
         "clean_sheets": 100,
         "save_pct": 99
       },
-      "rank": 11
+      "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Davy Roef",
       "team": "KAA Gent",
       "position": "G",
@@ -3818,9 +3944,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 12
+      "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Fedor Lapoukhov",
       "team": "CSKA Sofia",
       "position": "G",
@@ -3871,11 +3998,12 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 13
+      "rank": 14
     },
     {
+      "league": "uecl",
       "player": "Andreas Hansen",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -3924,9 +4052,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 14
+      "rank": 15
     },
     {
+      "league": "uecl",
       "player": "Simen Vidtun Nilsen",
       "team": "SK Brann",
       "position": "G",
@@ -3977,9 +4106,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 15
+      "rank": 16
     },
     {
+      "league": "uecl",
       "player": "Temirlan Anarbekov",
       "team": "Kairat Almaty",
       "position": "G",
@@ -4030,9 +4160,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 16
+      "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -4083,9 +4214,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 17
+      "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Niklas Steffen",
       "team": "FC Thun",
       "position": "G",
@@ -4136,9 +4268,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 18
+      "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Johannes Kreidl",
       "team": "KuPS Kuopio",
       "position": "G",
@@ -4189,9 +4322,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 19
+      "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Beau Reus",
       "team": "Heart of Midlothian",
       "position": "G",
@@ -4242,9 +4376,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 20
+      "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Toni Silic",
       "team": "Hajduk Split",
       "position": "G",
@@ -4295,9 +4430,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 21
+      "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Mario Dajsinani",
       "team": "Egnatia",
       "position": "G",
@@ -4348,9 +4484,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 22
+      "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Mladen Jurkas",
       "team": "Borac Banja Luka",
       "position": "G",
@@ -4401,9 +4538,10 @@
         "clean_sheets": 100,
         "save_pct": 95
       },
-      "rank": 23
+      "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Laurentiu Popescu",
       "team": "Universitatea Craiova",
       "position": "G",
@@ -4454,9 +4592,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 24
+      "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Alexander Lundin",
       "team": "Mjällby AIF",
       "position": "G",
@@ -4507,31 +4646,32 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 25
+      "rank": 26
     },
     {
+      "league": "uecl",
       "player": "David Soria",
       "team": "Getafe",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 2800000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 192,
-      "age": 33.7,
-      "nationality": "Spain",
-      "shirt_number": "13",
-      "tm_league": "LaLiga",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1993-04-04",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-13",
-      "previous_market_value_eur": 3000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": -6.7,
-      "highest_market_value_eur": 18000000,
-      "highest_market_value_date": "2019-12-20",
-      "url": "https://www.transfermarkt.com/david-soria/profil/spieler/226012",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 6,
       "minutes": 540,
@@ -4560,31 +4700,32 @@
         "clean_sheets": 100,
         "save_pct": 96
       },
-      "rank": 26
+      "rank": 27
     },
     {
+      "league": "uecl",
       "player": "Marco Carnesecchi",
       "team": "Atalanta",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 30000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 191,
-      "age": 26.5,
-      "nationality": "Italy",
-      "shirt_number": "29",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2000-07-01",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2019-07-01",
-      "previous_market_value_eur": 25000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": 20.0,
-      "highest_market_value_eur": 30000000,
-      "highest_market_value_date": "2026-05-29",
-      "url": "https://www.transfermarkt.com/marco-carnesecchi/profil/spieler/459763",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 3,
       "minutes": 270,
@@ -4613,11 +4754,66 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 27
+      "rank": 28
     },
     {
+      "league": "uecl",
+      "player": "Bernardo",
+      "team": "Braga",
+      "position": "G",
+      "position_group": "Gardiens",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": true,
+      "matches": 6,
+      "minutes": 540,
+      "goals": 0,
+      "assists": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 12,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 66.7,
+      "shots": 0,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.0,
+      "ga_per_90": 1.0,
+      "gk_score": 18.88,
+      "percentiles": {
+        "goals_per_90": 73,
+        "assists_per_90": 79,
+        "minutes": 100,
+        "matches": 100,
+        "saves": 96,
+        "clean_sheets": 100,
+        "save_pct": 97
+      },
+      "rank": 29
+    },
+    {
+      "league": "uecl",
       "player": "Mio Backhaus",
-      "team": "Freiburg",
+      "team": "SC Freiburg",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4666,117 +4862,12 @@
         "clean_sheets": 100,
         "save_pct": 96
       },
-      "rank": 28
-    },
-    {
-      "player": "Joel Drommel",
-      "team": "Twente",
-      "position": "G",
-      "position_group": "Gardiens",
-      "foot": "",
-      "market_value_eur": null,
-      "market_value_date": "",
-      "height_cm": null,
-      "age": null,
-      "nationality": "",
-      "shirt_number": "",
-      "tm_league": "",
-      "tm_club_mismatch": false,
-      "date_of_birth": "",
-      "second_nationality": "",
-      "joined_club": "",
-      "previous_market_value_eur": null,
-      "previous_market_value_date": "",
-      "market_value_change_pct": null,
-      "highest_market_value_eur": null,
-      "highest_market_value_date": "",
-      "url": "",
-      "is_gk": true,
-      "matches": 6,
-      "minutes": 540,
-      "goals": 0,
-      "assists": 0,
-      "yellow_cards": 0,
-      "red_cards": 0,
-      "saves": 9,
-      "clean_sheets": 0,
-      "goals_conceded": 5,
-      "save_pct": 64.3,
-      "shots": 0,
-      "sot": 0,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.0,
-      "ga_per_90": 0.83,
-      "gk_score": 17.56,
-      "percentiles": {
-        "goals_per_90": 73,
-        "assists_per_90": 79,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 96,
-        "clean_sheets": 100,
-        "save_pct": 95
-      },
-      "rank": 29
-    },
-    {
-      "player": "Marco Sportiello",
-      "team": "Atalanta",
-      "position": "Goalkeeper",
-      "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 800000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 192,
-      "age": 34.6,
-      "nationality": "Italy",
-      "shirt_number": "57",
-      "tm_league": "Serie A",
-      "tm_club_mismatch": false,
-      "date_of_birth": "1992-05-10",
-      "second_nationality": "",
-      "joined_club": "2025-07-18",
-      "previous_market_value_eur": 1000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": -20.0,
-      "highest_market_value_eur": 10000000,
-      "highest_market_value_date": "2016-07-15",
-      "url": "https://www.transfermarkt.com/marco-sportiello/profil/spieler/199976",
-      "is_gk": true,
-      "matches": 3,
-      "minutes": 270,
-      "goals": 0,
-      "assists": 0,
-      "yellow_cards": 0,
-      "red_cards": 0,
-      "saves": 6,
-      "clean_sheets": 0,
-      "goals_conceded": 3,
-      "save_pct": 66.7,
-      "shots": 0,
-      "sot": 0,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.0,
-      "ga_per_90": 1.0,
-      "gk_score": 16.77,
-      "percentiles": {
-        "goals_per_90": 73,
-        "assists_per_90": 79,
-        "minutes": 54,
-        "matches": 32,
-        "saves": 95,
-        "clean_sheets": 100,
-        "save_pct": 97
-      },
       "rank": 30
     }
   ],
   "most_cards": [
     {
+      "league": "uecl",
       "player": "Jemali-Giorgi Jinjolava",
       "team": "Iberia 1999",
       "position": "LB",
@@ -4830,6 +4921,7 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Neraysho Kasanwirjo",
       "team": "SK Brann",
       "position": "CD-L",
@@ -4883,6 +4975,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Stefan Gudelj",
       "team": "Red Star Belgrade",
       "position": "CD",
@@ -4936,29 +5029,30 @@
       "rank": 3
     },
     {
-      "player": "Sergio Herrera",
+      "league": "uecl",
+      "player": "Sebastián Herrera",
       "team": "Borac Banja Luka",
-      "position": "Goalkeeper",
-      "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 2800000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 192,
-      "age": 33.6,
-      "nationality": "Spain",
-      "shirt_number": "1",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
-      "date_of_birth": "1993-06-05",
+      "position": "LB",
+      "position_group": "Défenseurs",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2017-07-12",
-      "previous_market_value_eur": 3000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": -6.7,
-      "highest_market_value_eur": 8000000,
-      "highest_market_value_date": "2023-06-13",
-      "url": "https://www.transfermarkt.com/sergio-herrera/profil/spieler/248738",
-      "is_gk": true,
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": false,
       "matches": 4,
       "minutes": 360,
       "goals": 0,
@@ -4975,8 +5069,8 @@
       "assists_per_match": 0.0,
       "goals_per_90": 0.0,
       "assists_per_90": 0.0,
-      "ga_per_90": 1.25,
-      "gk_score": -2.5,
+      "ga_per_90": null,
+      "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 73,
         "assists_per_90": 79,
@@ -4989,28 +5083,29 @@
       "rank": 4
     },
     {
-      "player": "Andrik Markgraf",
+      "league": "uecl",
+      "player": "Ákos Markgráf",
       "team": "F.C. København",
-      "position": "Left-Back",
+      "position": "CD-L",
       "position_group": "Défenseurs",
-      "foot": "Gauche",
-      "market_value_eur": 300000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 172,
-      "age": 20.8,
-      "nationality": "Germany",
-      "shirt_number": "3",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": true,
-      "date_of_birth": "2006-03-07",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2025-07-01",
+      "joined_club": "",
       "previous_market_value_eur": null,
       "previous_market_value_date": "",
       "market_value_change_pct": null,
-      "highest_market_value_eur": 300000,
-      "highest_market_value_date": "2026-05-27",
-      "url": "https://www.transfermarkt.com/andrik-markgraf/profil/spieler/1027870",
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 4,
       "minutes": 270,
@@ -5042,6 +5137,7 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Enea Bitri",
       "team": "Egnatia",
       "position": "CD-R",
@@ -5095,8 +5191,9 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Justin Janssen",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "CM-L",
       "position_group": "Milieux",
       "foot": "",
@@ -5148,6 +5245,7 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Vladimir Screciu",
       "team": "Universitatea Craiova",
       "position": "CD-L",
@@ -5201,6 +5299,7 @@
       "rank": 8
     },
     {
+      "league": "uecl",
       "player": "Eric Kahl",
       "team": "AGF",
       "position": "CD-L",
@@ -5254,6 +5353,7 @@
       "rank": 9
     },
     {
+      "league": "uecl",
       "player": "Garang Kuol",
       "team": "Jablonec",
       "position": "AM-R",
@@ -5307,6 +5407,7 @@
       "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Dennis Hadzikadunic",
       "team": "Hajduk Split",
       "position": "CD-R",
@@ -5360,6 +5461,7 @@
       "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Kenan Piric",
       "team": "Riga FC",
       "position": "G",
@@ -5413,6 +5515,7 @@
       "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Gabri Cardozo",
       "team": "Lincoln Red Imps",
       "position": "RB",
@@ -5466,6 +5569,7 @@
       "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Iago Siqueira",
       "team": "Riga FC",
       "position": "CM-L",
@@ -5519,6 +5623,7 @@
       "rank": 14
     },
     {
+      "league": "uecl",
       "player": "Domi Berlanga",
       "team": "Inter D'Escaldes",
       "position": "AM-R",
@@ -5572,6 +5677,7 @@
       "rank": 15
     },
     {
+      "league": "uecl",
       "player": "Petteri Pennanen",
       "team": "KuPS Kuopio",
       "position": "AM-L",
@@ -5625,8 +5731,9 @@
       "rank": 16
     },
     {
+      "league": "uecl",
       "player": "Kjell-Arik Wätjen",
-      "team": "Midtjylland",
+      "team": "FC Midtjylland",
       "position": "AM",
       "position_group": "Milieux",
       "foot": "",
@@ -5678,6 +5785,7 @@
       "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Thomas Delaney",
       "team": "F.C. København",
       "position": "CD",
@@ -5731,6 +5839,7 @@
       "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Tolu Arokodare",
       "team": "Ajax Amsterdam",
       "position": "F",
@@ -5784,6 +5893,7 @@
       "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Lelê",
       "team": "Pafos",
       "position": "F",
@@ -5837,6 +5947,7 @@
       "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Sidny Lopes Cabral",
       "team": "Trabzonspor",
       "position": "LB",
@@ -5890,6 +6001,7 @@
       "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Patrik Kristal",
       "team": "FC Thun",
       "position": "LM",
@@ -5943,6 +6055,7 @@
       "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Lirim Kastrati",
       "team": "Kauno Žalgiris",
       "position": "RB",
@@ -5996,28 +6109,29 @@
       "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Orel Mangala",
       "team": "Getafe",
-      "position": "Defensive Midfield",
-      "position_group": "Milieux",
-      "foot": "Droite",
-      "market_value_eur": 9000000,
-      "market_value_date": "2026-06-01",
-      "height_cm": 178,
-      "age": 28.8,
-      "nationality": "Belgium",
-      "shirt_number": "23",
-      "tm_league": "LaLiga",
+      "position": "LM",
+      "position_group": "Poste non précisé",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1998-03-18",
-      "second_nationality": "Democratic Republic of the Congo",
-      "joined_club": "2026-08-06",
-      "previous_market_value_eur": 10000000,
-      "previous_market_value_date": "2025-12-15",
-      "market_value_change_pct": -10.0,
-      "highest_market_value_eur": 22000000,
-      "highest_market_value_date": "2023-12-19",
-      "url": "https://www.transfermarkt.com/orel-mangala/profil/spieler/289592",
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 2,
       "minutes": 118,
@@ -6049,6 +6163,7 @@
       "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Abel Pascual",
       "team": "Borac Banja Luka",
       "position": "CD-R",
@@ -6102,6 +6217,7 @@
       "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Aleksandar Katai",
       "team": "Red Star Belgrade",
       "position": "F",
@@ -6155,6 +6271,7 @@
       "rank": 26
     },
     {
+      "league": "uecl",
       "player": "Oleksandr Romanchuk",
       "team": "Universitatea Craiova",
       "position": "CD-L",
@@ -6208,6 +6325,7 @@
       "rank": 27
     },
     {
+      "league": "uecl",
       "player": "Dario Maresic",
       "team": "Hajduk Split",
       "position": "RB",
@@ -6261,6 +6379,7 @@
       "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Lucas Brune",
       "team": "Iberia 1999",
       "position": "AM-L",
@@ -6314,6 +6433,7 @@
       "rank": 29
     },
     {
+      "league": "uecl",
       "player": "Christian Rutjens",
       "team": "Lincoln Red Imps",
       "position": "CD-L",
@@ -6369,6 +6489,7 @@
   ],
   "most_minutes": [
     {
+      "league": "uecl",
       "player": "Aleksandre Amisulashvili",
       "team": "Iberia 1999",
       "position": "CD-R",
@@ -6422,6 +6543,7 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Alexander Lundin",
       "team": "Mjällby AIF",
       "position": "G",
@@ -6475,6 +6597,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Alyaksandr Martynovich",
       "team": "Kairat Almaty",
       "position": "CD",
@@ -6528,61 +6651,9 @@
       "rank": 3
     },
     {
-      "player": "Amadou Onana",
-      "team": "Trabzonspor",
-      "position": "Defensive Midfield",
-      "position_group": "Milieux",
-      "foot": "Droite",
-      "market_value_eur": 40000000,
-      "market_value_date": "2026-10-07",
-      "height_cm": 195,
-      "age": 25.4,
-      "nationality": "Belgium",
-      "shirt_number": "24",
-      "tm_league": "Premier League",
-      "tm_club_mismatch": true,
-      "date_of_birth": "2001-08-16",
-      "second_nationality": "Senegal",
-      "joined_club": "2024-07-22",
-      "previous_market_value_eur": 45000000,
-      "previous_market_value_date": "2026-06-03",
-      "market_value_change_pct": -11.1,
-      "highest_market_value_eur": 55000000,
-      "highest_market_value_date": "2024-12-16",
-      "url": "https://www.transfermarkt.com/amadou-onana/profil/spieler/485706",
-      "is_gk": false,
-      "matches": 6,
-      "minutes": 540,
-      "goals": 0,
-      "assists": 0,
-      "yellow_cards": 0,
-      "red_cards": 0,
-      "saves": 22,
-      "clean_sheets": 0,
-      "goals_conceded": 6,
-      "save_pct": 78.6,
-      "shots": 0,
-      "sot": 0,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.0,
-      "ga_per_90": null,
-      "gk_score": 27.35,
-      "percentiles": {
-        "goals_per_90": 73,
-        "assists_per_90": 79,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 99,
-        "clean_sheets": 100,
-        "save_pct": 99
-      },
-      "rank": 4
-    },
-    {
+      "league": "uecl",
       "player": "Andreas Hansen",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -6631,11 +6702,66 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
+      "rank": 4
+    },
+    {
+      "league": "uecl",
+      "player": "André Onana",
+      "team": "Trabzonspor",
+      "position": "G",
+      "position_group": "Gardiens",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": true,
+      "matches": 6,
+      "minutes": 540,
+      "goals": 0,
+      "assists": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 22,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 78.6,
+      "shots": 0,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.0,
+      "ga_per_90": 1.0,
+      "gk_score": 25.35,
+      "percentiles": {
+        "goals_per_90": 73,
+        "assists_per_90": 79,
+        "minutes": 100,
+        "matches": 100,
+        "saves": 99,
+        "clean_sheets": 100,
+        "save_pct": 99
+      },
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Antonios Papadopoulos",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "CD-R",
       "position_group": "Défenseurs",
       "foot": "",
@@ -6687,6 +6813,7 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Anwar Hernández",
       "team": "Inter D'Escaldes",
       "position": "CD-L",
@@ -6740,6 +6867,7 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Arttu Lotjonen",
       "team": "KuPS Kuopio",
       "position": "CD-L",
@@ -6793,6 +6921,7 @@
       "rank": 8
     },
     {
+      "league": "uecl",
       "player": "Axel Norén",
       "team": "Mjällby AIF",
       "position": "CD",
@@ -6846,6 +6975,7 @@
       "rank": 9
     },
     {
+      "league": "uecl",
       "player": "Beau Reus",
       "team": "Heart of Midlothian",
       "position": "G",
@@ -6899,29 +7029,30 @@
       "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Bernardo",
       "team": "Braga",
-      "position": "Left-Back",
-      "position_group": "Défenseurs",
-      "foot": "Gauche",
-      "market_value_eur": 4000000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 186,
-      "age": 31.6,
-      "nationality": "Brazil",
-      "shirt_number": "13",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": true,
-      "date_of_birth": "1995-05-14",
+      "position": "G",
+      "position_group": "Gardiens",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2025-07-01",
-      "previous_market_value_eur": 5000000,
-      "previous_market_value_date": "2025-12-19",
-      "market_value_change_pct": -20.0,
-      "highest_market_value_eur": 9000000,
-      "highest_market_value_date": "2019-06-13",
-      "url": "https://www.transfermarkt.com/bernardo/profil/spieler/364258",
-      "is_gk": false,
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": true,
       "matches": 6,
       "minutes": 540,
       "goals": 0,
@@ -6938,8 +7069,8 @@
       "assists_per_match": 0.0,
       "goals_per_90": 0.0,
       "assists_per_90": 0.0,
-      "ga_per_90": null,
-      "gk_score": 20.88,
+      "ga_per_90": 1.0,
+      "gk_score": 18.88,
       "percentiles": {
         "goals_per_90": 73,
         "assists_per_90": 79,
@@ -6952,6 +7083,7 @@
       "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Cenk Özkacar",
       "team": "Trabzonspor",
       "position": "CD-L",
@@ -7005,6 +7137,7 @@
       "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Christian Rutjens",
       "team": "Lincoln Red Imps",
       "position": "CD-L",
@@ -7058,6 +7191,7 @@
       "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Colin Rösler",
       "team": "AGF",
       "position": "CD",
@@ -7111,28 +7245,29 @@
       "rank": 14
     },
     {
+      "league": "uecl",
       "player": "David Soria",
       "team": "Getafe",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 2800000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 192,
-      "age": 33.7,
-      "nationality": "Spain",
-      "shirt_number": "13",
-      "tm_league": "LaLiga",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1993-04-04",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-13",
-      "previous_market_value_eur": 3000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": -6.7,
-      "highest_market_value_eur": 18000000,
-      "highest_market_value_date": "2019-12-20",
-      "url": "https://www.transfermarkt.com/david-soria/profil/spieler/226012",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 6,
       "minutes": 540,
@@ -7164,8 +7299,9 @@
       "rank": 15
     },
     {
+      "league": "uecl",
       "player": "David Von Ballmoos",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -7217,6 +7353,7 @@
       "rank": 16
     },
     {
+      "league": "uecl",
       "player": "Davy Roef",
       "team": "KAA Gent",
       "position": "G",
@@ -7270,6 +7407,7 @@
       "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Dusan Pavlovic",
       "team": "Jablonec",
       "position": "CD-R",
@@ -7323,6 +7461,7 @@
       "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Fedor Lapoukhov",
       "team": "CSKA Sofia",
       "position": "G",
@@ -7376,6 +7515,7 @@
       "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Georgi Makaridze",
       "team": "Iberia 1999",
       "position": "G",
@@ -7429,6 +7569,7 @@
       "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Iñaki Peña",
       "team": "Panathinaikos",
       "position": "G",
@@ -7482,6 +7623,7 @@
       "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Jamie McCart",
       "team": "Heart of Midlothian",
       "position": "CD-R",
@@ -7535,6 +7677,7 @@
       "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Javier Díaz",
       "team": "Inter D'Escaldes",
       "position": "G",
@@ -7588,6 +7731,7 @@
       "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Jemali-Giorgi Jinjolava",
       "team": "Iberia 1999",
       "position": "LB",
@@ -7641,6 +7785,7 @@
       "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Jesper Gustavsson",
       "team": "Mjällby AIF",
       "position": "CM",
@@ -7694,8 +7839,9 @@
       "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Joel Drommel",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -7747,6 +7893,7 @@
       "rank": 26
     },
     {
+      "league": "uecl",
       "player": "Jordan Teze",
       "team": "AS Monaco",
       "position": "Right-Back",
@@ -7800,6 +7947,7 @@
       "rank": 27
     },
     {
+      "league": "uecl",
       "player": "Karl Wassom",
       "team": "Riga FC",
       "position": "CD-R",
@@ -7853,6 +8001,7 @@
       "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Laurentiu Popescu",
       "team": "Universitatea Craiova",
       "position": "G",
@@ -7906,6 +8055,7 @@
       "rank": 29
     },
     {
+      "league": "uecl",
       "player": "Leo Brian Kokubo",
       "team": "Sint-Truidense",
       "position": "G",
@@ -7961,8 +8111,9 @@
   ],
   "most_clean_sheets": [
     {
+      "league": "uecl",
       "player": "Elias Ólafsson",
-      "team": "Midtjylland",
+      "team": "FC Midtjylland",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -8014,6 +8165,7 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Jason Steele",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -8067,6 +8219,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Hemmo Riihimäki",
       "team": "KuPS Kuopio",
       "position": "G",
@@ -8120,6 +8273,7 @@
       "rank": 3
     },
     {
+      "league": "uecl",
       "player": "Ivan Guteša",
       "team": "Red Star Belgrade",
       "position": "G",
@@ -8173,6 +8327,7 @@
       "rank": 4
     },
     {
+      "league": "uecl",
       "player": "Jesper Hansen",
       "team": "AGF",
       "position": "G",
@@ -8226,6 +8381,7 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Mads Hedenstad Christiansen",
       "team": "AGF",
       "position": "G",
@@ -8279,6 +8435,7 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Maarten Paes",
       "team": "Ajax Amsterdam",
       "position": "G",
@@ -8332,6 +8489,7 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Leo Brian Kokubo",
       "team": "Sint-Truidense",
       "position": "G",
@@ -8385,6 +8543,7 @@
       "rank": 8
     },
     {
+      "league": "uecl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -8438,6 +8597,7 @@
       "rank": 9
     },
     {
+      "league": "uecl",
       "player": "Kenan Piric",
       "team": "Riga FC",
       "position": "G",
@@ -8491,6 +8651,7 @@
       "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Diant Ramaj",
       "team": "F.C. København",
       "position": "G",
@@ -8544,6 +8705,7 @@
       "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Klemen Mihelak",
       "team": "Jablonec",
       "position": "G",
@@ -8597,28 +8759,29 @@
       "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Marco Sportiello",
       "team": "Atalanta",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 800000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 192,
-      "age": 34.6,
-      "nationality": "Italy",
-      "shirt_number": "57",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-05-10",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2025-07-18",
-      "previous_market_value_eur": 1000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": -20.0,
-      "highest_market_value_eur": 10000000,
-      "highest_market_value_date": "2016-07-15",
-      "url": "https://www.transfermarkt.com/marco-sportiello/profil/spieler/199976",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 3,
       "minutes": 270,
@@ -8650,6 +8813,7 @@
       "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Jan Hanus",
       "team": "Jablonec",
       "position": "G",
@@ -8703,6 +8867,7 @@
       "rank": 14
     },
     {
+      "league": "uecl",
       "player": "Rúnar Rúnarsson",
       "team": "F.C. København",
       "position": "G",
@@ -8756,6 +8921,7 @@
       "rank": 15
     },
     {
+      "league": "uecl",
       "player": "Toni Silic",
       "team": "Hajduk Split",
       "position": "G",
@@ -8809,28 +8975,29 @@
       "rank": 16
     },
     {
+      "league": "uecl",
       "player": "Marco Carnesecchi",
       "team": "Atalanta",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 30000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 191,
-      "age": 26.5,
-      "nationality": "Italy",
-      "shirt_number": "29",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2000-07-01",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2019-07-01",
-      "previous_market_value_eur": 25000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": 20.0,
-      "highest_market_value_eur": 30000000,
-      "highest_market_value_date": "2026-05-29",
-      "url": "https://www.transfermarkt.com/marco-carnesecchi/profil/spieler/459763",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 3,
       "minutes": 270,
@@ -8862,6 +9029,7 @@
       "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Dante Stipica",
       "team": "Hajduk Split",
       "position": "G",
@@ -8915,6 +9083,7 @@
       "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Matias Dyngeland",
       "team": "SK Brann",
       "position": "G",
@@ -8968,6 +9137,7 @@
       "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Tim Spycher",
       "team": "FC Thun",
       "position": "G",
@@ -9021,6 +9191,7 @@
       "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Davy Roef",
       "team": "KAA Gent",
       "position": "G",
@@ -9074,8 +9245,9 @@
       "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Joel Drommel",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -9127,6 +9299,7 @@
       "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -9180,6 +9353,7 @@
       "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Marc-André ter Stegen",
       "team": "Ajax Amsterdam",
       "position": "G",
@@ -9233,6 +9407,7 @@
       "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Simen Vidtun Nilsen",
       "team": "SK Brann",
       "position": "G",
@@ -9286,59 +9461,115 @@
       "rank": 25
     },
     {
-      "player": "Sergio Herrera",
-      "team": "Borac Banja Luka",
-      "position": "Goalkeeper",
+      "league": "uecl",
+      "player": "André Onana",
+      "team": "Trabzonspor",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 2800000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 192,
-      "age": 33.6,
-      "nationality": "Spain",
-      "shirt_number": "1",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
-      "date_of_birth": "1993-06-05",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2017-07-12",
-      "previous_market_value_eur": 3000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": -6.7,
-      "highest_market_value_eur": 8000000,
-      "highest_market_value_date": "2023-06-13",
-      "url": "https://www.transfermarkt.com/sergio-herrera/profil/spieler/248738",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
-      "matches": 4,
-      "minutes": 360,
+      "matches": 6,
+      "minutes": 540,
       "goals": 0,
       "assists": 0,
-      "yellow_cards": 2,
-      "red_cards": 1,
-      "saves": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 22,
       "clean_sheets": 0,
-      "goals_conceded": 5,
-      "save_pct": 0.0,
-      "shots": 8,
-      "sot": 3,
+      "goals_conceded": 6,
+      "save_pct": 78.6,
+      "shots": 0,
+      "sot": 0,
       "goals_per_match": 0.0,
       "assists_per_match": 0.0,
       "goals_per_90": 0.0,
       "assists_per_90": 0.0,
-      "ga_per_90": 1.25,
-      "gk_score": -2.5,
+      "ga_per_90": 1.0,
+      "gk_score": 25.35,
       "percentiles": {
         "goals_per_90": 73,
         "assists_per_90": 79,
-        "minutes": 72,
-        "matches": 46,
-        "saves": 94,
+        "minutes": 100,
+        "matches": 100,
+        "saves": 99,
         "clean_sheets": 100,
-        "save_pct": 94
+        "save_pct": 99
       },
       "rank": 26
     },
     {
+      "league": "uecl",
+      "player": "Bernardo",
+      "team": "Braga",
+      "position": "G",
+      "position_group": "Gardiens",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": true,
+      "matches": 6,
+      "minutes": 540,
+      "goals": 0,
+      "assists": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 12,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 66.7,
+      "shots": 0,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.0,
+      "ga_per_90": 1.0,
+      "gk_score": 18.88,
+      "percentiles": {
+        "goals_per_90": 73,
+        "assists_per_90": 79,
+        "minutes": 100,
+        "matches": 100,
+        "saves": 96,
+        "clean_sheets": 100,
+        "save_pct": 97
+      },
+      "rank": 27
+    },
+    {
+      "league": "uecl",
       "player": "Deividas Mikelionis",
       "team": "Kauno Žalgiris",
       "position": "G",
@@ -9389,9 +9620,10 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 27
+      "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Alexander Lundin",
       "team": "Mjällby AIF",
       "position": "G",
@@ -9442,11 +9674,12 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 28
+      "rank": 29
     },
     {
+      "league": "uecl",
       "player": "David Von Ballmoos",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -9495,66 +9728,14 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 29
-    },
-    {
-      "player": "Georgi Makaridze",
-      "team": "Iberia 1999",
-      "position": "G",
-      "position_group": "Gardiens",
-      "foot": "",
-      "market_value_eur": null,
-      "market_value_date": "",
-      "height_cm": null,
-      "age": null,
-      "nationality": "",
-      "shirt_number": "",
-      "tm_league": "",
-      "tm_club_mismatch": false,
-      "date_of_birth": "",
-      "second_nationality": "",
-      "joined_club": "",
-      "previous_market_value_eur": null,
-      "previous_market_value_date": "",
-      "market_value_change_pct": null,
-      "highest_market_value_eur": null,
-      "highest_market_value_date": "",
-      "url": "",
-      "is_gk": true,
-      "matches": 6,
-      "minutes": 540,
-      "goals": 0,
-      "assists": 0,
-      "yellow_cards": 2,
-      "red_cards": 0,
-      "saves": 25,
-      "clean_sheets": 0,
-      "goals_conceded": 7,
-      "save_pct": 78.1,
-      "shots": 0,
-      "sot": 0,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.0,
-      "ga_per_90": 1.17,
-      "gk_score": 25.93,
-      "percentiles": {
-        "goals_per_90": 73,
-        "assists_per_90": 79,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 99,
-        "clean_sheets": 100,
-        "save_pct": 98
-      },
       "rank": 30
     }
   ],
   "fewest_goals_conceded": [
     {
+      "league": "uecl",
       "player": "Elias Ólafsson",
-      "team": "Midtjylland",
+      "team": "FC Midtjylland",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -9606,6 +9787,7 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Mads Hedenstad Christiansen",
       "team": "AGF",
       "position": "G",
@@ -9659,6 +9841,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Leo Brian Kokubo",
       "team": "Sint-Truidense",
       "position": "G",
@@ -9712,6 +9895,7 @@
       "rank": 3
     },
     {
+      "league": "uecl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -9765,6 +9949,7 @@
       "rank": 4
     },
     {
+      "league": "uecl",
       "player": "Kenan Piric",
       "team": "Riga FC",
       "position": "G",
@@ -9818,6 +10003,7 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Diant Ramaj",
       "team": "F.C. København",
       "position": "G",
@@ -9871,6 +10057,7 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Klemen Mihelak",
       "team": "Jablonec",
       "position": "G",
@@ -9924,6 +10111,7 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Toni Silic",
       "team": "Hajduk Split",
       "position": "G",
@@ -9977,6 +10165,7 @@
       "rank": 8
     },
     {
+      "league": "uecl",
       "player": "Davy Roef",
       "team": "KAA Gent",
       "position": "G",
@@ -10030,8 +10219,9 @@
       "rank": 9
     },
     {
+      "league": "uecl",
       "player": "Joel Drommel",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -10083,6 +10273,7 @@
       "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -10136,28 +10327,29 @@
       "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Marco Sportiello",
       "team": "Atalanta",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 800000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 192,
-      "age": 34.6,
-      "nationality": "Italy",
-      "shirt_number": "57",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-05-10",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2025-07-18",
-      "previous_market_value_eur": 1000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": -20.0,
-      "highest_market_value_eur": 10000000,
-      "highest_market_value_date": "2016-07-15",
-      "url": "https://www.transfermarkt.com/marco-sportiello/profil/spieler/199976",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 3,
       "minutes": 270,
@@ -10189,6 +10381,7 @@
       "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Marc-André ter Stegen",
       "team": "Ajax Amsterdam",
       "position": "G",
@@ -10242,6 +10435,7 @@
       "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Simen Vidtun Nilsen",
       "team": "SK Brann",
       "position": "G",
@@ -10295,6 +10489,115 @@
       "rank": 14
     },
     {
+      "league": "uecl",
+      "player": "André Onana",
+      "team": "Trabzonspor",
+      "position": "G",
+      "position_group": "Gardiens",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": true,
+      "matches": 6,
+      "minutes": 540,
+      "goals": 0,
+      "assists": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 22,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 78.6,
+      "shots": 0,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.0,
+      "ga_per_90": 1.0,
+      "gk_score": 25.35,
+      "percentiles": {
+        "goals_per_90": 73,
+        "assists_per_90": 79,
+        "minutes": 100,
+        "matches": 100,
+        "saves": 99,
+        "clean_sheets": 100,
+        "save_pct": 99
+      },
+      "rank": 15
+    },
+    {
+      "league": "uecl",
+      "player": "Bernardo",
+      "team": "Braga",
+      "position": "G",
+      "position_group": "Gardiens",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": true,
+      "matches": 6,
+      "minutes": 540,
+      "goals": 0,
+      "assists": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 12,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 66.7,
+      "shots": 0,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.0,
+      "ga_per_90": 1.0,
+      "gk_score": 18.88,
+      "percentiles": {
+        "goals_per_90": 73,
+        "assists_per_90": 79,
+        "minutes": 100,
+        "matches": 100,
+        "saves": 96,
+        "clean_sheets": 100,
+        "save_pct": 97
+      },
+      "rank": 16
+    },
+    {
+      "league": "uecl",
       "player": "Alexander Lundin",
       "team": "Mjällby AIF",
       "position": "G",
@@ -10345,11 +10648,12 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 15
+      "rank": 17
     },
     {
+      "league": "uecl",
       "player": "David Von Ballmoos",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -10398,9 +10702,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 16
+      "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Georgi Makaridze",
       "team": "Iberia 1999",
       "position": "G",
@@ -10451,11 +10756,12 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 17
+      "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Mio Backhaus",
-      "team": "Freiburg",
+      "team": "SC Freiburg",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10504,84 +10810,32 @@
         "clean_sheets": 100,
         "save_pct": 96
       },
-      "rank": 18
+      "rank": 20
     },
     {
-      "player": "Sergio Herrera",
-      "team": "Borac Banja Luka",
-      "position": "Goalkeeper",
-      "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 2800000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 192,
-      "age": 33.6,
-      "nationality": "Spain",
-      "shirt_number": "1",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
-      "date_of_birth": "1993-06-05",
-      "second_nationality": "",
-      "joined_club": "2017-07-12",
-      "previous_market_value_eur": 3000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": -6.7,
-      "highest_market_value_eur": 8000000,
-      "highest_market_value_date": "2023-06-13",
-      "url": "https://www.transfermarkt.com/sergio-herrera/profil/spieler/248738",
-      "is_gk": true,
-      "matches": 4,
-      "minutes": 360,
-      "goals": 0,
-      "assists": 0,
-      "yellow_cards": 2,
-      "red_cards": 1,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 5,
-      "save_pct": 0.0,
-      "shots": 8,
-      "sot": 3,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.0,
-      "ga_per_90": 1.25,
-      "gk_score": -2.5,
-      "percentiles": {
-        "goals_per_90": 73,
-        "assists_per_90": 79,
-        "minutes": 72,
-        "matches": 46,
-        "saves": 94,
-        "clean_sheets": 100,
-        "save_pct": 94
-      },
-      "rank": 19
-    },
-    {
+      "league": "uecl",
       "player": "Marco Carnesecchi",
       "team": "Atalanta",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 30000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 191,
-      "age": 26.5,
-      "nationality": "Italy",
-      "shirt_number": "29",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2000-07-01",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2019-07-01",
-      "previous_market_value_eur": 25000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": 20.0,
-      "highest_market_value_eur": 30000000,
-      "highest_market_value_date": "2026-05-29",
-      "url": "https://www.transfermarkt.com/marco-carnesecchi/profil/spieler/459763",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 3,
       "minutes": 270,
@@ -10610,11 +10864,12 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 20
+      "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Andreas Hansen",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -10663,9 +10918,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 21
+      "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Matheus",
       "team": "Red Star Belgrade",
       "position": "G",
@@ -10716,9 +10972,10 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 22
+      "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Beau Reus",
       "team": "Heart of Midlothian",
       "position": "G",
@@ -10769,9 +11026,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 23
+      "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Fedor Lapoukhov",
       "team": "CSKA Sofia",
       "position": "G",
@@ -10822,9 +11080,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 24
+      "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Iñaki Peña",
       "team": "Panathinaikos",
       "position": "G",
@@ -10875,9 +11134,10 @@
         "clean_sheets": 100,
         "save_pct": 95
       },
-      "rank": 25
+      "rank": 26
     },
     {
+      "league": "uecl",
       "player": "Laurentiu Popescu",
       "team": "Universitatea Craiova",
       "position": "G",
@@ -10928,31 +11188,32 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 26
+      "rank": 27
     },
     {
+      "league": "uecl",
       "player": "David Soria",
       "team": "Getafe",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 2800000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 192,
-      "age": 33.7,
-      "nationality": "Spain",
-      "shirt_number": "13",
-      "tm_league": "LaLiga",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1993-04-04",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-13",
-      "previous_market_value_eur": 3000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": -6.7,
-      "highest_market_value_eur": 18000000,
-      "highest_market_value_date": "2019-12-20",
-      "url": "https://www.transfermarkt.com/david-soria/profil/spieler/226012",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 6,
       "minutes": 540,
@@ -10981,9 +11242,10 @@
         "clean_sheets": 100,
         "save_pct": 96
       },
-      "rank": 27
+      "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Mario Dajsinani",
       "team": "Egnatia",
       "position": "G",
@@ -11034,9 +11296,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 28
+      "rank": 29
     },
     {
+      "league": "uecl",
       "player": "Javier Díaz",
       "team": "Inter D'Escaldes",
       "position": "G",
@@ -11087,64 +11350,12 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 29
-    },
-    {
-      "player": "Radoslaw Majecki",
-      "team": "Pafos",
-      "position": "G",
-      "position_group": "Gardiens",
-      "foot": "",
-      "market_value_eur": null,
-      "market_value_date": "",
-      "height_cm": null,
-      "age": null,
-      "nationality": "",
-      "shirt_number": "",
-      "tm_league": "",
-      "tm_club_mismatch": false,
-      "date_of_birth": "",
-      "second_nationality": "",
-      "joined_club": "",
-      "previous_market_value_eur": null,
-      "previous_market_value_date": "",
-      "market_value_change_pct": null,
-      "highest_market_value_eur": null,
-      "highest_market_value_date": "",
-      "url": "",
-      "is_gk": true,
-      "matches": 6,
-      "minutes": 540,
-      "goals": 0,
-      "assists": 0,
-      "yellow_cards": 1,
-      "red_cards": 0,
-      "saves": 33,
-      "clean_sheets": 0,
-      "goals_conceded": 11,
-      "save_pct": 75.0,
-      "shots": 0,
-      "sot": 0,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.0,
-      "ga_per_90": 1.83,
-      "gk_score": 26.64,
-      "percentiles": {
-        "goals_per_90": 73,
-        "assists_per_90": 79,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 100,
-        "clean_sheets": 100,
-        "save_pct": 98
-      },
       "rank": 30
     }
   ],
   "most_saves": [
     {
+      "league": "uecl",
       "player": "Javier Díaz",
       "team": "Inter D'Escaldes",
       "position": "G",
@@ -11198,6 +11409,7 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Radoslaw Majecki",
       "team": "Pafos",
       "position": "G",
@@ -11251,6 +11463,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Johannes Kreidl",
       "team": "KuPS Kuopio",
       "position": "G",
@@ -11304,6 +11517,7 @@
       "rank": 3
     },
     {
+      "league": "uecl",
       "player": "Temirlan Anarbekov",
       "team": "Kairat Almaty",
       "position": "G",
@@ -11357,6 +11571,7 @@
       "rank": 4
     },
     {
+      "league": "uecl",
       "player": "Georgi Makaridze",
       "team": "Iberia 1999",
       "position": "G",
@@ -11410,6 +11625,7 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Mladen Jurkas",
       "team": "Borac Banja Luka",
       "position": "G",
@@ -11463,6 +11679,7 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Mads Hedenstad Christiansen",
       "team": "AGF",
       "position": "G",
@@ -11516,6 +11733,7 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Fedor Lapoukhov",
       "team": "CSKA Sofia",
       "position": "G",
@@ -11569,6 +11787,7 @@
       "rank": 8
     },
     {
+      "league": "uecl",
       "player": "Niklas Steffen",
       "team": "FC Thun",
       "position": "G",
@@ -11622,8 +11841,63 @@
       "rank": 9
     },
     {
+      "league": "uecl",
+      "player": "André Onana",
+      "team": "Trabzonspor",
+      "position": "G",
+      "position_group": "Gardiens",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
+      "is_gk": true,
+      "matches": 6,
+      "minutes": 540,
+      "goals": 0,
+      "assists": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 22,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 78.6,
+      "shots": 0,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.0,
+      "ga_per_90": 1.0,
+      "gk_score": 25.35,
+      "percentiles": {
+        "goals_per_90": 73,
+        "assists_per_90": 79,
+        "minutes": 100,
+        "matches": 100,
+        "saves": 99,
+        "clean_sheets": 100,
+        "save_pct": 99
+      },
+      "rank": 10
+    },
+    {
+      "league": "uecl",
       "player": "Andreas Hansen",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -11672,9 +11946,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 10
+      "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Leo Brian Kokubo",
       "team": "Sint-Truidense",
       "position": "G",
@@ -11725,9 +12000,10 @@
         "clean_sheets": 100,
         "save_pct": 100
       },
-      "rank": 11
+      "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Marc-André ter Stegen",
       "team": "Ajax Amsterdam",
       "position": "G",
@@ -11778,11 +12054,12 @@
         "clean_sheets": 100,
         "save_pct": 99
       },
-      "rank": 12
+      "rank": 13
     },
     {
+      "league": "uecl",
       "player": "David Von Ballmoos",
-      "team": "Lugano",
+      "team": "FC Lugano",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -11831,9 +12108,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 13
+      "rank": 14
     },
     {
+      "league": "uecl",
       "player": "Mario Dajsinani",
       "team": "Egnatia",
       "position": "G",
@@ -11884,9 +12162,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 14
+      "rank": 15
     },
     {
+      "league": "uecl",
       "player": "Beau Reus",
       "team": "Heart of Midlothian",
       "position": "G",
@@ -11937,31 +12216,32 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 15
+      "rank": 16
     },
     {
+      "league": "uecl",
       "player": "David Soria",
       "team": "Getafe",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 2800000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 192,
-      "age": 33.7,
-      "nationality": "Spain",
-      "shirt_number": "13",
-      "tm_league": "LaLiga",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1993-04-04",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-13",
-      "previous_market_value_eur": 3000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": -6.7,
-      "highest_market_value_eur": 18000000,
-      "highest_market_value_date": "2019-12-20",
-      "url": "https://www.transfermarkt.com/david-soria/profil/spieler/226012",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 6,
       "minutes": 540,
@@ -11990,9 +12270,10 @@
         "clean_sheets": 100,
         "save_pct": 96
       },
-      "rank": 16
+      "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Laurentiu Popescu",
       "team": "Universitatea Craiova",
       "position": "G",
@@ -12043,9 +12324,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 17
+      "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Davy Roef",
       "team": "KAA Gent",
       "position": "G",
@@ -12096,9 +12378,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 18
+      "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Simen Vidtun Nilsen",
       "team": "SK Brann",
       "position": "G",
@@ -12149,9 +12432,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 19
+      "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Jaylan Hankins",
       "team": "Lincoln Red Imps",
       "position": "G",
@@ -12202,9 +12486,10 @@
         "clean_sheets": 100,
         "save_pct": 95
       },
-      "rank": 20
+      "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -12255,9 +12540,10 @@
         "clean_sheets": 100,
         "save_pct": 98
       },
-      "rank": 21
+      "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Alexander Lundin",
       "team": "Mjällby AIF",
       "position": "G",
@@ -12308,9 +12594,10 @@
         "clean_sheets": 100,
         "save_pct": 97
       },
-      "rank": 22
+      "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Nauzet Santana",
       "team": "Lincoln Red Imps",
       "position": "G",
@@ -12361,9 +12648,10 @@
         "clean_sheets": 100,
         "save_pct": 96
       },
-      "rank": 23
+      "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Klemen Mihelak",
       "team": "Jablonec",
       "position": "G",
@@ -12414,11 +12702,12 @@
         "clean_sheets": 100,
         "save_pct": 99
       },
-      "rank": 24
+      "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Nordin Bakker",
-      "team": "Midtjylland",
+      "team": "FC Midtjylland",
       "position": "G",
       "position_group": "Gardiens",
       "foot": "",
@@ -12467,9 +12756,10 @@
         "clean_sheets": 100,
         "save_pct": 95
       },
-      "rank": 25
+      "rank": 26
     },
     {
+      "league": "uecl",
       "player": "Tomas Svedkauskas",
       "team": "Kauno Žalgiris",
       "position": "G",
@@ -12520,9 +12810,10 @@
         "clean_sheets": 100,
         "save_pct": 95
       },
-      "rank": 26
+      "rank": 27
     },
     {
+      "league": "uecl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -12573,9 +12864,10 @@
         "clean_sheets": 100,
         "save_pct": 99
       },
-      "rank": 27
+      "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Kenan Piric",
       "team": "Riga FC",
       "position": "G",
@@ -12626,11 +12918,12 @@
         "clean_sheets": 100,
         "save_pct": 99
       },
-      "rank": 28
+      "rank": 29
     },
     {
+      "league": "uecl",
       "player": "Mio Backhaus",
-      "team": "Freiburg",
+      "team": "SC Freiburg",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -12679,13 +12972,16 @@
         "clean_sheets": 100,
         "save_pct": 96
       },
-      "rank": 29
-    },
+      "rank": 30
+    }
+  ],
+  "best_goal_ratio": [
     {
-      "player": "Jan Hanus",
-      "team": "Jablonec",
-      "position": "G",
-      "position_group": "Gardiens",
+      "league": "uecl",
+      "player": "Gianluca Scamacca",
+      "team": "Atalanta",
+      "position": "F",
+      "position_group": "Attaquants",
       "foot": "",
       "market_value_eur": null,
       "market_value_date": "",
@@ -12704,61 +13000,6 @@
       "highest_market_value_eur": null,
       "highest_market_value_date": "",
       "url": "",
-      "is_gk": true,
-      "matches": 2,
-      "minutes": 180,
-      "goals": 0,
-      "assists": 0,
-      "yellow_cards": 0,
-      "red_cards": 0,
-      "saves": 12,
-      "clean_sheets": 0,
-      "goals_conceded": 3,
-      "save_pct": 80.0,
-      "shots": 0,
-      "sot": 0,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.0,
-      "ga_per_90": 1.5,
-      "gk_score": 21.2,
-      "percentiles": {
-        "goals_per_90": 73,
-        "assists_per_90": 79,
-        "minutes": 37,
-        "matches": 20,
-        "saves": 96,
-        "clean_sheets": 100,
-        "save_pct": 99
-      },
-      "rank": 30
-    }
-  ],
-  "best_goal_ratio": [
-    {
-      "player": "Gianluca Scamacca",
-      "team": "Atalanta",
-      "position": "Centre-Forward",
-      "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 25000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 195,
-      "age": 28.0,
-      "nationality": "Italy",
-      "shirt_number": "9",
-      "tm_league": "Serie A",
-      "tm_club_mismatch": false,
-      "date_of_birth": "1999-01-01",
-      "second_nationality": "",
-      "joined_club": "2023-08-07",
-      "previous_market_value_eur": 25000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 35000000,
-      "highest_market_value_date": "2024-06-05",
-      "url": "https://www.transfermarkt.com/gianluca-scamacca/profil/spieler/315867",
       "is_gk": false,
       "matches": 6,
       "minutes": 381,
@@ -12790,28 +13031,29 @@
       "rank": 1
     },
     {
+      "league": "uecl",
       "player": "Éderson",
       "team": "Atalanta",
-      "position": "Central Midfield",
-      "position_group": "Milieux",
-      "foot": "Droite",
-      "market_value_eur": 40000000,
-      "market_value_date": "2026-09-22",
-      "height_cm": 183,
-      "age": 27.5,
-      "nationality": "Brazil",
-      "shirt_number": "13",
-      "tm_league": "Serie A",
+      "position": "LM",
+      "position_group": "Poste non précisé",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1999-07-07",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2022-07-06",
-      "previous_market_value_eur": 45000000,
-      "previous_market_value_date": "2026-05-29",
-      "market_value_change_pct": -11.1,
-      "highest_market_value_eur": 50000000,
-      "highest_market_value_date": "2025-06-17",
-      "url": "https://www.transfermarkt.com/ederson/profil/spieler/607854",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 383,
@@ -12843,6 +13085,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Santiago Godoy",
       "team": "CSKA Sofia",
       "position": "F",
@@ -12896,6 +13139,7 @@
       "rank": 3
     },
     {
+      "league": "uecl",
       "player": "Noah Holm",
       "team": "SK Brann",
       "position": "F",
@@ -12949,6 +13193,7 @@
       "rank": 4
     },
     {
+      "league": "uecl",
       "player": "Daniel Claude Junior Adjessa",
       "team": "Egnatia",
       "position": "CF-R",
@@ -13002,8 +13247,9 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Daouda Weidmann",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "LM",
       "position_group": "Poste non précisé",
       "foot": "",
@@ -13055,6 +13301,7 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Jacob Bergstrom",
       "team": "Mjällby AIF",
       "position": "CF-L",
@@ -13108,6 +13355,7 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Dinis Almeida",
       "team": "CSKA Sofia",
       "position": "CD-R",
@@ -13161,6 +13409,7 @@
       "rank": 8
     },
     {
+      "league": "uecl",
       "player": "Kings Kangwa",
       "team": "Panathinaikos",
       "position": "LM",
@@ -13214,6 +13463,7 @@
       "rank": 9
     },
     {
+      "league": "uecl",
       "player": "Tiago Araújo",
       "team": "KAA Gent",
       "position": "LB",
@@ -13267,8 +13517,9 @@
       "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Vincenzo Grifo",
-      "team": "Freiburg",
+      "team": "SC Freiburg",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13320,6 +13571,7 @@
       "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Pau Víctor",
       "team": "Braga",
       "position": "AM",
@@ -13373,6 +13625,7 @@
       "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Faysal Choaib",
       "team": "Inter D'Escaldes",
       "position": "F",
@@ -13426,8 +13679,9 @@
       "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Matthias Ginter",
-      "team": "Freiburg",
+      "team": "SC Freiburg",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -13479,6 +13733,7 @@
       "rank": 14
     },
     {
+      "league": "uecl",
       "player": "Joshua McPake",
       "team": "Heart of Midlothian",
       "position": "LM",
@@ -13532,6 +13787,7 @@
       "rank": 15
     },
     {
+      "league": "uecl",
       "player": "Raivis Andris Jurkovskis",
       "team": "Riga FC",
       "position": "LB",
@@ -13585,8 +13841,9 @@
       "rank": 16
     },
     {
+      "league": "uecl",
       "player": "Ruud Nijstad",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "CD-L",
       "position_group": "Défenseurs",
       "foot": "",
@@ -13638,28 +13895,29 @@
       "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Sead Kolasinac",
       "team": "Atalanta",
-      "position": "Centre-Back",
+      "position": "CD-L",
       "position_group": "Défenseurs",
-      "foot": "Gauche",
-      "market_value_eur": 4000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 183,
-      "age": 33.5,
-      "nationality": "Bosnia-Herzegovina",
-      "shirt_number": "23",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1993-06-20",
-      "second_nationality": "Germany",
-      "joined_club": "2023-07-06",
-      "previous_market_value_eur": 6000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": -33.3,
-      "highest_market_value_eur": 20000000,
-      "highest_market_value_date": "2019-12-10",
-      "url": "https://www.transfermarkt.com/sead-kolasinac/profil/spieler/94005",
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 4,
       "minutes": 360,
@@ -13691,6 +13949,7 @@
       "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Stuart Findlay",
       "team": "Heart of Midlothian",
       "position": "CD-L",
@@ -13744,8 +14003,9 @@
       "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Wout Weghorst",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "F",
       "position_group": "Attaquants",
       "foot": "",
@@ -13797,28 +14057,29 @@
       "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Davide Zappacosta",
       "team": "Atalanta",
-      "position": "Right-Back",
+      "position": "RB",
       "position_group": "Défenseurs",
-      "foot": "Droite",
-      "market_value_eur": 3500000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 182,
-      "age": 34.5,
-      "nationality": "Italy",
-      "shirt_number": "77",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-06-11",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2021-08-24",
-      "previous_market_value_eur": 3500000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 20000000,
-      "highest_market_value_date": "2018-05-28",
-      "url": "https://www.transfermarkt.com/davide-zappacosta/profil/spieler/173859",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 382,
@@ -13850,6 +14111,7 @@
       "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Ioannis Pittas",
       "team": "CSKA Sofia",
       "position": "LF",
@@ -13903,8 +14165,9 @@
       "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Lukas Kübler",
-      "team": "Freiburg",
+      "team": "SC Freiburg",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -13956,28 +14219,29 @@
       "rank": 23
     },
     {
-      "player": "Valentín Gómez",
+      "league": "uecl",
+      "player": "Víctor Gómez",
       "team": "Braga",
-      "position": "Centre-Back",
+      "position": "RB",
       "position_group": "Défenseurs",
-      "foot": "Gauche",
-      "market_value_eur": 12000000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 181,
-      "age": 23.5,
-      "nationality": "Argentina",
-      "shirt_number": "16",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
-      "date_of_birth": "2003-06-26",
-      "second_nationality": "Spain",
-      "joined_club": "2025-07-26",
-      "previous_market_value_eur": 12000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 12000000,
-      "highest_market_value_date": "2026-06-05",
-      "url": "https://www.transfermarkt.com/valentin-gomez/profil/spieler/985383",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 5,
       "minutes": 375,
@@ -14009,6 +14273,7 @@
       "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Yasin Ayari",
       "team": "Brighton & Hove Albion",
       "position": "Central Midfield",
@@ -14062,6 +14327,7 @@
       "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Anthony Kalik",
       "team": "Kauno Žalgiris",
       "position": "CM-R",
@@ -14115,6 +14381,7 @@
       "rank": 26
     },
     {
+      "league": "uecl",
       "player": "Brighton Labeau",
       "team": "FC Thun",
       "position": "CF-R",
@@ -14168,6 +14435,7 @@
       "rank": 27
     },
     {
+      "league": "uecl",
       "player": "Furkan Dursun",
       "team": "FC Thun",
       "position": "CF-L",
@@ -14221,6 +14489,7 @@
       "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Magnus Knudsen",
       "team": "AGF",
       "position": "CM-L",
@@ -14274,6 +14543,7 @@
       "rank": 29
     },
     {
+      "league": "uecl",
       "player": "Martin Cedidla",
       "team": "Jablonec",
       "position": "RB",
@@ -14329,6 +14599,7 @@
   ],
   "best_assist_ratio": [
     {
+      "league": "uecl",
       "player": "Stefano Sensi",
       "team": "CSKA Sofia",
       "position": "LM",
@@ -14382,28 +14653,29 @@
       "rank": 1
     },
     {
-      "player": "Valentín Gómez",
+      "league": "uecl",
+      "player": "Víctor Gómez",
       "team": "Braga",
-      "position": "Centre-Back",
+      "position": "RB",
       "position_group": "Défenseurs",
-      "foot": "Gauche",
-      "market_value_eur": 12000000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 181,
-      "age": 23.5,
-      "nationality": "Argentina",
-      "shirt_number": "16",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
-      "date_of_birth": "2003-06-26",
-      "second_nationality": "Spain",
-      "joined_club": "2025-07-26",
-      "previous_market_value_eur": 12000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 12000000,
-      "highest_market_value_date": "2026-06-05",
-      "url": "https://www.transfermarkt.com/valentin-gomez/profil/spieler/985383",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
+      "tm_club_mismatch": false,
+      "date_of_birth": "",
+      "second_nationality": "",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 5,
       "minutes": 375,
@@ -14435,6 +14707,7 @@
       "rank": 2
     },
     {
+      "league": "uecl",
       "player": "Carlos Mora",
       "team": "Universitatea Craiova",
       "position": "RM",
@@ -14488,6 +14761,7 @@
       "rank": 3
     },
     {
+      "league": "uecl",
       "player": "Pau Víctor",
       "team": "Braga",
       "position": "AM",
@@ -14541,8 +14815,9 @@
       "rank": 4
     },
     {
+      "league": "uecl",
       "player": "Daouda Weidmann",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "LM",
       "position_group": "Poste non précisé",
       "foot": "",
@@ -14594,28 +14869,29 @@
       "rank": 5
     },
     {
+      "league": "uecl",
       "player": "Andrés García",
       "team": "Getafe",
-      "position": "Right-Back",
+      "position": "RB",
       "position_group": "Défenseurs",
-      "foot": "Droite",
-      "market_value_eur": 7000000,
-      "market_value_date": "2026-10-05",
-      "height_cm": 185,
-      "age": 23.9,
-      "nationality": "Spain",
-      "shirt_number": "21",
-      "tm_league": "LaLiga",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2003-02-07",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2026-07-16",
-      "previous_market_value_eur": 6000000,
-      "previous_market_value_date": "2026-06-03",
-      "market_value_change_pct": 16.7,
-      "highest_market_value_eur": 7000000,
-      "highest_market_value_date": "2026-10-05",
-      "url": "https://www.transfermarkt.com/andres-garcia/profil/spieler/1063329",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 396,
@@ -14647,8 +14923,9 @@
       "rank": 6
     },
     {
+      "league": "uecl",
       "player": "Younes Taha",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "AM",
       "position_group": "Milieux",
       "foot": "",
@@ -14700,6 +14977,7 @@
       "rank": 7
     },
     {
+      "league": "uecl",
       "player": "Pascal Groß",
       "team": "Brighton & Hove Albion",
       "position": "Central Midfield",
@@ -14753,8 +15031,9 @@
       "rank": 8
     },
     {
+      "league": "uecl",
       "player": "Juho Lähteenmäki",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "LM",
       "position_group": "Poste non précisé",
       "foot": "",
@@ -14806,6 +15085,7 @@
       "rank": 9
     },
     {
+      "league": "uecl",
       "player": "Rade Krunic",
       "team": "Red Star Belgrade",
       "position": "CM-R",
@@ -14859,6 +15139,7 @@
       "rank": 10
     },
     {
+      "league": "uecl",
       "player": "Pablo Molina",
       "team": "Inter D'Escaldes",
       "position": "AM",
@@ -14912,8 +15193,9 @@
       "rank": 11
     },
     {
+      "league": "uecl",
       "player": "Bart van Rooij",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "RB",
       "position_group": "Défenseurs",
       "foot": "",
@@ -14965,8 +15247,9 @@
       "rank": 12
     },
     {
+      "league": "uecl",
       "player": "Wout Weghorst",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "F",
       "position_group": "Attaquants",
       "foot": "",
@@ -15018,6 +15301,7 @@
       "rank": 13
     },
     {
+      "league": "uecl",
       "player": "Batista Mendy",
       "team": "Trabzonspor",
       "position": "CM",
@@ -15071,6 +15355,7 @@
       "rank": 14
     },
     {
+      "league": "uecl",
       "player": "Daniel Claude Junior Adjessa",
       "team": "Egnatia",
       "position": "CF-R",
@@ -15124,28 +15409,29 @@
       "rank": 15
     },
     {
+      "league": "uecl",
       "player": "Davide Zappacosta",
       "team": "Atalanta",
-      "position": "Right-Back",
+      "position": "RB",
       "position_group": "Défenseurs",
-      "foot": "Droite",
-      "market_value_eur": 3500000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 182,
-      "age": 34.5,
-      "nationality": "Italy",
-      "shirt_number": "77",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-06-11",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2021-08-24",
-      "previous_market_value_eur": 3500000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 20000000,
-      "highest_market_value_date": "2018-05-28",
-      "url": "https://www.transfermarkt.com/davide-zappacosta/profil/spieler/173859",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 382,
@@ -15177,6 +15463,7 @@
       "rank": 16
     },
     {
+      "league": "uecl",
       "player": "Denis Zakaria",
       "team": "AS Monaco",
       "position": "Defensive Midfield",
@@ -15230,28 +15517,29 @@
       "rank": 17
     },
     {
+      "league": "uecl",
       "player": "Gianluca Scamacca",
       "team": "Atalanta",
-      "position": "Centre-Forward",
+      "position": "F",
       "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 25000000,
-      "market_value_date": "2026-05-29",
-      "height_cm": 195,
-      "age": 28.0,
-      "nationality": "Italy",
-      "shirt_number": "9",
-      "tm_league": "Serie A",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1999-01-01",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2023-08-07",
-      "previous_market_value_eur": 25000000,
-      "previous_market_value_date": "2025-12-23",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 35000000,
-      "highest_market_value_date": "2024-06-05",
-      "url": "https://www.transfermarkt.com/gianluca-scamacca/profil/spieler/315867",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 381,
@@ -15283,8 +15571,9 @@
       "rank": 18
     },
     {
+      "league": "uecl",
       "player": "Lukas Kübler",
-      "team": "Freiburg",
+      "team": "SC Freiburg",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -15336,6 +15625,7 @@
       "rank": 19
     },
     {
+      "league": "uecl",
       "player": "Michele Sego",
       "team": "Hajduk Split",
       "position": "F",
@@ -15389,6 +15679,7 @@
       "rank": 20
     },
     {
+      "league": "uecl",
       "player": "Brighton Labeau",
       "team": "FC Thun",
       "position": "CF-R",
@@ -15442,8 +15733,9 @@
       "rank": 21
     },
     {
+      "league": "uecl",
       "player": "Daan Rots",
-      "team": "Twente",
+      "team": "FC Twente",
       "position": "AM-R",
       "position_group": "Milieux",
       "foot": "",
@@ -15495,6 +15787,7 @@
       "rank": 22
     },
     {
+      "league": "uecl",
       "player": "Felix Beijmo",
       "team": "F.C. København",
       "position": "CD-R",
@@ -15548,6 +15841,7 @@
       "rank": 23
     },
     {
+      "league": "uecl",
       "player": "Karim Loukili",
       "team": "Egnatia",
       "position": "RM",
@@ -15601,6 +15895,7 @@
       "rank": 24
     },
     {
+      "league": "uecl",
       "player": "Magnus Knudsen",
       "team": "AGF",
       "position": "CM-L",
@@ -15654,6 +15949,7 @@
       "rank": 25
     },
     {
+      "league": "uecl",
       "player": "Meissa Diop",
       "team": "Riga FC",
       "position": "RM",
@@ -15707,6 +16003,7 @@
       "rank": 26
     },
     {
+      "league": "uecl",
       "player": "Melih Kabasakal",
       "team": "Trabzonspor",
       "position": "RM",
@@ -15760,8 +16057,9 @@
       "rank": 27
     },
     {
+      "league": "uecl",
       "player": "Noah Markmann",
-      "team": "Nordsjælland",
+      "team": "FC Nordsjælland",
       "position": "CD-L",
       "position_group": "Défenseurs",
       "foot": "",
@@ -15813,28 +16111,29 @@
       "rank": 28
     },
     {
+      "league": "uecl",
       "player": "Éderson",
       "team": "Atalanta",
-      "position": "Central Midfield",
-      "position_group": "Milieux",
-      "foot": "Droite",
-      "market_value_eur": 40000000,
-      "market_value_date": "2026-09-22",
-      "height_cm": 183,
-      "age": 27.5,
-      "nationality": "Brazil",
-      "shirt_number": "13",
-      "tm_league": "Serie A",
+      "position": "LM",
+      "position_group": "Poste non précisé",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1999-07-07",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2022-07-06",
-      "previous_market_value_eur": 45000000,
-      "previous_market_value_date": "2026-05-29",
-      "market_value_change_pct": -11.1,
-      "highest_market_value_eur": 50000000,
-      "highest_market_value_date": "2025-06-17",
-      "url": "https://www.transfermarkt.com/ederson/profil/spieler/607854",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 6,
       "minutes": 383,
@@ -15866,6 +16165,7 @@
       "rank": 29
     },
     {
+      "league": "uecl",
       "player": "Costinha",
       "team": "Brighton & Hove Albion",
       "position": "Right-Back",

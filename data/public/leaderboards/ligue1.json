@@ -1,6 +1,7 @@
 {
   "top_scorers": [
     {
+      "league": "ligue1",
       "player": "Estéban Lepaul",
       "team": "Stade Rennais FC",
       "position": "Centre-Forward",
@@ -47,13 +48,14 @@
         "assists_per_90": 87,
         "minutes": 67,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Amine Gouiri",
       "team": "Olympique de Marseille",
       "position": "Centre-Forward",
@@ -100,13 +102,14 @@
         "assists_per_90": 94,
         "minutes": 85,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Lassine Sinayoko",
       "team": "Paris FC",
       "position": "Centre-Forward",
@@ -153,13 +156,14 @@
         "assists_per_90": 97,
         "minutes": 78,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Elye Wahi",
       "team": "OGC Nice",
       "position": "Centre-Forward",
@@ -206,13 +210,14 @@
         "assists_per_90": 83,
         "minutes": 80,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Boulaye Dia",
       "team": "Stade Rennais FC",
       "position": "Centre-Forward",
@@ -259,13 +264,14 @@
         "assists_per_90": 68,
         "minutes": 49,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Cameron Archer",
       "team": "AJ Auxerre",
       "position": "Centre-Forward",
@@ -312,13 +318,14 @@
         "assists_per_90": 68,
         "minutes": 83,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Abdallah Sima",
       "team": "RC Lens",
       "position": "Left Winger",
@@ -365,13 +372,14 @@
         "assists_per_90": 81,
         "minutes": 51,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Amine El Ouazzani",
       "team": "Angers SCO",
       "position": "Centre-Forward",
@@ -418,13 +426,14 @@
         "assists_per_90": 91,
         "minutes": 57,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Ferran Torres",
       "team": "Paris Saint-Germain",
       "position": "Centre-Forward",
@@ -469,15 +478,16 @@
       "percentiles": {
         "goals_per_90": 95,
         "assists_per_90": 87,
-        "minutes": 65,
+        "minutes": 66,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Josh Maja",
       "team": "Havre Athletic Club",
       "position": "Centre-Forward",
@@ -524,13 +534,14 @@
         "assists_per_90": 68,
         "minutes": 71,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Casper Tengstedt",
       "team": "Toulouse FC",
       "position": "Centre-Forward",
@@ -577,13 +588,14 @@
         "assists_per_90": 84,
         "minutes": 74,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Louis Mafouta",
       "team": "Le Mans FC",
       "position": "Centre-Forward",
@@ -630,13 +642,14 @@
         "assists_per_90": 74,
         "minutes": 86,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Ludovic Ajorque",
       "team": "Stade Brestois 29",
       "position": "Centre-Forward",
@@ -683,13 +696,14 @@
         "assists_per_90": 78,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Florian Thauvin",
       "team": "RC Lens",
       "position": "Right Winger",
@@ -736,13 +750,14 @@
         "assists_per_90": 98,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Senny Mayulu",
       "team": "Paris Saint-Germain",
       "position": "Central Midfield",
@@ -787,15 +802,16 @@
       "percentiles": {
         "goals_per_90": 98,
         "assists_per_90": 98,
-        "minutes": 37,
+        "minutes": 38,
         "matches": 38,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Folarin Balogun",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -842,13 +858,14 @@
         "assists_per_90": 68,
         "minutes": 47,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Ayase Ueda",
       "team": "LOSC Lille",
       "position": "Centre-Forward",
@@ -895,13 +912,14 @@
         "assists_per_90": 68,
         "minutes": 52,
         "matches": 42,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Paris Brunner",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -948,13 +966,14 @@
         "assists_per_90": 68,
         "minutes": 53,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Kamory Doumbia",
       "team": "Stade Brestois 29",
       "position": "Attacking Midfield",
@@ -1001,13 +1020,14 @@
         "assists_per_90": 96,
         "minutes": 55,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Sebastian Szymański",
       "team": "Stade Rennais FC",
       "position": "Attacking Midfield",
@@ -1054,13 +1074,14 @@
         "assists_per_90": 91,
         "minutes": 56,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Matthis Abline",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -1107,13 +1128,14 @@
         "assists_per_90": 89,
         "minutes": 62,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Ernest Nuamah",
       "team": "Olympique Lyonnais",
       "position": "Right Winger",
@@ -1160,13 +1182,14 @@
         "assists_per_90": 76,
         "minutes": 65,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 22
     },
     {
+      "league": "ligue1",
       "player": "Gessime Yassine",
       "team": "RC Strasbourg Alsace",
       "position": "Right Winger",
@@ -1213,13 +1236,14 @@
         "assists_per_90": 95,
         "minutes": 78,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 23
     },
     {
+      "league": "ligue1",
       "player": "Igor Paixão",
       "team": "Olympique de Marseille",
       "position": "Left Winger",
@@ -1266,13 +1290,14 @@
         "assists_per_90": 74,
         "minutes": 84,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 24
     },
     {
+      "league": "ligue1",
       "player": "Jonathan Clauss",
       "team": "OGC Nice",
       "position": "Right-Back",
@@ -1319,13 +1344,14 @@
         "assists_per_90": 91,
         "minutes": 93,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 25
     },
     {
+      "league": "ligue1",
       "player": "Thomas Jørgensen",
       "team": "Toulouse FC",
       "position": "Central Midfield",
@@ -1372,13 +1398,14 @@
         "assists_per_90": 72,
         "minutes": 93,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 26
     },
     {
+      "league": "ligue1",
       "player": "Noah Edjouma",
       "team": "Stade Brestois 29",
       "position": "Right Winger",
@@ -1425,13 +1452,14 @@
         "assists_per_90": 68,
         "minutes": 29,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 27
     },
     {
+      "league": "ligue1",
       "player": "Adil Bourabaa",
       "team": "Le Mans FC",
       "position": "Central Midfield",
@@ -1477,14 +1505,15 @@
         "goals_per_90": 98,
         "assists_per_90": 99,
         "minutes": 31,
-        "matches": 25,
-        "saves": 93,
+        "matches": 26,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 28
     },
     {
+      "league": "ligue1",
       "player": "Edan Diop",
       "team": "AS Monaco",
       "position": "Central Midfield",
@@ -1531,13 +1560,14 @@
         "assists_per_90": 87,
         "minutes": 41,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 29
     },
     {
+      "league": "ligue1",
       "player": "Olivier Giroud",
       "team": "LOSC Lille",
       "position": "Centre-Forward",
@@ -1584,15 +1614,16 @@
         "assists_per_90": 96,
         "minutes": 44,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 30
     }
   ],
   "top_assists": [
     {
+      "league": "ligue1",
       "player": "Florian Thauvin",
       "team": "RC Lens",
       "position": "Right Winger",
@@ -1639,13 +1670,14 @@
         "assists_per_90": 98,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Cristian Cásseres Jr.",
       "team": "Toulouse FC",
       "position": "Central Midfield",
@@ -1692,13 +1724,14 @@
         "assists_per_90": 96,
         "minutes": 100,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Lassine Sinayoko",
       "team": "Paris FC",
       "position": "Centre-Forward",
@@ -1745,13 +1778,14 @@
         "assists_per_90": 97,
         "minutes": 78,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Mahamadou Nagida",
       "team": "Stade Rennais FC",
       "position": "Left-Back",
@@ -1798,13 +1832,14 @@
         "assists_per_90": 97,
         "minutes": 79,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Gessime Yassine",
       "team": "RC Strasbourg Alsace",
       "position": "Right Winger",
@@ -1851,13 +1886,14 @@
         "assists_per_90": 95,
         "minutes": 78,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Amine Gouiri",
       "team": "Olympique de Marseille",
       "position": "Centre-Forward",
@@ -1904,13 +1940,14 @@
         "assists_per_90": 94,
         "minutes": 85,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Corentin Tolisso",
       "team": "Olympique Lyonnais",
       "position": "Central Midfield",
@@ -1957,13 +1994,14 @@
         "assists_per_90": 93,
         "minutes": 87,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Jonathan Clauss",
       "team": "OGC Nice",
       "position": "Right-Back",
@@ -2010,13 +2048,14 @@
         "assists_per_90": 91,
         "minutes": 93,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Panos Katseris",
       "team": "FC Lorient",
       "position": "Right Midfield",
@@ -2062,14 +2101,15 @@
         "goals_per_90": 63,
         "assists_per_90": 100,
         "minutes": 19,
-        "matches": 25,
-        "saves": 93,
+        "matches": 26,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Pavel Sulc",
       "team": "Olympique Lyonnais",
       "position": "Attacking Midfield",
@@ -2116,13 +2156,14 @@
         "assists_per_90": 99,
         "minutes": 37,
         "matches": 38,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Ousmane Dembélé",
       "team": "Paris Saint-Germain",
       "position": "Centre-Forward",
@@ -2169,13 +2210,14 @@
         "assists_per_90": 99,
         "minutes": 40,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Sofiane Diop",
       "team": "OGC Nice",
       "position": "Left Winger",
@@ -2222,13 +2264,14 @@
         "assists_per_90": 98,
         "minutes": 46,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Kaito Mizuta",
       "team": "Havre Athletic Club",
       "position": "Attacking Midfield",
@@ -2275,13 +2318,14 @@
         "assists_per_90": 98,
         "minutes": 52,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Kandet Diawara",
       "team": "ESTAC Troyes",
       "position": "Left Winger",
@@ -2328,13 +2372,14 @@
         "assists_per_90": 97,
         "minutes": 55,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Kamory Doumbia",
       "team": "Stade Brestois 29",
       "position": "Attacking Midfield",
@@ -2381,13 +2426,14 @@
         "assists_per_90": 96,
         "minutes": 55,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Sebastian Nanasi",
       "team": "RC Strasbourg Alsace",
       "position": "Left Winger",
@@ -2434,13 +2480,14 @@
         "assists_per_90": 96,
         "minutes": 56,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Mika Godts",
       "team": "Paris Saint-Germain",
       "position": "Left Winger",
@@ -2487,13 +2534,14 @@
         "assists_per_90": 96,
         "minutes": 58,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Emerson",
       "team": "Olympique de Marseille",
       "position": "Left-Back",
@@ -2540,13 +2588,14 @@
         "assists_per_90": 94,
         "minutes": 67,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Aleksandr Golovin",
       "team": "AS Monaco",
       "position": "Attacking Midfield",
@@ -2593,13 +2642,14 @@
         "assists_per_90": 94,
         "minutes": 70,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Anis Ouzenadji",
       "team": "ESTAC Troyes",
       "position": "Left-Back",
@@ -2646,13 +2696,14 @@
         "assists_per_90": 93,
         "minutes": 72,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Achraf Hakimi",
       "team": "Paris Saint-Germain",
       "position": "Right-Back",
@@ -2699,13 +2750,14 @@
         "assists_per_90": 93,
         "minutes": 72,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Mohamed Amoura",
       "team": "OGC Nice",
       "position": "Left Winger",
@@ -2752,13 +2804,14 @@
         "assists_per_90": 93,
         "minutes": 71,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 22
     },
     {
+      "league": "ligue1",
       "player": "Adrien Thomasson",
       "team": "Stade Rennais FC",
       "position": "Central Midfield",
@@ -2805,13 +2858,14 @@
         "assists_per_90": 93,
         "minutes": 71,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 23
     },
     {
+      "league": "ligue1",
       "player": "Romain Faivre",
       "team": "AJ Auxerre",
       "position": "Attacking Midfield",
@@ -2854,17 +2908,18 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 78,
+        "goals_per_90": 79,
         "assists_per_90": 92,
         "minutes": 72,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 24
     },
     {
+      "league": "ligue1",
       "player": "Gauthier Hein",
       "team": "OGC Nice",
       "position": "Right Winger",
@@ -2911,13 +2966,14 @@
         "assists_per_90": 91,
         "minutes": 78,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 25
     },
     {
+      "league": "ligue1",
       "player": "Pablo Pagis",
       "team": "Paris FC",
       "position": "Attacking Midfield",
@@ -2964,13 +3020,14 @@
         "assists_per_90": 90,
         "minutes": 80,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 26
     },
     {
+      "league": "ligue1",
       "player": "Vanderson",
       "team": "AS Monaco",
       "position": "Right-Back",
@@ -3017,13 +3074,14 @@
         "assists_per_90": 87,
         "minutes": 85,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 27
     },
     {
+      "league": "ligue1",
       "player": "Branco van den Boomen",
       "team": "Angers SCO",
       "position": "Central Midfield",
@@ -3070,13 +3128,14 @@
         "assists_per_90": 85,
         "minutes": 91,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 28
     },
     {
+      "league": "ligue1",
       "player": "Zachary Athekame",
       "team": "Olympique Lyonnais",
       "position": "Right-Back",
@@ -3119,17 +3178,18 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 78,
+        "goals_per_90": 79,
         "assists_per_90": 84,
         "minutes": 96,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 29
     },
     {
+      "league": "ligue1",
       "player": "Maurits Kjærgaard",
       "team": "LOSC Lille",
       "position": "Central Midfield",
@@ -3176,15 +3236,16 @@
         "assists_per_90": 99,
         "minutes": 28,
         "matches": 42,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 30
     }
   ],
   "best_goalkeepers": [
     {
+      "league": "ligue1",
       "player": "Jeffrey de Lange",
       "team": "Olympique de Marseille",
       "position": "Goalkeeper",
@@ -3238,6 +3299,7 @@
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Yvon Mvogo",
       "team": "FC Lorient",
       "position": "Goalkeeper",
@@ -3291,6 +3353,7 @@
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Berke Özer",
       "team": "LOSC Lille",
       "position": "Goalkeeper",
@@ -3344,6 +3407,7 @@
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Dominik Greif",
       "team": "Olympique Lyonnais",
       "position": "Goalkeeper",
@@ -3397,6 +3461,7 @@
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Anthony Lopes",
       "team": "Angers SCO",
       "position": "Goalkeeper",
@@ -3450,6 +3515,7 @@
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Yehvann Diouf",
       "team": "OGC Nice",
       "position": "Goalkeeper",
@@ -3503,6 +3569,7 @@
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -3556,6 +3623,7 @@
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Matvey Safonov",
       "team": "Paris Saint-Germain",
       "position": "Goalkeeper",
@@ -3609,6 +3677,7 @@
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Nicolas Kocik",
       "team": "Le Mans FC",
       "position": "Goalkeeper",
@@ -3662,6 +3731,7 @@
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Egil Selvik",
       "team": "Stade Brestois 29",
       "position": "Goalkeeper",
@@ -3715,6 +3785,7 @@
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Robin Risser",
       "team": "RC Lens",
       "position": "Goalkeeper",
@@ -3768,6 +3839,7 @@
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Guillaume Restes",
       "team": "Toulouse FC",
       "position": "Goalkeeper",
@@ -3821,6 +3893,7 @@
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Kevin Trapp",
       "team": "Paris FC",
       "position": "Goalkeeper",
@@ -3874,6 +3947,7 @@
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Filip Jørgensen",
       "team": "RC Strasbourg Alsace",
       "position": "Goalkeeper",
@@ -3927,6 +4001,7 @@
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Hillel Konaté",
       "team": "ESTAC Troyes",
       "position": "Goalkeeper",
@@ -3980,6 +4055,7 @@
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Arnaud Bodart",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -4025,7 +4101,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 54,
-        "matches": 31,
+        "matches": 32,
         "saves": 97,
         "clean_sheets": 100,
         "save_pct": 97
@@ -4033,6 +4109,7 @@
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Brice Samba",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -4086,6 +4163,7 @@
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Paul Nardi",
       "team": "AJ Auxerre",
       "position": "Goalkeeper",
@@ -4139,6 +4217,7 @@
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Mamadou Diop",
       "team": "AJ Auxerre",
       "position": "Goalkeeper",
@@ -4184,7 +4263,7 @@
         "goals_per_90": 63,
         "assists_per_90": 80,
         "minutes": 54,
-        "matches": 31,
+        "matches": 32,
         "saves": 96,
         "clean_sheets": 100,
         "save_pct": 96
@@ -4192,6 +4271,7 @@
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Patrick Beach",
       "team": "ESTAC Troyes",
       "position": "Goalkeeper",
@@ -4245,6 +4325,7 @@
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Gauthier Gallon",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -4290,7 +4371,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 47,
-        "matches": 31,
+        "matches": 32,
         "saves": 95,
         "clean_sheets": 100,
         "save_pct": 94
@@ -4298,6 +4379,7 @@
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Kilian Belazzoug",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -4343,7 +4425,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 33,
-        "matches": 17,
+        "matches": 18,
         "saves": 94,
         "clean_sheets": 100,
         "save_pct": 94
@@ -4353,6 +4435,7 @@
   ],
   "most_cards": [
     {
+      "league": "ligue1",
       "player": "Adrien Thomasson",
       "team": "Stade Rennais FC",
       "position": "Central Midfield",
@@ -4399,13 +4482,14 @@
         "assists_per_90": 93,
         "minutes": 71,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Jordan Lefort",
       "team": "Angers SCO",
       "position": "Centre-Back",
@@ -4452,13 +4536,14 @@
         "assists_per_90": 68,
         "minutes": 83,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Ayumu Seko",
       "team": "Havre Athletic Club",
       "position": "Centre-Back",
@@ -4505,13 +4590,14 @@
         "assists_per_90": 72,
         "minutes": 90,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Christ Makosso",
       "team": "AJ Auxerre",
       "position": "Centre-Back",
@@ -4558,13 +4644,14 @@
         "assists_per_90": 78,
         "minutes": 59,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Djibril Sidibé",
       "team": "Le Mans FC",
       "position": "Right-Back",
@@ -4610,14 +4697,15 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 35,
-        "matches": 25,
-        "saves": 93,
+        "matches": 26,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Lamfia Dioubaté",
       "team": "AJ Auxerre",
       "position": "Defensive Midfield",
@@ -4663,14 +4751,15 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 17,
-        "matches": 31,
-        "saves": 93,
+        "matches": 32,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Timothy Weah",
       "team": "Olympique de Marseille",
       "position": "Right-Back",
@@ -4715,15 +4804,16 @@
       "percentiles": {
         "goals_per_90": 66,
         "assists_per_90": 78,
-        "minutes": 93,
+        "minutes": 94,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Junior Mwanga",
       "team": "Havre Athletic Club",
       "position": "Defensive Midfield",
@@ -4768,15 +4858,16 @@
       "percentiles": {
         "goals_per_90": 63,
         "assists_per_90": 68,
-        "minutes": 76,
+        "minutes": 77,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Ngal'ayel Mukau",
       "team": "LOSC Lille",
       "position": "Defensive Midfield",
@@ -4823,13 +4914,14 @@
         "assists_per_90": 68,
         "minutes": 76,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Matthieu Udol",
       "team": "RC Lens",
       "position": "Left-Back",
@@ -4876,13 +4968,14 @@
         "assists_per_90": 72,
         "minutes": 91,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Mbwana Samatta",
       "team": "Havre Athletic Club",
       "position": "Centre-Forward",
@@ -4925,17 +5018,18 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 78,
+        "goals_per_90": 79,
         "assists_per_90": 68,
         "minutes": 74,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Axel Tuanzebe",
       "team": "AJ Auxerre",
       "position": "Centre-Back",
@@ -4982,13 +5076,14 @@
         "assists_per_90": 68,
         "minutes": 73,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Samir El Mourabet",
       "team": "RC Strasbourg Alsace",
       "position": "Central Midfield",
@@ -5035,13 +5130,14 @@
         "assists_per_90": 68,
         "minutes": 69,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Keito Nakamura",
       "team": "Olympique Lyonnais",
       "position": "Left Winger",
@@ -5086,15 +5182,16 @@
       "percentiles": {
         "goals_per_90": 75,
         "assists_per_90": 81,
-        "minutes": 50,
+        "minutes": 51,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Enzo Koffi",
       "team": "Havre Athletic Club",
       "position": "Left-Back",
@@ -5141,13 +5238,14 @@
         "assists_per_90": 68,
         "minutes": 45,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Tanguy Nianzou",
       "team": "LOSC Lille",
       "position": "Centre-Back",
@@ -5193,14 +5291,15 @@
         "goals_per_90": 63,
         "assists_per_90": 84,
         "minutes": 44,
-        "matches": 25,
-        "saves": 93,
+        "matches": 26,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Senny Mayulu",
       "team": "Paris Saint-Germain",
       "position": "Central Midfield",
@@ -5245,15 +5344,16 @@
       "percentiles": {
         "goals_per_90": 98,
         "assists_per_90": 98,
-        "minutes": 37,
+        "minutes": 38,
         "matches": 38,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Souleymane Sagnan",
       "team": "RC Lens",
       "position": "Centre-Back",
@@ -5298,15 +5398,16 @@
       "percentiles": {
         "goals_per_90": 63,
         "assists_per_90": 68,
-        "minutes": 31,
-        "matches": 17,
-        "saves": 93,
+        "minutes": 32,
+        "matches": 18,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Mariano Díaz",
       "team": "ESTAC Troyes",
       "position": "Centre-Forward",
@@ -5353,13 +5454,14 @@
         "assists_per_90": 68,
         "minutes": 90,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Florian Thauvin",
       "team": "RC Lens",
       "position": "Right Winger",
@@ -5406,13 +5508,14 @@
         "assists_per_90": 98,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Ludovic Ajorque",
       "team": "Stade Brestois 29",
       "position": "Centre-Forward",
@@ -5459,13 +5562,14 @@
         "assists_per_90": 78,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Vanderson",
       "team": "AS Monaco",
       "position": "Right-Back",
@@ -5512,13 +5616,14 @@
         "assists_per_90": 87,
         "minutes": 85,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 22
     },
     {
+      "league": "ligue1",
       "player": "Niko Sigur",
       "team": "Toulouse FC",
       "position": "Defensive Midfield",
@@ -5565,13 +5670,14 @@
         "assists_per_90": 68,
         "minutes": 77,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 23
     },
     {
+      "league": "ligue1",
       "player": "Noa Boissé",
       "team": "Le Mans FC",
       "position": "Centre-Back",
@@ -5618,13 +5724,14 @@
         "assists_per_90": 68,
         "minutes": 55,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 24
     },
     {
+      "league": "ligue1",
       "player": "Cristian Cásseres Jr.",
       "team": "Toulouse FC",
       "position": "Central Midfield",
@@ -5671,13 +5778,14 @@
         "assists_per_90": 96,
         "minutes": 100,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 25
     },
     {
+      "league": "ligue1",
       "player": "Bradley Locko",
       "team": "Stade Brestois 29",
       "position": "Left-Back",
@@ -5724,13 +5832,14 @@
         "assists_per_90": 68,
         "minutes": 97,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 26
     },
     {
+      "league": "ligue1",
       "player": "Youssouf Ndayishimiye",
       "team": "OGC Nice",
       "position": "Centre-Back",
@@ -5777,13 +5886,14 @@
         "assists_per_90": 68,
         "minutes": 96,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 27
     },
     {
+      "league": "ligue1",
       "player": "Ahmed Touba",
       "team": "Havre Athletic Club",
       "position": "Centre-Back",
@@ -5830,13 +5940,14 @@
         "assists_per_90": 68,
         "minutes": 94,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 28
     },
     {
+      "league": "ligue1",
       "player": "Antoine Mille",
       "team": "ESTAC Troyes",
       "position": "Central Midfield",
@@ -5883,13 +5994,14 @@
         "assists_per_90": 72,
         "minutes": 92,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 29
     },
     {
+      "league": "ligue1",
       "player": "Rayan Bamba",
       "team": "Le Mans FC",
       "position": "Right-Back",
@@ -5936,15 +6048,16 @@
         "assists_per_90": 82,
         "minutes": 80,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 30
     }
   ],
   "most_minutes": [
     {
+      "league": "ligue1",
       "player": "Adrien Monfray",
       "team": "ESTAC Troyes",
       "position": "Centre-Back",
@@ -5991,13 +6104,14 @@
         "assists_per_90": 68,
         "minutes": 100,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Anthony Lopes",
       "team": "Angers SCO",
       "position": "Goalkeeper",
@@ -6051,6 +6165,7 @@
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Cristian Cásseres Jr.",
       "team": "Toulouse FC",
       "position": "Central Midfield",
@@ -6097,13 +6212,14 @@
         "assists_per_90": 96,
         "minutes": 100,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Diego Coppola",
       "team": "Paris FC",
       "position": "Centre-Back",
@@ -6150,13 +6266,14 @@
         "assists_per_90": 69,
         "minutes": 100,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Egil Selvik",
       "team": "Stade Brestois 29",
       "position": "Goalkeeper",
@@ -6210,6 +6327,7 @@
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Filip Jørgensen",
       "team": "RC Strasbourg Alsace",
       "position": "Goalkeeper",
@@ -6263,6 +6381,7 @@
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Jeffrey de Lange",
       "team": "Olympique de Marseille",
       "position": "Goalkeeper",
@@ -6316,6 +6435,7 @@
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -6369,6 +6489,7 @@
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Matvey Safonov",
       "team": "Paris Saint-Germain",
       "position": "Goalkeeper",
@@ -6422,6 +6543,7 @@
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Montassar Talbi",
       "team": "FC Lorient",
       "position": "Centre-Back",
@@ -6468,13 +6590,14 @@
         "assists_per_90": 68,
         "minutes": 100,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Robin Risser",
       "team": "RC Lens",
       "position": "Goalkeeper",
@@ -6528,6 +6651,7 @@
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Yehvann Diouf",
       "team": "OGC Nice",
       "position": "Goalkeeper",
@@ -6581,6 +6705,7 @@
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Yvon Mvogo",
       "team": "FC Lorient",
       "position": "Goalkeeper",
@@ -6634,6 +6759,7 @@
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Christ Tapé",
       "team": "Toulouse FC",
       "position": "Left-Back",
@@ -6680,13 +6806,14 @@
         "assists_per_90": 68,
         "minutes": 97,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Bradley Locko",
       "team": "Stade Brestois 29",
       "position": "Left-Back",
@@ -6733,13 +6860,14 @@
         "assists_per_90": 68,
         "minutes": 97,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "CJ Egan-Riley",
       "team": "Olympique de Marseille",
       "position": "Centre-Back",
@@ -6786,13 +6914,14 @@
         "assists_per_90": 69,
         "minutes": 97,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Sadibou Sané",
       "team": "AS Monaco",
       "position": "Centre-Back",
@@ -6839,13 +6968,14 @@
         "assists_per_90": 68,
         "minutes": 97,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Zachary Athekame",
       "team": "Olympique Lyonnais",
       "position": "Right-Back",
@@ -6888,17 +7018,18 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 78,
+        "goals_per_90": 79,
         "assists_per_90": 84,
         "minutes": 96,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Youssouf Ndayishimiye",
       "team": "OGC Nice",
       "position": "Centre-Back",
@@ -6945,13 +7076,14 @@
         "assists_per_90": 68,
         "minutes": 96,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Lamine Camara",
       "team": "AS Monaco",
       "position": "Central Midfield",
@@ -6998,13 +7130,14 @@
         "assists_per_90": 69,
         "minutes": 96,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Noah Cadiou",
       "team": "FC Lorient",
       "position": "Central Midfield",
@@ -7051,13 +7184,14 @@
         "assists_per_90": 68,
         "minutes": 96,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Florian Thauvin",
       "team": "RC Lens",
       "position": "Right Winger",
@@ -7104,13 +7238,14 @@
         "assists_per_90": 98,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 22
     },
     {
+      "league": "ligue1",
       "player": "Mark McKenzie",
       "team": "Toulouse FC",
       "position": "Centre-Back",
@@ -7157,13 +7292,14 @@
         "assists_per_90": 68,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 23
     },
     {
+      "league": "ligue1",
       "player": "Dembo Sylla",
       "team": "FC Lorient",
       "position": "Right-Back",
@@ -7210,13 +7346,14 @@
         "assists_per_90": 72,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 24
     },
     {
+      "league": "ligue1",
       "player": "Ludovic Ajorque",
       "team": "Stade Brestois 29",
       "position": "Centre-Forward",
@@ -7263,13 +7400,14 @@
         "assists_per_90": 78,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 25
     },
     {
+      "league": "ligue1",
       "player": "Ahmed Touba",
       "team": "Havre Athletic Club",
       "position": "Centre-Back",
@@ -7316,13 +7454,14 @@
         "assists_per_90": 68,
         "minutes": 94,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 26
     },
     {
+      "league": "ligue1",
       "player": "Berke Özer",
       "team": "LOSC Lille",
       "position": "Goalkeeper",
@@ -7376,6 +7515,7 @@
       "rank": 27
     },
     {
+      "league": "ligue1",
       "player": "Kevin Trapp",
       "team": "Paris FC",
       "position": "Goalkeeper",
@@ -7429,6 +7569,7 @@
       "rank": 28
     },
     {
+      "league": "ligue1",
       "player": "Nathan Ngoy",
       "team": "LOSC Lille",
       "position": "Centre-Back",
@@ -7475,13 +7616,14 @@
         "assists_per_90": 72,
         "minutes": 94,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 29
     },
     {
+      "league": "ligue1",
       "player": "Timothy Weah",
       "team": "Olympique de Marseille",
       "position": "Right-Back",
@@ -7526,17 +7668,18 @@
       "percentiles": {
         "goals_per_90": 66,
         "assists_per_90": 78,
-        "minutes": 93,
+        "minutes": 94,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 30
     }
   ],
   "most_clean_sheets": [
     {
+      "league": "ligue1",
       "player": "Rémy Descamps",
       "team": "Olympique Lyonnais",
       "position": "Goalkeeper",
@@ -7590,6 +7733,7 @@
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Orlando Gill",
       "team": "LOSC Lille",
       "position": "Goalkeeper",
@@ -7643,6 +7787,7 @@
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Obed Nkambadio",
       "team": "Paris FC",
       "position": "Goalkeeper",
@@ -7696,6 +7841,7 @@
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Mathys Niflore",
       "team": "Toulouse FC",
       "position": "Goalkeeper",
@@ -7749,6 +7895,7 @@
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Lionel Mpasi-Nzau",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -7794,7 +7941,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 26,
-        "matches": 17,
+        "matches": 18,
         "saves": 96,
         "clean_sheets": 100,
         "save_pct": 100
@@ -7802,6 +7949,7 @@
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Ewan Hatfout",
       "team": "Le Mans FC",
       "position": "Goalkeeper",
@@ -7847,7 +7995,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 26,
-        "matches": 17,
+        "matches": 18,
         "saves": 95,
         "clean_sheets": 100,
         "save_pct": 95
@@ -7855,6 +8003,7 @@
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Nicolas Lemaître",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -7908,6 +8057,7 @@
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Hillel Konaté",
       "team": "ESTAC Troyes",
       "position": "Goalkeeper",
@@ -7961,6 +8111,7 @@
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Kilian Belazzoug",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -8006,7 +8157,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 33,
-        "matches": 17,
+        "matches": 18,
         "saves": 94,
         "clean_sheets": 100,
         "save_pct": 94
@@ -8014,6 +8165,7 @@
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Yvon Mvogo",
       "team": "FC Lorient",
       "position": "Goalkeeper",
@@ -8067,6 +8219,7 @@
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Kevin Trapp",
       "team": "Paris FC",
       "position": "Goalkeeper",
@@ -8120,6 +8273,7 @@
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Gauthier Gallon",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -8165,7 +8319,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 47,
-        "matches": 31,
+        "matches": 32,
         "saves": 95,
         "clean_sheets": 100,
         "save_pct": 94
@@ -8173,6 +8327,7 @@
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Matvey Safonov",
       "team": "Paris Saint-Germain",
       "position": "Goalkeeper",
@@ -8226,6 +8381,7 @@
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Berke Özer",
       "team": "LOSC Lille",
       "position": "Goalkeeper",
@@ -8279,6 +8435,7 @@
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Paul Nardi",
       "team": "AJ Auxerre",
       "position": "Goalkeeper",
@@ -8332,6 +8489,7 @@
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Arnaud Bodart",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -8377,7 +8535,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 54,
-        "matches": 31,
+        "matches": 32,
         "saves": 97,
         "clean_sheets": 100,
         "save_pct": 97
@@ -8385,6 +8543,7 @@
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Dominik Greif",
       "team": "Olympique Lyonnais",
       "position": "Goalkeeper",
@@ -8438,6 +8597,7 @@
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Brice Samba",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -8491,6 +8651,7 @@
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Patrick Beach",
       "team": "ESTAC Troyes",
       "position": "Goalkeeper",
@@ -8544,6 +8705,7 @@
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Mamadou Diop",
       "team": "AJ Auxerre",
       "position": "Goalkeeper",
@@ -8589,7 +8751,7 @@
         "goals_per_90": 63,
         "assists_per_90": 80,
         "minutes": 54,
-        "matches": 31,
+        "matches": 32,
         "saves": 96,
         "clean_sheets": 100,
         "save_pct": 96
@@ -8597,6 +8759,7 @@
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Egil Selvik",
       "team": "Stade Brestois 29",
       "position": "Goalkeeper",
@@ -8650,6 +8813,7 @@
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Guillaume Restes",
       "team": "Toulouse FC",
       "position": "Goalkeeper",
@@ -8703,6 +8867,7 @@
       "rank": 22
     },
     {
+      "league": "ligue1",
       "player": "Jeffrey de Lange",
       "team": "Olympique de Marseille",
       "position": "Goalkeeper",
@@ -8756,6 +8921,7 @@
       "rank": 23
     },
     {
+      "league": "ligue1",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -8809,6 +8975,7 @@
       "rank": 24
     },
     {
+      "league": "ligue1",
       "player": "Yehvann Diouf",
       "team": "OGC Nice",
       "position": "Goalkeeper",
@@ -8862,6 +9029,7 @@
       "rank": 25
     },
     {
+      "league": "ligue1",
       "player": "Robin Risser",
       "team": "RC Lens",
       "position": "Goalkeeper",
@@ -8915,6 +9083,7 @@
       "rank": 26
     },
     {
+      "league": "ligue1",
       "player": "Nicolas Kocik",
       "team": "Le Mans FC",
       "position": "Goalkeeper",
@@ -8968,6 +9137,7 @@
       "rank": 27
     },
     {
+      "league": "ligue1",
       "player": "Filip Jørgensen",
       "team": "RC Strasbourg Alsace",
       "position": "Goalkeeper",
@@ -9021,6 +9191,7 @@
       "rank": 28
     },
     {
+      "league": "ligue1",
       "player": "Anthony Lopes",
       "team": "Angers SCO",
       "position": "Goalkeeper",
@@ -9076,6 +9247,7 @@
   ],
   "fewest_goals_conceded": [
     {
+      "league": "ligue1",
       "player": "Yvon Mvogo",
       "team": "FC Lorient",
       "position": "Goalkeeper",
@@ -9129,6 +9301,7 @@
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Kevin Trapp",
       "team": "Paris FC",
       "position": "Goalkeeper",
@@ -9182,6 +9355,7 @@
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Matvey Safonov",
       "team": "Paris Saint-Germain",
       "position": "Goalkeeper",
@@ -9235,6 +9409,7 @@
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Berke Özer",
       "team": "LOSC Lille",
       "position": "Goalkeeper",
@@ -9288,6 +9463,7 @@
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Hillel Konaté",
       "team": "ESTAC Troyes",
       "position": "Goalkeeper",
@@ -9341,6 +9517,7 @@
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Dominik Greif",
       "team": "Olympique Lyonnais",
       "position": "Goalkeeper",
@@ -9394,6 +9571,7 @@
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Egil Selvik",
       "team": "Stade Brestois 29",
       "position": "Goalkeeper",
@@ -9447,6 +9625,7 @@
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Jeffrey de Lange",
       "team": "Olympique de Marseille",
       "position": "Goalkeeper",
@@ -9500,6 +9679,7 @@
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -9553,6 +9733,7 @@
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Guillaume Restes",
       "team": "Toulouse FC",
       "position": "Goalkeeper",
@@ -9606,6 +9787,7 @@
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Yehvann Diouf",
       "team": "OGC Nice",
       "position": "Goalkeeper",
@@ -9659,6 +9841,7 @@
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Robin Risser",
       "team": "RC Lens",
       "position": "Goalkeeper",
@@ -9712,6 +9895,7 @@
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Paul Nardi",
       "team": "AJ Auxerre",
       "position": "Goalkeeper",
@@ -9765,6 +9949,7 @@
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Brice Samba",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -9818,6 +10003,7 @@
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Nicolas Kocik",
       "team": "Le Mans FC",
       "position": "Goalkeeper",
@@ -9871,6 +10057,7 @@
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Filip Jørgensen",
       "team": "RC Strasbourg Alsace",
       "position": "Goalkeeper",
@@ -9924,6 +10111,7 @@
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Anthony Lopes",
       "team": "Angers SCO",
       "position": "Goalkeeper",
@@ -9977,6 +10165,7 @@
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Arnaud Bodart",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -10022,7 +10211,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 54,
-        "matches": 31,
+        "matches": 32,
         "saves": 97,
         "clean_sheets": 100,
         "save_pct": 97
@@ -10030,6 +10219,7 @@
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Gauthier Gallon",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -10075,7 +10265,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 47,
-        "matches": 31,
+        "matches": 32,
         "saves": 95,
         "clean_sheets": 100,
         "save_pct": 94
@@ -10083,6 +10273,7 @@
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Patrick Beach",
       "team": "ESTAC Troyes",
       "position": "Goalkeeper",
@@ -10136,6 +10327,7 @@
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Kilian Belazzoug",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -10181,7 +10373,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 33,
-        "matches": 17,
+        "matches": 18,
         "saves": 94,
         "clean_sheets": 100,
         "save_pct": 94
@@ -10189,6 +10381,7 @@
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Mamadou Diop",
       "team": "AJ Auxerre",
       "position": "Goalkeeper",
@@ -10234,7 +10427,7 @@
         "goals_per_90": 63,
         "assists_per_90": 80,
         "minutes": 54,
-        "matches": 31,
+        "matches": 32,
         "saves": 96,
         "clean_sheets": 100,
         "save_pct": 96
@@ -10244,6 +10437,7 @@
   ],
   "most_saves": [
     {
+      "league": "ligue1",
       "player": "Jeffrey de Lange",
       "team": "Olympique de Marseille",
       "position": "Goalkeeper",
@@ -10297,6 +10491,7 @@
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Anthony Lopes",
       "team": "Angers SCO",
       "position": "Goalkeeper",
@@ -10350,6 +10545,7 @@
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Yvon Mvogo",
       "team": "FC Lorient",
       "position": "Goalkeeper",
@@ -10403,6 +10599,7 @@
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Yehvann Diouf",
       "team": "OGC Nice",
       "position": "Goalkeeper",
@@ -10456,6 +10653,7 @@
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Berke Özer",
       "team": "LOSC Lille",
       "position": "Goalkeeper",
@@ -10509,6 +10707,7 @@
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Lukas Hradecky",
       "team": "AS Monaco",
       "position": "Goalkeeper",
@@ -10562,6 +10761,7 @@
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Nicolas Kocik",
       "team": "Le Mans FC",
       "position": "Goalkeeper",
@@ -10615,6 +10815,7 @@
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Dominik Greif",
       "team": "Olympique Lyonnais",
       "position": "Goalkeeper",
@@ -10668,6 +10869,7 @@
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Robin Risser",
       "team": "RC Lens",
       "position": "Goalkeeper",
@@ -10721,6 +10923,7 @@
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Egil Selvik",
       "team": "Stade Brestois 29",
       "position": "Goalkeeper",
@@ -10774,6 +10977,7 @@
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Filip Jørgensen",
       "team": "RC Strasbourg Alsace",
       "position": "Goalkeeper",
@@ -10827,6 +11031,7 @@
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Matvey Safonov",
       "team": "Paris Saint-Germain",
       "position": "Goalkeeper",
@@ -10880,6 +11085,7 @@
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Guillaume Restes",
       "team": "Toulouse FC",
       "position": "Goalkeeper",
@@ -10933,6 +11139,7 @@
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Arnaud Bodart",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -10978,7 +11185,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 54,
-        "matches": 31,
+        "matches": 32,
         "saves": 97,
         "clean_sheets": 100,
         "save_pct": 97
@@ -10986,6 +11193,7 @@
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Brice Samba",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -11039,6 +11247,7 @@
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Kevin Trapp",
       "team": "Paris FC",
       "position": "Goalkeeper",
@@ -11092,6 +11301,7 @@
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Mamadou Diop",
       "team": "AJ Auxerre",
       "position": "Goalkeeper",
@@ -11137,7 +11347,7 @@
         "goals_per_90": 63,
         "assists_per_90": 80,
         "minutes": 54,
-        "matches": 31,
+        "matches": 32,
         "saves": 96,
         "clean_sheets": 100,
         "save_pct": 96
@@ -11145,6 +11355,7 @@
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Hillel Konaté",
       "team": "ESTAC Troyes",
       "position": "Goalkeeper",
@@ -11198,6 +11409,7 @@
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Paul Nardi",
       "team": "AJ Auxerre",
       "position": "Goalkeeper",
@@ -11251,6 +11463,7 @@
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Lionel Mpasi-Nzau",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -11296,7 +11509,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 26,
-        "matches": 17,
+        "matches": 18,
         "saves": 96,
         "clean_sheets": 100,
         "save_pct": 100
@@ -11304,6 +11517,7 @@
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Patrick Beach",
       "team": "ESTAC Troyes",
       "position": "Goalkeeper",
@@ -11357,6 +11571,7 @@
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Gauthier Gallon",
       "team": "Havre Athletic Club",
       "position": "Goalkeeper",
@@ -11402,7 +11617,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 47,
-        "matches": 31,
+        "matches": 32,
         "saves": 95,
         "clean_sheets": 100,
         "save_pct": 94
@@ -11410,6 +11625,7 @@
       "rank": 22
     },
     {
+      "league": "ligue1",
       "player": "Nicolas Lemaître",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -11463,6 +11679,7 @@
       "rank": 23
     },
     {
+      "league": "ligue1",
       "player": "Rémy Descamps",
       "team": "Olympique Lyonnais",
       "position": "Goalkeeper",
@@ -11516,6 +11733,7 @@
       "rank": 24
     },
     {
+      "league": "ligue1",
       "player": "Ewan Hatfout",
       "team": "Le Mans FC",
       "position": "Goalkeeper",
@@ -11561,7 +11779,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 26,
-        "matches": 17,
+        "matches": 18,
         "saves": 95,
         "clean_sheets": 100,
         "save_pct": 95
@@ -11569,6 +11787,7 @@
       "rank": 25
     },
     {
+      "league": "ligue1",
       "player": "Kilian Belazzoug",
       "team": "Stade Rennais FC",
       "position": "Goalkeeper",
@@ -11614,7 +11833,7 @@
         "goals_per_90": 63,
         "assists_per_90": 68,
         "minutes": 33,
-        "matches": 17,
+        "matches": 18,
         "saves": 94,
         "clean_sheets": 100,
         "save_pct": 94
@@ -11622,6 +11841,7 @@
       "rank": 26
     },
     {
+      "league": "ligue1",
       "player": "Mathys Niflore",
       "team": "Toulouse FC",
       "position": "Goalkeeper",
@@ -11675,6 +11895,7 @@
       "rank": 27
     },
     {
+      "league": "ligue1",
       "player": "Obed Nkambadio",
       "team": "Paris FC",
       "position": "Goalkeeper",
@@ -11728,6 +11949,7 @@
       "rank": 28
     },
     {
+      "league": "ligue1",
       "player": "Orlando Gill",
       "team": "LOSC Lille",
       "position": "Goalkeeper",
@@ -11783,6 +12005,7 @@
   ],
   "best_goal_ratio": [
     {
+      "league": "ligue1",
       "player": "Estéban Lepaul",
       "team": "Stade Rennais FC",
       "position": "Centre-Forward",
@@ -11829,13 +12052,14 @@
         "assists_per_90": 87,
         "minutes": 67,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Boulaye Dia",
       "team": "Stade Rennais FC",
       "position": "Centre-Forward",
@@ -11882,13 +12106,14 @@
         "assists_per_90": 68,
         "minutes": 49,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Abdallah Sima",
       "team": "RC Lens",
       "position": "Left Winger",
@@ -11935,13 +12160,14 @@
         "assists_per_90": 81,
         "minutes": 51,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Amine Gouiri",
       "team": "Olympique de Marseille",
       "position": "Centre-Forward",
@@ -11988,13 +12214,14 @@
         "assists_per_90": 94,
         "minutes": 85,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Amine El Ouazzani",
       "team": "Angers SCO",
       "position": "Centre-Forward",
@@ -12041,13 +12268,14 @@
         "assists_per_90": 91,
         "minutes": 57,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Lassine Sinayoko",
       "team": "Paris FC",
       "position": "Centre-Forward",
@@ -12094,13 +12322,14 @@
         "assists_per_90": 97,
         "minutes": 78,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Elye Wahi",
       "team": "OGC Nice",
       "position": "Centre-Forward",
@@ -12147,13 +12376,14 @@
         "assists_per_90": 83,
         "minutes": 80,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Folarin Balogun",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -12200,13 +12430,14 @@
         "assists_per_90": 68,
         "minutes": 47,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Ferran Torres",
       "team": "Paris Saint-Germain",
       "position": "Centre-Forward",
@@ -12251,15 +12482,16 @@
       "percentiles": {
         "goals_per_90": 95,
         "assists_per_90": 87,
-        "minutes": 65,
+        "minutes": 66,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Edan Diop",
       "team": "AS Monaco",
       "position": "Central Midfield",
@@ -12306,13 +12538,14 @@
         "assists_per_90": 87,
         "minutes": 41,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Ayase Ueda",
       "team": "LOSC Lille",
       "position": "Centre-Forward",
@@ -12359,13 +12592,14 @@
         "assists_per_90": 68,
         "minutes": 52,
         "matches": 42,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Josh Maja",
       "team": "Havre Athletic Club",
       "position": "Centre-Forward",
@@ -12412,13 +12646,14 @@
         "assists_per_90": 68,
         "minutes": 71,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Paris Brunner",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -12465,13 +12700,14 @@
         "assists_per_90": 68,
         "minutes": 53,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Casper Tengstedt",
       "team": "Toulouse FC",
       "position": "Centre-Forward",
@@ -12518,13 +12754,14 @@
         "assists_per_90": 84,
         "minutes": 74,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Olivier Giroud",
       "team": "LOSC Lille",
       "position": "Centre-Forward",
@@ -12571,13 +12808,14 @@
         "assists_per_90": 96,
         "minutes": 44,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Cameron Archer",
       "team": "AJ Auxerre",
       "position": "Centre-Forward",
@@ -12624,13 +12862,14 @@
         "assists_per_90": 68,
         "minutes": 83,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Kamory Doumbia",
       "team": "Stade Brestois 29",
       "position": "Attacking Midfield",
@@ -12677,13 +12916,14 @@
         "assists_per_90": 96,
         "minutes": 55,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Sebastian Szymański",
       "team": "Stade Rennais FC",
       "position": "Attacking Midfield",
@@ -12730,13 +12970,14 @@
         "assists_per_90": 91,
         "minutes": 56,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Matthis Abline",
       "team": "AS Monaco",
       "position": "Centre-Forward",
@@ -12783,13 +13024,14 @@
         "assists_per_90": 89,
         "minutes": 62,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Louis Mafouta",
       "team": "Le Mans FC",
       "position": "Centre-Forward",
@@ -12836,13 +13078,14 @@
         "assists_per_90": 74,
         "minutes": 86,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Ernest Nuamah",
       "team": "Olympique Lyonnais",
       "position": "Right Winger",
@@ -12889,13 +13132,14 @@
         "assists_per_90": 76,
         "minutes": 65,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Franjo Ivanović",
       "team": "RC Lens",
       "position": "Centre-Forward",
@@ -12942,13 +13186,14 @@
         "assists_per_90": 68,
         "minutes": 41,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 22
     },
     {
+      "league": "ligue1",
       "player": "Conrad Harder",
       "team": "RC Strasbourg Alsace",
       "position": "Centre-Forward",
@@ -12995,13 +13240,14 @@
         "assists_per_90": 78,
         "minutes": 57,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 23
     },
     {
+      "league": "ligue1",
       "player": "Sion Oppong",
       "team": "Toulouse FC",
       "position": "Left Winger",
@@ -13048,13 +13294,14 @@
         "assists_per_90": 85,
         "minutes": 42,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 24
     },
     {
+      "league": "ligue1",
       "player": "Ludovic Ajorque",
       "team": "Stade Brestois 29",
       "position": "Centre-Forward",
@@ -13101,13 +13348,14 @@
         "assists_per_90": 78,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 25
     },
     {
+      "league": "ligue1",
       "player": "Mamadou Koné",
       "team": "FC Lorient",
       "position": "Centre-Forward",
@@ -13154,13 +13402,14 @@
         "assists_per_90": 78,
         "minutes": 58,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 26
     },
     {
+      "league": "ligue1",
       "player": "Dário Essugo",
       "team": "RC Strasbourg Alsace",
       "position": "Defensive Midfield",
@@ -13207,13 +13456,14 @@
         "assists_per_90": 84,
         "minutes": 43,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 27
     },
     {
+      "league": "ligue1",
       "player": "Gessime Yassine",
       "team": "RC Strasbourg Alsace",
       "position": "Right Winger",
@@ -13260,13 +13510,14 @@
         "assists_per_90": 95,
         "minutes": 78,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 28
     },
     {
+      "league": "ligue1",
       "player": "Dilane Bakwa",
       "team": "LOSC Lille",
       "position": "Right Winger",
@@ -13313,13 +13564,14 @@
         "assists_per_90": 83,
         "minutes": 45,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 29
     },
     {
+      "league": "ligue1",
       "player": "Rayan Fofana",
       "team": "Havre Athletic Club",
       "position": "Centre-Forward",
@@ -13366,15 +13618,16 @@
         "assists_per_90": 83,
         "minutes": 46,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 30
     }
   ],
   "best_assist_ratio": [
     {
+      "league": "ligue1",
       "player": "Florian Thauvin",
       "team": "RC Lens",
       "position": "Right Winger",
@@ -13421,13 +13674,14 @@
         "assists_per_90": 98,
         "minutes": 95,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 1
     },
     {
+      "league": "ligue1",
       "player": "Sofiane Diop",
       "team": "OGC Nice",
       "position": "Left Winger",
@@ -13474,13 +13728,14 @@
         "assists_per_90": 98,
         "minutes": 46,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 2
     },
     {
+      "league": "ligue1",
       "player": "Kaito Mizuta",
       "team": "Havre Athletic Club",
       "position": "Attacking Midfield",
@@ -13527,13 +13782,14 @@
         "assists_per_90": 98,
         "minutes": 52,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 3
     },
     {
+      "league": "ligue1",
       "player": "Lassine Sinayoko",
       "team": "Paris FC",
       "position": "Centre-Forward",
@@ -13580,13 +13836,14 @@
         "assists_per_90": 97,
         "minutes": 78,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 4
     },
     {
+      "league": "ligue1",
       "player": "Mahamadou Nagida",
       "team": "Stade Rennais FC",
       "position": "Left-Back",
@@ -13633,13 +13890,14 @@
         "assists_per_90": 97,
         "minutes": 79,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 5
     },
     {
+      "league": "ligue1",
       "player": "Kandet Diawara",
       "team": "ESTAC Troyes",
       "position": "Left Winger",
@@ -13686,13 +13944,14 @@
         "assists_per_90": 97,
         "minutes": 55,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 6
     },
     {
+      "league": "ligue1",
       "player": "Kamory Doumbia",
       "team": "Stade Brestois 29",
       "position": "Attacking Midfield",
@@ -13739,13 +13998,14 @@
         "assists_per_90": 96,
         "minutes": 55,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 7
     },
     {
+      "league": "ligue1",
       "player": "Sebastian Nanasi",
       "team": "RC Strasbourg Alsace",
       "position": "Left Winger",
@@ -13792,13 +14052,14 @@
         "assists_per_90": 96,
         "minutes": 56,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 8
     },
     {
+      "league": "ligue1",
       "player": "Mika Godts",
       "team": "Paris Saint-Germain",
       "position": "Left Winger",
@@ -13845,13 +14106,14 @@
         "assists_per_90": 96,
         "minutes": 58,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 9
     },
     {
+      "league": "ligue1",
       "player": "Olivier Giroud",
       "team": "LOSC Lille",
       "position": "Centre-Forward",
@@ -13898,13 +14160,14 @@
         "assists_per_90": 96,
         "minutes": 44,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 10
     },
     {
+      "league": "ligue1",
       "player": "Cristian Cásseres Jr.",
       "team": "Toulouse FC",
       "position": "Central Midfield",
@@ -13951,13 +14214,14 @@
         "assists_per_90": 96,
         "minutes": 100,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 11
     },
     {
+      "league": "ligue1",
       "player": "Gessime Yassine",
       "team": "RC Strasbourg Alsace",
       "position": "Right Winger",
@@ -14004,13 +14268,14 @@
         "assists_per_90": 95,
         "minutes": 78,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 12
     },
     {
+      "league": "ligue1",
       "player": "Soriba Diaoune",
       "team": "LOSC Lille",
       "position": "Left Winger",
@@ -14057,13 +14322,14 @@
         "assists_per_90": 95,
         "minutes": 48,
         "matches": 42,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 13
     },
     {
+      "league": "ligue1",
       "player": "Bryan Reynolds",
       "team": "Stade Rennais FC",
       "position": "Right-Back",
@@ -14110,13 +14376,14 @@
         "assists_per_90": 95,
         "minutes": 48,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 14
     },
     {
+      "league": "ligue1",
       "player": "Emerson",
       "team": "Olympique de Marseille",
       "position": "Left-Back",
@@ -14163,13 +14430,14 @@
         "assists_per_90": 94,
         "minutes": 67,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 15
     },
     {
+      "league": "ligue1",
       "player": "Amine Gouiri",
       "team": "Olympique de Marseille",
       "position": "Centre-Forward",
@@ -14216,13 +14484,14 @@
         "assists_per_90": 94,
         "minutes": 85,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 16
     },
     {
+      "league": "ligue1",
       "player": "Aleksandr Golovin",
       "team": "AS Monaco",
       "position": "Attacking Midfield",
@@ -14269,13 +14538,14 @@
         "assists_per_90": 94,
         "minutes": 70,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 17
     },
     {
+      "league": "ligue1",
       "player": "Jordan Teze",
       "team": "AS Monaco",
       "position": "Right-Back",
@@ -14322,13 +14592,14 @@
         "assists_per_90": 94,
         "minutes": 52,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 18
     },
     {
+      "league": "ligue1",
       "player": "Corentin Tolisso",
       "team": "Olympique Lyonnais",
       "position": "Central Midfield",
@@ -14375,13 +14646,14 @@
         "assists_per_90": 93,
         "minutes": 87,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 19
     },
     {
+      "league": "ligue1",
       "player": "Achraf Hakimi",
       "team": "Paris Saint-Germain",
       "position": "Right-Back",
@@ -14428,13 +14700,14 @@
         "assists_per_90": 93,
         "minutes": 72,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 20
     },
     {
+      "league": "ligue1",
       "player": "Adrien Thomasson",
       "team": "Stade Rennais FC",
       "position": "Central Midfield",
@@ -14481,13 +14754,14 @@
         "assists_per_90": 93,
         "minutes": 71,
         "matches": 85,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 21
     },
     {
+      "league": "ligue1",
       "player": "Anis Ouzenadji",
       "team": "ESTAC Troyes",
       "position": "Left-Back",
@@ -14534,13 +14808,14 @@
         "assists_per_90": 93,
         "minutes": 72,
         "matches": 49,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 22
     },
     {
+      "league": "ligue1",
       "player": "Mohamed Amoura",
       "team": "OGC Nice",
       "position": "Left Winger",
@@ -14587,13 +14862,14 @@
         "assists_per_90": 93,
         "minutes": 71,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 23
     },
     {
+      "league": "ligue1",
       "player": "Romain Faivre",
       "team": "AJ Auxerre",
       "position": "Attacking Midfield",
@@ -14636,17 +14912,18 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 78,
+        "goals_per_90": 79,
         "assists_per_90": 92,
         "minutes": 72,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 24
     },
     {
+      "league": "ligue1",
       "player": "Florian Sotoca",
       "team": "RC Lens",
       "position": "Centre-Forward",
@@ -14693,13 +14970,14 @@
         "assists_per_90": 92,
         "minutes": 54,
         "matches": 63,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 25
     },
     {
+      "league": "ligue1",
       "player": "Sebastian Szymański",
       "team": "Stade Rennais FC",
       "position": "Attacking Midfield",
@@ -14746,13 +15024,14 @@
         "assists_per_90": 91,
         "minutes": 56,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 26
     },
     {
+      "league": "ligue1",
       "player": "Jonathan Clauss",
       "team": "OGC Nice",
       "position": "Right-Back",
@@ -14799,13 +15078,14 @@
         "assists_per_90": 91,
         "minutes": 93,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 27
     },
     {
+      "league": "ligue1",
       "player": "Gauthier Hein",
       "team": "OGC Nice",
       "position": "Right Winger",
@@ -14852,13 +15132,14 @@
         "assists_per_90": 91,
         "minutes": 78,
         "matches": 100,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 28
     },
     {
+      "league": "ligue1",
       "player": "Amine El Ouazzani",
       "team": "Angers SCO",
       "position": "Centre-Forward",
@@ -14905,13 +15186,14 @@
         "assists_per_90": 91,
         "minutes": 57,
         "matches": 74,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 29
     },
     {
+      "league": "ligue1",
       "player": "Fabián Ruiz",
       "team": "Paris Saint-Germain",
       "position": "Central Midfield",
@@ -14958,9 +15240,9 @@
         "assists_per_90": 91,
         "minutes": 57,
         "matches": 56,
-        "saves": 93,
+        "saves": 94,
         "clean_sheets": 100,
-        "save_pct": 93
+        "save_pct": 94
       },
       "rank": 30
     }

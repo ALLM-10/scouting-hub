@@ -1,8 +1,9 @@
 {
   "top_scorers": [
     {
+      "league": "laliga",
       "player": "Raphinha",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -54,6 +55,7 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
       "position": "Centre-Forward",
@@ -107,6 +109,7 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Yassir Zabiri",
       "team": "R. Racing Club",
       "position": "Centre-Forward",
@@ -160,8 +163,9 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Lamine Yamal",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -213,8 +217,9 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Fermín López",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -266,8 +271,9 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Ante Budimir",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -278,7 +284,7 @@
       "nationality": "Croatia",
       "shirt_number": "17",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-07-22",
       "second_nationality": "",
       "joined_club": "2021-07-01",
@@ -319,8 +325,9 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Adrián Niño",
-      "team": "Málaga CF",
+      "team": "Málaga",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -331,7 +338,7 @@
       "nationality": "Spain",
       "shirt_number": "21",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-06-19",
       "second_nationality": "",
       "joined_club": "2025-07-15",
@@ -372,6 +379,7 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Roberto Fernández",
       "team": "RCD Espanyol de Barcelona",
       "position": "Centre-Forward",
@@ -425,8 +433,9 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "Lucas Boyé",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -437,7 +446,7 @@
       "nationality": "Argentina",
       "shirt_number": "15",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-02-28",
       "second_nationality": "Italy",
       "joined_club": "2025-08-22",
@@ -478,8 +487,9 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Georges Mikautadze",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -490,7 +500,7 @@
       "nationality": "Georgia",
       "shirt_number": "9",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-10-31",
       "second_nationality": "France",
       "joined_club": "2025-09-01",
@@ -531,8 +541,9 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Alejandro Grimaldo",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -543,7 +554,7 @@
       "nationality": "Spain",
       "shirt_number": "22",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1995-09-20",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -574,7 +585,7 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 76,
+        "assists_per_90": 77,
         "minutes": 95,
         "matches": 98,
         "saves": 94,
@@ -584,8 +595,9 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Álex Baena",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -596,7 +608,7 @@
       "nationality": "Spain",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2001-07-20",
       "second_nationality": "",
       "joined_club": "2025-07-02",
@@ -637,6 +649,7 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Sergio Camello",
       "team": "Rayo Vallecano",
       "position": "Centre-Forward",
@@ -690,6 +703,7 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Pierre-Emerick Aubameyang",
       "team": "RC Deportivo",
       "position": "Centre-Forward",
@@ -743,8 +757,9 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Toni Martínez",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -755,7 +770,7 @@
       "nationality": "Spain",
       "shirt_number": "11",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-06-30",
       "second_nationality": "",
       "joined_club": "2024-08-27",
@@ -796,6 +811,7 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Álex Berenguer",
       "team": "Athletic Club",
       "position": "Left Winger",
@@ -849,8 +865,9 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Fer Niño",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -861,7 +878,7 @@
       "nationality": "Spain",
       "shirt_number": "14",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-10-24",
       "second_nationality": "",
       "joined_club": "2026-07-29",
@@ -902,6 +919,7 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -955,6 +973,7 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Luka Sucic",
       "team": "Real Sociedad",
       "position": "Attacking Midfield",
@@ -1008,8 +1027,9 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Gabriel Jesus",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -1061,8 +1081,9 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Isaac Romero",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -1073,7 +1094,7 @@
       "nationality": "Spain",
       "shirt_number": "16",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-05-18",
       "second_nationality": "",
       "joined_club": "2024-01-11",
@@ -1114,8 +1135,9 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Jonathan David",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -1126,7 +1148,7 @@
       "nationality": "Canada",
       "shirt_number": "15",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2000-01-14",
       "second_nationality": "United States",
       "joined_club": "2026-09-01",
@@ -1167,6 +1189,7 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Arda Güler",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -1220,6 +1243,7 @@
       "rank": 23
     },
     {
+      "league": "laliga",
       "player": "Jorge de Frutos",
       "team": "Rayo Vallecano",
       "position": "Right Winger",
@@ -1273,6 +1297,7 @@
       "rank": 24
     },
     {
+      "league": "laliga",
       "player": "Abde Ezzalzouli",
       "team": "Real Betis",
       "position": "Left Winger",
@@ -1285,7 +1310,7 @@
       "nationality": "Morocco",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-12-17",
       "second_nationality": "Spain",
       "joined_club": "2023-09-01",
@@ -1326,8 +1351,9 @@
       "rank": 25
     },
     {
+      "league": "laliga",
       "player": "Roger Brugué",
-      "team": "Levante UD",
+      "team": "Levante",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -1338,7 +1364,7 @@
       "nationality": "Spain",
       "shirt_number": "7",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-11-04",
       "second_nationality": "",
       "joined_club": "2021-07-01",
@@ -1379,8 +1405,9 @@
       "rank": 26
     },
     {
+      "league": "laliga",
       "player": "Giuliano Simeone",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -1391,7 +1418,7 @@
       "nationality": "Argentina",
       "shirt_number": "20",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2002-12-18",
       "second_nationality": "Italy",
       "joined_club": "2022-07-01",
@@ -1432,6 +1459,7 @@
       "rank": 27
     },
     {
+      "league": "laliga",
       "player": "Carlos Espí",
       "team": "Real Madrid",
       "position": "Centre-Forward",
@@ -1485,8 +1513,9 @@
       "rank": 28
     },
     {
+      "league": "laliga",
       "player": "Rubén Vargas",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -1497,7 +1526,7 @@
       "nationality": "Switzerland",
       "shirt_number": "11",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-08-05",
       "second_nationality": "Dominican Republic",
       "joined_club": "2025-01-10",
@@ -1538,6 +1567,7 @@
       "rank": 29
     },
     {
+      "league": "laliga",
       "player": "Pablo García",
       "team": "R. Racing Club",
       "position": "Right Winger",
@@ -1593,8 +1623,9 @@
   ],
   "top_assists": [
     {
+      "league": "laliga",
       "player": "Lamine Yamal",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -1646,6 +1677,7 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Arda Güler",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -1699,8 +1731,9 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Alberto Moleiro",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -1711,7 +1744,7 @@
       "nationality": "Spain",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-09-30",
       "second_nationality": "Cuba",
       "joined_club": "2025-07-01",
@@ -1752,6 +1785,7 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Javi Hernández",
       "team": "RCD Espanyol de Barcelona",
       "position": "Attacking Midfield",
@@ -1805,8 +1839,9 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Julián Álvarez",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -1817,7 +1852,7 @@
       "nationality": "Argentina",
       "shirt_number": "19",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2000-01-31",
       "second_nationality": "Italy",
       "joined_club": "2024-08-12",
@@ -1858,8 +1893,9 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Fermín López",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -1911,6 +1947,7 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Álex Berenguer",
       "team": "Athletic Club",
       "position": "Left Winger",
@@ -1964,8 +2001,9 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Ángel Pérez",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -1976,7 +2014,7 @@
       "nationality": "Spain",
       "shirt_number": "7",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-06-08",
       "second_nationality": "",
       "joined_club": "2026-01-28",
@@ -2017,6 +2055,7 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -2070,8 +2109,9 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Mariano Díaz",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -2082,7 +2122,7 @@
       "nationality": "Dominican Republic",
       "shirt_number": "9",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-08-01",
       "second_nationality": "Spain",
       "joined_club": "2025-08-07",
@@ -2123,8 +2163,9 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Raphinha",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -2176,8 +2217,9 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Anthony Gordon",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -2229,6 +2271,7 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Mikel Oyarzabal",
       "team": "Real Sociedad",
       "position": "Centre-Forward",
@@ -2282,6 +2325,7 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Iñigo Vicente",
       "team": "R. Racing Club",
       "position": "Left Winger",
@@ -2335,8 +2379,9 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Javi Guerra",
-      "team": "Valencia CF",
+      "team": "Valencia",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -2347,7 +2392,7 @@
       "nationality": "Spain",
       "shirt_number": "8",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-05-13",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -2388,8 +2433,9 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Jonathan David",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -2400,7 +2446,7 @@
       "nationality": "Canada",
       "shirt_number": "15",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2000-01-14",
       "second_nationality": "United States",
       "joined_club": "2026-09-01",
@@ -2441,8 +2487,9 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Dani Olmo",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -2494,8 +2541,9 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Karim Adeyemi",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -2547,8 +2595,9 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Álex Baena",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -2559,7 +2608,7 @@
       "nationality": "Spain",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2001-07-20",
       "second_nationality": "",
       "joined_club": "2025-07-02",
@@ -2600,6 +2649,7 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Iñaki Williams",
       "team": "Athletic Club",
       "position": "Centre-Forward",
@@ -2653,8 +2703,9 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Pedri",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -2706,6 +2757,7 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
       "position": "Centre-Forward",
@@ -2759,6 +2811,7 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Job Ochieng",
       "team": "Real Sociedad",
       "position": "Right Winger",
@@ -2812,8 +2865,9 @@
       "rank": 23
     },
     {
+      "league": "laliga",
       "player": "Chidera Ejuke",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -2824,7 +2878,7 @@
       "nationality": "Nigeria",
       "shirt_number": "21",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-01-02",
       "second_nationality": "",
       "joined_club": "2024-07-01",
@@ -2865,6 +2919,7 @@
       "rank": 24
     },
     {
+      "league": "laliga",
       "player": "Williot Swedberg",
       "team": "Celta Vigo",
       "position": "Left Winger",
@@ -2918,8 +2973,9 @@
       "rank": 25
     },
     {
+      "league": "laliga",
       "player": "João Cancelo",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -2971,8 +3027,9 @@
       "rank": 26
     },
     {
+      "league": "laliga",
       "player": "Ayoze Pérez",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -2983,7 +3040,7 @@
       "nationality": "Spain",
       "shirt_number": "22",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-07-29",
       "second_nationality": "",
       "joined_club": "2024-08-13",
@@ -3024,8 +3081,9 @@
       "rank": 27
     },
     {
+      "league": "laliga",
       "player": "Félix Correia",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -3036,7 +3094,7 @@
       "nationality": "Portugal",
       "shirt_number": "20",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-01-22",
       "second_nationality": "São Tomé and Príncipe",
       "joined_club": "2026-09-01",
@@ -3077,8 +3135,9 @@
       "rank": 28
     },
     {
+      "league": "laliga",
       "player": "Tete Morente",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -3089,7 +3148,7 @@
       "nationality": "Spain",
       "shirt_number": "20",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-12-04",
       "second_nationality": "",
       "joined_club": "2026-02-02",
@@ -3130,6 +3189,7 @@
       "rank": 29
     },
     {
+      "league": "laliga",
       "player": "Yan Diomande",
       "team": "Real Madrid",
       "position": "Right Winger",
@@ -3185,8 +3245,9 @@
   ],
   "best_goalkeepers": [
     {
+      "league": "laliga",
       "player": "Stole Dimitrievski",
-      "team": "Valencia CF",
+      "team": "Valencia",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3197,7 +3258,7 @@
       "nationality": "North Macedonia",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-12-25",
       "second_nationality": "Spain",
       "joined_club": "2024-07-01",
@@ -3238,6 +3299,7 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Álvaro Valles",
       "team": "Real Betis",
       "position": "Goalkeeper",
@@ -3250,7 +3312,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -3291,6 +3353,7 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Ángel Fortuño",
       "team": "RCD Espanyol de Barcelona",
       "position": "Goalkeeper",
@@ -3344,6 +3407,7 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Thibaut Courtois",
       "team": "Real Madrid",
       "position": "Goalkeeper",
@@ -3397,6 +3461,7 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Julen Agirrezabala",
       "team": "R. Racing Club",
       "position": "Goalkeeper",
@@ -3450,6 +3515,7 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Leo Román",
       "team": "RC Deportivo",
       "position": "Goalkeeper",
@@ -3503,6 +3569,7 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Ionuț Radu",
       "team": "Celta Vigo",
       "position": "Goalkeeper",
@@ -3556,6 +3623,7 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Unai Simón",
       "team": "Athletic Club",
       "position": "Goalkeeper",
@@ -3609,8 +3677,9 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "David Soria",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3621,7 +3690,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-04-04",
       "second_nationality": "",
       "joined_club": "2018-07-13",
@@ -3662,8 +3731,9 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Mathew Ryan",
-      "team": "Levante UD",
+      "team": "Levante",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3674,7 +3744,7 @@
       "nationality": "Australia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-04-08",
       "second_nationality": "Scotland",
       "joined_club": "2025-08-26",
@@ -3715,8 +3785,9 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Alfonso Herrero",
-      "team": "Málaga CF",
+      "team": "Málaga",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3727,7 +3798,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-21",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -3768,6 +3839,7 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Álex Remiro",
       "team": "Real Sociedad",
       "position": "Goalkeeper",
@@ -3821,8 +3893,9 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Odysseas Vlachodimos",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3833,7 +3906,7 @@
       "nationality": "Greece",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-26",
       "second_nationality": "Germany",
       "joined_club": "2025-08-12",
@@ -3874,8 +3947,9 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Jan Oblak",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3886,7 +3960,7 @@
       "nationality": "Slovenia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1993-01-07",
       "second_nationality": "",
       "joined_club": "2014-07-16",
@@ -3927,8 +4001,9 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Matías Dituro",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3939,7 +4014,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1987-05-08",
       "second_nationality": "Chile",
       "joined_club": "2024-01-08",
@@ -3980,8 +4055,9 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Antonio Sivera",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3992,7 +4068,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-08-11",
       "second_nationality": "",
       "joined_club": "2017-07-19",
@@ -4033,8 +4109,9 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Joan García",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4086,8 +4163,9 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Péter Gulácsi",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4098,7 +4176,7 @@
       "nationality": "Hungary",
       "shirt_number": "25",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1990-05-06",
       "second_nationality": "",
       "joined_club": "2026-08-03",
@@ -4139,6 +4217,7 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Emil Audero",
       "team": "Rayo Vallecano",
       "position": "Goalkeeper",
@@ -4192,6 +4271,7 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Marko Dmitrović",
       "team": "RCD Espanyol de Barcelona",
       "position": "Goalkeeper",
@@ -4245,8 +4325,9 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Sergio Herrera",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4257,7 +4338,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-05",
       "second_nationality": "",
       "joined_club": "2017-07-12",
@@ -4298,8 +4379,9 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Aitor Fernández",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4310,7 +4392,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-05-03",
       "second_nationality": "",
       "joined_club": "2022-07-02",
@@ -4351,8 +4433,9 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Luiz Júnior",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Gauche",
@@ -4363,7 +4446,7 @@
       "nationality": "Brazil",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-01-14",
       "second_nationality": "Portugal",
       "joined_club": "2024-08-20",
@@ -4406,28 +4489,29 @@
   ],
   "most_cards": [
     {
-      "player": "Dakonam Djené",
-      "team": "Getafe CF",
-      "position": "Centre-Back",
+      "league": "laliga",
+      "player": "Djené",
+      "team": "Getafe",
+      "position": "CD-R",
       "position_group": "Défenseurs",
-      "foot": "Droite",
-      "market_value_eur": 1400000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 178,
-      "age": 35.0,
-      "nationality": "Togo",
-      "shirt_number": "2",
-      "tm_league": "LaLiga",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1991-12-31",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2017-07-24",
-      "previous_market_value_eur": 1600000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": -12.5,
-      "highest_market_value_eur": 30000000,
-      "highest_market_value_date": "2020-03-05",
-      "url": "https://www.transfermarkt.com/dakonam-djene/profil/spieler/221150",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 13,
       "minutes": 1131,
@@ -4459,8 +4543,9 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Mario Martín",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Defensive Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -4471,7 +4556,7 @@
       "nationality": "Spain",
       "shirt_number": "6",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-03-05",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -4512,6 +4597,7 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Omar El Hilali",
       "team": "RCD Espanyol de Barcelona",
       "position": "Right-Back",
@@ -4565,8 +4651,9 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Isaac Romero",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -4577,7 +4664,7 @@
       "nationality": "Spain",
       "shirt_number": "16",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-05-18",
       "second_nationality": "",
       "joined_club": "2024-01-11",
@@ -4618,8 +4705,9 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Federico Redondo",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Defensive Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -4630,7 +4718,7 @@
       "nationality": "Argentina",
       "shirt_number": "5",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-01-18",
       "second_nationality": "Spain",
       "joined_club": "2025-08-14",
@@ -4671,6 +4759,7 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Jon Martín",
       "team": "Real Sociedad",
       "position": "Centre-Back",
@@ -4724,6 +4813,7 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Lorenzo Amatucci",
       "team": "RC Deportivo",
       "position": "Defensive Midfield",
@@ -4777,6 +4867,7 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Marcos Alonso",
       "team": "Celta Vigo",
       "position": "Centre-Back",
@@ -4830,8 +4921,9 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "Ángel Pérez",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -4842,7 +4934,7 @@
       "nationality": "Spain",
       "shirt_number": "7",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-06-08",
       "second_nationality": "",
       "joined_club": "2026-01-28",
@@ -4883,8 +4975,9 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Fermín López",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -4936,8 +5029,9 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Alejandro Catena",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -4948,7 +5042,7 @@
       "nationality": "Spain",
       "shirt_number": "24",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-10-28",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -4989,8 +5083,9 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Kike Salas",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -5001,7 +5096,7 @@
       "nationality": "Spain",
       "shirt_number": "4",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-04-23",
       "second_nationality": "",
       "joined_club": "2023-01-01",
@@ -5031,7 +5126,7 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 70,
+        "goals_per_90": 71,
         "assists_per_90": 68,
         "minutes": 94,
         "matches": 79,
@@ -5042,6 +5137,7 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Yuri Berchiche",
       "team": "Athletic Club",
       "position": "Left-Back",
@@ -5095,8 +5191,9 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Pape Gueye",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -5107,7 +5204,7 @@
       "nationality": "Senegal",
       "shirt_number": "18",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-01-24",
       "second_nationality": "France",
       "joined_club": "2024-07-05",
@@ -5148,6 +5245,7 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Aurélien Tchouaméni",
       "team": "Real Madrid",
       "position": "Defensive Midfield",
@@ -5201,8 +5299,9 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Davinchi",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -5213,7 +5312,7 @@
       "nationality": "Spain",
       "shirt_number": "3",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2007-10-16",
       "second_nationality": "",
       "joined_club": "2025-07-03",
@@ -5254,8 +5353,9 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Antonio Sivera",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -5266,7 +5366,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-08-11",
       "second_nationality": "",
       "joined_club": "2017-07-19",
@@ -5307,6 +5407,7 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Aymeric Laporte",
       "team": "Athletic Club",
       "position": "Centre-Back",
@@ -5349,7 +5450,7 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 70,
+        "goals_per_90": 71,
         "assists_per_90": 65,
         "minutes": 94,
         "matches": 86,
@@ -5360,6 +5461,7 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Dean Huijsen",
       "team": "Real Madrid",
       "position": "Centre-Back",
@@ -5413,8 +5515,9 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Gerard Martín",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -5466,6 +5569,7 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -5519,6 +5623,7 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Iñaki Williams",
       "team": "Athletic Club",
       "position": "Centre-Forward",
@@ -5572,6 +5677,7 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Adrià Altimira",
       "team": "RC Deportivo",
       "position": "Right-Back",
@@ -5625,6 +5731,7 @@
       "rank": 23
     },
     {
+      "league": "laliga",
       "player": "Vinicius Junior",
       "team": "Real Madrid",
       "position": "Left Winger",
@@ -5678,8 +5785,9 @@
       "rank": 24
     },
     {
+      "league": "laliga",
       "player": "Sebastián Boselli",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -5690,7 +5798,7 @@
       "nationality": "Uruguay",
       "shirt_number": "15",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-12-04",
       "second_nationality": "Italy",
       "joined_club": "2026-07-01",
@@ -5731,8 +5839,9 @@
       "rank": 25
     },
     {
+      "league": "laliga",
       "player": "Robin Le Normand",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -5743,7 +5852,7 @@
       "nationality": "Spain",
       "shirt_number": "24",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1996-11-11",
       "second_nationality": "France",
       "joined_club": "2024-07-27",
@@ -5784,6 +5893,7 @@
       "rank": 26
     },
     {
+      "league": "laliga",
       "player": "Facundo Bernal",
       "team": "Real Betis",
       "position": "Defensive Midfield",
@@ -5796,7 +5906,7 @@
       "nationality": "Uruguay",
       "shirt_number": "6",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-08-21",
       "second_nationality": "Italy",
       "joined_club": "2026-07-06",
@@ -5837,8 +5947,9 @@
       "rank": 27
     },
     {
+      "league": "laliga",
       "player": "Kiko Femenía",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -5849,7 +5960,7 @@
       "nationality": "Spain",
       "shirt_number": "17",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-02-02",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -5890,8 +6001,9 @@
       "rank": 28
     },
     {
+      "league": "laliga",
       "player": "José Gayà",
-      "team": "Valencia CF",
+      "team": "Valencia",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -5902,7 +6014,7 @@
       "nationality": "Spain",
       "shirt_number": "14",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-05-25",
       "second_nationality": "",
       "joined_club": "2014-07-01",
@@ -5943,8 +6055,9 @@
       "rank": 29
     },
     {
+      "league": "laliga",
       "player": "Zaid Romero",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -5955,7 +6068,7 @@
       "nationality": "Argentina",
       "shirt_number": "24",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-12-15",
       "second_nationality": "Syria",
       "joined_club": "2026-07-06",
@@ -5998,8 +6111,9 @@
   ],
   "most_minutes": [
     {
+      "league": "laliga",
       "player": "Jan Oblak",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6010,7 +6124,7 @@
       "nationality": "Slovenia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1993-01-07",
       "second_nationality": "",
       "joined_club": "2014-07-16",
@@ -6051,8 +6165,9 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Alfonso Herrero",
-      "team": "Málaga CF",
+      "team": "Málaga",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6063,7 +6178,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-21",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -6104,8 +6219,9 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "David Soria",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6116,7 +6232,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-04-04",
       "second_nationality": "",
       "joined_club": "2018-07-13",
@@ -6157,6 +6273,7 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Ionuț Radu",
       "team": "Celta Vigo",
       "position": "Goalkeeper",
@@ -6210,6 +6327,7 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Julen Agirrezabala",
       "team": "R. Racing Club",
       "position": "Goalkeeper",
@@ -6263,6 +6381,7 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Leo Román",
       "team": "RC Deportivo",
       "position": "Goalkeeper",
@@ -6316,8 +6435,9 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Mathew Ryan",
-      "team": "Levante UD",
+      "team": "Levante",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6328,7 +6448,7 @@
       "nationality": "Australia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-04-08",
       "second_nationality": "Scotland",
       "joined_club": "2025-08-26",
@@ -6369,8 +6489,9 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Matías Dituro",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6381,7 +6502,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1987-05-08",
       "second_nationality": "Chile",
       "joined_club": "2024-01-08",
@@ -6422,8 +6543,9 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "Odysseas Vlachodimos",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6434,7 +6556,7 @@
       "nationality": "Greece",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-26",
       "second_nationality": "Germany",
       "joined_club": "2025-08-12",
@@ -6475,8 +6597,9 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Stole Dimitrievski",
-      "team": "Valencia CF",
+      "team": "Valencia",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6487,7 +6610,7 @@
       "nationality": "North Macedonia",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-12-25",
       "second_nationality": "Spain",
       "joined_club": "2024-07-01",
@@ -6528,6 +6651,7 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Thibaut Courtois",
       "team": "Real Madrid",
       "position": "Goalkeeper",
@@ -6581,6 +6705,7 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Unai Simón",
       "team": "Athletic Club",
       "position": "Goalkeeper",
@@ -6634,8 +6759,9 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Víctor Chust",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Ambidextre",
@@ -6646,7 +6772,7 @@
       "nationality": "Spain",
       "shirt_number": "23",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-03-05",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -6687,6 +6813,7 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Álex Remiro",
       "team": "Real Sociedad",
       "position": "Goalkeeper",
@@ -6740,6 +6867,7 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Álvaro Valles",
       "team": "Real Betis",
       "position": "Goalkeeper",
@@ -6752,7 +6880,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -6793,8 +6921,9 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Dávid Hancko",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -6805,7 +6934,7 @@
       "nationality": "Slovakia",
       "shirt_number": "17",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1997-12-13",
       "second_nationality": "",
       "joined_club": "2025-07-24",
@@ -6846,8 +6975,9 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Gabriel Suazo",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -6858,7 +6988,7 @@
       "nationality": "Chile",
       "shirt_number": "17",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-08-09",
       "second_nationality": "",
       "joined_club": "2025-07-12",
@@ -6899,8 +7029,9 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Joan García",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6952,8 +7083,9 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Juan Iglesias",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -6964,7 +7096,7 @@
       "nationality": "Spain",
       "shirt_number": "2",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-07-03",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -7005,8 +7137,9 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Ville Koski",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -7017,7 +7150,7 @@
       "nationality": "Finland",
       "shirt_number": "16",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-01-27",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -7058,8 +7191,9 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Nahuel Tenaglia",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -7070,7 +7204,7 @@
       "nationality": "Argentina",
       "shirt_number": "14",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-02-21",
       "second_nationality": "Italy",
       "joined_club": "2023-08-20",
@@ -7111,8 +7245,9 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Antonio Sivera",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -7123,7 +7258,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-08-11",
       "second_nationality": "",
       "joined_club": "2017-07-19",
@@ -7164,6 +7299,7 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Pathé Ciss",
       "team": "Rayo Vallecano",
       "position": "Central Midfield",
@@ -7217,6 +7353,7 @@
       "rank": 23
     },
     {
+      "league": "laliga",
       "player": "Florian Lejeune",
       "team": "Rayo Vallecano",
       "position": "Centre-Back",
@@ -7270,8 +7407,9 @@
       "rank": 24
     },
     {
+      "league": "laliga",
       "player": "Jon Ander Olasagasti",
-      "team": "Levante UD",
+      "team": "Levante",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -7282,7 +7420,7 @@
       "nationality": "Spain",
       "shirt_number": "8",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-08-16",
       "second_nationality": "",
       "joined_club": "2025-07-16",
@@ -7313,7 +7451,7 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 62,
-        "assists_per_90": 76,
+        "assists_per_90": 77,
         "minutes": 95,
         "matches": 98,
         "saves": 94,
@@ -7323,8 +7461,9 @@
       "rank": 25
     },
     {
+      "league": "laliga",
       "player": "Lucien Agoumé",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Defensive Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -7335,7 +7474,7 @@
       "nationality": "France",
       "shirt_number": "6",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-09",
       "second_nationality": "Cameroon",
       "joined_club": "2024-08-06",
@@ -7376,8 +7515,9 @@
       "rank": 26
     },
     {
+      "league": "laliga",
       "player": "Alejandro Grimaldo",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -7388,7 +7528,7 @@
       "nationality": "Spain",
       "shirt_number": "22",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1995-09-20",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -7419,7 +7559,7 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 76,
+        "assists_per_90": 77,
         "minutes": 95,
         "matches": 98,
         "saves": 94,
@@ -7429,8 +7569,9 @@
       "rank": 27
     },
     {
+      "league": "laliga",
       "player": "Germán Valera",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -7441,7 +7582,7 @@
       "nationality": "Spain",
       "shirt_number": "11",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-03-16",
       "second_nationality": "Lithuania",
       "joined_club": "2025-07-03",
@@ -7471,7 +7612,7 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 70,
+        "goals_per_90": 71,
         "assists_per_90": 68,
         "minutes": 95,
         "matches": 98,
@@ -7482,6 +7623,7 @@
       "rank": 28
     },
     {
+      "league": "laliga",
       "player": "Federico Valverde",
       "team": "Real Madrid",
       "position": "Central Midfield",
@@ -7525,7 +7667,7 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 64,
-        "assists_per_90": 76,
+        "assists_per_90": 77,
         "minutes": 94,
         "matches": 98,
         "saves": 94,
@@ -7535,6 +7677,7 @@
       "rank": 29
     },
     {
+      "league": "laliga",
       "player": "Jon Martín",
       "team": "Real Sociedad",
       "position": "Centre-Back",
@@ -7590,8 +7733,9 @@
   ],
   "most_clean_sheets": [
     {
+      "league": "laliga",
       "player": "Adrián Rodríguez",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -7602,7 +7746,7 @@
       "nationality": "Argentina",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-12-12",
       "second_nationality": "Spain",
       "joined_club": "2024-07-01",
@@ -7643,8 +7787,9 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Dominik Livakovic",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -7696,6 +7841,7 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Andriy Lunin",
       "team": "Real Madrid",
       "position": "Goalkeeper",
@@ -7749,8 +7895,9 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Wojciech Szczęsny",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -7802,6 +7949,7 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Augusto Batalla",
       "team": "Rayo Vallecano",
       "position": "Goalkeeper",
@@ -7855,6 +8003,7 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Unai Marrero",
       "team": "Real Sociedad",
       "position": "Goalkeeper",
@@ -7908,6 +8057,7 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Ángel Fortuño",
       "team": "RCD Espanyol de Barcelona",
       "position": "Goalkeeper",
@@ -7961,6 +8111,7 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Dani Cárdenas",
       "team": "Rayo Vallecano",
       "position": "Goalkeeper",
@@ -8014,8 +8165,9 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "Luiz Júnior",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Gauche",
@@ -8026,7 +8178,7 @@
       "nationality": "Brazil",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-01-14",
       "second_nationality": "Portugal",
       "joined_club": "2024-08-20",
@@ -8067,6 +8219,7 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Marko Dmitrović",
       "team": "RCD Espanyol de Barcelona",
       "position": "Goalkeeper",
@@ -8120,8 +8273,9 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Péter Gulácsi",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8132,7 +8286,7 @@
       "nationality": "Hungary",
       "shirt_number": "25",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1990-05-06",
       "second_nationality": "",
       "joined_club": "2026-08-03",
@@ -8173,6 +8327,7 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Thibaut Courtois",
       "team": "Real Madrid",
       "position": "Goalkeeper",
@@ -8226,8 +8381,9 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Aitor Fernández",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8238,7 +8394,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-05-03",
       "second_nationality": "",
       "joined_club": "2022-07-02",
@@ -8279,8 +8435,9 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Joan García",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8332,6 +8489,7 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Unai Simón",
       "team": "Athletic Club",
       "position": "Goalkeeper",
@@ -8385,8 +8543,9 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Sergio Herrera",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8397,7 +8556,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-05",
       "second_nationality": "",
       "joined_club": "2017-07-12",
@@ -8438,6 +8597,7 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Ionuț Radu",
       "team": "Celta Vigo",
       "position": "Goalkeeper",
@@ -8491,8 +8651,9 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Jan Oblak",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8503,7 +8664,7 @@
       "nationality": "Slovenia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1993-01-07",
       "second_nationality": "",
       "joined_club": "2014-07-16",
@@ -8544,6 +8705,7 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Emil Audero",
       "team": "Rayo Vallecano",
       "position": "Goalkeeper",
@@ -8597,8 +8759,9 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Odysseas Vlachodimos",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8609,7 +8772,7 @@
       "nationality": "Greece",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-26",
       "second_nationality": "Germany",
       "joined_club": "2025-08-12",
@@ -8650,8 +8813,9 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Antonio Sivera",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8662,7 +8826,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-08-11",
       "second_nationality": "",
       "joined_club": "2017-07-19",
@@ -8703,8 +8867,9 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Stole Dimitrievski",
-      "team": "Valencia CF",
+      "team": "Valencia",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8715,7 +8880,7 @@
       "nationality": "North Macedonia",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-12-25",
       "second_nationality": "Spain",
       "joined_club": "2024-07-01",
@@ -8756,6 +8921,7 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Álvaro Valles",
       "team": "Real Betis",
       "position": "Goalkeeper",
@@ -8768,7 +8934,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -8809,8 +8975,9 @@
       "rank": 23
     },
     {
+      "league": "laliga",
       "player": "David Soria",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8821,7 +8988,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-04-04",
       "second_nationality": "",
       "joined_club": "2018-07-13",
@@ -8862,6 +9029,7 @@
       "rank": 24
     },
     {
+      "league": "laliga",
       "player": "Leo Román",
       "team": "RC Deportivo",
       "position": "Goalkeeper",
@@ -8915,8 +9083,9 @@
       "rank": 25
     },
     {
+      "league": "laliga",
       "player": "Matías Dituro",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8927,7 +9096,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1987-05-08",
       "second_nationality": "Chile",
       "joined_club": "2024-01-08",
@@ -8968,8 +9137,9 @@
       "rank": 26
     },
     {
+      "league": "laliga",
       "player": "Mathew Ryan",
-      "team": "Levante UD",
+      "team": "Levante",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8980,7 +9150,7 @@
       "nationality": "Australia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-04-08",
       "second_nationality": "Scotland",
       "joined_club": "2025-08-26",
@@ -9021,6 +9191,7 @@
       "rank": 27
     },
     {
+      "league": "laliga",
       "player": "Álex Remiro",
       "team": "Real Sociedad",
       "position": "Goalkeeper",
@@ -9074,6 +9245,7 @@
       "rank": 28
     },
     {
+      "league": "laliga",
       "player": "Julen Agirrezabala",
       "team": "R. Racing Club",
       "position": "Goalkeeper",
@@ -9127,8 +9299,9 @@
       "rank": 29
     },
     {
+      "league": "laliga",
       "player": "Alfonso Herrero",
-      "team": "Málaga CF",
+      "team": "Málaga",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9139,7 +9312,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-21",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -9182,6 +9355,7 @@
   ],
   "fewest_goals_conceded": [
     {
+      "league": "laliga",
       "player": "Ángel Fortuño",
       "team": "RCD Espanyol de Barcelona",
       "position": "Goalkeeper",
@@ -9235,6 +9409,7 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Thibaut Courtois",
       "team": "Real Madrid",
       "position": "Goalkeeper",
@@ -9288,8 +9463,9 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Joan García",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9341,6 +9517,7 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Unai Simón",
       "team": "Athletic Club",
       "position": "Goalkeeper",
@@ -9394,8 +9571,9 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Péter Gulácsi",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9406,7 +9584,7 @@
       "nationality": "Hungary",
       "shirt_number": "25",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1990-05-06",
       "second_nationality": "",
       "joined_club": "2026-08-03",
@@ -9447,8 +9625,9 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Jan Oblak",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9459,7 +9638,7 @@
       "nationality": "Slovenia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1993-01-07",
       "second_nationality": "",
       "joined_club": "2014-07-16",
@@ -9500,6 +9679,7 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Ionuț Radu",
       "team": "Celta Vigo",
       "position": "Goalkeeper",
@@ -9553,8 +9733,9 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Odysseas Vlachodimos",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9565,7 +9746,7 @@
       "nationality": "Greece",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-26",
       "second_nationality": "Germany",
       "joined_club": "2025-08-12",
@@ -9606,6 +9787,7 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "Marko Dmitrović",
       "team": "RCD Espanyol de Barcelona",
       "position": "Goalkeeper",
@@ -9659,8 +9841,9 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Stole Dimitrievski",
-      "team": "Valencia CF",
+      "team": "Valencia",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9671,7 +9854,7 @@
       "nationality": "North Macedonia",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-12-25",
       "second_nationality": "Spain",
       "joined_club": "2024-07-01",
@@ -9712,6 +9895,7 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Álvaro Valles",
       "team": "Real Betis",
       "position": "Goalkeeper",
@@ -9724,7 +9908,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -9765,8 +9949,9 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Luiz Júnior",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Gauche",
@@ -9777,7 +9962,7 @@
       "nationality": "Brazil",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-01-14",
       "second_nationality": "Portugal",
       "joined_club": "2024-08-20",
@@ -9818,8 +10003,9 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Antonio Sivera",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9830,7 +10016,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-08-11",
       "second_nationality": "",
       "joined_club": "2017-07-19",
@@ -9871,8 +10057,9 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "David Soria",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9883,7 +10070,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-04-04",
       "second_nationality": "",
       "joined_club": "2018-07-13",
@@ -9924,6 +10111,7 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Leo Román",
       "team": "RC Deportivo",
       "position": "Goalkeeper",
@@ -9977,8 +10165,9 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Matías Dituro",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9989,7 +10178,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1987-05-08",
       "second_nationality": "Chile",
       "joined_club": "2024-01-08",
@@ -10030,6 +10219,7 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Emil Audero",
       "team": "Rayo Vallecano",
       "position": "Goalkeeper",
@@ -10083,8 +10273,9 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Sergio Herrera",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10095,7 +10286,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-05",
       "second_nationality": "",
       "joined_club": "2017-07-12",
@@ -10136,8 +10327,9 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Mathew Ryan",
-      "team": "Levante UD",
+      "team": "Levante",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10148,7 +10340,7 @@
       "nationality": "Australia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-04-08",
       "second_nationality": "Scotland",
       "joined_club": "2025-08-26",
@@ -10189,6 +10381,7 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Álex Remiro",
       "team": "Real Sociedad",
       "position": "Goalkeeper",
@@ -10242,8 +10435,9 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Aitor Fernández",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10254,7 +10448,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-05-03",
       "second_nationality": "",
       "joined_club": "2022-07-02",
@@ -10295,6 +10489,7 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Julen Agirrezabala",
       "team": "R. Racing Club",
       "position": "Goalkeeper",
@@ -10348,8 +10543,9 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Alfonso Herrero",
-      "team": "Málaga CF",
+      "team": "Málaga",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10360,7 +10556,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-21",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -10403,6 +10599,7 @@
   ],
   "most_saves": [
     {
+      "league": "laliga",
       "player": "Julen Agirrezabala",
       "team": "R. Racing Club",
       "position": "Goalkeeper",
@@ -10456,8 +10653,9 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Stole Dimitrievski",
-      "team": "Valencia CF",
+      "team": "Valencia",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10468,7 +10666,7 @@
       "nationality": "North Macedonia",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-12-25",
       "second_nationality": "Spain",
       "joined_club": "2024-07-01",
@@ -10509,8 +10707,9 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Alfonso Herrero",
-      "team": "Málaga CF",
+      "team": "Málaga",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10521,7 +10720,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-21",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -10562,6 +10761,7 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Álvaro Valles",
       "team": "Real Betis",
       "position": "Goalkeeper",
@@ -10574,7 +10774,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -10615,6 +10815,7 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Leo Román",
       "team": "RC Deportivo",
       "position": "Goalkeeper",
@@ -10668,6 +10869,7 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Álex Remiro",
       "team": "Real Sociedad",
       "position": "Goalkeeper",
@@ -10721,8 +10923,9 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Mathew Ryan",
-      "team": "Levante UD",
+      "team": "Levante",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10733,7 +10936,7 @@
       "nationality": "Australia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-04-08",
       "second_nationality": "Scotland",
       "joined_club": "2025-08-26",
@@ -10774,6 +10977,7 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Ionuț Radu",
       "team": "Celta Vigo",
       "position": "Goalkeeper",
@@ -10827,8 +11031,9 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "David Soria",
-      "team": "Getafe CF",
+      "team": "Getafe",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10839,7 +11044,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-04-04",
       "second_nationality": "",
       "joined_club": "2018-07-13",
@@ -10880,6 +11085,7 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Thibaut Courtois",
       "team": "Real Madrid",
       "position": "Goalkeeper",
@@ -10933,6 +11139,7 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Unai Simón",
       "team": "Athletic Club",
       "position": "Goalkeeper",
@@ -10986,8 +11193,9 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Odysseas Vlachodimos",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10998,7 +11206,7 @@
       "nationality": "Greece",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-04-26",
       "second_nationality": "Germany",
       "joined_club": "2025-08-12",
@@ -11039,8 +11247,9 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Matías Dituro",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11051,7 +11260,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1987-05-08",
       "second_nationality": "Chile",
       "joined_club": "2024-01-08",
@@ -11092,8 +11301,9 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Jan Oblak",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11104,7 +11314,7 @@
       "nationality": "Slovenia",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1993-01-07",
       "second_nationality": "",
       "joined_club": "2014-07-16",
@@ -11145,8 +11355,9 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Antonio Sivera",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11157,7 +11368,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-08-11",
       "second_nationality": "",
       "joined_club": "2017-07-19",
@@ -11198,6 +11409,7 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Ángel Fortuño",
       "team": "RCD Espanyol de Barcelona",
       "position": "Goalkeeper",
@@ -11251,6 +11463,7 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Emil Audero",
       "team": "Rayo Vallecano",
       "position": "Goalkeeper",
@@ -11304,8 +11517,9 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Joan García",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11357,8 +11571,9 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Péter Gulácsi",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11369,7 +11584,7 @@
       "nationality": "Hungary",
       "shirt_number": "25",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1990-05-06",
       "second_nationality": "",
       "joined_club": "2026-08-03",
@@ -11410,8 +11625,9 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Sergio Herrera",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11422,7 +11638,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-05",
       "second_nationality": "",
       "joined_club": "2017-07-12",
@@ -11463,6 +11679,7 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Marko Dmitrović",
       "team": "RCD Espanyol de Barcelona",
       "position": "Goalkeeper",
@@ -11516,8 +11733,9 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Aitor Fernández",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11528,7 +11746,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-05-03",
       "second_nationality": "",
       "joined_club": "2022-07-02",
@@ -11569,8 +11787,9 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Luiz Júnior",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Gauche",
@@ -11581,7 +11800,7 @@
       "nationality": "Brazil",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-01-14",
       "second_nationality": "Portugal",
       "joined_club": "2024-08-20",
@@ -11622,6 +11841,7 @@
       "rank": 23
     },
     {
+      "league": "laliga",
       "player": "Unai Marrero",
       "team": "Real Sociedad",
       "position": "Goalkeeper",
@@ -11675,6 +11895,7 @@
       "rank": 24
     },
     {
+      "league": "laliga",
       "player": "Dani Cárdenas",
       "team": "Rayo Vallecano",
       "position": "Goalkeeper",
@@ -11728,6 +11949,7 @@
       "rank": 25
     },
     {
+      "league": "laliga",
       "player": "Andriy Lunin",
       "team": "Real Madrid",
       "position": "Goalkeeper",
@@ -11781,8 +12003,9 @@
       "rank": 26
     },
     {
+      "league": "laliga",
       "player": "Dominik Livakovic",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11834,6 +12057,7 @@
       "rank": 27
     },
     {
+      "league": "laliga",
       "player": "Augusto Batalla",
       "team": "Rayo Vallecano",
       "position": "Goalkeeper",
@@ -11887,8 +12111,9 @@
       "rank": 28
     },
     {
+      "league": "laliga",
       "player": "Adrián Rodríguez",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11899,7 +12124,7 @@
       "nationality": "Argentina",
       "shirt_number": "13",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-12-12",
       "second_nationality": "Spain",
       "joined_club": "2024-07-01",
@@ -11940,8 +12165,9 @@
       "rank": 29
     },
     {
+      "league": "laliga",
       "player": "Wojciech Szczęsny",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11995,8 +12221,9 @@
   ],
   "best_goal_ratio": [
     {
+      "league": "laliga",
       "player": "Raphinha",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -12048,6 +12275,7 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Yassir Zabiri",
       "team": "R. Racing Club",
       "position": "Centre-Forward",
@@ -12101,6 +12329,7 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
       "position": "Centre-Forward",
@@ -12154,8 +12383,9 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Lamine Yamal",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -12207,8 +12437,9 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Fermín López",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -12260,8 +12491,9 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Adrián Niño",
-      "team": "Málaga CF",
+      "team": "Málaga",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12272,7 +12504,7 @@
       "nationality": "Spain",
       "shirt_number": "21",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-06-19",
       "second_nationality": "",
       "joined_club": "2025-07-15",
@@ -12313,8 +12545,9 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Rubén Vargas",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12325,7 +12558,7 @@
       "nationality": "Switzerland",
       "shirt_number": "11",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-08-05",
       "second_nationality": "Dominican Republic",
       "joined_club": "2025-01-10",
@@ -12366,6 +12599,7 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Pablo García",
       "team": "R. Racing Club",
       "position": "Right Winger",
@@ -12419,8 +12653,9 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "Isaac Romero",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -12431,7 +12666,7 @@
       "nationality": "Spain",
       "shirt_number": "16",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-05-18",
       "second_nationality": "",
       "joined_club": "2024-01-11",
@@ -12472,8 +12707,9 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Jonathan David",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -12484,7 +12720,7 @@
       "nationality": "Canada",
       "shirt_number": "15",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2000-01-14",
       "second_nationality": "United States",
       "joined_club": "2026-09-01",
@@ -12525,8 +12761,9 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Ante Budimir",
-      "team": "CA Osasuna",
+      "team": "Osasuna",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -12537,7 +12774,7 @@
       "nationality": "Croatia",
       "shirt_number": "17",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-07-22",
       "second_nationality": "",
       "joined_club": "2021-07-01",
@@ -12578,8 +12815,9 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Lucas Boyé",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12590,7 +12828,7 @@
       "nationality": "Argentina",
       "shirt_number": "15",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-02-28",
       "second_nationality": "Italy",
       "joined_club": "2025-08-22",
@@ -12631,8 +12869,9 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Álex Baena",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12643,7 +12882,7 @@
       "nationality": "Spain",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2001-07-20",
       "second_nationality": "",
       "joined_club": "2025-07-02",
@@ -12684,8 +12923,9 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Georges Mikautadze",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12696,7 +12936,7 @@
       "nationality": "Georgia",
       "shirt_number": "9",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-10-31",
       "second_nationality": "France",
       "joined_club": "2025-09-01",
@@ -12737,8 +12977,9 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Petar Ratkov",
-      "team": "Levante UD",
+      "team": "Levante",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12749,7 +12990,7 @@
       "nationality": "Serbia",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-08-18",
       "second_nationality": "Croatia",
       "joined_club": "2026-09-01",
@@ -12790,6 +13031,7 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Sergio Camello",
       "team": "Rayo Vallecano",
       "position": "Centre-Forward",
@@ -12843,6 +13085,7 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Roberto Fernández",
       "team": "RCD Espanyol de Barcelona",
       "position": "Centre-Forward",
@@ -12896,6 +13139,7 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Pierre-Emerick Aubameyang",
       "team": "RC Deportivo",
       "position": "Centre-Forward",
@@ -12949,8 +13193,9 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "Mariano Díaz",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12961,7 +13206,7 @@
       "nationality": "Dominican Republic",
       "shirt_number": "9",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-08-01",
       "second_nationality": "Spain",
       "joined_club": "2025-08-07",
@@ -13002,8 +13247,9 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Toni Martínez",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13014,7 +13260,7 @@
       "nationality": "Spain",
       "shirt_number": "11",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-06-30",
       "second_nationality": "",
       "joined_club": "2024-08-27",
@@ -13055,8 +13301,9 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Alejandro Grimaldo",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -13067,7 +13314,7 @@
       "nationality": "Spain",
       "shirt_number": "22",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "1995-09-20",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -13098,7 +13345,7 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 76,
+        "assists_per_90": 77,
         "minutes": 95,
         "matches": 98,
         "saves": 94,
@@ -13108,6 +13355,7 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Orri Óskarsson",
       "team": "Real Sociedad",
       "position": "Centre-Forward",
@@ -13151,7 +13399,7 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 76,
+        "assists_per_90": 77,
         "minutes": 58,
         "matches": 79,
         "saves": 94,
@@ -13161,6 +13409,7 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Álex Berenguer",
       "team": "Athletic Club",
       "position": "Left Winger",
@@ -13214,8 +13463,9 @@
       "rank": 23
     },
     {
+      "league": "laliga",
       "player": "Nicolas Pépé",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -13226,7 +13476,7 @@
       "nationality": "Ivory Coast",
       "shirt_number": "19",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-05-29",
       "second_nationality": "France",
       "joined_club": "2024-08-04",
@@ -13267,6 +13517,7 @@
       "rank": 24
     },
     {
+      "league": "laliga",
       "player": "Rodrigo Riquelme",
       "team": "Real Betis",
       "position": "Left Winger",
@@ -13279,7 +13530,7 @@
       "nationality": "Spain",
       "shirt_number": "17",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-04-02",
       "second_nationality": "",
       "joined_club": "2025-07-04",
@@ -13320,8 +13571,9 @@
       "rank": 25
     },
     {
+      "league": "laliga",
       "player": "Fer Niño",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13332,7 +13584,7 @@
       "nationality": "Spain",
       "shirt_number": "14",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-10-24",
       "second_nationality": "",
       "joined_club": "2026-07-29",
@@ -13373,6 +13625,7 @@
       "rank": 26
     },
     {
+      "league": "laliga",
       "player": "Arda Güler",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -13426,6 +13679,7 @@
       "rank": 27
     },
     {
+      "league": "laliga",
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -13479,6 +13733,7 @@
       "rank": 28
     },
     {
+      "league": "laliga",
       "player": "Jorge de Frutos",
       "team": "Rayo Vallecano",
       "position": "Right Winger",
@@ -13532,6 +13787,7 @@
       "rank": 29
     },
     {
+      "league": "laliga",
       "player": "Luka Sucic",
       "team": "Real Sociedad",
       "position": "Attacking Midfield",
@@ -13587,8 +13843,9 @@
   ],
   "best_assist_ratio": [
     {
+      "league": "laliga",
       "player": "Lamine Yamal",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -13640,8 +13897,9 @@
       "rank": 1
     },
     {
+      "league": "laliga",
       "player": "Julián Álvarez",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13652,7 +13910,7 @@
       "nationality": "Argentina",
       "shirt_number": "19",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2000-01-31",
       "second_nationality": "Italy",
       "joined_club": "2024-08-12",
@@ -13693,6 +13951,7 @@
       "rank": 2
     },
     {
+      "league": "laliga",
       "player": "Arda Güler",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -13746,8 +14005,9 @@
       "rank": 3
     },
     {
+      "league": "laliga",
       "player": "Alberto Moleiro",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13758,7 +14018,7 @@
       "nationality": "Spain",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-09-30",
       "second_nationality": "Cuba",
       "joined_club": "2025-07-01",
@@ -13799,8 +14059,9 @@
       "rank": 4
     },
     {
+      "league": "laliga",
       "player": "Mariano Díaz",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13811,7 +14072,7 @@
       "nationality": "Dominican Republic",
       "shirt_number": "9",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-08-01",
       "second_nationality": "Spain",
       "joined_club": "2025-08-07",
@@ -13852,6 +14113,7 @@
       "rank": 5
     },
     {
+      "league": "laliga",
       "player": "Javi Hernández",
       "team": "RCD Espanyol de Barcelona",
       "position": "Attacking Midfield",
@@ -13905,8 +14167,9 @@
       "rank": 6
     },
     {
+      "league": "laliga",
       "player": "Jonathan David",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -13917,7 +14180,7 @@
       "nationality": "Canada",
       "shirt_number": "15",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2000-01-14",
       "second_nationality": "United States",
       "joined_club": "2026-09-01",
@@ -13958,6 +14221,7 @@
       "rank": 7
     },
     {
+      "league": "laliga",
       "player": "Job Ochieng",
       "team": "Real Sociedad",
       "position": "Right Winger",
@@ -14011,8 +14275,9 @@
       "rank": 8
     },
     {
+      "league": "laliga",
       "player": "Fermín López",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -14064,8 +14329,9 @@
       "rank": 9
     },
     {
+      "league": "laliga",
       "player": "Dani Olmo",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -14117,8 +14383,9 @@
       "rank": 10
     },
     {
+      "league": "laliga",
       "player": "Raphinha",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -14170,6 +14437,7 @@
       "rank": 11
     },
     {
+      "league": "laliga",
       "player": "Álex Berenguer",
       "team": "Athletic Club",
       "position": "Left Winger",
@@ -14223,8 +14491,9 @@
       "rank": 12
     },
     {
+      "league": "laliga",
       "player": "Ángel Pérez",
-      "team": "Deportivo Alavés",
+      "team": "Alavés",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -14235,7 +14504,7 @@
       "nationality": "Spain",
       "shirt_number": "7",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-06-08",
       "second_nationality": "",
       "joined_club": "2026-01-28",
@@ -14276,8 +14545,9 @@
       "rank": 13
     },
     {
+      "league": "laliga",
       "player": "Anthony Gordon",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -14329,8 +14599,9 @@
       "rank": 14
     },
     {
+      "league": "laliga",
       "player": "Karim Adeyemi",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -14382,8 +14653,9 @@
       "rank": 15
     },
     {
+      "league": "laliga",
       "player": "Chidera Ejuke",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -14394,7 +14666,7 @@
       "nationality": "Nigeria",
       "shirt_number": "21",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-01-02",
       "second_nationality": "",
       "joined_club": "2024-07-01",
@@ -14435,6 +14707,7 @@
       "rank": 16
     },
     {
+      "league": "laliga",
       "player": "Williot Swedberg",
       "team": "Celta Vigo",
       "position": "Left Winger",
@@ -14488,6 +14761,7 @@
       "rank": 17
     },
     {
+      "league": "laliga",
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "position": "Attacking Midfield",
@@ -14541,8 +14815,9 @@
       "rank": 18
     },
     {
+      "league": "laliga",
       "player": "João Cancelo",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -14594,8 +14869,9 @@
       "rank": 19
     },
     {
+      "league": "laliga",
       "player": "Ayoze Pérez",
-      "team": "Villarreal CF",
+      "team": "Villarreal",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -14606,7 +14882,7 @@
       "nationality": "Spain",
       "shirt_number": "22",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-07-29",
       "second_nationality": "",
       "joined_club": "2024-08-13",
@@ -14647,8 +14923,9 @@
       "rank": 20
     },
     {
+      "league": "laliga",
       "player": "Álex Baena",
-      "team": "Atletico Madrid",
+      "team": "Atlético Madrid",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -14659,7 +14936,7 @@
       "nationality": "Spain",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": true,
+      "tm_club_mismatch": false,
       "date_of_birth": "2001-07-20",
       "second_nationality": "",
       "joined_club": "2025-07-02",
@@ -14700,6 +14977,7 @@
       "rank": 21
     },
     {
+      "league": "laliga",
       "player": "Mikel Oyarzabal",
       "team": "Real Sociedad",
       "position": "Centre-Forward",
@@ -14753,8 +15031,9 @@
       "rank": 22
     },
     {
+      "league": "laliga",
       "player": "Giorgi Kochorashvili",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -14765,7 +15044,7 @@
       "nationality": "Georgia",
       "shirt_number": "8",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-06-29",
       "second_nationality": "",
       "joined_club": "2026-08-21",
@@ -14806,6 +15085,7 @@
       "rank": 23
     },
     {
+      "league": "laliga",
       "player": "Iñigo Vicente",
       "team": "R. Racing Club",
       "position": "Left Winger",
@@ -14859,8 +15139,9 @@
       "rank": 24
     },
     {
+      "league": "laliga",
       "player": "Félix Correia",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -14871,7 +15152,7 @@
       "nationality": "Portugal",
       "shirt_number": "20",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-01-22",
       "second_nationality": "São Tomé and Príncipe",
       "joined_club": "2026-09-01",
@@ -14912,8 +15193,9 @@
       "rank": 25
     },
     {
+      "league": "laliga",
       "player": "Tete Morente",
-      "team": "Elche CF",
+      "team": "Elche",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -14924,7 +15206,7 @@
       "nationality": "Spain",
       "shirt_number": "20",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-12-04",
       "second_nationality": "",
       "joined_club": "2026-02-02",
@@ -14965,8 +15247,9 @@
       "rank": 26
     },
     {
+      "league": "laliga",
       "player": "Isaac Romero",
-      "team": "Sevilla FC",
+      "team": "Sevilla",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -14977,7 +15260,7 @@
       "nationality": "Spain",
       "shirt_number": "16",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-05-18",
       "second_nationality": "",
       "joined_club": "2024-01-11",
@@ -15018,8 +15301,9 @@
       "rank": 27
     },
     {
+      "league": "laliga",
       "player": "Marc Bernal",
-      "team": "FC Barcelona",
+      "team": "Barcelona",
       "position": "Defensive Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -15071,8 +15355,9 @@
       "rank": 28
     },
     {
+      "league": "laliga",
       "player": "Javi Guerra",
-      "team": "Valencia CF",
+      "team": "Valencia",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -15083,7 +15368,7 @@
       "nationality": "Spain",
       "shirt_number": "8",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-05-13",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -15124,6 +15409,7 @@
       "rank": 29
     },
     {
+      "league": "laliga",
       "player": "Ander Barrenetxea",
       "team": "Real Sociedad",
       "position": "Left Winger",

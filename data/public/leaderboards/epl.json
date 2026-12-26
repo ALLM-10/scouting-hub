@@ -1,6 +1,7 @@
 {
   "top_scorers": [
     {
+      "league": "epl",
       "player": "Erling Haaland",
       "team": "Manchester City",
       "position": "Centre-Forward",
@@ -54,6 +55,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Nicolas Jackson",
       "team": "Aston Villa",
       "position": "Centre-Forward",
@@ -107,6 +109,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "Dominic Calvert-Lewin",
       "team": "Leeds United",
       "position": "Centre-Forward",
@@ -160,6 +163,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "Alysson",
       "team": "Aston Villa",
       "position": "Right Winger",
@@ -213,6 +217,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "Harvey Barnes",
       "team": "Newcastle United",
       "position": "Left Winger",
@@ -266,6 +271,7 @@
       "rank": 5
     },
     {
+      "league": "epl",
       "player": "Oli McBurnie",
       "team": "Hull City",
       "position": "Centre-Forward",
@@ -319,6 +325,7 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Alexander Isak",
       "team": "Liverpool",
       "position": "Centre-Forward",
@@ -331,7 +338,7 @@
       "nationality": "Sweden",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-09-21",
       "second_nationality": "Eritrea",
       "joined_club": "2025-09-01",
@@ -372,6 +379,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Thierno Barry",
       "team": "Everton",
       "position": "Centre-Forward",
@@ -384,7 +392,7 @@
       "nationality": "France",
       "shirt_number": "11",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-10-21",
       "second_nationality": "Guinea",
       "joined_club": "2025-07-09",
@@ -425,6 +433,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "Bruno Fernandes",
       "team": "Manchester United",
       "position": "Attacking Midfield",
@@ -478,6 +487,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Kai Havertz",
       "team": "Arsenal",
       "position": "Centre-Forward",
@@ -490,7 +500,7 @@
       "nationality": "Germany",
       "shirt_number": "29",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-06-11",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -531,8 +541,9 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "Evanilson",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -584,8 +595,9 @@
       "rank": 11
     },
     {
+      "league": "epl",
       "player": "Marcus Tavernier",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -637,6 +649,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Morgan Rogers",
       "team": "Chelsea",
       "position": "Left Winger",
@@ -649,7 +662,7 @@
       "nationality": "England",
       "shirt_number": "17",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-07-26",
       "second_nationality": "Jamaica",
       "joined_club": "2026-07-21",
@@ -690,6 +703,7 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "Pascal Groß",
       "team": "Brighton & Hove Albion",
       "position": "Central Midfield",
@@ -743,6 +757,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Jean-Philippe Mateta",
       "team": "Crystal Palace",
       "position": "Centre-Forward",
@@ -796,6 +811,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "João Pedro",
       "team": "Chelsea",
       "position": "Centre-Forward",
@@ -808,7 +824,7 @@
       "nationality": "Brazil",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-26",
       "second_nationality": "",
       "joined_club": "2025-07-02",
@@ -849,6 +865,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Rayan Cherki",
       "team": "Manchester City",
       "position": "Attacking Midfield",
@@ -902,6 +919,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Liam Delap",
       "team": "Nottingham Forest",
       "position": "Centre-Forward",
@@ -955,6 +973,7 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Keane Lewis-Potter",
       "team": "Brentford",
       "position": "Left-Back",
@@ -967,7 +986,7 @@
       "nationality": "England",
       "shirt_number": "23",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-02-22",
       "second_nationality": "",
       "joined_club": "2022-07-12",
@@ -1008,6 +1027,7 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Martin Ødegaard",
       "team": "Arsenal",
       "position": "Attacking Midfield",
@@ -1020,7 +1040,7 @@
       "nationality": "Norway",
       "shirt_number": "8",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-12-17",
       "second_nationality": "",
       "joined_club": "2021-08-20",
@@ -1061,6 +1081,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Bryan Mbeumo",
       "team": "Manchester United",
       "position": "Right Winger",
@@ -1114,6 +1135,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Emmanuel Emegha",
       "team": "Chelsea",
       "position": "Centre-Forward",
@@ -1126,7 +1148,7 @@
       "nationality": "Netherlands",
       "shirt_number": "22",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-02-03",
       "second_nationality": "Nigeria",
       "joined_club": "2026-07-01",
@@ -1167,6 +1189,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "James Maddison",
       "team": "Tottenham Hotspur",
       "position": "Attacking Midfield",
@@ -1220,6 +1243,7 @@
       "rank": 23
     },
     {
+      "league": "epl",
       "player": "Rodrigo Muniz",
       "team": "Fulham",
       "position": "Centre-Forward",
@@ -1232,7 +1256,7 @@
       "nationality": "Brazil",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-05-04",
       "second_nationality": "",
       "joined_club": "2021-08-20",
@@ -1273,6 +1297,7 @@
       "rank": 24
     },
     {
+      "league": "epl",
       "player": "Noah Okafor",
       "team": "Leeds United",
       "position": "Left Winger",
@@ -1326,6 +1351,7 @@
       "rank": 25
     },
     {
+      "league": "epl",
       "player": "Dan Ndoye",
       "team": "Nottingham Forest",
       "position": "Right Winger",
@@ -1379,6 +1405,7 @@
       "rank": 26
     },
     {
+      "league": "epl",
       "player": "Charalampos Kostoulas",
       "team": "Brighton & Hove Albion",
       "position": "Centre-Forward",
@@ -1432,6 +1459,7 @@
       "rank": 27
     },
     {
+      "league": "epl",
       "player": "Kevin Schade",
       "team": "Brentford",
       "position": "Left Winger",
@@ -1444,7 +1472,7 @@
       "nationality": "Germany",
       "shirt_number": "7",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-11-27",
       "second_nationality": "Nigeria",
       "joined_club": "2023-07-01",
@@ -1485,6 +1513,7 @@
       "rank": 28
     },
     {
+      "league": "epl",
       "player": "Mohamed Belloumi",
       "team": "Hull City",
       "position": "Right Winger",
@@ -1538,6 +1567,7 @@
       "rank": 29
     },
     {
+      "league": "epl",
       "player": "Diego Gómez",
       "team": "Brighton & Hove Albion",
       "position": "Central Midfield",
@@ -1593,6 +1623,7 @@
   ],
   "top_assists": [
     {
+      "league": "epl",
       "player": "Johan Manzambi",
       "team": "Aston Villa",
       "position": "Attacking Midfield",
@@ -1646,6 +1677,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Declan Rice",
       "team": "Arsenal",
       "position": "Central Midfield",
@@ -1658,7 +1690,7 @@
       "nationality": "England",
       "shirt_number": "41",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-01-14",
       "second_nationality": "Republic of Ireland",
       "joined_club": "2023-07-15",
@@ -1699,6 +1731,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "Florian Wirtz",
       "team": "Liverpool",
       "position": "Attacking Midfield",
@@ -1711,7 +1744,7 @@
       "nationality": "Germany",
       "shirt_number": "7",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-05-03",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -1752,6 +1785,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "Ben White",
       "team": "Arsenal",
       "position": "Right-Back",
@@ -1764,7 +1798,7 @@
       "nationality": "England",
       "shirt_number": "4",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-10-08",
       "second_nationality": "",
       "joined_club": "2021-07-30",
@@ -1805,6 +1839,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "Bradley Barcola",
       "team": "Liverpool",
       "position": "Left Winger",
@@ -1817,7 +1852,7 @@
       "nationality": "France",
       "shirt_number": "29",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-09-02",
       "second_nationality": "Togo",
       "joined_club": "2026-08-31",
@@ -1858,6 +1893,7 @@
       "rank": 5
     },
     {
+      "league": "epl",
       "player": "John McGinn",
       "team": "Aston Villa",
       "position": "Right Midfield",
@@ -1911,8 +1947,9 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Evanilson",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -1964,6 +2001,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Pedro Neto",
       "team": "Chelsea",
       "position": "Right Winger",
@@ -1976,7 +2014,7 @@
       "nationality": "Portugal",
       "shirt_number": "7",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-03-09",
       "second_nationality": "",
       "joined_club": "2024-08-11",
@@ -2017,6 +2055,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "Josko Gvardiol",
       "team": "Manchester City",
       "position": "Left-Back",
@@ -2070,6 +2109,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Maxim De Cuyper",
       "team": "Brighton & Hove Albion",
       "position": "Left-Back",
@@ -2123,6 +2163,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "Jacob Murphy",
       "team": "Newcastle United",
       "position": "Right Winger",
@@ -2176,6 +2217,7 @@
       "rank": 11
     },
     {
+      "league": "epl",
       "player": "Jaidon Anthony",
       "team": "Brentford",
       "position": "Left Winger",
@@ -2188,7 +2230,7 @@
       "nationality": "England",
       "shirt_number": "19",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-12-01",
       "second_nationality": "Jamaica",
       "joined_club": "2026-07-07",
@@ -2229,6 +2271,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Mohammed Kudus",
       "team": "Tottenham Hotspur",
       "position": "Right Winger",
@@ -2282,6 +2325,7 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "Andrew Robertson",
       "team": "Tottenham Hotspur",
       "position": "Left-Back",
@@ -2335,6 +2379,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Diego Gómez",
       "team": "Brighton & Hove Albion",
       "position": "Central Midfield",
@@ -2388,6 +2433,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Iliman Ndiaye",
       "team": "Manchester City",
       "position": "Left Winger",
@@ -2441,6 +2487,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Trai Hume",
       "team": "Sunderland",
       "position": "Right-Back",
@@ -2453,7 +2500,7 @@
       "nationality": "Northern Ireland",
       "shirt_number": "32",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-03-18",
       "second_nationality": "",
       "joined_club": "2022-01-04",
@@ -2494,6 +2541,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Bruno Fernandes",
       "team": "Manchester United",
       "position": "Attacking Midfield",
@@ -2547,6 +2595,7 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Morgan Gibbs-White",
       "team": "Nottingham Forest",
       "position": "Attacking Midfield",
@@ -2600,6 +2649,7 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Pascal Groß",
       "team": "Brighton & Hove Albion",
       "position": "Central Midfield",
@@ -2653,6 +2703,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Darío Osorio",
       "team": "Crystal Palace",
       "position": "Right Winger",
@@ -2706,6 +2757,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "João Pedro",
       "team": "Chelsea",
       "position": "Centre-Forward",
@@ -2718,7 +2770,7 @@
       "nationality": "Brazil",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-26",
       "second_nationality": "",
       "joined_club": "2025-07-02",
@@ -2759,6 +2811,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Cody Gakpo",
       "team": "Liverpool",
       "position": "Left Winger",
@@ -2771,7 +2824,7 @@
       "nationality": "Netherlands",
       "shirt_number": "18",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-05-07",
       "second_nationality": "Togo",
       "joined_club": "2023-01-01",
@@ -2812,6 +2865,7 @@
       "rank": 23
     },
     {
+      "league": "epl",
       "player": "Antoine Semenyo",
       "team": "Manchester City",
       "position": "Right Winger",
@@ -2865,8 +2919,9 @@
       "rank": 24
     },
     {
+      "league": "epl",
       "player": "Justin Kluivert",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Ambidextre",
@@ -2918,6 +2973,7 @@
       "rank": 25
     },
     {
+      "league": "epl",
       "player": "Jérémy Doku",
       "team": "Manchester City",
       "position": "Left Winger",
@@ -2971,6 +3027,7 @@
       "rank": 26
     },
     {
+      "league": "epl",
       "player": "Dango Ouattara",
       "team": "Brentford",
       "position": "Right Winger",
@@ -2983,7 +3040,7 @@
       "nationality": "Burkina Faso",
       "shirt_number": "11",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-11",
       "second_nationality": "",
       "joined_club": "2025-08-16",
@@ -3024,6 +3081,7 @@
       "rank": 27
     },
     {
+      "league": "epl",
       "player": "Yéremy Pino",
       "team": "Crystal Palace",
       "position": "Left Winger",
@@ -3077,6 +3135,7 @@
       "rank": 28
     },
     {
+      "league": "epl",
       "player": "Oli McBurnie",
       "team": "Hull City",
       "position": "Centre-Forward",
@@ -3130,6 +3189,7 @@
       "rank": 29
     },
     {
+      "league": "epl",
       "player": "Mohamed Belloumi",
       "team": "Hull City",
       "position": "Right Winger",
@@ -3185,6 +3245,7 @@
   ],
   "best_goalkeepers": [
     {
+      "league": "epl",
       "player": "Konstantinos Tzolakis",
       "team": "Hull City",
       "position": "Goalkeeper",
@@ -3238,6 +3299,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Caoimhín Kelleher",
       "team": "Brentford",
       "position": "Goalkeeper",
@@ -3250,7 +3312,7 @@
       "nationality": "Republic of Ireland",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-23",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -3291,6 +3353,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "James Trafford",
       "team": "Leeds United",
       "position": "Goalkeeper",
@@ -3344,6 +3407,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "Lukas Hornicek",
       "team": "Newcastle United",
       "position": "Goalkeeper",
@@ -3397,6 +3461,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -3450,28 +3515,29 @@
       "rank": 5
     },
     {
-      "player": "Alisson",
+      "league": "epl",
+      "player": "Alisson Becker",
       "team": "Liverpool",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 15000000,
-      "market_value_date": "2026-06-03",
-      "height_cm": 193,
-      "age": 34.2,
-      "nationality": "Brazil",
-      "shirt_number": "1",
-      "tm_league": "Premier League",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-10-02",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-19",
-      "previous_market_value_eur": 17000000,
-      "previous_market_value_date": "2025-12-09",
-      "market_value_change_pct": -11.8,
-      "highest_market_value_eur": 90000000,
-      "highest_market_value_date": "2019-12-10",
-      "url": "https://www.transfermarkt.com/alisson/profil/spieler/105470",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 16,
       "minutes": 1440,
@@ -3503,6 +3569,7 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Zion Suzuki",
       "team": "Aston Villa",
       "position": "Goalkeeper",
@@ -3556,6 +3623,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Antonín Kinský",
       "team": "Tottenham Hotspur",
       "position": "Goalkeeper",
@@ -3609,6 +3677,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "Dean Henderson",
       "team": "Crystal Palace",
       "position": "Goalkeeper",
@@ -3662,6 +3731,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Jordan Pickford",
       "team": "Everton",
       "position": "Goalkeeper",
@@ -3674,7 +3744,7 @@
       "nationality": "England",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-03-07",
       "second_nationality": "",
       "joined_club": "2017-07-01",
@@ -3715,6 +3785,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "David Raya",
       "team": "Arsenal",
       "position": "Goalkeeper",
@@ -3727,7 +3798,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-09-15",
       "second_nationality": "",
       "joined_club": "2024-07-04",
@@ -3768,6 +3839,7 @@
       "rank": 11
     },
     {
+      "league": "epl",
       "player": "Senne Lammens",
       "team": "Manchester United",
       "position": "Goalkeeper",
@@ -3821,6 +3893,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Bernd Leno",
       "team": "Fulham",
       "position": "Goalkeeper",
@@ -3833,7 +3906,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-03-04",
       "second_nationality": "",
       "joined_club": "2022-08-02",
@@ -3874,6 +3947,7 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "Gianluigi Donnarumma",
       "team": "Manchester City",
       "position": "Goalkeeper",
@@ -3927,6 +4001,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Robin Roefs",
       "team": "Sunderland",
       "position": "Goalkeeper",
@@ -3939,7 +4014,7 @@
       "nationality": "Netherlands",
       "shirt_number": "22",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-01-17",
       "second_nationality": "",
       "joined_club": "2025-08-01",
@@ -3980,6 +4055,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Christian Walton",
       "team": "Ipswich Town",
       "position": "Goalkeeper",
@@ -4033,6 +4109,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Carl Rushworth",
       "team": "Coventry City",
       "position": "Goalkeeper",
@@ -4086,6 +4163,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Emiliano Martínez",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -4098,7 +4176,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-09-02",
       "second_nationality": "Spain",
       "joined_club": "2026-08-30",
@@ -4139,6 +4217,7 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Matz Sels",
       "team": "Nottingham Forest",
       "position": "Goalkeeper",
@@ -4192,8 +4271,9 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Djordje Petrović",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4245,6 +4325,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Mike Penders",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -4257,7 +4338,7 @@
       "nationality": "Belgium",
       "shirt_number": "39",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2005-07-31",
       "second_nationality": "",
       "joined_club": "2024-08-27",
@@ -4298,6 +4379,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Kjell Scherpen",
       "team": "Ipswich Town",
       "position": "Goalkeeper",
@@ -4351,6 +4433,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Walter Benítez",
       "team": "Crystal Palace",
       "position": "Goalkeeper",
@@ -4406,6 +4489,7 @@
   ],
   "most_cards": [
     {
+      "league": "epl",
       "player": "João Gomes",
       "team": "Aston Villa",
       "position": "Central Midfield",
@@ -4459,6 +4543,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Vitaly Janelt",
       "team": "Brentford",
       "position": "Defensive Midfield",
@@ -4471,7 +4556,7 @@
       "nationality": "Germany",
       "shirt_number": "27",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-05-10",
       "second_nationality": "Bosnia-Herzegovina",
       "joined_club": "2020-10-03",
@@ -4512,6 +4597,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "Igor Thiago",
       "team": "Brentford",
       "position": "Centre-Forward",
@@ -4524,7 +4610,7 @@
       "nationality": "Brazil",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-06-26",
       "second_nationality": "Bulgaria",
       "joined_club": "2024-07-01",
@@ -4565,6 +4651,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "Bradley Barcola",
       "team": "Liverpool",
       "position": "Left Winger",
@@ -4577,7 +4664,7 @@
       "nationality": "France",
       "shirt_number": "29",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-09-02",
       "second_nationality": "Togo",
       "joined_club": "2026-08-31",
@@ -4618,6 +4705,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "Jacob Ramsey",
       "team": "Newcastle United",
       "position": "Central Midfield",
@@ -4671,6 +4759,7 @@
       "rank": 5
     },
     {
+      "league": "epl",
       "player": "Cole Palmer",
       "team": "Chelsea",
       "position": "Attacking Midfield",
@@ -4683,7 +4772,7 @@
       "nationality": "England",
       "shirt_number": "10",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-05-06",
       "second_nationality": "Saint Kitts and Nevis",
       "joined_club": "2023-09-01",
@@ -4724,6 +4813,7 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Abdul Fatawu",
       "team": "Ipswich Town",
       "position": "Right Winger",
@@ -4777,6 +4867,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Pascal Struijk",
       "team": "Brighton & Hove Albion",
       "position": "Centre-Back",
@@ -4830,6 +4921,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "James Tarkowski",
       "team": "Everton",
       "position": "Centre-Back",
@@ -4842,7 +4934,7 @@
       "nationality": "England",
       "shirt_number": "6",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-11-19",
       "second_nationality": "Poland",
       "joined_club": "2022-07-02",
@@ -4883,6 +4975,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Lisandro Martínez",
       "team": "Manchester United",
       "position": "Centre-Back",
@@ -4936,6 +5029,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "Amar Dedic",
       "team": "Newcastle United",
       "position": "Right-Back",
@@ -4989,6 +5083,7 @@
       "rank": 11
     },
     {
+      "league": "epl",
       "player": "Rodrigo Bentancur",
       "team": "Tottenham Hotspur",
       "position": "Defensive Midfield",
@@ -5042,6 +5137,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Costinha",
       "team": "Brighton & Hove Albion",
       "position": "Right-Back",
@@ -5095,28 +5191,29 @@
       "rank": 13
     },
     {
-      "player": "Yegor Yarmolyuk",
+      "league": "epl",
+      "player": "Yehor Yarmoliuk",
       "team": "Brentford",
-      "position": "Central Midfield",
-      "position_group": "Milieux",
-      "foot": "Droite",
-      "market_value_eur": 32000000,
-      "market_value_date": "2026-06-03",
-      "height_cm": 180,
-      "age": 22.8,
-      "nationality": "Ukraine",
-      "shirt_number": "6",
-      "tm_league": "Premier League",
+      "position": "RM",
+      "position_group": "Poste non précisé",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "2004-03-01",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2023-07-01",
-      "previous_market_value_eur": 30000000,
-      "previous_market_value_date": "2026-03-09",
-      "market_value_change_pct": 6.7,
-      "highest_market_value_eur": 32000000,
-      "highest_market_value_date": "2026-06-03",
-      "url": "https://www.transfermarkt.com/yegor-yarmolyuk/profil/spieler/717411",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 13,
       "minutes": 531,
@@ -5148,6 +5245,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Reinildo Mandava",
       "team": "Sunderland",
       "position": "Left-Back",
@@ -5160,7 +5258,7 @@
       "nationality": "Mozambique",
       "shirt_number": "17",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-01-21",
       "second_nationality": "",
       "joined_club": "2025-07-08",
@@ -5201,6 +5299,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Antonee Robinson",
       "team": "Fulham",
       "position": "Left-Back",
@@ -5213,7 +5312,7 @@
       "nationality": "United States",
       "shirt_number": "33",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-08-08",
       "second_nationality": "England",
       "joined_club": "2020-08-20",
@@ -5254,6 +5353,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Kevin Danso",
       "team": "Sunderland",
       "position": "Centre-Back",
@@ -5266,7 +5366,7 @@
       "nationality": "Austria",
       "shirt_number": "4",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-09-19",
       "second_nationality": "",
       "joined_club": "2026-09-01",
@@ -5307,6 +5407,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Thomas Meunier",
       "team": "Sunderland",
       "position": "Right-Back",
@@ -5319,7 +5420,7 @@
       "nationality": "Belgium",
       "shirt_number": "12",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-09-12",
       "second_nationality": "",
       "joined_club": "2026-07-15",
@@ -5360,8 +5461,9 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Justin Kluivert",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Ambidextre",
@@ -5413,6 +5515,7 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Leny Yoro",
       "team": "Manchester United",
       "position": "Centre-Back",
@@ -5466,6 +5569,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Phil Foden",
       "team": "Manchester City",
       "position": "Attacking Midfield",
@@ -5519,6 +5623,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Ryan Sessegnon",
       "team": "Fulham",
       "position": "Left-Back",
@@ -5531,7 +5636,7 @@
       "nationality": "England",
       "shirt_number": "30",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-05-18",
       "second_nationality": "",
       "joined_club": "2024-07-26",
@@ -5572,6 +5677,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Omar Alderete",
       "team": "Sunderland",
       "position": "Centre-Back",
@@ -5584,7 +5690,7 @@
       "nationality": "Paraguay",
       "shirt_number": "15",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-12-26",
       "second_nationality": "",
       "joined_club": "2025-08-12",
@@ -5625,6 +5731,7 @@
       "rank": 23
     },
     {
+      "league": "epl",
       "player": "Caoimhín Kelleher",
       "team": "Brentford",
       "position": "Goalkeeper",
@@ -5637,7 +5744,7 @@
       "nationality": "Republic of Ireland",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-23",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -5678,6 +5785,7 @@
       "rank": 24
     },
     {
+      "league": "epl",
       "player": "Axel Disasi",
       "team": "Crystal Palace",
       "position": "Centre-Back",
@@ -5731,6 +5839,7 @@
       "rank": 25
     },
     {
+      "league": "epl",
       "player": "Jean-Philippe Mateta",
       "team": "Crystal Palace",
       "position": "Centre-Forward",
@@ -5784,6 +5893,7 @@
       "rank": 26
     },
     {
+      "league": "epl",
       "player": "Taiwo Awoniyi",
       "team": "Coventry City",
       "position": "Centre-Forward",
@@ -5837,6 +5947,7 @@
       "rank": 27
     },
     {
+      "league": "epl",
       "player": "Ryan Gravenberch",
       "team": "Liverpool",
       "position": "Defensive Midfield",
@@ -5849,7 +5960,7 @@
       "nationality": "Netherlands",
       "shirt_number": "38",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-05-16",
       "second_nationality": "Suriname",
       "joined_club": "2023-09-01",
@@ -5890,6 +6001,7 @@
       "rank": 28
     },
     {
+      "league": "epl",
       "player": "Matt Crooks",
       "team": "Hull City",
       "position": "Central Midfield",
@@ -5943,6 +6055,7 @@
       "rank": 29
     },
     {
+      "league": "epl",
       "player": "Yéremy Pino",
       "team": "Crystal Palace",
       "position": "Left Winger",
@@ -5998,28 +6111,29 @@
   ],
   "most_minutes": [
     {
-      "player": "Alisson",
+      "league": "epl",
+      "player": "Alisson Becker",
       "team": "Liverpool",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 15000000,
-      "market_value_date": "2026-06-03",
-      "height_cm": 193,
-      "age": 34.2,
-      "nationality": "Brazil",
-      "shirt_number": "1",
-      "tm_league": "Premier League",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-10-02",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-19",
-      "previous_market_value_eur": 17000000,
-      "previous_market_value_date": "2025-12-09",
-      "market_value_change_pct": -11.8,
-      "highest_market_value_eur": 90000000,
-      "highest_market_value_date": "2019-12-10",
-      "url": "https://www.transfermarkt.com/alisson/profil/spieler/105470",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 16,
       "minutes": 1440,
@@ -6051,6 +6165,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Antonín Kinský",
       "team": "Tottenham Hotspur",
       "position": "Goalkeeper",
@@ -6104,8 +6219,9 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "António Silva",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -6157,6 +6273,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -6210,6 +6327,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "Bernd Leno",
       "team": "Fulham",
       "position": "Goalkeeper",
@@ -6222,7 +6340,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-03-04",
       "second_nationality": "",
       "joined_club": "2022-08-02",
@@ -6263,6 +6381,7 @@
       "rank": 5
     },
     {
+      "league": "epl",
       "player": "Caoimhín Kelleher",
       "team": "Brentford",
       "position": "Goalkeeper",
@@ -6275,7 +6394,7 @@
       "nationality": "Republic of Ireland",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-23",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -6316,6 +6435,7 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Carl Rushworth",
       "team": "Coventry City",
       "position": "Goalkeeper",
@@ -6369,6 +6489,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Chris Richards",
       "team": "Crystal Palace",
       "position": "Centre-Back",
@@ -6422,6 +6543,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "Dara O'Shea",
       "team": "Ipswich Town",
       "position": "Centre-Back",
@@ -6475,8 +6597,9 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Djordje Petrović",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6528,6 +6651,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "Ethan Ampadu",
       "team": "Leeds United",
       "position": "Defensive Midfield",
@@ -6581,28 +6705,29 @@
       "rank": 11
     },
     {
-      "player": "Gabriel",
+      "league": "epl",
+      "player": "Gabriel Magalhães",
       "team": "Arsenal",
-      "position": "Centre-Back",
+      "position": "CD-L",
       "position_group": "Défenseurs",
-      "foot": "Gauche",
-      "market_value_eur": 75000000,
-      "market_value_date": "2026-06-03",
-      "height_cm": 190,
-      "age": 29.0,
-      "nationality": "Brazil",
-      "shirt_number": "6",
-      "tm_league": "Premier League",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1997-12-19",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2020-09-01",
-      "previous_market_value_eur": 75000000,
-      "previous_market_value_date": "2025-12-09",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 75000000,
-      "highest_market_value_date": "2026-06-03",
-      "url": "https://www.transfermarkt.com/gabriel/profil/spieler/435338",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": false,
       "matches": 16,
       "minutes": 1440,
@@ -6634,6 +6759,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Gianluigi Donnarumma",
       "team": "Manchester City",
       "position": "Goalkeeper",
@@ -6687,8 +6813,9 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "James Hill",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -6740,6 +6867,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "James Trafford",
       "team": "Leeds United",
       "position": "Goalkeeper",
@@ -6793,6 +6921,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Jordan Pickford",
       "team": "Everton",
       "position": "Goalkeeper",
@@ -6805,7 +6934,7 @@
       "nationality": "England",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-03-07",
       "second_nationality": "",
       "joined_club": "2017-07-01",
@@ -6846,6 +6975,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Konstantinos Tzolakis",
       "team": "Hull City",
       "position": "Goalkeeper",
@@ -6899,6 +7029,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Lukas Hornicek",
       "team": "Newcastle United",
       "position": "Goalkeeper",
@@ -6952,6 +7083,7 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Matz Sels",
       "team": "Nottingham Forest",
       "position": "Goalkeeper",
@@ -7005,6 +7137,7 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Robin Roefs",
       "team": "Sunderland",
       "position": "Goalkeeper",
@@ -7017,7 +7150,7 @@
       "nationality": "Netherlands",
       "shirt_number": "22",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-01-17",
       "second_nationality": "",
       "joined_club": "2025-08-01",
@@ -7058,6 +7191,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Senne Lammens",
       "team": "Manchester United",
       "position": "Goalkeeper",
@@ -7111,6 +7245,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Tarik Muharemović",
       "team": "Leeds United",
       "position": "Centre-Back",
@@ -7164,6 +7299,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Adam Wharton",
       "team": "Crystal Palace",
       "position": "Defensive Midfield",
@@ -7217,6 +7353,7 @@
       "rank": 23
     },
     {
+      "league": "epl",
       "player": "David Raya",
       "team": "Arsenal",
       "position": "Goalkeeper",
@@ -7229,7 +7366,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-09-15",
       "second_nationality": "",
       "joined_club": "2024-07-04",
@@ -7270,6 +7407,7 @@
       "rank": 24
     },
     {
+      "league": "epl",
       "player": "Erling Haaland",
       "team": "Manchester City",
       "position": "Centre-Forward",
@@ -7323,6 +7461,7 @@
       "rank": 25
     },
     {
+      "league": "epl",
       "player": "Jérémy Jacquet",
       "team": "Liverpool",
       "position": "Centre-Back",
@@ -7335,7 +7474,7 @@
       "nationality": "France",
       "shirt_number": "5",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2005-07-13",
       "second_nationality": "Guadeloupe",
       "joined_club": "2026-07-01",
@@ -7376,6 +7515,7 @@
       "rank": 26
     },
     {
+      "league": "epl",
       "player": "Harvey Barnes",
       "team": "Newcastle United",
       "position": "Left Winger",
@@ -7429,6 +7569,7 @@
       "rank": 27
     },
     {
+      "league": "epl",
       "player": "Issa Diop",
       "team": "Ipswich Town",
       "position": "Centre-Back",
@@ -7482,8 +7623,9 @@
       "rank": 28
     },
     {
+      "league": "epl",
       "player": "Adrien Truffert",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -7535,6 +7677,7 @@
       "rank": 29
     },
     {
+      "league": "epl",
       "player": "Luka Vuskovic",
       "team": "Brighton & Hove Albion",
       "position": "Centre-Back",
@@ -7590,6 +7733,7 @@
   ],
   "most_clean_sheets": [
     {
+      "league": "epl",
       "player": "Kepa Arrizabalaga",
       "team": "Arsenal",
       "position": "Goalkeeper",
@@ -7602,7 +7746,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-10-03",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -7643,6 +7787,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Robert Sánchez",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -7696,6 +7841,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "Mike Penders",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -7708,7 +7854,7 @@
       "nationality": "Belgium",
       "shirt_number": "39",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2005-07-31",
       "second_nationality": "",
       "joined_club": "2024-08-27",
@@ -7749,6 +7895,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "Marco Bizot",
       "team": "Aston Villa",
       "position": "Goalkeeper",
@@ -7802,6 +7949,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "Hákon Valdimarsson",
       "team": "Brentford",
       "position": "Goalkeeper",
@@ -7814,7 +7962,7 @@
       "nationality": "Iceland",
       "shirt_number": "12",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-10-13",
       "second_nationality": "",
       "joined_club": "2024-01-26",
@@ -7855,6 +8003,7 @@
       "rank": 5
     },
     {
+      "league": "epl",
       "player": "Kjell Scherpen",
       "team": "Ipswich Town",
       "position": "Goalkeeper",
@@ -7908,6 +8057,7 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -7961,6 +8111,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Walter Benítez",
       "team": "Crystal Palace",
       "position": "Goalkeeper",
@@ -8014,6 +8165,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "James Trafford",
       "team": "Leeds United",
       "position": "Goalkeeper",
@@ -8067,6 +8219,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Caoimhín Kelleher",
       "team": "Brentford",
       "position": "Goalkeeper",
@@ -8079,7 +8232,7 @@
       "nationality": "Republic of Ireland",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-23",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -8120,6 +8273,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "David Raya",
       "team": "Arsenal",
       "position": "Goalkeeper",
@@ -8132,7 +8286,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-09-15",
       "second_nationality": "",
       "joined_club": "2024-07-04",
@@ -8173,28 +8327,29 @@
       "rank": 11
     },
     {
-      "player": "Alisson",
+      "league": "epl",
+      "player": "Alisson Becker",
       "team": "Liverpool",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 15000000,
-      "market_value_date": "2026-06-03",
-      "height_cm": 193,
-      "age": 34.2,
-      "nationality": "Brazil",
-      "shirt_number": "1",
-      "tm_league": "Premier League",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-10-02",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-19",
-      "previous_market_value_eur": 17000000,
-      "previous_market_value_date": "2025-12-09",
-      "market_value_change_pct": -11.8,
-      "highest_market_value_eur": 90000000,
-      "highest_market_value_date": "2019-12-10",
-      "url": "https://www.transfermarkt.com/alisson/profil/spieler/105470",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 16,
       "minutes": 1440,
@@ -8226,6 +8381,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Konstantinos Tzolakis",
       "team": "Hull City",
       "position": "Goalkeeper",
@@ -8279,6 +8435,7 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "Antonín Kinský",
       "team": "Tottenham Hotspur",
       "position": "Goalkeeper",
@@ -8332,6 +8489,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Zion Suzuki",
       "team": "Aston Villa",
       "position": "Goalkeeper",
@@ -8385,6 +8543,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Gianluigi Donnarumma",
       "team": "Manchester City",
       "position": "Goalkeeper",
@@ -8438,6 +8597,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Lukas Hornicek",
       "team": "Newcastle United",
       "position": "Goalkeeper",
@@ -8491,6 +8651,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Matz Sels",
       "team": "Nottingham Forest",
       "position": "Goalkeeper",
@@ -8544,8 +8705,9 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Djordje Petrović",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8597,6 +8759,7 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Bernd Leno",
       "team": "Fulham",
       "position": "Goalkeeper",
@@ -8609,7 +8772,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-03-04",
       "second_nationality": "",
       "joined_club": "2022-08-02",
@@ -8650,6 +8813,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Jordan Pickford",
       "team": "Everton",
       "position": "Goalkeeper",
@@ -8662,7 +8826,7 @@
       "nationality": "England",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-03-07",
       "second_nationality": "",
       "joined_club": "2017-07-01",
@@ -8703,6 +8867,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Emiliano Martínez",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -8715,7 +8880,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-09-02",
       "second_nationality": "Spain",
       "joined_club": "2026-08-30",
@@ -8756,6 +8921,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Robin Roefs",
       "team": "Sunderland",
       "position": "Goalkeeper",
@@ -8768,7 +8934,7 @@
       "nationality": "Netherlands",
       "shirt_number": "22",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-01-17",
       "second_nationality": "",
       "joined_club": "2025-08-01",
@@ -8809,6 +8975,7 @@
       "rank": 23
     },
     {
+      "league": "epl",
       "player": "Christian Walton",
       "team": "Ipswich Town",
       "position": "Goalkeeper",
@@ -8862,6 +9029,7 @@
       "rank": 24
     },
     {
+      "league": "epl",
       "player": "Dean Henderson",
       "team": "Crystal Palace",
       "position": "Goalkeeper",
@@ -8915,6 +9083,7 @@
       "rank": 25
     },
     {
+      "league": "epl",
       "player": "Carl Rushworth",
       "team": "Coventry City",
       "position": "Goalkeeper",
@@ -8968,6 +9137,7 @@
       "rank": 26
     },
     {
+      "league": "epl",
       "player": "Senne Lammens",
       "team": "Manchester United",
       "position": "Goalkeeper",
@@ -9023,6 +9193,7 @@
   ],
   "fewest_goals_conceded": [
     {
+      "league": "epl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -9076,6 +9247,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "James Trafford",
       "team": "Leeds United",
       "position": "Goalkeeper",
@@ -9129,6 +9301,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "Caoimhín Kelleher",
       "team": "Brentford",
       "position": "Goalkeeper",
@@ -9141,7 +9314,7 @@
       "nationality": "Republic of Ireland",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-23",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -9182,6 +9355,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "David Raya",
       "team": "Arsenal",
       "position": "Goalkeeper",
@@ -9194,7 +9368,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-09-15",
       "second_nationality": "",
       "joined_club": "2024-07-04",
@@ -9235,6 +9409,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "Mike Penders",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -9247,7 +9422,7 @@
       "nationality": "Belgium",
       "shirt_number": "39",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2005-07-31",
       "second_nationality": "",
       "joined_club": "2024-08-27",
@@ -9288,28 +9463,29 @@
       "rank": 5
     },
     {
-      "player": "Alisson",
+      "league": "epl",
+      "player": "Alisson Becker",
       "team": "Liverpool",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 15000000,
-      "market_value_date": "2026-06-03",
-      "height_cm": 193,
-      "age": 34.2,
-      "nationality": "Brazil",
-      "shirt_number": "1",
-      "tm_league": "Premier League",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-10-02",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-19",
-      "previous_market_value_eur": 17000000,
-      "previous_market_value_date": "2025-12-09",
-      "market_value_change_pct": -11.8,
-      "highest_market_value_eur": 90000000,
-      "highest_market_value_date": "2019-12-10",
-      "url": "https://www.transfermarkt.com/alisson/profil/spieler/105470",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 16,
       "minutes": 1440,
@@ -9341,6 +9517,7 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Konstantinos Tzolakis",
       "team": "Hull City",
       "position": "Goalkeeper",
@@ -9394,6 +9571,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Antonín Kinský",
       "team": "Tottenham Hotspur",
       "position": "Goalkeeper",
@@ -9447,6 +9625,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "Zion Suzuki",
       "team": "Aston Villa",
       "position": "Goalkeeper",
@@ -9500,6 +9679,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Gianluigi Donnarumma",
       "team": "Manchester City",
       "position": "Goalkeeper",
@@ -9553,6 +9733,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "Lukas Hornicek",
       "team": "Newcastle United",
       "position": "Goalkeeper",
@@ -9606,6 +9787,7 @@
       "rank": 11
     },
     {
+      "league": "epl",
       "player": "Matz Sels",
       "team": "Nottingham Forest",
       "position": "Goalkeeper",
@@ -9659,8 +9841,9 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Djordje Petrović",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9712,6 +9895,7 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "Bernd Leno",
       "team": "Fulham",
       "position": "Goalkeeper",
@@ -9724,7 +9908,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-03-04",
       "second_nationality": "",
       "joined_club": "2022-08-02",
@@ -9765,6 +9949,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Jordan Pickford",
       "team": "Everton",
       "position": "Goalkeeper",
@@ -9777,7 +9962,7 @@
       "nationality": "England",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-03-07",
       "second_nationality": "",
       "joined_club": "2017-07-01",
@@ -9818,6 +10003,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Robin Roefs",
       "team": "Sunderland",
       "position": "Goalkeeper",
@@ -9830,7 +10016,7 @@
       "nationality": "Netherlands",
       "shirt_number": "22",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-01-17",
       "second_nationality": "",
       "joined_club": "2025-08-01",
@@ -9871,6 +10057,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Emiliano Martínez",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -9883,7 +10070,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-09-02",
       "second_nationality": "Spain",
       "joined_club": "2026-08-30",
@@ -9924,6 +10111,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Christian Walton",
       "team": "Ipswich Town",
       "position": "Goalkeeper",
@@ -9977,6 +10165,7 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Carl Rushworth",
       "team": "Coventry City",
       "position": "Goalkeeper",
@@ -10030,6 +10219,7 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Senne Lammens",
       "team": "Manchester United",
       "position": "Goalkeeper",
@@ -10083,6 +10273,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Walter Benítez",
       "team": "Crystal Palace",
       "position": "Goalkeeper",
@@ -10136,6 +10327,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Dean Henderson",
       "team": "Crystal Palace",
       "position": "Goalkeeper",
@@ -10189,6 +10381,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Kjell Scherpen",
       "team": "Ipswich Town",
       "position": "Goalkeeper",
@@ -10244,6 +10437,7 @@
   ],
   "most_saves": [
     {
+      "league": "epl",
       "player": "Konstantinos Tzolakis",
       "team": "Hull City",
       "position": "Goalkeeper",
@@ -10297,6 +10491,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Caoimhín Kelleher",
       "team": "Brentford",
       "position": "Goalkeeper",
@@ -10309,7 +10504,7 @@
       "nationality": "Republic of Ireland",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-23",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -10350,6 +10545,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "Lukas Hornicek",
       "team": "Newcastle United",
       "position": "Goalkeeper",
@@ -10403,6 +10599,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "Dean Henderson",
       "team": "Crystal Palace",
       "position": "Goalkeeper",
@@ -10456,6 +10653,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "Senne Lammens",
       "team": "Manchester United",
       "position": "Goalkeeper",
@@ -10509,6 +10707,7 @@
       "rank": 5
     },
     {
+      "league": "epl",
       "player": "James Trafford",
       "team": "Leeds United",
       "position": "Goalkeeper",
@@ -10562,28 +10761,29 @@
       "rank": 6
     },
     {
-      "player": "Alisson",
+      "league": "epl",
+      "player": "Alisson Becker",
       "team": "Liverpool",
-      "position": "Goalkeeper",
+      "position": "G",
       "position_group": "Gardiens",
-      "foot": "Droite",
-      "market_value_eur": 15000000,
-      "market_value_date": "2026-06-03",
-      "height_cm": 193,
-      "age": 34.2,
-      "nationality": "Brazil",
-      "shirt_number": "1",
-      "tm_league": "Premier League",
+      "foot": "",
+      "market_value_eur": null,
+      "market_value_date": "",
+      "height_cm": null,
+      "age": null,
+      "nationality": "",
+      "shirt_number": "",
+      "tm_league": "",
       "tm_club_mismatch": false,
-      "date_of_birth": "1992-10-02",
+      "date_of_birth": "",
       "second_nationality": "",
-      "joined_club": "2018-07-19",
-      "previous_market_value_eur": 17000000,
-      "previous_market_value_date": "2025-12-09",
-      "market_value_change_pct": -11.8,
-      "highest_market_value_eur": 90000000,
-      "highest_market_value_date": "2019-12-10",
-      "url": "https://www.transfermarkt.com/alisson/profil/spieler/105470",
+      "joined_club": "",
+      "previous_market_value_eur": null,
+      "previous_market_value_date": "",
+      "market_value_change_pct": null,
+      "highest_market_value_eur": null,
+      "highest_market_value_date": "",
+      "url": "",
       "is_gk": true,
       "matches": 16,
       "minutes": 1440,
@@ -10615,6 +10815,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Zion Suzuki",
       "team": "Aston Villa",
       "position": "Goalkeeper",
@@ -10668,6 +10869,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "Carl Rushworth",
       "team": "Coventry City",
       "position": "Goalkeeper",
@@ -10721,6 +10923,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Jordan Pickford",
       "team": "Everton",
       "position": "Goalkeeper",
@@ -10733,7 +10936,7 @@
       "nationality": "England",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-03-07",
       "second_nationality": "",
       "joined_club": "2017-07-01",
@@ -10774,6 +10977,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "Bernd Leno",
       "team": "Fulham",
       "position": "Goalkeeper",
@@ -10786,7 +10990,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-03-04",
       "second_nationality": "",
       "joined_club": "2022-08-02",
@@ -10827,6 +11031,7 @@
       "rank": 11
     },
     {
+      "league": "epl",
       "player": "Christian Walton",
       "team": "Ipswich Town",
       "position": "Goalkeeper",
@@ -10880,6 +11085,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Bart Verbruggen",
       "team": "Brighton & Hove Albion",
       "position": "Goalkeeper",
@@ -10933,6 +11139,7 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "Antonín Kinský",
       "team": "Tottenham Hotspur",
       "position": "Goalkeeper",
@@ -10986,6 +11193,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Emiliano Martínez",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -10998,7 +11206,7 @@
       "nationality": "Argentina",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-09-02",
       "second_nationality": "Spain",
       "joined_club": "2026-08-30",
@@ -11039,6 +11247,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Robin Roefs",
       "team": "Sunderland",
       "position": "Goalkeeper",
@@ -11051,7 +11260,7 @@
       "nationality": "Netherlands",
       "shirt_number": "22",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-01-17",
       "second_nationality": "",
       "joined_club": "2025-08-01",
@@ -11092,6 +11301,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Gianluigi Donnarumma",
       "team": "Manchester City",
       "position": "Goalkeeper",
@@ -11145,6 +11355,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "David Raya",
       "team": "Arsenal",
       "position": "Goalkeeper",
@@ -11157,7 +11368,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-09-15",
       "second_nationality": "",
       "joined_club": "2024-07-04",
@@ -11198,6 +11409,7 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Matz Sels",
       "team": "Nottingham Forest",
       "position": "Goalkeeper",
@@ -11251,8 +11463,9 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Djordje Petrović",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11304,6 +11517,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Kjell Scherpen",
       "team": "Ipswich Town",
       "position": "Goalkeeper",
@@ -11357,6 +11571,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Walter Benítez",
       "team": "Crystal Palace",
       "position": "Goalkeeper",
@@ -11410,6 +11625,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Mike Penders",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -11422,7 +11638,7 @@
       "nationality": "Belgium",
       "shirt_number": "39",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2005-07-31",
       "second_nationality": "",
       "joined_club": "2024-08-27",
@@ -11463,6 +11679,7 @@
       "rank": 23
     },
     {
+      "league": "epl",
       "player": "Hákon Valdimarsson",
       "team": "Brentford",
       "position": "Goalkeeper",
@@ -11475,7 +11692,7 @@
       "nationality": "Iceland",
       "shirt_number": "12",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-10-13",
       "second_nationality": "",
       "joined_club": "2024-01-26",
@@ -11516,6 +11733,7 @@
       "rank": 24
     },
     {
+      "league": "epl",
       "player": "Robert Sánchez",
       "team": "Chelsea",
       "position": "Goalkeeper",
@@ -11569,6 +11787,7 @@
       "rank": 25
     },
     {
+      "league": "epl",
       "player": "Marco Bizot",
       "team": "Aston Villa",
       "position": "Goalkeeper",
@@ -11622,6 +11841,7 @@
       "rank": 26
     },
     {
+      "league": "epl",
       "player": "Kepa Arrizabalaga",
       "team": "Arsenal",
       "position": "Goalkeeper",
@@ -11634,7 +11854,7 @@
       "nationality": "Spain",
       "shirt_number": "13",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-10-03",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -11677,6 +11897,7 @@
   ],
   "best_goal_ratio": [
     {
+      "league": "epl",
       "player": "Alysson",
       "team": "Aston Villa",
       "position": "Right Winger",
@@ -11730,6 +11951,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Erling Haaland",
       "team": "Manchester City",
       "position": "Centre-Forward",
@@ -11783,6 +12005,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "Jean-Philippe Mateta",
       "team": "Crystal Palace",
       "position": "Centre-Forward",
@@ -11836,6 +12059,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "James Maddison",
       "team": "Tottenham Hotspur",
       "position": "Attacking Midfield",
@@ -11889,6 +12113,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "João Pedro",
       "team": "Chelsea",
       "position": "Centre-Forward",
@@ -11901,7 +12126,7 @@
       "nationality": "Brazil",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-26",
       "second_nationality": "",
       "joined_club": "2025-07-02",
@@ -11942,6 +12167,7 @@
       "rank": 5
     },
     {
+      "league": "epl",
       "player": "Nicolas Jackson",
       "team": "Aston Villa",
       "position": "Centre-Forward",
@@ -11995,6 +12221,7 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Rayan Cherki",
       "team": "Manchester City",
       "position": "Attacking Midfield",
@@ -12048,6 +12275,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Rodrigo Muniz",
       "team": "Fulham",
       "position": "Centre-Forward",
@@ -12060,7 +12288,7 @@
       "nationality": "Brazil",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-05-04",
       "second_nationality": "",
       "joined_club": "2021-08-20",
@@ -12101,6 +12329,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "Jack Hinshelwood",
       "team": "Brighton & Hove Albion",
       "position": "Defensive Midfield",
@@ -12154,6 +12383,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Matias Fernandez-Pardo",
       "team": "Newcastle United",
       "position": "Centre-Forward",
@@ -12207,6 +12437,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "Dominic Calvert-Lewin",
       "team": "Leeds United",
       "position": "Centre-Forward",
@@ -12260,6 +12491,7 @@
       "rank": 11
     },
     {
+      "league": "epl",
       "player": "Oli McBurnie",
       "team": "Hull City",
       "position": "Centre-Forward",
@@ -12313,6 +12545,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Kai Havertz",
       "team": "Arsenal",
       "position": "Centre-Forward",
@@ -12325,7 +12558,7 @@
       "nationality": "Germany",
       "shirt_number": "29",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-06-11",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -12366,8 +12599,9 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "Evanilson",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -12419,6 +12653,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Alexander Isak",
       "team": "Liverpool",
       "position": "Centre-Forward",
@@ -12431,7 +12666,7 @@
       "nationality": "Sweden",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-09-21",
       "second_nationality": "Eritrea",
       "joined_club": "2025-09-01",
@@ -12472,8 +12707,9 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Marcus Tavernier",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -12525,6 +12761,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Thierno Barry",
       "team": "Everton",
       "position": "Centre-Forward",
@@ -12537,7 +12774,7 @@
       "nationality": "France",
       "shirt_number": "11",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-10-21",
       "second_nationality": "Guinea",
       "joined_club": "2025-07-09",
@@ -12578,6 +12815,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Harvey Barnes",
       "team": "Newcastle United",
       "position": "Left Winger",
@@ -12631,6 +12869,7 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Dan Ndoye",
       "team": "Nottingham Forest",
       "position": "Right Winger",
@@ -12684,6 +12923,7 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Noah Okafor",
       "team": "Leeds United",
       "position": "Left Winger",
@@ -12737,6 +12977,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Liam Delap",
       "team": "Nottingham Forest",
       "position": "Centre-Forward",
@@ -12790,6 +13031,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Bukayo Saka",
       "team": "Arsenal",
       "position": "Right Winger",
@@ -12802,7 +13044,7 @@
       "nationality": "England",
       "shirt_number": "7",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-05",
       "second_nationality": "Nigeria",
       "joined_club": "2019-07-01",
@@ -12843,6 +13085,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Bruno Fernandes",
       "team": "Manchester United",
       "position": "Attacking Midfield",
@@ -12896,6 +13139,7 @@
       "rank": 23
     },
     {
+      "league": "epl",
       "player": "Estêvão",
       "team": "Chelsea",
       "position": "Right Winger",
@@ -12908,7 +13152,7 @@
       "nationality": "Brazil",
       "shirt_number": "41",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2007-04-24",
       "second_nationality": "",
       "joined_club": "2025-07-14",
@@ -12949,6 +13193,7 @@
       "rank": 24
     },
     {
+      "league": "epl",
       "player": "Wilson Isidor",
       "team": "Sunderland",
       "position": "Centre-Forward",
@@ -12961,7 +13206,7 @@
       "nationality": "Haiti",
       "shirt_number": "18",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-08-27",
       "second_nationality": "France",
       "joined_club": "2025-02-01",
@@ -13002,6 +13247,7 @@
       "rank": 25
     },
     {
+      "league": "epl",
       "player": "Zian Flemming",
       "team": "Ipswich Town",
       "position": "Centre-Forward",
@@ -13055,6 +13301,7 @@
       "rank": 26
     },
     {
+      "league": "epl",
       "player": "Morgan Rogers",
       "team": "Chelsea",
       "position": "Left Winger",
@@ -13067,7 +13314,7 @@
       "nationality": "England",
       "shirt_number": "17",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-07-26",
       "second_nationality": "Jamaica",
       "joined_club": "2026-07-21",
@@ -13108,6 +13355,7 @@
       "rank": 27
     },
     {
+      "league": "epl",
       "player": "Keane Lewis-Potter",
       "team": "Brentford",
       "position": "Left-Back",
@@ -13120,7 +13368,7 @@
       "nationality": "England",
       "shirt_number": "23",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-02-22",
       "second_nationality": "",
       "joined_club": "2022-07-12",
@@ -13161,6 +13409,7 @@
       "rank": 28
     },
     {
+      "league": "epl",
       "player": "Charalampos Kostoulas",
       "team": "Brighton & Hove Albion",
       "position": "Centre-Forward",
@@ -13214,6 +13463,7 @@
       "rank": 29
     },
     {
+      "league": "epl",
       "player": "Jørgen Strand Larsen",
       "team": "Crystal Palace",
       "position": "Centre-Forward",
@@ -13269,6 +13519,7 @@
   ],
   "best_assist_ratio": [
     {
+      "league": "epl",
       "player": "Johan Manzambi",
       "team": "Aston Villa",
       "position": "Attacking Midfield",
@@ -13322,6 +13573,7 @@
       "rank": 1
     },
     {
+      "league": "epl",
       "player": "Ben White",
       "team": "Arsenal",
       "position": "Right-Back",
@@ -13334,7 +13586,7 @@
       "nationality": "England",
       "shirt_number": "4",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-10-08",
       "second_nationality": "",
       "joined_club": "2021-07-30",
@@ -13375,6 +13627,7 @@
       "rank": 2
     },
     {
+      "league": "epl",
       "player": "Bradley Barcola",
       "team": "Liverpool",
       "position": "Left Winger",
@@ -13387,7 +13640,7 @@
       "nationality": "France",
       "shirt_number": "29",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-09-02",
       "second_nationality": "Togo",
       "joined_club": "2026-08-31",
@@ -13428,6 +13681,7 @@
       "rank": 3
     },
     {
+      "league": "epl",
       "player": "Jacob Murphy",
       "team": "Newcastle United",
       "position": "Right Winger",
@@ -13481,6 +13735,7 @@
       "rank": 4
     },
     {
+      "league": "epl",
       "player": "João Pedro",
       "team": "Chelsea",
       "position": "Centre-Forward",
@@ -13493,7 +13748,7 @@
       "nationality": "Brazil",
       "shirt_number": "9",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-26",
       "second_nationality": "",
       "joined_club": "2025-07-02",
@@ -13534,6 +13789,7 @@
       "rank": 5
     },
     {
+      "league": "epl",
       "player": "John McGinn",
       "team": "Aston Villa",
       "position": "Right Midfield",
@@ -13587,8 +13843,9 @@
       "rank": 6
     },
     {
+      "league": "epl",
       "player": "Evanilson",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -13640,6 +13897,7 @@
       "rank": 7
     },
     {
+      "league": "epl",
       "player": "Pedro Neto",
       "team": "Chelsea",
       "position": "Right Winger",
@@ -13652,7 +13910,7 @@
       "nationality": "Portugal",
       "shirt_number": "7",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-03-09",
       "second_nationality": "",
       "joined_club": "2024-08-11",
@@ -13693,6 +13951,7 @@
       "rank": 8
     },
     {
+      "league": "epl",
       "player": "Declan Rice",
       "team": "Arsenal",
       "position": "Central Midfield",
@@ -13705,7 +13964,7 @@
       "nationality": "England",
       "shirt_number": "41",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-01-14",
       "second_nationality": "Republic of Ireland",
       "joined_club": "2023-07-15",
@@ -13746,6 +14005,7 @@
       "rank": 9
     },
     {
+      "league": "epl",
       "player": "Florian Wirtz",
       "team": "Liverpool",
       "position": "Attacking Midfield",
@@ -13758,7 +14018,7 @@
       "nationality": "Germany",
       "shirt_number": "7",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-05-03",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -13799,6 +14059,7 @@
       "rank": 10
     },
     {
+      "league": "epl",
       "player": "Josko Gvardiol",
       "team": "Manchester City",
       "position": "Left-Back",
@@ -13852,6 +14113,7 @@
       "rank": 11
     },
     {
+      "league": "epl",
       "player": "Jaidon Anthony",
       "team": "Brentford",
       "position": "Left Winger",
@@ -13864,7 +14126,7 @@
       "nationality": "England",
       "shirt_number": "19",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-12-01",
       "second_nationality": "Jamaica",
       "joined_club": "2026-07-07",
@@ -13905,6 +14167,7 @@
       "rank": 12
     },
     {
+      "league": "epl",
       "player": "Georginio Rutter",
       "team": "Brighton & Hove Albion",
       "position": "Centre-Forward",
@@ -13958,6 +14221,7 @@
       "rank": 13
     },
     {
+      "league": "epl",
       "player": "Maxim De Cuyper",
       "team": "Brighton & Hove Albion",
       "position": "Left-Back",
@@ -14011,6 +14275,7 @@
       "rank": 14
     },
     {
+      "league": "epl",
       "player": "Mohammed Kudus",
       "team": "Tottenham Hotspur",
       "position": "Right Winger",
@@ -14064,6 +14329,7 @@
       "rank": 15
     },
     {
+      "league": "epl",
       "player": "Patrick Dorgu",
       "team": "Manchester United",
       "position": "Left Winger",
@@ -14117,6 +14383,7 @@
       "rank": 16
     },
     {
+      "league": "epl",
       "player": "Andrew Robertson",
       "team": "Tottenham Hotspur",
       "position": "Left-Back",
@@ -14170,6 +14437,7 @@
       "rank": 17
     },
     {
+      "league": "epl",
       "player": "Antoine Semenyo",
       "team": "Manchester City",
       "position": "Right Winger",
@@ -14223,6 +14491,7 @@
       "rank": 18
     },
     {
+      "league": "epl",
       "player": "Cody Gakpo",
       "team": "Liverpool",
       "position": "Left Winger",
@@ -14235,7 +14504,7 @@
       "nationality": "Netherlands",
       "shirt_number": "18",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-05-07",
       "second_nationality": "Togo",
       "joined_club": "2023-01-01",
@@ -14276,8 +14545,9 @@
       "rank": 19
     },
     {
+      "league": "epl",
       "player": "Justin Kluivert",
-      "team": "Bournemouth",
+      "team": "AFC Bournemouth",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Ambidextre",
@@ -14329,6 +14599,7 @@
       "rank": 20
     },
     {
+      "league": "epl",
       "player": "Jack Clarke",
       "team": "Ipswich Town",
       "position": "Left Winger",
@@ -14382,6 +14653,7 @@
       "rank": 21
     },
     {
+      "league": "epl",
       "player": "Jérémy Doku",
       "team": "Manchester City",
       "position": "Left Winger",
@@ -14435,6 +14707,7 @@
       "rank": 22
     },
     {
+      "league": "epl",
       "player": "Marcus Rashford",
       "team": "Manchester United",
       "position": "Left Winger",
@@ -14488,6 +14761,7 @@
       "rank": 23
     },
     {
+      "league": "epl",
       "player": "Dango Ouattara",
       "team": "Brentford",
       "position": "Right Winger",
@@ -14500,7 +14774,7 @@
       "nationality": "Burkina Faso",
       "shirt_number": "11",
       "tm_league": "Premier League",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-11",
       "second_nationality": "",
       "joined_club": "2025-08-16",
@@ -14541,6 +14815,7 @@
       "rank": 24
     },
     {
+      "league": "epl",
       "player": "Phil Foden",
       "team": "Manchester City",
       "position": "Attacking Midfield",
@@ -14594,6 +14869,7 @@
       "rank": 25
     },
     {
+      "league": "epl",
       "player": "Diego Gómez",
       "team": "Brighton & Hove Albion",
       "position": "Central Midfield",
@@ -14647,6 +14923,7 @@
       "rank": 26
     },
     {
+      "league": "epl",
       "player": "Yéremy Pino",
       "team": "Crystal Palace",
       "position": "Left Winger",
@@ -14700,6 +14977,7 @@
       "rank": 27
     },
     {
+      "league": "epl",
       "player": "Iliman Ndiaye",
       "team": "Manchester City",
       "position": "Left Winger",
@@ -14753,6 +15031,7 @@
       "rank": 28
     },
     {
+      "league": "epl",
       "player": "William Osula",
       "team": "Newcastle United",
       "position": "Centre-Forward",
@@ -14806,6 +15085,7 @@
       "rank": 29
     },
     {
+      "league": "epl",
       "player": "Harry Wilson",
       "team": "Leeds United",
       "position": "Right Winger",

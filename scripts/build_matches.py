@@ -7,19 +7,12 @@ import re
 import unicodedata
 from pathlib import Path
 
+from build_standings import canonical_team as standings_canonical_team
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 OUT_DIR = ROOT / "data" / "public" / "matches"
 LEAGUES = ("ligue1", "epl", "laliga", "seriea", "bundesliga", "ucl", "uel", "uecl")
-
-CLUB_ALIASES = {
-    "le havre": "havre athletic club",
-    "le havre ac": "havre athletic club",
-    "havre athletic club": "havre athletic club",
-    "hac": "havre athletic club",
-    "real madrid cf": "real madrid",
-    "fc barcelona": "barcelona",
-}
 
 
 def norm_key(value: str | None) -> str:
@@ -33,12 +26,11 @@ def norm_key(value: str | None) -> str:
 
 
 def club_key(name: str | None) -> str:
-    k = norm_key(name)
-    return CLUB_ALIASES.get(k, k)
+    return norm_key(standings_canonical_team(name))
 
 
 def clean_team(name: str | None) -> str:
-    return str(name or "").strip()
+    return standings_canonical_team(name)
 
 
 def to_int(value) -> int | None:

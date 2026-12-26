@@ -1,4484 +1,1028 @@
 [
   {
-    "id": "2026-10-15_atalanta_pafos",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Atalanta",
     "away_team": "Pafos",
     "home_goals": 3,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 1,
-        "team": "Atalanta",
-        "side": "home",
-        "player": "Eljif Elmas",
-        "assist": "Giacomo Raspadori",
-        "type": "goal"
-      },
-      {
-        "minute": 18,
-        "team": "Atalanta",
-        "side": "home",
-        "player": "Giacomo Raspadori",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 44,
-        "team": "Atalanta",
-        "side": "home",
-        "player": "Gianluca Scamacca",
-        "assist": "Charles De Ketelaere",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_brann_l_red_imps",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Brann",
     "away_team": "L. Red Imps",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 59,
-        "team": "L. Red Imps",
-        "side": "away",
-        "player": "Enrique Gómez",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 81,
-        "team": "Brann",
-        "side": "home",
-        "player": "Niklas Castro",
-        "assist": "Jonas Torsvik",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_brighton_kauno_zalgiris",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
-    "home_team": "Brighton",
+    "matchday": 1,
+    "home_team": "Brighton & Hove Albion",
     "away_team": "Kauno Žalgiris",
     "home_goals": 4,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 41,
-        "team": "Brighton",
-        "side": "home",
-        "player": "Georginio Rutter",
-        "assist": "Ibrahim Osman",
-        "type": "goal"
-      },
-      {
-        "minute": 47,
-        "team": "Brighton",
-        "side": "home",
-        "player": "Jack Hinshelwood",
-        "assist": "Georginio Rutter",
-        "type": "goal"
-      },
-      {
-        "minute": 53,
-        "team": "Brighton",
-        "side": "home",
-        "player": "Georginio Rutter",
-        "assist": "Ibrahim Osman",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_cska_sofia_monaco",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "CSKA Sofia",
-    "away_team": "Monaco",
+    "away_team": "AS Monaco",
     "home_goals": 1,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 3,
-        "team": "Monaco",
-        "side": "away",
-        "player": "Paris Brunner",
-        "assist": "Stanis Idumbo",
-        "type": "goal"
-      },
-      {
-        "minute": 43,
-        "team": "Monaco",
-        "side": "away",
-        "player": "Ansu Fati",
-        "assist": "Paris Brunner",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_copenhagen_braga",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Copenhagen",
     "away_team": "Braga",
     "home_goals": 3,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 79,
-        "team": "Copenhagen",
-        "side": "home",
-        "player": "Andreas Cornelius",
-        "assist": "Birger Meling",
-        "type": "goal"
-      },
-      {
-        "minute": 86,
-        "team": "Copenhagen",
-        "side": "home",
-        "player": "Andreas Cornelius",
-        "assist": "Thapelo Maseko",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_egnatia_midtjylland",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Egnatia",
     "away_team": "Midtjylland",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_freiburg_jablonec",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Freiburg",
     "away_team": "Jablonec",
     "home_goals": 3,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 28,
-        "team": "Jablonec",
-        "side": "away",
-        "player": "Antonin Rusek",
-        "assist": "Jiri Sláma",
-        "type": "goal"
-      },
-      {
-        "minute": 53,
-        "team": "Freiburg",
-        "side": "home",
-        "player": "Dusan Pavlovic",
-        "assist": null,
-        "type": "own goal"
-      },
-      {
-        "minute": 65,
-        "team": "Freiburg",
-        "side": "home",
-        "player": "Maximilian Eggestein",
-        "assist": "Lukas Kübler",
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "Jablonec",
-        "side": "away",
-        "player": "Garang Kuol",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_gent_aarhus",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Gent",
     "away_team": "Aarhus",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_hajduk_split_ajax",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Hajduk Split",
     "away_team": "Ajax",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 37,
-        "team": "Hajduk Split",
-        "side": "home",
-        "player": "Abdoulie Sanyang",
-        "assist": "Marin Soticek",
-        "type": "goal"
-      },
-      {
-        "minute": 53,
-        "team": "Ajax",
-        "side": "away",
-        "player": "Davy Klaassen",
-        "assist": "Thilo Kehrer",
-        "type": "goal"
-      },
-      {
-        "minute": 55,
-        "team": "Hajduk Split",
-        "side": "home",
-        "player": "Marin Soticek",
-        "assist": "Michele Sego",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_hearts_nordsj_lland",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Hearts",
     "away_team": "Nordsjælland",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 33,
-        "team": "Hearts",
-        "side": "home",
-        "player": "Oisin McEntee",
-        "assist": "Jamie McCart",
-        "type": "goal"
-      },
-      {
-        "minute": 86,
-        "team": "Nordsjælland",
-        "side": "away",
-        "player": "Nicklas Rojkjaer",
-        "assist": "Juho Lähteenmäki",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_kups_kuopio_trabzonspor",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "KuPS Kuopio",
     "away_team": "Trabzonspor",
     "home_goals": 2,
     "away_goals": 4,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 3,
-        "team": "Trabzonspor",
-        "side": "away",
-        "player": "Paul Onuachu",
-        "assist": "Mohamed Salah",
-        "type": "goal"
-      },
-      {
-        "minute": 44,
-        "team": "Trabzonspor",
-        "side": "away",
-        "player": "Mohamed Salah",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 47,
-        "team": "Trabzonspor",
-        "side": "away",
-        "player": "Franculino Djú",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 54,
-        "team": "KuPS Kuopio",
-        "side": "home",
-        "player": "Petteri Pennanen",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 91,
-        "team": "Trabzonspor",
-        "side": "away",
-        "player": "Franculino Djú",
-        "assist": "Ernest Muçi",
-        "type": "goal"
-      },
-      {
-        "minute": 96,
-        "team": "KuPS Kuopio",
-        "side": "home",
-        "player": "Gustav Engvall",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_lugano_crvena_zvezda",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Lugano",
     "away_team": "Crvena Zvezda",
     "home_goals": 3,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 25,
-        "team": "Lugano",
-        "side": "home",
-        "player": "Albian Ajeti",
-        "assist": "Renato Steffen",
-        "type": "goal"
-      },
-      {
-        "minute": 32,
-        "team": "Crvena Zvezda",
-        "side": "away",
-        "player": "Timi Elsnik",
-        "assist": "Matej Gashtarov",
-        "type": "goal"
-      },
-      {
-        "minute": 67,
-        "team": "Crvena Zvezda",
-        "side": "away",
-        "player": "Rade Krunic",
-        "assist": "Muhammed-Cham Saracevic",
-        "type": "goal"
-      },
-      {
-        "minute": 84,
-        "team": "Lugano",
-        "side": "home",
-        "player": "Dereck Moncada",
-        "assist": "Yanis Cimignani",
-        "type": "goal"
-      },
-      {
-        "minute": 89,
-        "team": "Lugano",
-        "side": "home",
-        "player": "Anto Grgic",
-        "assist": null,
-        "type": "penalty - scored"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_mjallby_inter_escaldes",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Mjällby",
     "away_team": "Inter Escaldes",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 54,
-        "team": "Mjällby",
-        "side": "home",
-        "player": "Jacob Bergstrom",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_panathinaikos_borac",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Panathinaikos",
     "away_team": "Borac",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 10,
-        "team": "Panathinaikos",
-        "side": "home",
-        "player": "Cyriel Dessers",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 70,
-        "team": "Panathinaikos",
-        "side": "home",
-        "player": "Kings Kangwa",
-        "assist": "Santino Andino",
-        "type": "goal"
-      },
-      {
-        "minute": 80,
-        "team": "Borac",
-        "side": "away",
-        "player": "Milos Jojic",
-        "assist": "Luka Juricic",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_riga_kairat_almaty",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Riga",
     "away_team": "Kairat Almaty",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 5,
-        "team": "Kairat Almaty",
-        "side": "away",
-        "player": "Marc Gual",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 12,
-        "team": "Riga",
-        "side": "home",
-        "player": "Salah-Eddine Oulad",
-        "assist": "Maksims Tonisevs",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_sint_truidense_iberia_1999",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Sint-Truidense",
     "away_team": "Iberia 1999",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 11,
-        "team": "Sint-Truidense",
-        "side": "home",
-        "player": "Robert-Jan Vanwesemael",
-        "assist": "Samed Bazdar",
-        "type": "goal"
-      },
-      {
-        "minute": 88,
-        "team": "Sint-Truidense",
-        "side": "home",
-        "player": "Ilias Sebaoui",
-        "assist": "Frédéric Soèllé Soèllé",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_sint_truidense_iberia_tbilisi",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Sint-Truidense",
     "away_team": "Iberia Tbilisi",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_twente_thun",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "Twente",
     "away_team": "Thun",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 65,
-        "team": "Twente",
-        "side": "home",
-        "player": "Ramiz Zerrouki",
-        "assist": "Daouda Weidmann",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-15_u_craiova_getafe",
-    "league": "uecl",
-    "matchday": 1,
     "date": "2026-10-15",
-    "status": "finished",
+    "matchday": 1,
     "home_team": "U. Craiova",
     "away_team": "Getafe",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 59,
-        "team": "U. Craiova",
-        "side": "home",
-        "player": "Assad Al-Hamlawi",
-        "assist": "Alexandru Cicaldau",
-        "type": "goal"
-      },
-      {
-        "minute": 81,
-        "team": "Getafe",
-        "side": "away",
-        "player": "Nemanja Gudelj",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_aarhus_egnatia",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
+    "home_team": "AS Monaco",
+    "away_team": "Freiburg",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-22",
+    "matchday": 2,
     "home_team": "Aarhus",
     "away_team": "Egnatia",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 13,
-        "team": "Egnatia",
-        "side": "away",
-        "player": "Ildi Gruda",
-        "assist": "Daniel Claude Junior Adjessa",
-        "type": "goal"
-      },
-      {
-        "minute": 49,
-        "team": "Aarhus",
-        "side": "home",
-        "player": "James Bogere",
-        "assist": "Sebastian Jorgensen",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_ajax_atalanta",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Ajax",
     "away_team": "Atalanta",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 87,
-        "team": "Ajax",
-        "side": "home",
-        "player": "Tolu Arokodare",
-        "assist": "Youri Baas",
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "Ajax",
-        "side": "home",
-        "player": "Abdellah Ouazane",
-        "assist": "Tolu Arokodare",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_borac_kups_kuopio",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Borac",
     "away_team": "KuPS Kuopio",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 29,
-        "team": "Borac",
-        "side": "home",
-        "player": "Stefan Savic",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 50,
-        "team": "Borac",
-        "side": "home",
-        "player": "Matej Deket",
-        "assist": "Luka Juricic",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_braga_gent",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Braga",
     "away_team": "Gent",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 3,
-        "team": "Braga",
-        "side": "home",
-        "player": "Víctor Gómez",
-        "assist": "Gorby",
-        "type": "goal"
-      },
-      {
-        "minute": 76,
-        "team": "Braga",
-        "side": "home",
-        "player": "Gabri Martínez",
-        "assist": "Víctor Gómez",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_crvena_zvezda_copenhagen",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Crvena Zvezda",
     "away_team": "Copenhagen",
     "home_goals": 2,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 29,
-        "team": "Copenhagen",
-        "side": "away",
-        "player": "Matej Gashtarov",
-        "assist": null,
-        "type": "own goal"
-      },
-      {
-        "minute": 34,
-        "team": "Crvena Zvezda",
-        "side": "home",
-        "player": "Timi Elsnik",
-        "assist": "Vladimir Lucic",
-        "type": "goal"
-      },
-      {
-        "minute": 41,
-        "team": "Crvena Zvezda",
-        "side": "home",
-        "player": "Vasilije Kostov",
-        "assist": "Mihailo Ristic",
-        "type": "goal"
-      },
-      {
-        "minute": 70,
-        "team": "Copenhagen",
-        "side": "away",
-        "player": "Maher Carrizo",
-        "assist": "Ákos Markgráf",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_getafe_lugano",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Getafe",
     "away_team": "Lugano",
     "home_goals": 2,
     "away_goals": 5,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 2,
-        "team": "Getafe",
-        "side": "home",
-        "player": "Ivan Azón",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 3,
-        "team": "Lugano",
-        "side": "away",
-        "player": "Albian Ajeti",
-        "assist": "Daniel Correia",
-        "type": "goal"
-      },
-      {
-        "minute": 7,
-        "team": "Lugano",
-        "side": "away",
-        "player": "Yanis Cimignani",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 26,
-        "team": "Lugano",
-        "side": "away",
-        "player": "Albian Ajeti",
-        "assist": "Dereck Moncada",
-        "type": "goal"
-      },
-      {
-        "minute": 50,
-        "team": "Lugano",
-        "side": "away",
-        "player": "Uran Bislimi",
-        "assist": "Mattia Zanotti",
-        "type": "goal"
-      },
-      {
-        "minute": 74,
-        "team": "Getafe",
-        "side": "home",
-        "player": "Borja Mayoral",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 92,
-        "team": "Lugano",
-        "side": "away",
-        "player": "Kevin Behrens",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_iberia_1999_mjallby_aif",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Iberia 1999",
     "away_team": "Mjällby AIF",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 55,
-        "team": "Iberia 1999",
-        "side": "home",
-        "player": "Jemali-Giorgi Jinjolava",
-        "assist": null,
-        "type": "penalty - scored"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_iberia_tbilisi_mjallby",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Iberia Tbilisi",
     "away_team": "Mjällby",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_inter_escaldes_u_craiova",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Inter Escaldes",
     "away_team": "U. Craiova",
     "home_goals": 1,
     "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 5,
-        "team": "U. Craiova",
-        "side": "away",
-        "player": "Stefan Baiaram",
-        "assist": "Nicusor Bancu",
-        "type": "goal"
-      },
-      {
-        "minute": 77,
-        "team": "Inter Escaldes",
-        "side": "home",
-        "player": "Borja Arellano Monedero",
-        "assist": "Pablo Molina",
-        "type": "goal"
-      },
-      {
-        "minute": 86,
-        "team": "U. Craiova",
-        "side": "away",
-        "player": "Simon Elisor",
-        "assist": "Alexandru Cicaldau",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_jablonec_brighton",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Jablonec",
-    "away_team": "Brighton",
+    "away_team": "Brighton & Hove Albion",
     "home_goals": 0,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_kairat_almaty_panathinaikos",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Kairat Almaty",
     "away_team": "Panathinaikos",
     "home_goals": 1,
     "away_goals": 5,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 6,
-        "team": "Panathinaikos",
-        "side": "away",
-        "player": "Vicente Taborda",
-        "assist": "Georgios Kyriakopoulos",
-        "type": "goal"
-      },
-      {
-        "minute": 24,
-        "team": "Panathinaikos",
-        "side": "away",
-        "player": "Cyriel Dessers",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 47,
-        "team": "Panathinaikos",
-        "side": "away",
-        "player": "Cyriel Dessers",
-        "assist": "Andrews Tetteh",
-        "type": "goal"
-      },
-      {
-        "minute": 75,
-        "team": "Panathinaikos",
-        "side": "away",
-        "player": "Elmin Rastoder",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_kauno_zalgiris_brann",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Kauno Žalgiris",
     "away_team": "Brann",
     "home_goals": 1,
     "away_goals": 4,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 7,
-        "team": "Brann",
-        "side": "away",
-        "player": "Niklas Castro",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 12,
-        "team": "Kauno Žalgiris",
-        "side": "home",
-        "player": "Renan Oliveira",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 40,
-        "team": "Brann",
-        "side": "away",
-        "player": "Noah Holm",
-        "assist": "Eggert Aron Gudmundsson",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_l_red_imps_twente",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "L. Red Imps",
     "away_team": "Twente",
     "home_goals": 1,
     "away_goals": 4,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 19,
-        "team": "Twente",
-        "side": "away",
-        "player": "Thomas van den Belt",
-        "assist": "Wout Weghorst",
-        "type": "goal"
-      },
-      {
-        "minute": 24,
-        "team": "Twente",
-        "side": "away",
-        "player": "Wout Weghorst",
-        "assist": "Thomas van den Belt",
-        "type": "goal"
-      },
-      {
-        "minute": 57,
-        "team": "Twente",
-        "side": "away",
-        "player": "Thomas van den Belt",
-        "assist": "Bart van Rooij",
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "Twente",
-        "side": "away",
-        "player": "Daouda Weidmann",
-        "assist": "Daan Rots",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_midtjylland_sint_truidense",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Midtjylland",
     "away_team": "Sint-Truidense",
     "home_goals": 0,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_monaco_freiburg",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
-    "home_team": "Monaco",
-    "away_team": "Freiburg",
-    "home_goals": 3,
-    "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 47,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Paris Brunner",
-        "assist": "Edan Diop",
-        "type": "goal"
-      },
-      {
-        "minute": 83,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Lamine Camara",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 91,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Ansu Fati",
-        "assist": "Matthis Abline",
-        "type": "goal"
-      }
-    ]
-  },
-  {
-    "id": "2026-10-22_nordsj_lland_cska_sofia",
-    "league": "uecl",
     "matchday": 2,
-    "date": "2026-10-22",
-    "status": "finished",
     "home_team": "Nordsjælland",
     "away_team": "CSKA Sofia",
     "home_goals": 2,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 8,
-        "team": "CSKA Sofia",
-        "side": "away",
-        "player": "Santiago Godoy",
-        "assist": "Stefano Sensi",
-        "type": "goal"
-      },
-      {
-        "minute": 55,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Ibrahim Adel",
-        "assist": "Noah Markmann",
-        "type": "goal"
-      },
-      {
-        "minute": 67,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Ibrahim Adel",
-        "assist": "Alexander Lind",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_pafos_riga",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Pafos",
     "away_team": "Riga",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 67,
-        "team": "Riga",
-        "side": "away",
-        "player": "Caio Martins",
-        "assist": "Salah-Eddine Oulad",
-        "type": "goal"
-      },
-      {
-        "minute": 76,
-        "team": "Pafos",
-        "side": "home",
-        "player": "Gabriel Teixeira",
-        "assist": "Ken Sema",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_thun_hajduk_split",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Thun",
     "away_team": "Hajduk Split",
     "home_goals": 0,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 17,
-        "team": "Hajduk Split",
-        "side": "away",
-        "player": "Dali",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-10-22_trabzonspor_hearts",
-    "league": "uecl",
-    "matchday": 2,
     "date": "2026-10-22",
-    "status": "finished",
+    "matchday": 2,
     "home_team": "Trabzonspor",
     "away_team": "Hearts",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 32,
-        "team": "Trabzonspor",
-        "side": "home",
-        "player": "Mohamed Salah",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 58,
-        "team": "Trabzonspor",
-        "side": "home",
-        "player": "Franculino Djú",
-        "assist": "Mohamed Salah",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_aarhus_braga",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
+    "home_team": "AS Monaco",
+    "away_team": "Nordsjælland",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-05",
+    "matchday": 3,
     "home_team": "Aarhus",
     "away_team": "Braga",
     "home_goals": 0,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_atalanta_kairat_almaty",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Atalanta",
     "away_team": "Kairat Almaty",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 53,
-        "team": "Kairat Almaty",
-        "side": "away",
-        "player": "Marc Gual",
-        "assist": "Edmilson",
-        "type": "goal"
-      },
-      {
-        "minute": 82,
-        "team": "Atalanta",
-        "side": "home",
-        "player": "Nikola Krstovic",
-        "assist": "Relja Obric",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_copenhagen_iberia_tbilisi",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Copenhagen",
     "away_team": "Iberia Tbilisi",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_crvena_zvezda_inter_escaldes",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Crvena Zvezda",
     "away_team": "Inter Escaldes",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 62,
-        "team": "Inter Escaldes",
-        "side": "away",
-        "player": "Borja Arellano Monedero",
-        "assist": "Maurizio Pochettino",
-        "type": "goal"
-      },
-      {
-        "minute": 80,
-        "team": "Crvena Zvezda",
-        "side": "home",
-        "player": "Vladimir Lucic",
-        "assist": "Rade Krunic",
-        "type": "goal"
-      },
-      {
-        "minute": 92,
-        "team": "Crvena Zvezda",
-        "side": "home",
-        "player": "Javier Díaz",
-        "assist": null,
-        "type": "own goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_f_c_k_benhavn_iberia_1999",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "F.C. København",
     "away_team": "Iberia 1999",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 19,
-        "team": "F.C. København",
-        "side": "home",
-        "player": "Mohamed Elyounoussi",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 22,
-        "team": "F.C. København",
-        "side": "home",
-        "player": "Vahid Selimovic",
-        "assist": null,
-        "type": "own goal"
-      },
-      {
-        "minute": 30,
-        "team": "Iberia 1999",
-        "side": "away",
-        "player": "Amiran Dzagania",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_getafe_brighton",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Getafe",
-    "away_team": "Brighton",
+    "away_team": "Brighton & Hove Albion",
     "home_goals": 0,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_kups_kuopio_gent",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "KuPS Kuopio",
     "away_team": "Gent",
     "home_goals": 0,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_l_red_imps_hajduk_split",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "L. Red Imps",
     "away_team": "Hajduk Split",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 89,
-        "team": "L. Red Imps",
-        "side": "home",
-        "player": "Dennis Hadzikadunic",
-        "assist": null,
-        "type": "own goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_lugano_kauno_zalgiris",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Lugano",
     "away_team": "Kauno Žalgiris",
     "home_goals": 3,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 11,
-        "team": "Lugano",
-        "side": "home",
-        "player": "Yanis Cimignani",
-        "assist": "Daniel Correia",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_midtjylland_ajax",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Midtjylland",
     "away_team": "Ajax",
     "home_goals": 1,
     "away_goals": 6,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 28,
-        "team": "Midtjylland",
-        "side": "home",
-        "player": "Friday Etim",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 52,
-        "team": "Ajax",
-        "side": "away",
-        "player": "Tolu Arokodare",
-        "assist": "Abdellah Ouazane",
-        "type": "goal"
-      },
-      {
-        "minute": 59,
-        "team": "Ajax",
-        "side": "away",
-        "player": "Owen Wijndal",
-        "assist": "Tolu Arokodare",
-        "type": "goal"
-      },
-      {
-        "minute": 74,
-        "team": "Ajax",
-        "side": "away",
-        "player": "Oscar Gloukh",
-        "assist": "Rayane Bounida",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_mjallby_borac",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Mjällby",
     "away_team": "Borac",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 54,
-        "team": "Mjällby",
-        "side": "home",
-        "player": "Jacob Bergstrom",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 88,
-        "team": "Mjällby",
-        "side": "home",
-        "player": "Mads Enggård",
-        "assist": "Áki Debes Samuelsen",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_monaco_nordsj_lland",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
-    "home_team": "Monaco",
-    "away_team": "Nordsjælland",
-    "home_goals": 2,
-    "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 33,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Mathys Detourbet",
-        "assist": "Takumi Minamino",
-        "type": "goal"
-      },
-      {
-        "minute": 91,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Matthis Abline",
-        "assist": "Mathys Detourbet",
-        "type": "goal"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-05_panathinaikos_cska_sofia",
-    "league": "uecl",
     "matchday": 3,
-    "date": "2026-11-05",
-    "status": "finished",
     "home_team": "Panathinaikos",
     "away_team": "CSKA Sofia",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 41,
-        "team": "Panathinaikos",
-        "side": "home",
-        "player": "Davide Calabria",
-        "assist": "Vicente Taborda",
-        "type": "goal"
-      },
-      {
-        "minute": 44,
-        "team": "CSKA Sofia",
-        "side": "away",
-        "player": "Dinis Almeida",
-        "assist": "Stefano Sensi",
-        "type": "goal"
-      },
-      {
-        "minute": 68,
-        "team": "Panathinaikos",
-        "side": "home",
-        "player": "Vicente Taborda",
-        "assist": "Andrews Tetteh",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_riga_jablonec",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Riga",
     "away_team": "Jablonec",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 34,
-        "team": "Riga",
-        "side": "home",
-        "player": "Reginaldo Ramires",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 49,
-        "team": "Jablonec",
-        "side": "away",
-        "player": "Sebastian Nebyla",
-        "assist": "Dominik Holly",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_sint_truidense_brann",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Sint-Truidense",
     "away_team": "Brann",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 48,
-        "team": "Sint-Truidense",
-        "side": "home",
-        "player": "Nelson Ishiwatari",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_thun_hearts",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Thun",
     "away_team": "Hearts",
     "home_goals": 3,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 22,
-        "team": "Thun",
-        "side": "home",
-        "player": "Jamie McCart",
-        "assist": null,
-        "type": "own goal"
-      },
-      {
-        "minute": 34,
-        "team": "Thun",
-        "side": "home",
-        "player": "Brighton Labeau",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 56,
-        "team": "Thun",
-        "side": "home",
-        "player": "Furkan Dursun",
-        "assist": "Nils Reichmuth",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_trabzonspor_freiburg",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Trabzonspor",
     "away_team": "Freiburg",
     "home_goals": 0,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 14,
-        "team": "Freiburg",
-        "side": "away",
-        "player": "Lukas Kübler",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_twente_pafos",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "Twente",
     "away_team": "Pafos",
     "home_goals": 3,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 39,
-        "team": "Pafos",
-        "side": "away",
-        "player": "Lelê",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 76,
-        "team": "Twente",
-        "side": "home",
-        "player": "Sondre Ørjasaeter",
-        "assist": "Younes Taha",
-        "type": "goal"
-      },
-      {
-        "minute": 82,
-        "team": "Twente",
-        "side": "home",
-        "player": "Daouda Weidmann",
-        "assist": "Thomas van den Belt",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-05_u_craiova_egnatia",
-    "league": "uecl",
-    "matchday": 3,
     "date": "2026-11-05",
-    "status": "finished",
+    "matchday": 3,
     "home_team": "U. Craiova",
     "away_team": "Egnatia",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 24,
-        "team": "U. Craiova",
-        "side": "home",
-        "player": "Alexandru Cicaldau",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 32,
-        "team": "U. Craiova",
-        "side": "home",
-        "player": "Nicusor Bancu",
-        "assist": "Carlos Mora",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_ajax_thun",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Ajax",
     "away_team": "Thun",
     "home_goals": 4,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 6,
-        "team": "Ajax",
-        "side": "home",
-        "player": "Rayane Bounida",
-        "assist": "Oliver Edvardsen",
-        "type": "goal"
-      },
-      {
-        "minute": 41,
-        "team": "Ajax",
-        "side": "home",
-        "player": "Marcos Leonardo",
-        "assist": "Abdellah Ouazane",
-        "type": "goal"
-      },
-      {
-        "minute": 89,
-        "team": "Ajax",
-        "side": "home",
-        "player": "Steven Berghuis",
-        "assist": "Marcos Leonardo",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_borac_atalanta",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Borac",
     "away_team": "Atalanta",
     "home_goals": 2,
     "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 22,
-        "team": "Borac",
-        "side": "home",
-        "player": "Luka Juricic",
-        "assist": "Omar Sijaric",
-        "type": "goal"
-      },
-      {
-        "minute": 29,
-        "team": "Borac",
-        "side": "home",
-        "player": "Matej Deket",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 90,
-        "team": "Atalanta",
-        "side": "away",
-        "player": "Sead Kolasinac",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "Atalanta",
-        "side": "away",
-        "player": "Davide Zappacosta",
-        "assist": "Eljif Elmas",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_braga_kups_kuopio",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Braga",
     "away_team": "KuPS Kuopio",
     "home_goals": 4,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 18,
-        "team": "Braga",
-        "side": "home",
-        "player": "Pau Víctor",
-        "assist": "Gabri Martínez",
-        "type": "goal"
-      },
-      {
-        "minute": 31,
-        "team": "Braga",
-        "side": "home",
-        "player": "Fran Navarro",
-        "assist": "Pau Víctor",
-        "type": "goal"
-      },
-      {
-        "minute": 71,
-        "team": "Braga",
-        "side": "home",
-        "player": "Mario Dorgeles",
-        "assist": "Pau Víctor",
-        "type": "goal"
-      },
-      {
-        "minute": 82,
-        "team": "Braga",
-        "side": "home",
-        "player": "Jovan Milosevic",
-        "assist": "Pau Víctor",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_brann_aarhus",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Brann",
     "away_team": "Aarhus",
     "home_goals": 1,
     "away_goals": 4,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 25,
-        "team": "Aarhus",
-        "side": "away",
-        "player": "Tobias Bech",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 51,
-        "team": "Brann",
-        "side": "home",
-        "player": "Niklas Castro",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 56,
-        "team": "Aarhus",
-        "side": "away",
-        "player": "Stefen Tchamche",
-        "assist": "Callum McCowatt",
-        "type": "goal"
-      },
-      {
-        "minute": 60,
-        "team": "Aarhus",
-        "side": "away",
-        "player": "Magnus Knudsen",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_brighton_u_craiova",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
-    "home_team": "Brighton",
+    "matchday": 4,
+    "home_team": "Brighton & Hove Albion",
     "away_team": "U. Craiova",
     "home_goals": 4,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 3,
-        "team": "Brighton",
-        "side": "home",
-        "player": "Ibrahim Osman",
-        "assist": "Jack Hinshelwood",
-        "type": "goal"
-      },
-      {
-        "minute": 33,
-        "team": "Brighton",
-        "side": "home",
-        "player": "Maxim De Cuyper",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 61,
-        "team": "Brighton",
-        "side": "home",
-        "player": "Charalambos Kostoulas",
-        "assist": "Ibrahim Osman",
-        "type": "goal"
-      },
-      {
-        "minute": 63,
-        "team": "Brighton",
-        "side": "home",
-        "player": "Ibrahim Osman",
-        "assist": "Ferdi Kadioglu",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_cska_sofia_trabzonspor",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "CSKA Sofia",
     "away_team": "Trabzonspor",
     "home_goals": 1,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 32,
-        "team": "CSKA Sofia",
-        "side": "home",
-        "player": "Sidny Lopes Cabral",
-        "assist": null,
-        "type": "own goal"
-      },
-      {
-        "minute": 69,
-        "team": "Trabzonspor",
-        "side": "away",
-        "player": "Mohamed Salah",
-        "assist": "Batista Mendy",
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "Trabzonspor",
-        "side": "away",
-        "player": "Noah Saviolo",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_egnatia_l_red_imps",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Egnatia",
     "away_team": "L. Red Imps",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 47,
-        "team": "Egnatia",
-        "side": "home",
-        "player": "Alessandro Albanese",
-        "assist": "Fernando Medeiros",
-        "type": "goal"
-      },
-      {
-        "minute": 79,
-        "team": "L. Red Imps",
-        "side": "away",
-        "player": "Yussef Flalhi Idrissi",
-        "assist": "Manu Toledano",
-        "type": "goal"
-      },
-      {
-        "minute": 81,
-        "team": "Egnatia",
-        "side": "home",
-        "player": "Fernando Medeiros",
-        "assist": "Numan Ajetovikj",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_freiburg_twente",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Freiburg",
     "away_team": "Twente",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 11,
-        "team": "Freiburg",
-        "side": "home",
-        "player": "Cyriaque Irié",
-        "assist": "Yuito Suzuki",
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "Freiburg",
-        "side": "home",
-        "player": "Niklas Beste",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_gent_crvena_zvezda",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Gent",
     "away_team": "Crvena Zvezda",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 26,
-        "team": "Gent",
-        "side": "home",
-        "player": "Tiago Araújo",
-        "assist": "Matties Volckaert",
-        "type": "goal"
-      },
-      {
-        "minute": 85,
-        "team": "Crvena Zvezda",
-        "side": "away",
-        "player": "Matej Gashtarov",
-        "assist": "Tomás Händel",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_hajduk_split_sint_truidense",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Hajduk Split",
     "away_team": "Sint-Truidense",
     "home_goals": 0,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 46,
-        "team": "Sint-Truidense",
-        "side": "away",
-        "player": "Samed Bazdar",
-        "assist": "Nelson Ishiwatari",
-        "type": "goal"
-      },
-      {
-        "minute": 51,
-        "team": "Sint-Truidense",
-        "side": "away",
-        "player": "Shion Shinkawa",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_hearts_monaco",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Hearts",
-    "away_team": "Monaco",
+    "away_team": "AS Monaco",
     "home_goals": 2,
     "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 15,
-        "team": "Hearts",
-        "side": "home",
-        "player": "Jordi Altena",
-        "assist": "Sabah Kerjota",
-        "type": "goal"
-      },
-      {
-        "minute": 25,
-        "team": "Monaco",
-        "side": "away",
-        "player": "Folarin Balogun",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 41,
-        "team": "Monaco",
-        "side": "away",
-        "player": "Edan Diop",
-        "assist": "Folarin Balogun",
-        "type": "goal"
-      },
-      {
-        "minute": 44,
-        "team": "Hearts",
-        "side": "home",
-        "player": "Sabah Kerjota",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 94,
-        "team": "Monaco",
-        "side": "away",
-        "player": "Folarin Balogun",
-        "assist": "Mamadou Coulibaly",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_iberia_1999_getafe",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Iberia 1999",
     "away_team": "Getafe",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 25,
-        "team": "Iberia 1999",
-        "side": "home",
-        "player": "Giorgi Kobuladze",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_iberia_tbilisi_getafe",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Iberia Tbilisi",
     "away_team": "Getafe",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_inter_escaldes_copenhagen",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Inter Escaldes",
     "away_team": "Copenhagen",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 19,
-        "team": "Inter Escaldes",
-        "side": "home",
-        "player": "David López",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 59,
-        "team": "Inter Escaldes",
-        "side": "home",
-        "player": "Faysal Choaib",
-        "assist": null,
-        "type": "penalty - scored"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_jablonec_lugano",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Jablonec",
     "away_team": "Lugano",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 70,
-        "team": "Jablonec",
-        "side": "home",
-        "player": "Martin Cedidla",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 85,
-        "team": "Jablonec",
-        "side": "home",
-        "player": "Lamin Jawo",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_kairat_almaty_mjallby",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Kairat Almaty",
     "away_team": "Mjällby",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 14,
-        "team": "Kairat Almaty",
-        "side": "home",
-        "player": "Erkin Tapalov",
-        "assist": "Marc Gual",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_kauno_zalgiris_riga",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Kauno Žalgiris",
     "away_team": "Riga",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 56,
-        "team": "Kauno Žalgiris",
-        "side": "home",
-        "player": "Anthony Kalik",
-        "assist": "Leon Krekovic",
-        "type": "goal"
-      },
-      {
-        "minute": 61,
-        "team": "Kauno Žalgiris",
-        "side": "home",
-        "player": "Gabriel Debeljuh",
-        "assist": null,
-        "type": "penalty - scored"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_nordsj_lland_panathinaikos",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Nordsjælland",
     "away_team": "Panathinaikos",
     "home_goals": 3,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 45,
-        "team": "Panathinaikos",
-        "side": "away",
-        "player": "Adriano Jagusic",
-        "assist": "Elmin Rastoder",
-        "type": "goal"
-      },
-      {
-        "minute": 55,
-        "team": "Panathinaikos",
-        "side": "away",
-        "player": "Elmin Rastoder",
-        "assist": "Adriano Jagusic",
-        "type": "goal"
-      },
-      {
-        "minute": 61,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Alexander Lind",
-        "assist": "Ibrahim Adel",
-        "type": "goal"
-      },
-      {
-        "minute": 78,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Victor Kristiansen",
-        "assist": null,
-        "type": "own goal"
-      },
-      {
-        "minute": 80,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Alexander Lind",
-        "assist": "Hjalte Boe Rasmussen",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-11-26_pafos_midtjylland",
-    "league": "uecl",
-    "matchday": 4,
     "date": "2026-11-26",
-    "status": "finished",
+    "matchday": 4,
     "home_team": "Pafos",
     "away_team": "Midtjylland",
     "home_goals": 0,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 43,
-        "team": "Midtjylland",
-        "side": "away",
-        "player": "Mileta Rajovic",
-        "assist": "Abdou Ndiaye",
-        "type": "goal"
-      },
-      {
-        "minute": 82,
-        "team": "Midtjylland",
-        "side": "away",
-        "player": "Mikel Gogorza",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_aarhus_twente",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Aarhus",
     "away_team": "Twente",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 71,
-        "team": "Aarhus",
-        "side": "home",
-        "player": "Frederik Emmery",
-        "assist": "Magnus Knudsen",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_brann_braga",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Brann",
     "away_team": "Braga",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 73,
-        "team": "Brann",
-        "side": "home",
-        "player": "Ulrick Mathisen",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_brighton_monaco",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
-    "home_team": "Brighton",
-    "away_team": "Monaco",
+    "matchday": 5,
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "AS Monaco",
     "home_goals": 2,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 6,
-        "team": "Brighton",
-        "side": "home",
-        "player": "Ibrahim Osman",
-        "assist": "Georginio Rutter",
-        "type": "goal"
-      },
-      {
-        "minute": 73,
-        "team": "Monaco",
-        "side": "away",
-        "player": "Edan Diop",
-        "assist": "Vanderson",
-        "type": "goal"
-      },
-      {
-        "minute": 75,
-        "team": "Monaco",
-        "side": "away",
-        "player": "Edan Diop",
-        "assist": "Denis Zakaria",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_copenhagen_lugano",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Copenhagen",
     "away_team": "Lugano",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 5,
-        "team": "Lugano",
-        "side": "away",
-        "player": "Dereck Moncada",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 10,
-        "team": "Copenhagen",
-        "side": "home",
-        "player": "Andreas Cornelius",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_egnatia_kauno_zalgiris",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Egnatia",
     "away_team": "Kauno Žalgiris",
     "home_goals": 3,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 59,
-        "team": "Egnatia",
-        "side": "home",
-        "player": "Motiejus Burba",
-        "assist": null,
-        "type": "own goal"
-      },
-      {
-        "minute": 94,
-        "team": "Egnatia",
-        "side": "home",
-        "player": "Geralb Smajli",
-        "assist": "Karim Loukili",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_freiburg_panathinaikos",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Freiburg",
     "away_team": "Panathinaikos",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 32,
-        "team": "Panathinaikos",
-        "side": "away",
-        "player": "Elmin Rastoder",
-        "assist": "Adriano Jagusic",
-        "type": "goal"
-      },
-      {
-        "minute": 49,
-        "team": "Freiburg",
-        "side": "home",
-        "player": "Matthias Ginter",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 53,
-        "team": "Freiburg",
-        "side": "home",
-        "player": "Igor Matanovic",
-        "assist": "Yannick Engelhardt",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_getafe_inter_escaldes",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Getafe",
     "away_team": "Inter Escaldes",
     "home_goals": 4,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 22,
-        "team": "Inter Escaldes",
-        "side": "away",
-        "player": "Faysal Choaib",
-        "assist": "Pablo Molina",
-        "type": "goal"
-      },
-      {
-        "minute": 54,
-        "team": "Getafe",
-        "side": "home",
-        "player": "Ramón Terrats",
-        "assist": "Andrés García",
-        "type": "goal"
-      },
-      {
-        "minute": 63,
-        "team": "Getafe",
-        "side": "home",
-        "player": "Enes Ünal",
-        "assist": "Ivan Azón",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_hajduk_split_nordsj_lland",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Hajduk Split",
     "away_team": "Nordsjælland",
     "home_goals": 0,
     "away_goals": 4,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 34,
-        "team": "Nordsjælland",
-        "side": "away",
-        "player": "Mark Brink Christensen",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 49,
-        "team": "Nordsjælland",
-        "side": "away",
-        "player": "Ibrahim Adel",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 68,
-        "team": "Nordsjælland",
-        "side": "away",
-        "player": "Hjalte Boe Rasmussen",
-        "assist": "Ibrahim Adel",
-        "type": "goal"
-      },
-      {
-        "minute": 75,
-        "team": "Nordsjælland",
-        "side": "away",
-        "player": "Runar Norheim",
-        "assist": "Ibrahim Adel",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_hearts_borac",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Hearts",
     "away_team": "Borac",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 93,
-        "team": "Hearts",
-        "side": "home",
-        "player": "Joshua McPake",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_iberia_1999_red_star_belgrade",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Iberia 1999",
     "away_team": "Red Star Belgrade",
     "home_goals": 0,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 60,
-        "team": "Red Star Belgrade",
-        "side": "away",
-        "player": "Mohammad Abu Fani",
-        "assist": "Vladimir Lucic",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_iberia_tbilisi_crvena_zvezda",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Iberia Tbilisi",
     "away_team": "Crvena Zvezda",
     "home_goals": 0,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_kairat_almaty_u_craiova",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Kairat Almaty",
     "away_team": "U. Craiova",
     "home_goals": 0,
     "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 6,
-        "team": "U. Craiova",
-        "side": "away",
-        "player": "Stefan Baiaram",
-        "assist": "Carlos Mora",
-        "type": "goal"
-      },
-      {
-        "minute": 78,
-        "team": "U. Craiova",
-        "side": "away",
-        "player": "Carlos Mora",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_kups_kuopio_cska_sofia",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "KuPS Kuopio",
     "away_team": "CSKA Sofia",
     "home_goals": 0,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 15,
-        "team": "CSKA Sofia",
-        "side": "away",
-        "player": "Santiago Godoy",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_l_red_imps_midtjylland",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "L. Red Imps",
     "away_team": "Midtjylland",
     "home_goals": 0,
     "away_goals": 4,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 17,
-        "team": "Midtjylland",
-        "side": "away",
-        "player": "Friday Etim",
-        "assist": "Mikel Gogorza",
-        "type": "goal"
-      },
-      {
-        "minute": 60,
-        "team": "Midtjylland",
-        "side": "away",
-        "player": "Mileta Rajovic",
-        "assist": "Sofus Johannesen",
-        "type": "goal"
-      },
-      {
-        "minute": 80,
-        "team": "Midtjylland",
-        "side": "away",
-        "player": "Rasmus Kristensen",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 89,
-        "team": "Midtjylland",
-        "side": "away",
-        "player": "Stanley Iheanacho",
-        "assist": "Mileta Rajovic",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_mjallby_pafos",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Mjällby",
     "away_team": "Pafos",
     "home_goals": 0,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 21,
-        "team": "Pafos",
-        "side": "away",
-        "player": "Anderson Silva",
-        "assist": "Lelê",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_riga_atalanta",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Riga",
     "away_team": "Atalanta",
     "home_goals": 1,
     "away_goals": 6,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 14,
-        "team": "Atalanta",
-        "side": "away",
-        "player": "Éderson",
-        "assist": "Gianluca Scamacca",
-        "type": "goal"
-      },
-      {
-        "minute": 38,
-        "team": "Atalanta",
-        "side": "away",
-        "player": "Jon Rowe",
-        "assist": "Davide Zappacosta",
-        "type": "goal"
-      },
-      {
-        "minute": 53,
-        "team": "Atalanta",
-        "side": "away",
-        "player": "Charles De Ketelaere",
-        "assist": "Gianluca Gaetano",
-        "type": "goal"
-      },
-      {
-        "minute": 64,
-        "team": "Atalanta",
-        "side": "away",
-        "player": "Jon Rowe",
-        "assist": "Charles De Ketelaere",
-        "type": "goal"
-      },
-      {
-        "minute": 75,
-        "team": "Atalanta",
-        "side": "away",
-        "player": "Lazar Samardzic",
-        "assist": "Charles De Ketelaere",
-        "type": "goal"
-      },
-      {
-        "minute": 88,
-        "team": "Riga",
-        "side": "home",
-        "player": "Raivis Andris Jurkovskis",
-        "assist": "Reginaldo Ramires",
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "Atalanta",
-        "side": "away",
-        "player": "Éderson",
-        "assist": null,
-        "type": "penalty - scored"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_sint_truidense_ajax",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Sint-Truidense",
     "away_team": "Ajax",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 52,
-        "team": "Sint-Truidense",
-        "side": "home",
-        "player": "Samed Bazdar",
-        "assist": "Ilias Sebaoui",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_thun_gent",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Thun",
     "away_team": "Gent",
     "home_goals": 2,
     "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 21,
-        "team": "Thun",
-        "side": "home",
-        "player": "Nils Reichmuth",
-        "assist": "Brighton Labeau",
-        "type": "goal"
-      },
-      {
-        "minute": 34,
-        "team": "Gent",
-        "side": "away",
-        "player": "Ibrahima Cisse",
-        "assist": "Matisse Samoise",
-        "type": "goal"
-      },
-      {
-        "minute": 36,
-        "team": "Gent",
-        "side": "away",
-        "player": "Tiago Araújo",
-        "assist": "Hyllarion Goore",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-10_trabzonspor_jablonec",
-    "league": "uecl",
-    "matchday": 5,
     "date": "2026-12-10",
-    "status": "finished",
+    "matchday": 5,
     "home_team": "Trabzonspor",
     "away_team": "Jablonec",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 91,
-        "team": "Trabzonspor",
-        "side": "home",
-        "player": "Fabinho",
-        "assist": null,
-        "type": "penalty - scored"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_ajax_getafe",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
+    "home_team": "AS Monaco",
+    "away_team": "L. Red Imps",
+    "home_goals": 6,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-17",
+    "matchday": 6,
     "home_team": "Ajax",
     "away_team": "Getafe",
     "home_goals": 1,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 21,
-        "team": "Ajax",
-        "side": "home",
-        "player": "Aaron Bouwman",
-        "assist": "Sofyan Amrabat",
-        "type": "goal"
-      },
-      {
-        "minute": 83,
-        "team": "Getafe",
-        "side": "away",
-        "player": "Alberto Risco",
-        "assist": "Andrés García",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_atalanta_mjallby",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Atalanta",
     "away_team": "Mjällby",
     "home_goals": 4,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 7,
-        "team": "Atalanta",
-        "side": "home",
-        "player": "Gianluca Scamacca",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 24,
-        "team": "Atalanta",
-        "side": "home",
-        "player": "Lazar Samardzic",
-        "assist": "Éderson",
-        "type": "goal"
-      },
-      {
-        "minute": 43,
-        "team": "Atalanta",
-        "side": "home",
-        "player": "Éderson",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 87,
-        "team": "Atalanta",
-        "side": "home",
-        "player": "Gianluca Scamacca",
-        "assist": "Mario Pasalic",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_borac_riga",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Borac",
     "away_team": "Riga",
     "home_goals": 0,
     "away_goals": 6,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 5,
-        "team": "Riga",
-        "side": "away",
-        "player": "Orlando Galo",
-        "assist": "Meissa Diop",
-        "type": "goal"
-      },
-      {
-        "minute": 49,
-        "team": "Riga",
-        "side": "away",
-        "player": "Muhammed Badamosi",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 53,
-        "team": "Riga",
-        "side": "away",
-        "player": "Caio Martins",
-        "assist": "Iago Siqueira",
-        "type": "goal"
-      },
-      {
-        "minute": 60,
-        "team": "Riga",
-        "side": "away",
-        "player": "Samuel Pedro",
-        "assist": "Muhammed Badamosi",
-        "type": "goal"
-      },
-      {
-        "minute": 71,
-        "team": "Riga",
-        "side": "away",
-        "player": "Meissa Diop",
-        "assist": "Ahmed Ankrah",
-        "type": "goal"
-      },
-      {
-        "minute": 81,
-        "team": "Riga",
-        "side": "away",
-        "player": "Ahmed Ankrah",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_braga_egnatia",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Braga",
     "away_team": "Egnatia",
     "home_goals": 4,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 9,
-        "team": "Braga",
-        "side": "home",
-        "player": "Pau Víctor",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 32,
-        "team": "Braga",
-        "side": "home",
-        "player": "Diogo Travassos",
-        "assist": "Ricardo Horta",
-        "type": "goal"
-      },
-      {
-        "minute": 35,
-        "team": "Egnatia",
-        "side": "away",
-        "player": "Daniel Claude Junior Adjessa",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 41,
-        "team": "Egnatia",
-        "side": "away",
-        "player": "Ildi Gruda",
-        "assist": "Guillem Jaime",
-        "type": "goal"
-      },
-      {
-        "minute": 54,
-        "team": "Braga",
-        "side": "home",
-        "player": "Gabriel Silva",
-        "assist": "Víctor Gómez",
-        "type": "goal"
-      },
-      {
-        "minute": 68,
-        "team": "Braga",
-        "side": "home",
-        "player": "Ricardo Horta",
-        "assist": "Víctor Gómez",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_cska_sofia_thun",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "CSKA Sofia",
     "away_team": "Thun",
     "home_goals": 4,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 54,
-        "team": "CSKA Sofia",
-        "side": "home",
-        "player": "Ioannis Pittas",
-        "assist": "Stefano Sensi",
-        "type": "goal"
-      },
-      {
-        "minute": 62,
-        "team": "CSKA Sofia",
-        "side": "home",
-        "player": "Tamimou Ouorou",
-        "assist": "Max Ebong",
-        "type": "goal"
-      },
-      {
-        "minute": 76,
-        "team": "Thun",
-        "side": "away",
-        "player": "Dorian Derbaci",
-        "assist": "Tom Strannegard",
-        "type": "goal"
-      },
-      {
-        "minute": 86,
-        "team": "CSKA Sofia",
-        "side": "home",
-        "player": "Joël Zwarts",
-        "assist": "Tamimou Ouorou",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_crvena_zvezda_trabzonspor",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Crvena Zvezda",
     "away_team": "Trabzonspor",
     "home_goals": 2,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 43,
-        "team": "Trabzonspor",
-        "side": "away",
-        "player": "Tim Jabol-Folcarelli",
-        "assist": "Melih Kabasakal",
-        "type": "goal"
-      },
-      {
-        "minute": 64,
-        "team": "Crvena Zvezda",
-        "side": "home",
-        "player": "Bamba Dieng",
-        "assist": "Vladimir Lucic",
-        "type": "goal"
-      },
-      {
-        "minute": 85,
-        "team": "Crvena Zvezda",
-        "side": "home",
-        "player": "Tomás Händel",
-        "assist": "Rade Krunic",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_gent_brann",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Gent",
     "away_team": "Brann",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 13,
-        "team": "Gent",
-        "side": "home",
-        "player": "Momodou Sonko",
-        "assist": "Ibrahima Cisse",
-        "type": "goal"
-      },
-      {
-        "minute": 48,
-        "team": "Gent",
-        "side": "home",
-        "player": "Ibrahima Cisse",
-        "assist": "Momodou Sonko",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_inter_escaldes_aarhus",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Inter Escaldes",
     "away_team": "Aarhus",
     "home_goals": 0,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_jablonec_iberia_1999",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Jablonec",
     "away_team": "Iberia 1999",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 81,
-        "team": "Jablonec",
-        "side": "home",
-        "player": "Richard Sedlacek",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_jablonec_iberia_tbilisi",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Jablonec",
     "away_team": "Iberia Tbilisi",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_kauno_zalgiris_freiburg",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Kauno Žalgiris",
     "away_team": "Freiburg",
     "home_goals": 0,
     "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 50,
-        "team": "Freiburg",
-        "side": "away",
-        "player": "Vincenzo Grifo",
-        "assist": "Matthias Ginter",
-        "type": "goal"
-      },
-      {
-        "minute": 93,
-        "team": "Freiburg",
-        "side": "away",
-        "player": "Max Rosenfelder",
-        "assist": "Rihito Yamamoto",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_lugano_sint_truidense",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Lugano",
     "away_team": "Sint-Truidense",
     "home_goals": 2,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 23,
-        "team": "Lugano",
-        "side": "home",
-        "player": "Antonios Papadopoulos",
-        "assist": "Joel Bichsel",
-        "type": "goal"
-      },
-      {
-        "minute": 28,
-        "team": "Lugano",
-        "side": "home",
-        "player": "Leo Brian Kokubo",
-        "assist": null,
-        "type": "own goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_midtjylland_hajduk_split",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Midtjylland",
     "away_team": "Hajduk Split",
     "home_goals": 0,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_monaco_l_red_imps",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
-    "home_team": "Monaco",
-    "away_team": "L. Red Imps",
-    "home_goals": 6,
-    "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 10,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Edan Diop",
-        "assist": "Lamine Camara",
-        "type": "goal"
-      },
-      {
-        "minute": 27,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Folarin Balogun",
-        "assist": "Jordan Teze",
-        "type": "goal"
-      },
-      {
-        "minute": 35,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Matthis Abline",
-        "assist": "Ilies Belmokhtar",
-        "type": "goal"
-      },
-      {
-        "minute": 41,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Mathys Detourbet",
-        "assist": "Matthis Abline",
-        "type": "goal"
-      },
-      {
-        "minute": 47,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Jordan Teze",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 86,
-        "team": "Monaco",
-        "side": "home",
-        "player": "Stanis Idumbo",
-        "assist": "Safouane Benzahra",
-        "type": "goal"
-      }
-    ]
-  },
-  {
-    "id": "2026-12-17_nordsj_lland_kups_kuopio",
-    "league": "uecl",
     "matchday": 6,
-    "date": "2026-12-17",
-    "status": "finished",
     "home_team": "Nordsjælland",
     "away_team": "KuPS Kuopio",
     "home_goals": 5,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 37,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Ibrahim Adel",
-        "assist": "Juho Lähteenmäki",
-        "type": "goal"
-      },
-      {
-        "minute": 44,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Ibrahim Adel",
-        "assist": "Hjalte Boe Rasmussen",
-        "type": "goal"
-      },
-      {
-        "minute": 55,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Prince Amoako",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 72,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Hjalte Boe Rasmussen",
-        "assist": null,
-        "type": "goal"
-      },
-      {
-        "minute": 76,
-        "team": "Nordsjælland",
-        "side": "home",
-        "player": "Ibrahim Adel",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 92,
-        "team": "KuPS Kuopio",
-        "side": "away",
-        "player": "Joslyn Luyeye-Lutumba",
-        "assist": null,
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_pafos_hearts",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Pafos",
     "away_team": "Hearts",
     "home_goals": 0,
     "away_goals": 2,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 7,
-        "team": "Hearts",
-        "side": "away",
-        "player": "Cláudio Braga",
-        "assist": null,
-        "type": "penalty - scored"
-      },
-      {
-        "minute": 86,
-        "team": "Hearts",
-        "side": "away",
-        "player": "Rogers Mato",
-        "assist": "Oisin McEntee",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_panathinaikos_brighton",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Panathinaikos",
-    "away_team": "Brighton",
+    "away_team": "Brighton & Hove Albion",
     "home_goals": 1,
     "away_goals": 1,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 32,
-        "team": "Brighton",
-        "side": "away",
-        "player": "Charalambos Kostoulas",
-        "assist": "Pascal Gross",
-        "type": "goal"
-      },
-      {
-        "minute": 62,
-        "team": "Panathinaikos",
-        "side": "home",
-        "player": "Facundo Pellistri",
-        "assist": "Andrews Tetteh",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_twente_kairat_almaty",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "Twente",
     "away_team": "Kairat Almaty",
     "home_goals": 1,
     "away_goals": 0,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": []
+    "status": "finished"
   },
   {
-    "id": "2026-12-17_u_craiova_copenhagen",
-    "league": "uecl",
-    "matchday": 6,
     "date": "2026-12-17",
-    "status": "finished",
+    "matchday": 6,
     "home_team": "U. Craiova",
     "away_team": "Copenhagen",
     "home_goals": 0,
     "away_goals": 3,
-    "home_yellow": null,
-    "away_yellow": null,
-    "home_red": null,
-    "away_red": null,
-    "home_shots": null,
-    "away_shots": null,
-    "home_sot": null,
-    "away_sot": null,
-    "goals_events": [
-      {
-        "minute": 50,
-        "team": "Copenhagen",
-        "side": "away",
-        "player": "Robert",
-        "assist": "William Clem",
-        "type": "goal"
-      },
-      {
-        "minute": 71,
-        "team": "Copenhagen",
-        "side": "away",
-        "player": "Mohamed Elyounoussi",
-        "assist": "Felix Beijmo",
-        "type": "goal"
-      }
-    ]
+    "status": "finished"
   }
 ]

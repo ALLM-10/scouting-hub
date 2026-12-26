@@ -1,6 +1,7 @@
 {
   "top_scorers": [
     {
+      "league": "seriea",
       "player": "Donyell Malen",
       "team": "Roma",
       "position": "Centre-Forward",
@@ -54,6 +55,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Gustavo Varela",
       "team": "Monza",
       "position": "Centre-Forward",
@@ -107,6 +109,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Nikola Krstović",
       "team": "Atalanta",
       "position": "Centre-Forward",
@@ -119,7 +122,7 @@
       "nationality": "Montenegro",
       "shirt_number": "90",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-04-05",
       "second_nationality": "Serbia",
       "joined_club": "2025-08-20",
@@ -160,6 +163,7 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Marcus Thuram",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -213,6 +217,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Antonio Raimondo",
       "team": "Frosinone",
       "position": "Centre-Forward",
@@ -225,7 +230,7 @@
       "nationality": "Italy",
       "shirt_number": "9",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-03-18",
       "second_nationality": "",
       "joined_club": "2025-07-17",
@@ -266,6 +271,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Pio Esposito",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -319,6 +325,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Lautaro Martínez",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -372,8 +379,9 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Christian Pulisic",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -425,6 +433,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Tijjani Noslin",
       "team": "Lazio",
       "position": "Left Winger",
@@ -478,6 +487,7 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Mateo Pellegrino",
       "team": "Fiorentina",
       "position": "Centre-Forward",
@@ -490,7 +500,7 @@
       "nationality": "Argentina",
       "shirt_number": "32",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-10-22",
       "second_nationality": "Spain",
       "joined_club": "2026-08-13",
@@ -531,6 +541,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Anastasios Douvikas",
       "team": "Como",
       "position": "Centre-Forward",
@@ -584,8 +595,9 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Alphadjo Cisse",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -637,6 +649,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Gustav Isaksen",
       "team": "Lazio",
       "position": "Right Winger",
@@ -690,6 +703,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Ché Adams",
       "team": "Torino",
       "position": "Centre-Forward",
@@ -702,7 +716,7 @@
       "nationality": "Scotland",
       "shirt_number": "19",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-07-13",
       "second_nationality": "England",
       "joined_club": "2024-07-23",
@@ -743,8 +757,9 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Adrien Rabiot",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -796,6 +811,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Milutin Osmajic",
       "team": "Genoa",
       "position": "Centre-Forward",
@@ -849,6 +865,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Davide Frattesi",
       "team": "Lazio",
       "position": "Central Midfield",
@@ -902,6 +919,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Rodrigo Mora",
       "team": "Roma",
       "position": "Attacking Midfield",
@@ -955,6 +973,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Nick Woltemade",
       "team": "Juventus",
       "position": "Centre-Forward",
@@ -967,7 +986,7 @@
       "nationality": "Germany",
       "shirt_number": "27",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-14",
       "second_nationality": "",
       "joined_club": "2026-09-01",
@@ -1008,6 +1027,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Mattia Zaccagni",
       "team": "Lazio",
       "position": "Left Winger",
@@ -1061,6 +1081,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Daniel Maldini",
       "team": "Cagliari",
       "position": "Attacking Midfield",
@@ -1073,7 +1094,7 @@
       "nationality": "Italy",
       "shirt_number": "70",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-10-11",
       "second_nationality": "Venezuela",
       "joined_club": "2026-08-09",
@@ -1114,6 +1135,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Matías Soulé",
       "team": "Roma",
       "position": "Right Winger",
@@ -1167,6 +1189,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Scott McTominay",
       "team": "Napoli",
       "position": "Central Midfield",
@@ -1179,7 +1202,7 @@
       "nationality": "Scotland",
       "shirt_number": "8",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-12-08",
       "second_nationality": "England",
       "joined_club": "2024-08-30",
@@ -1220,6 +1243,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Nico Paz",
       "team": "Como",
       "position": "Attacking Midfield",
@@ -1273,6 +1297,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Giacomo Calò",
       "team": "Frosinone",
       "position": "Defensive Midfield",
@@ -1285,7 +1310,7 @@
       "nationality": "Italy",
       "shirt_number": "14",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-02-05",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -1326,6 +1351,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Tomas Bobcek",
       "team": "Frosinone",
       "position": "Centre-Forward",
@@ -1338,7 +1364,7 @@
       "nationality": "Slovakia",
       "shirt_number": "89",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-08",
       "second_nationality": "",
       "joined_club": "2026-08-28",
@@ -1379,6 +1405,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Franck Kessié",
       "team": "Atalanta",
       "position": "Central Midfield",
@@ -1391,7 +1418,7 @@
       "nationality": "Ivory Coast",
       "shirt_number": "19",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-12-19",
       "second_nationality": "Italy",
       "joined_club": "2026-08-29",
@@ -1432,6 +1459,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Eljif Elmas",
       "team": "Atalanta",
       "position": "Attacking Midfield",
@@ -1444,7 +1472,7 @@
       "nationality": "North Macedonia",
       "shirt_number": "99",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-09-24",
       "second_nationality": "",
       "joined_club": "2026-08-22",
@@ -1485,6 +1513,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Kevin De Bruyne",
       "team": "Napoli",
       "position": "Attacking Midfield",
@@ -1497,7 +1526,7 @@
       "nationality": "Belgium",
       "shirt_number": "11",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-06-28",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -1538,8 +1567,9 @@
       "rank": 29
     },
     {
+      "league": "seriea",
       "player": "Diego Moreira",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Left Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -1593,6 +1623,7 @@
   ],
   "top_assists": [
     {
+      "league": "seriea",
       "player": "Nicola Zalewski",
       "team": "Atalanta",
       "position": "Left Midfield",
@@ -1605,7 +1636,7 @@
       "nationality": "Poland",
       "shirt_number": "59",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-01-23",
       "second_nationality": "Italy",
       "joined_club": "2025-08-18",
@@ -1646,6 +1677,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Mattia Zaccagni",
       "team": "Lazio",
       "position": "Left Winger",
@@ -1699,6 +1731,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Juan Miranda",
       "team": "Bologna",
       "position": "Left-Back",
@@ -1711,7 +1744,7 @@
       "nationality": "Spain",
       "shirt_number": "33",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-01-19",
       "second_nationality": "",
       "joined_club": "2024-07-03",
@@ -1752,8 +1785,9 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Adrien Rabiot",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -1805,6 +1839,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Alessio Zerbin",
       "team": "Frosinone",
       "position": "Left Winger",
@@ -1817,7 +1852,7 @@
       "nationality": "Italy",
       "shirt_number": "24",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-03-03",
       "second_nationality": "",
       "joined_club": "2026-07-24",
@@ -1858,6 +1893,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Lautaro Martínez",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -1911,6 +1947,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Wesley",
       "team": "Roma",
       "position": "Right-Back",
@@ -1964,6 +2001,7 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Andy Diouf",
       "team": "Inter Milan",
       "position": "Central Midfield",
@@ -2017,6 +2055,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Gvidas Gineitis",
       "team": "Torino",
       "position": "Central Midfield",
@@ -2029,7 +2068,7 @@
       "nationality": "Lithuania",
       "shirt_number": "66",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-04-15",
       "second_nationality": "",
       "joined_club": "2023-01-02",
@@ -2070,6 +2109,7 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Tijjani Noslin",
       "team": "Lazio",
       "position": "Left Winger",
@@ -2123,6 +2163,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Federico Dimarco",
       "team": "Inter Milan",
       "position": "Left-Back",
@@ -2176,6 +2217,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Farès Ghedjemis",
       "team": "Frosinone",
       "position": "Right Winger",
@@ -2188,7 +2230,7 @@
       "nationality": "Algeria",
       "shirt_number": "7",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-09-06",
       "second_nationality": "France",
       "joined_club": "2024-01-02",
@@ -2229,6 +2271,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Nico Paz",
       "team": "Como",
       "position": "Attacking Midfield",
@@ -2282,6 +2325,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Matteo Politano",
       "team": "Napoli",
       "position": "Right Winger",
@@ -2294,7 +2338,7 @@
       "nationality": "Italy",
       "shirt_number": "21",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-08-03",
       "second_nationality": "",
       "joined_club": "2021-07-01",
@@ -2335,6 +2379,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Gustav Isaksen",
       "team": "Lazio",
       "position": "Right Winger",
@@ -2388,6 +2433,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Paulo Dybala",
       "team": "Roma",
       "position": "Second Striker",
@@ -2441,6 +2487,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Nuno Tavares",
       "team": "Lazio",
       "position": "Left-Back",
@@ -2494,8 +2541,9 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Diego Moreira",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Left Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -2547,6 +2595,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Giorgi Kvernadze",
       "team": "Frosinone",
       "position": "Left Winger",
@@ -2559,7 +2608,7 @@
       "nationality": "Georgia",
       "shirt_number": "17",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-02-07",
       "second_nationality": "",
       "joined_club": "2024-07-01",
@@ -2600,6 +2649,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Romano Schmid",
       "team": "Frosinone",
       "position": "Attacking Midfield",
@@ -2612,7 +2662,7 @@
       "nationality": "Austria",
       "shirt_number": "10",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-01-27",
       "second_nationality": "",
       "joined_club": "2026-08-12",
@@ -2653,6 +2703,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Álex Jiménez",
       "team": "Fiorentina",
       "position": "Right-Back",
@@ -2665,7 +2716,7 @@
       "nationality": "Spain",
       "shirt_number": "20",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2005-05-08",
       "second_nationality": "",
       "joined_club": "2026-07-13",
@@ -2706,6 +2757,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Yan Couto",
       "team": "Como",
       "position": "Right-Back",
@@ -2759,6 +2811,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Edon Zhegrova",
       "team": "Juventus",
       "position": "Right Winger",
@@ -2771,7 +2824,7 @@
       "nationality": "Kosovo",
       "shirt_number": "11",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-03-31",
       "second_nationality": "Albania",
       "joined_club": "2025-09-01",
@@ -2812,6 +2865,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Fisayo Dele-Bashiru",
       "team": "Lazio",
       "position": "Central Midfield",
@@ -2865,6 +2919,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Rafik Belghali",
       "team": "Torino",
       "position": "Right-Back",
@@ -2877,7 +2932,7 @@
       "nationality": "Algeria",
       "shirt_number": "45",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-06-07",
       "second_nationality": "Belgium",
       "joined_club": "2026-09-01",
@@ -2918,6 +2973,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Dany Mota",
       "team": "Monza",
       "position": "Centre-Forward",
@@ -2971,6 +3027,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Marcus Thuram",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -3024,6 +3081,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Gianluca Busio",
       "team": "Venezia",
       "position": "Defensive Midfield",
@@ -3036,7 +3094,7 @@
       "nationality": "United States",
       "shirt_number": "6",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-05-28",
       "second_nationality": "Italy",
       "joined_club": "2021-08-09",
@@ -3077,6 +3135,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Donyell Malen",
       "team": "Roma",
       "position": "Centre-Forward",
@@ -3130,6 +3189,7 @@
       "rank": 29
     },
     {
+      "league": "seriea",
       "player": "Matías Soulé",
       "team": "Roma",
       "position": "Right Winger",
@@ -3185,6 +3245,7 @@
   ],
   "best_goalkeepers": [
     {
+      "league": "seriea",
       "player": "Elia Caprile",
       "team": "Cagliari",
       "position": "Goalkeeper",
@@ -3197,7 +3258,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-08-25",
       "second_nationality": "Albania",
       "joined_club": "2025-07-01",
@@ -3238,6 +3299,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Christos Mandas",
       "team": "Lazio",
       "position": "Goalkeeper",
@@ -3291,6 +3353,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Lorenzo Palmisani",
       "team": "Frosinone",
       "position": "Goalkeeper",
@@ -3303,7 +3366,7 @@
       "nationality": "Italy",
       "shirt_number": "22",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-06-12",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -3344,8 +3407,9 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Mike Maignan",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3397,6 +3461,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Filip Stanković",
       "team": "Venezia",
       "position": "Goalkeeper",
@@ -3409,7 +3474,7 @@
       "nationality": "Serbia",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-25",
       "second_nationality": "Italy",
       "joined_club": "2025-07-01",
@@ -3450,6 +3515,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Maduka Okoye",
       "team": "Udinese",
       "position": "Goalkeeper",
@@ -3462,7 +3528,7 @@
       "nationality": "Nigeria",
       "shirt_number": "40",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-08-28",
       "second_nationality": "Germany",
       "joined_club": "2023-08-24",
@@ -3503,6 +3569,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Arijanet Murić",
       "team": "Sassuolo",
       "position": "Goalkeeper",
@@ -3515,7 +3582,7 @@
       "nationality": "Kosovo",
       "shirt_number": "49",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-07",
       "second_nationality": "Montenegro",
       "joined_club": "2026-07-01",
@@ -3556,6 +3623,7 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Justin Bijlow",
       "team": "Genoa",
       "position": "Goalkeeper",
@@ -3609,6 +3677,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Marco Carnesecchi",
       "team": "Atalanta",
       "position": "Goalkeeper",
@@ -3621,7 +3690,7 @@
       "nationality": "Italy",
       "shirt_number": "29",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-07-01",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -3662,6 +3731,7 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Lucas Perri",
       "team": "Torino",
       "position": "Goalkeeper",
@@ -3674,7 +3744,7 @@
       "nationality": "Brazil",
       "shirt_number": "20",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-12-10",
       "second_nationality": "Italy",
       "joined_club": "2026-08-29",
@@ -3715,6 +3785,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Lukasz Skorupski",
       "team": "Bologna",
       "position": "Goalkeeper",
@@ -3727,7 +3798,7 @@
       "nationality": "Poland",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-05-05",
       "second_nationality": "",
       "joined_club": "2018-07-01",
@@ -3768,6 +3839,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Mile Svilar",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -3821,6 +3893,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Wladimiro Falcone",
       "team": "Lecce",
       "position": "Goalkeeper",
@@ -3874,6 +3947,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Giovanni Daffara",
       "team": "Parma",
       "position": "Goalkeeper",
@@ -3927,6 +4001,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Vanja Milinković-Savić",
       "team": "Napoli",
       "position": "Goalkeeper",
@@ -3939,7 +4014,7 @@
       "nationality": "Serbia",
       "shirt_number": "32",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-02-20",
       "second_nationality": "Spain",
       "joined_club": "2026-07-01",
@@ -3980,6 +4055,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "David de Gea",
       "team": "Fiorentina",
       "position": "Goalkeeper",
@@ -3992,7 +4068,7 @@
       "nationality": "Spain",
       "shirt_number": "43",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1990-11-07",
       "second_nationality": "",
       "joined_club": "2024-08-09",
@@ -4033,6 +4109,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Guglielmo Vicario",
       "team": "Juventus",
       "position": "Goalkeeper",
@@ -4045,7 +4122,7 @@
       "nationality": "Italy",
       "shirt_number": "25",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-10-07",
       "second_nationality": "",
       "joined_club": "2026-08-18",
@@ -4086,6 +4163,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Jean Butez",
       "team": "Como",
       "position": "Goalkeeper",
@@ -4139,6 +4217,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Noel Törnqvist",
       "team": "Monza",
       "position": "Goalkeeper",
@@ -4192,6 +4271,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Ivan Provedel",
       "team": "Inter Milan",
       "position": "Goalkeeper",
@@ -4245,6 +4325,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Pierluigi Gollini",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -4298,6 +4379,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Edoardo Corvi",
       "team": "Parma",
       "position": "Goalkeeper",
@@ -4351,6 +4433,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Demba Thiam",
       "team": "Monza",
       "position": "Goalkeeper",
@@ -4404,6 +4487,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Josep Martínez",
       "team": "Inter Milan",
       "position": "Goalkeeper",
@@ -4457,6 +4541,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Marco Sportiello",
       "team": "Atalanta",
       "position": "Goalkeeper",
@@ -4469,7 +4554,7 @@
       "nationality": "Italy",
       "shirt_number": "57",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-05-10",
       "second_nationality": "",
       "joined_club": "2025-07-18",
@@ -4510,6 +4595,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Alex Meret",
       "team": "Napoli",
       "position": "Goalkeeper",
@@ -4522,7 +4608,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-03-22",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -4563,6 +4649,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Robert Sánchez",
       "team": "Como",
       "position": "Goalkeeper",
@@ -4616,6 +4703,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Stefano Turati",
       "team": "Sassuolo",
       "position": "Goalkeeper",
@@ -4628,7 +4716,7 @@
       "nationality": "Italy",
       "shirt_number": "80",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-05",
       "second_nationality": "",
       "joined_club": "2019-10-01",
@@ -4669,6 +4757,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "John Victor",
       "team": "Fiorentina",
       "position": "Goalkeeper",
@@ -4724,6 +4813,7 @@
   ],
   "most_cards": [
     {
+      "league": "seriea",
       "player": "Gaspar",
       "team": "Lecce",
       "position": "Centre-Back",
@@ -4777,6 +4867,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Lorenzo Lucchesi",
       "team": "Monza",
       "position": "Centre-Back",
@@ -4830,6 +4921,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Johan Vásquez",
       "team": "Genoa",
       "position": "Centre-Back",
@@ -4883,6 +4975,7 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Pietro Comuzzo",
       "team": "Torino",
       "position": "Centre-Back",
@@ -4895,7 +4988,7 @@
       "nationality": "Italy",
       "shirt_number": "15",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2005-02-20",
       "second_nationality": "",
       "joined_club": "2026-07-29",
@@ -4936,6 +5029,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Kristian Thorstvedt",
       "team": "Sassuolo",
       "position": "Central Midfield",
@@ -4948,7 +5042,7 @@
       "nationality": "Norway",
       "shirt_number": "42",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-03-13",
       "second_nationality": "",
       "joined_club": "2022-07-12",
@@ -4989,6 +5083,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Donyell Malen",
       "team": "Roma",
       "position": "Centre-Forward",
@@ -5042,6 +5137,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Christ Inao Oulaï",
       "team": "Fiorentina",
       "position": "Central Midfield",
@@ -5054,7 +5150,7 @@
       "nationality": "Ivory Coast",
       "shirt_number": "42",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2006-04-06",
       "second_nationality": "",
       "joined_club": "2026-07-19",
@@ -5095,6 +5191,7 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Abdoulaye Ndiaye",
       "team": "Parma",
       "position": "Centre-Back",
@@ -5148,6 +5245,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Randal Kolo Muani",
       "team": "Juventus",
       "position": "Centre-Forward",
@@ -5160,7 +5258,7 @@
       "nationality": "France",
       "shirt_number": "9",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-12-05",
       "second_nationality": "Democratic Republic of the Congo",
       "joined_club": "2026-08-02",
@@ -5201,6 +5299,7 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Kieron Bowie",
       "team": "Sassuolo",
       "position": "Centre-Forward",
@@ -5213,7 +5312,7 @@
       "nationality": "Scotland",
       "shirt_number": "9",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-09-21",
       "second_nationality": "",
       "joined_club": "2026-07-31",
@@ -5254,6 +5353,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Eljif Elmas",
       "team": "Atalanta",
       "position": "Attacking Midfield",
@@ -5266,7 +5366,7 @@
       "nationality": "North Macedonia",
       "shirt_number": "99",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-09-24",
       "second_nationality": "",
       "joined_club": "2026-08-22",
@@ -5307,6 +5407,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Giovanni Fabbian",
       "team": "Parma",
       "position": "Attacking Midfield",
@@ -5360,6 +5461,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Gianluca Gaetano",
       "team": "Atalanta",
       "position": "Defensive Midfield",
@@ -5372,7 +5474,7 @@
       "nationality": "Italy",
       "shirt_number": "70",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-05-05",
       "second_nationality": "",
       "joined_club": "2026-07-09",
@@ -5413,6 +5515,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Adam Obert",
       "team": "Cagliari",
       "position": "Left-Back",
@@ -5425,7 +5528,7 @@
       "nationality": "Slovakia",
       "shirt_number": "33",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-08-23",
       "second_nationality": "",
       "joined_club": "2021-07-01",
@@ -5466,6 +5569,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Paul Mendy",
       "team": "Cagliari",
       "position": "Centre-Forward",
@@ -5478,7 +5582,7 @@
       "nationality": "Senegal",
       "shirt_number": "31",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2007-01-13",
       "second_nationality": "",
       "joined_club": "2026-03-05",
@@ -5519,6 +5623,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Fisayo Dele-Bashiru",
       "team": "Lazio",
       "position": "Central Midfield",
@@ -5572,6 +5677,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Luca Marianucci",
       "team": "Napoli",
       "position": "Centre-Back",
@@ -5584,7 +5690,7 @@
       "nationality": "Italy",
       "shirt_number": "35",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-07-23",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -5625,6 +5731,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Danilo Veiga",
       "team": "Lecce",
       "position": "Right-Back",
@@ -5678,6 +5785,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Gabriele Bracaglia",
       "team": "Frosinone",
       "position": "Left-Back",
@@ -5690,7 +5798,7 @@
       "nationality": "Italy",
       "shirt_number": "79",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-07-19",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -5731,6 +5839,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Juan Jesus",
       "team": "Venezia",
       "position": "Centre-Back",
@@ -5743,7 +5852,7 @@
       "nationality": "Brazil",
       "shirt_number": "15",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-06-10",
       "second_nationality": "Italy",
       "joined_club": "2026-08-31",
@@ -5784,6 +5893,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Alessandro Deiola",
       "team": "Cagliari",
       "position": "Central Midfield",
@@ -5796,7 +5906,7 @@
       "nationality": "Italy",
       "shirt_number": "14",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-08-01",
       "second_nationality": "",
       "joined_club": "2014-07-01",
@@ -5837,6 +5947,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Tommaso Pobega",
       "team": "Bologna",
       "position": "Central Midfield",
@@ -5849,7 +5960,7 @@
       "nationality": "Italy",
       "shirt_number": "4",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-07-15",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -5890,6 +6001,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Ilario Monterisi",
       "team": "Frosinone",
       "position": "Centre-Back",
@@ -5902,7 +6014,7 @@
       "nationality": "Italy",
       "shirt_number": "30",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-12-19",
       "second_nationality": "",
       "joined_club": "2023-07-14",
@@ -5943,6 +6055,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Enrico Delprato",
       "team": "Parma",
       "position": "Right-Back",
@@ -5996,6 +6109,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Radu Drăgușin",
       "team": "Fiorentina",
       "position": "Centre-Back",
@@ -6008,7 +6122,7 @@
       "nationality": "Romania",
       "shirt_number": "3",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-03",
       "second_nationality": "",
       "joined_club": "2026-07-08",
@@ -6049,6 +6163,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Mariano Troilo",
       "team": "Parma",
       "position": "Centre-Back",
@@ -6102,6 +6217,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Jesper Karlström",
       "team": "Udinese",
       "position": "Defensive Midfield",
@@ -6114,7 +6230,7 @@
       "nationality": "Sweden",
       "shirt_number": "8",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-06-21",
       "second_nationality": "",
       "joined_club": "2024-08-03",
@@ -6155,6 +6271,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Jamil Siebert",
       "team": "Lecce",
       "position": "Centre-Back",
@@ -6208,6 +6325,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Oliver Provstgaard",
       "team": "Lazio",
       "position": "Centre-Back",
@@ -6261,6 +6379,7 @@
       "rank": 29
     },
     {
+      "league": "seriea",
       "player": "Eddy Kouadio",
       "team": "Monza",
       "position": "Centre-Back",
@@ -6316,6 +6435,7 @@
   ],
   "most_minutes": [
     {
+      "league": "seriea",
       "player": "Bremer",
       "team": "Juventus",
       "position": "Centre-Back",
@@ -6328,7 +6448,7 @@
       "nationality": "Brazil",
       "shirt_number": "3",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-03-18",
       "second_nationality": "",
       "joined_club": "2022-07-20",
@@ -6369,6 +6489,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Christos Mandas",
       "team": "Lazio",
       "position": "Goalkeeper",
@@ -6422,6 +6543,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Elia Caprile",
       "team": "Cagliari",
       "position": "Goalkeeper",
@@ -6434,7 +6556,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-08-25",
       "second_nationality": "Albania",
       "joined_club": "2025-07-01",
@@ -6475,6 +6597,7 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Enrico Delprato",
       "team": "Parma",
       "position": "Right-Back",
@@ -6528,6 +6651,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Filip Stanković",
       "team": "Venezia",
       "position": "Goalkeeper",
@@ -6540,7 +6664,7 @@
       "nationality": "Serbia",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-25",
       "second_nationality": "Italy",
       "joined_club": "2025-07-01",
@@ -6581,6 +6705,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Guglielmo Vicario",
       "team": "Juventus",
       "position": "Goalkeeper",
@@ -6593,7 +6718,7 @@
       "nationality": "Italy",
       "shirt_number": "25",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-10-07",
       "second_nationality": "",
       "joined_club": "2026-08-18",
@@ -6634,6 +6759,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Justin Bijlow",
       "team": "Genoa",
       "position": "Goalkeeper",
@@ -6687,6 +6813,7 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Lorenzo Palmisani",
       "team": "Frosinone",
       "position": "Goalkeeper",
@@ -6699,7 +6826,7 @@
       "nationality": "Italy",
       "shirt_number": "22",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-06-12",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -6740,6 +6867,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Maduka Okoye",
       "team": "Udinese",
       "position": "Goalkeeper",
@@ -6752,7 +6880,7 @@
       "nationality": "Nigeria",
       "shirt_number": "40",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-08-28",
       "second_nationality": "Germany",
       "joined_club": "2023-08-24",
@@ -6793,8 +6921,9 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Mike Maignan",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6846,6 +6975,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Radu Drăgușin",
       "team": "Fiorentina",
       "position": "Centre-Back",
@@ -6858,7 +6988,7 @@
       "nationality": "Romania",
       "shirt_number": "3",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-03",
       "second_nationality": "",
       "joined_club": "2026-07-08",
@@ -6899,6 +7029,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Wladimiro Falcone",
       "team": "Lecce",
       "position": "Goalkeeper",
@@ -6952,6 +7083,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Mariano Troilo",
       "team": "Parma",
       "position": "Centre-Back",
@@ -7005,8 +7137,9 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Koni De Winter",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -7058,6 +7191,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "David de Gea",
       "team": "Fiorentina",
       "position": "Goalkeeper",
@@ -7070,7 +7204,7 @@
       "nationality": "Spain",
       "shirt_number": "43",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1990-11-07",
       "second_nationality": "",
       "joined_club": "2024-08-09",
@@ -7111,6 +7245,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Saúl Coco",
       "team": "Torino",
       "position": "Centre-Back",
@@ -7123,7 +7258,7 @@
       "nationality": "Equatorial Guinea",
       "shirt_number": "23",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-02-09",
       "second_nationality": "Spain",
       "joined_club": "2024-07-17",
@@ -7164,6 +7299,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Michel Adopo",
       "team": "Cagliari",
       "position": "Central Midfield",
@@ -7176,7 +7312,7 @@
       "nationality": "France",
       "shirt_number": "8",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-07-19",
       "second_nationality": "Ivory Coast",
       "joined_club": "2025-07-01",
@@ -7217,6 +7353,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Jacobo Ramón",
       "team": "Como",
       "position": "Centre-Back",
@@ -7270,6 +7407,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Mandela Keita",
       "team": "Parma",
       "position": "Defensive Midfield",
@@ -7323,6 +7461,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Akor Adams",
       "team": "Venezia",
       "position": "Centre-Forward",
@@ -7335,7 +7474,7 @@
       "nationality": "Nigeria",
       "shirt_number": "45",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-01-29",
       "second_nationality": "",
       "joined_club": "2026-07-22",
@@ -7376,6 +7515,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Danilo Veiga",
       "team": "Lecce",
       "position": "Right-Back",
@@ -7429,6 +7569,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Adam Obert",
       "team": "Cagliari",
       "position": "Left-Back",
@@ -7441,7 +7582,7 @@
       "nationality": "Slovakia",
       "shirt_number": "33",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-08-23",
       "second_nationality": "",
       "joined_club": "2021-07-01",
@@ -7482,6 +7623,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Johan Vásquez",
       "team": "Genoa",
       "position": "Centre-Back",
@@ -7535,6 +7677,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Ricardo Mangas",
       "team": "Monza",
       "position": "Left-Back",
@@ -7588,6 +7731,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Pierre Kalulu",
       "team": "Juventus",
       "position": "Centre-Back",
@@ -7600,7 +7744,7 @@
       "nationality": "France",
       "shirt_number": "15",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-06-05",
       "second_nationality": "Democratic Republic of the Congo",
       "joined_club": "2025-07-01",
@@ -7641,6 +7785,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Jesper Karlström",
       "team": "Udinese",
       "position": "Defensive Midfield",
@@ -7653,7 +7798,7 @@
       "nationality": "Sweden",
       "shirt_number": "8",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-06-21",
       "second_nationality": "",
       "joined_club": "2024-08-03",
@@ -7694,8 +7839,9 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Gonçalo Ramos",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -7747,6 +7893,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Antoine Hainaut",
       "team": "Venezia",
       "position": "Right Midfield",
@@ -7759,7 +7906,7 @@
       "nationality": "France",
       "shirt_number": "18",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-18",
       "second_nationality": "",
       "joined_club": "2025-08-15",
@@ -7800,6 +7947,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Alessandro Romano",
       "team": "Cagliari",
       "position": "Defensive Midfield",
@@ -7812,7 +7960,7 @@
       "nationality": "Italy",
       "shirt_number": "4",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2006-06-17",
       "second_nationality": "Switzerland",
       "joined_club": "2026-07-01",
@@ -7853,6 +8001,7 @@
       "rank": 29
     },
     {
+      "league": "seriea",
       "player": "Reda Belahyane",
       "team": "Lazio",
       "position": "Defensive Midfield",
@@ -7908,6 +8057,7 @@
   ],
   "most_clean_sheets": [
     {
+      "league": "seriea",
       "player": "Devis Vásquez",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -7961,6 +8111,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Oliver Christensen",
       "team": "Fiorentina",
       "position": "Goalkeeper",
@@ -7973,7 +8124,7 @@
       "nationality": "Denmark",
       "shirt_number": "53",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-03-22",
       "second_nationality": "",
       "joined_club": "2023-08-10",
@@ -8014,6 +8165,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Massimo Pessina",
       "team": "Bologna",
       "position": "Goalkeeper",
@@ -8026,7 +8178,7 @@
       "nationality": "Italy",
       "shirt_number": "25",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2007-12-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -8067,6 +8219,7 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Robert Sánchez",
       "team": "Como",
       "position": "Goalkeeper",
@@ -8120,6 +8273,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Diego Mascardi",
       "team": "Torino",
       "position": "Goalkeeper",
@@ -8132,7 +8286,7 @@
       "nationality": "Italy",
       "shirt_number": "26",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2006-09-26",
       "second_nationality": "",
       "joined_club": "2026-07-16",
@@ -8173,6 +8327,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Semuel Pizzignacco",
       "team": "Monza",
       "position": "G",
@@ -8226,6 +8381,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Ivan Provedel",
       "team": "Inter Milan",
       "position": "Goalkeeper",
@@ -8279,6 +8435,7 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Vanja Milinković-Savić",
       "team": "Napoli",
       "position": "Goalkeeper",
@@ -8291,7 +8448,7 @@
       "nationality": "Serbia",
       "shirt_number": "32",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-02-20",
       "second_nationality": "Spain",
       "joined_club": "2026-07-01",
@@ -8332,6 +8489,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Pierluigi Gollini",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -8385,6 +8543,7 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Marco Sportiello",
       "team": "Atalanta",
       "position": "Goalkeeper",
@@ -8397,7 +8556,7 @@
       "nationality": "Italy",
       "shirt_number": "57",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-05-10",
       "second_nationality": "",
       "joined_club": "2025-07-18",
@@ -8438,6 +8597,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Jean Butez",
       "team": "Como",
       "position": "Goalkeeper",
@@ -8491,6 +8651,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Mile Svilar",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -8544,6 +8705,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Alex Meret",
       "team": "Napoli",
       "position": "Goalkeeper",
@@ -8556,7 +8718,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-03-22",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -8597,6 +8759,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Stefano Turati",
       "team": "Sassuolo",
       "position": "Goalkeeper",
@@ -8609,7 +8772,7 @@
       "nationality": "Italy",
       "shirt_number": "80",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-05",
       "second_nationality": "",
       "joined_club": "2019-10-01",
@@ -8650,6 +8813,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Demba Thiam",
       "team": "Monza",
       "position": "Goalkeeper",
@@ -8703,6 +8867,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Noel Törnqvist",
       "team": "Monza",
       "position": "Goalkeeper",
@@ -8756,6 +8921,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Christos Mandas",
       "team": "Lazio",
       "position": "Goalkeeper",
@@ -8809,6 +8975,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Edoardo Corvi",
       "team": "Parma",
       "position": "Goalkeeper",
@@ -8862,6 +9029,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Giovanni Daffara",
       "team": "Parma",
       "position": "Goalkeeper",
@@ -8915,8 +9083,9 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Mike Maignan",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8968,6 +9137,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Lukasz Skorupski",
       "team": "Bologna",
       "position": "Goalkeeper",
@@ -8980,7 +9150,7 @@
       "nationality": "Poland",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-05-05",
       "second_nationality": "",
       "joined_club": "2018-07-01",
@@ -9021,6 +9191,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Guglielmo Vicario",
       "team": "Juventus",
       "position": "Goalkeeper",
@@ -9033,7 +9204,7 @@
       "nationality": "Italy",
       "shirt_number": "25",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-10-07",
       "second_nationality": "",
       "joined_club": "2026-08-18",
@@ -9074,6 +9245,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Josep Martínez",
       "team": "Inter Milan",
       "position": "Goalkeeper",
@@ -9127,6 +9299,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Marco Carnesecchi",
       "team": "Atalanta",
       "position": "Goalkeeper",
@@ -9139,7 +9312,7 @@
       "nationality": "Italy",
       "shirt_number": "29",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-07-01",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -9180,6 +9353,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "John Victor",
       "team": "Fiorentina",
       "position": "Goalkeeper",
@@ -9233,6 +9407,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Lucas Perri",
       "team": "Torino",
       "position": "Goalkeeper",
@@ -9245,7 +9420,7 @@
       "nationality": "Brazil",
       "shirt_number": "20",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-12-10",
       "second_nationality": "Italy",
       "joined_club": "2026-08-29",
@@ -9286,6 +9461,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Elia Caprile",
       "team": "Cagliari",
       "position": "Goalkeeper",
@@ -9298,7 +9474,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-08-25",
       "second_nationality": "Albania",
       "joined_club": "2025-07-01",
@@ -9339,6 +9515,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Arijanet Murić",
       "team": "Sassuolo",
       "position": "Goalkeeper",
@@ -9351,7 +9528,7 @@
       "nationality": "Kosovo",
       "shirt_number": "49",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-07",
       "second_nationality": "Montenegro",
       "joined_club": "2026-07-01",
@@ -9392,6 +9569,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Justin Bijlow",
       "team": "Genoa",
       "position": "Goalkeeper",
@@ -9445,6 +9623,7 @@
       "rank": 29
     },
     {
+      "league": "seriea",
       "player": "Filip Stanković",
       "team": "Venezia",
       "position": "Goalkeeper",
@@ -9457,7 +9636,7 @@
       "nationality": "Serbia",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-25",
       "second_nationality": "Italy",
       "joined_club": "2025-07-01",
@@ -9500,6 +9679,7 @@
   ],
   "fewest_goals_conceded": [
     {
+      "league": "seriea",
       "player": "Jean Butez",
       "team": "Como",
       "position": "Goalkeeper",
@@ -9553,6 +9733,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Vanja Milinković-Savić",
       "team": "Napoli",
       "position": "Goalkeeper",
@@ -9565,7 +9746,7 @@
       "nationality": "Serbia",
       "shirt_number": "32",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-02-20",
       "second_nationality": "Spain",
       "joined_club": "2026-07-01",
@@ -9606,6 +9787,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Christos Mandas",
       "team": "Lazio",
       "position": "Goalkeeper",
@@ -9659,6 +9841,7 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Mile Svilar",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -9712,8 +9895,9 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Mike Maignan",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9765,6 +9949,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Guglielmo Vicario",
       "team": "Juventus",
       "position": "Goalkeeper",
@@ -9777,7 +9962,7 @@
       "nationality": "Italy",
       "shirt_number": "25",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-10-07",
       "second_nationality": "",
       "joined_club": "2026-08-18",
@@ -9818,6 +10003,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Lukasz Skorupski",
       "team": "Bologna",
       "position": "Goalkeeper",
@@ -9830,7 +10016,7 @@
       "nationality": "Poland",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-05-05",
       "second_nationality": "",
       "joined_club": "2018-07-01",
@@ -9871,6 +10057,7 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Ivan Provedel",
       "team": "Inter Milan",
       "position": "Goalkeeper",
@@ -9924,6 +10111,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Robert Sánchez",
       "team": "Como",
       "position": "Goalkeeper",
@@ -9977,6 +10165,7 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Elia Caprile",
       "team": "Cagliari",
       "position": "Goalkeeper",
@@ -9989,7 +10178,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-08-25",
       "second_nationality": "Albania",
       "joined_club": "2025-07-01",
@@ -10030,6 +10219,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Pierluigi Gollini",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -10083,6 +10273,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Lucas Perri",
       "team": "Torino",
       "position": "Goalkeeper",
@@ -10095,7 +10286,7 @@
       "nationality": "Brazil",
       "shirt_number": "20",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-12-10",
       "second_nationality": "Italy",
       "joined_club": "2026-08-29",
@@ -10136,6 +10327,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Alex Meret",
       "team": "Napoli",
       "position": "Goalkeeper",
@@ -10148,7 +10340,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-03-22",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -10189,6 +10381,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Demba Thiam",
       "team": "Monza",
       "position": "Goalkeeper",
@@ -10242,6 +10435,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Arijanet Murić",
       "team": "Sassuolo",
       "position": "Goalkeeper",
@@ -10254,7 +10448,7 @@
       "nationality": "Kosovo",
       "shirt_number": "49",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-07",
       "second_nationality": "Montenegro",
       "joined_club": "2026-07-01",
@@ -10295,6 +10489,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Justin Bijlow",
       "team": "Genoa",
       "position": "Goalkeeper",
@@ -10348,6 +10543,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Josep Martínez",
       "team": "Inter Milan",
       "position": "Goalkeeper",
@@ -10401,6 +10597,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Filip Stanković",
       "team": "Venezia",
       "position": "Goalkeeper",
@@ -10413,7 +10610,7 @@
       "nationality": "Serbia",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-25",
       "second_nationality": "Italy",
       "joined_club": "2025-07-01",
@@ -10454,6 +10651,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Marco Sportiello",
       "team": "Atalanta",
       "position": "Goalkeeper",
@@ -10466,7 +10664,7 @@
       "nationality": "Italy",
       "shirt_number": "57",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-05-10",
       "second_nationality": "",
       "joined_club": "2025-07-18",
@@ -10507,6 +10705,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Marco Carnesecchi",
       "team": "Atalanta",
       "position": "Goalkeeper",
@@ -10519,7 +10718,7 @@
       "nationality": "Italy",
       "shirt_number": "29",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-07-01",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -10560,6 +10759,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Edoardo Corvi",
       "team": "Parma",
       "position": "Goalkeeper",
@@ -10613,6 +10813,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Giovanni Daffara",
       "team": "Parma",
       "position": "Goalkeeper",
@@ -10666,6 +10867,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Noel Törnqvist",
       "team": "Monza",
       "position": "Goalkeeper",
@@ -10719,6 +10921,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Lorenzo Palmisani",
       "team": "Frosinone",
       "position": "Goalkeeper",
@@ -10731,7 +10934,7 @@
       "nationality": "Italy",
       "shirt_number": "22",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-06-12",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -10772,6 +10975,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Maduka Okoye",
       "team": "Udinese",
       "position": "Goalkeeper",
@@ -10784,7 +10988,7 @@
       "nationality": "Nigeria",
       "shirt_number": "40",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-08-28",
       "second_nationality": "Germany",
       "joined_club": "2023-08-24",
@@ -10825,6 +11029,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Wladimiro Falcone",
       "team": "Lecce",
       "position": "Goalkeeper",
@@ -10878,6 +11083,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "David de Gea",
       "team": "Fiorentina",
       "position": "Goalkeeper",
@@ -10890,7 +11096,7 @@
       "nationality": "Spain",
       "shirt_number": "43",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1990-11-07",
       "second_nationality": "",
       "joined_club": "2024-08-09",
@@ -10931,6 +11137,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "John Victor",
       "team": "Fiorentina",
       "position": "Goalkeeper",
@@ -10984,6 +11191,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Stefano Turati",
       "team": "Sassuolo",
       "position": "Goalkeeper",
@@ -10996,7 +11204,7 @@
       "nationality": "Italy",
       "shirt_number": "80",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-05",
       "second_nationality": "",
       "joined_club": "2019-10-01",
@@ -11039,6 +11247,7 @@
   ],
   "most_saves": [
     {
+      "league": "seriea",
       "player": "Elia Caprile",
       "team": "Cagliari",
       "position": "Goalkeeper",
@@ -11051,7 +11260,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-08-25",
       "second_nationality": "Albania",
       "joined_club": "2025-07-01",
@@ -11092,6 +11301,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Lorenzo Palmisani",
       "team": "Frosinone",
       "position": "Goalkeeper",
@@ -11104,7 +11314,7 @@
       "nationality": "Italy",
       "shirt_number": "22",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-06-12",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -11145,6 +11355,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Maduka Okoye",
       "team": "Udinese",
       "position": "Goalkeeper",
@@ -11157,7 +11368,7 @@
       "nationality": "Nigeria",
       "shirt_number": "40",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-08-28",
       "second_nationality": "Germany",
       "joined_club": "2023-08-24",
@@ -11198,6 +11409,7 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Christos Mandas",
       "team": "Lazio",
       "position": "Goalkeeper",
@@ -11251,6 +11463,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Filip Stanković",
       "team": "Venezia",
       "position": "Goalkeeper",
@@ -11263,7 +11476,7 @@
       "nationality": "Serbia",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-25",
       "second_nationality": "Italy",
       "joined_club": "2025-07-01",
@@ -11304,6 +11517,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Arijanet Murić",
       "team": "Sassuolo",
       "position": "Goalkeeper",
@@ -11316,7 +11530,7 @@
       "nationality": "Kosovo",
       "shirt_number": "49",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-11-07",
       "second_nationality": "Montenegro",
       "joined_club": "2026-07-01",
@@ -11357,6 +11571,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Justin Bijlow",
       "team": "Genoa",
       "position": "Goalkeeper",
@@ -11410,8 +11625,9 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Mike Maignan",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11463,6 +11679,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Wladimiro Falcone",
       "team": "Lecce",
       "position": "Goalkeeper",
@@ -11516,6 +11733,7 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "David de Gea",
       "team": "Fiorentina",
       "position": "Goalkeeper",
@@ -11528,7 +11746,7 @@
       "nationality": "Spain",
       "shirt_number": "43",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1990-11-07",
       "second_nationality": "",
       "joined_club": "2024-08-09",
@@ -11569,6 +11787,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Marco Carnesecchi",
       "team": "Atalanta",
       "position": "Goalkeeper",
@@ -11581,7 +11800,7 @@
       "nationality": "Italy",
       "shirt_number": "29",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-07-01",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -11622,6 +11841,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Lucas Perri",
       "team": "Torino",
       "position": "Goalkeeper",
@@ -11634,7 +11854,7 @@
       "nationality": "Brazil",
       "shirt_number": "20",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-12-10",
       "second_nationality": "Italy",
       "joined_club": "2026-08-29",
@@ -11675,6 +11895,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Lukasz Skorupski",
       "team": "Bologna",
       "position": "Goalkeeper",
@@ -11687,7 +11908,7 @@
       "nationality": "Poland",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-05-05",
       "second_nationality": "",
       "joined_club": "2018-07-01",
@@ -11728,6 +11949,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Giovanni Daffara",
       "team": "Parma",
       "position": "Goalkeeper",
@@ -11781,6 +12003,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Mile Svilar",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -11834,6 +12057,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Noel Törnqvist",
       "team": "Monza",
       "position": "Goalkeeper",
@@ -11887,6 +12111,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Guglielmo Vicario",
       "team": "Juventus",
       "position": "Goalkeeper",
@@ -11899,7 +12124,7 @@
       "nationality": "Italy",
       "shirt_number": "25",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-10-07",
       "second_nationality": "",
       "joined_club": "2026-08-18",
@@ -11940,6 +12165,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Edoardo Corvi",
       "team": "Parma",
       "position": "Goalkeeper",
@@ -11993,6 +12219,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Vanja Milinković-Savić",
       "team": "Napoli",
       "position": "Goalkeeper",
@@ -12005,7 +12232,7 @@
       "nationality": "Serbia",
       "shirt_number": "32",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-02-20",
       "second_nationality": "Spain",
       "joined_club": "2026-07-01",
@@ -12046,6 +12273,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Josep Martínez",
       "team": "Inter Milan",
       "position": "Goalkeeper",
@@ -12099,6 +12327,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Jean Butez",
       "team": "Como",
       "position": "Goalkeeper",
@@ -12152,6 +12381,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Demba Thiam",
       "team": "Monza",
       "position": "Goalkeeper",
@@ -12205,6 +12435,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Pierluigi Gollini",
       "team": "Roma",
       "position": "Goalkeeper",
@@ -12258,6 +12489,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Ivan Provedel",
       "team": "Inter Milan",
       "position": "Goalkeeper",
@@ -12311,6 +12543,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Marco Sportiello",
       "team": "Atalanta",
       "position": "Goalkeeper",
@@ -12323,7 +12556,7 @@
       "nationality": "Italy",
       "shirt_number": "57",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-05-10",
       "second_nationality": "",
       "joined_club": "2025-07-18",
@@ -12364,6 +12597,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Alex Meret",
       "team": "Napoli",
       "position": "Goalkeeper",
@@ -12376,7 +12610,7 @@
       "nationality": "Italy",
       "shirt_number": "1",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-03-22",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -12417,6 +12651,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Robert Sánchez",
       "team": "Como",
       "position": "Goalkeeper",
@@ -12470,6 +12705,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Stefano Turati",
       "team": "Sassuolo",
       "position": "Goalkeeper",
@@ -12482,7 +12718,7 @@
       "nationality": "Italy",
       "shirt_number": "80",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-05",
       "second_nationality": "",
       "joined_club": "2019-10-01",
@@ -12523,6 +12759,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Massimo Pessina",
       "team": "Bologna",
       "position": "Goalkeeper",
@@ -12535,7 +12772,7 @@
       "nationality": "Italy",
       "shirt_number": "25",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2007-12-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -12576,6 +12813,7 @@
       "rank": 29
     },
     {
+      "league": "seriea",
       "player": "Diego Mascardi",
       "team": "Torino",
       "position": "Goalkeeper",
@@ -12588,7 +12826,7 @@
       "nationality": "Italy",
       "shirt_number": "26",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2006-09-26",
       "second_nationality": "",
       "joined_club": "2026-07-16",
@@ -12631,6 +12869,7 @@
   ],
   "best_goal_ratio": [
     {
+      "league": "seriea",
       "player": "Donyell Malen",
       "team": "Roma",
       "position": "Centre-Forward",
@@ -12684,6 +12923,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Marcus Thuram",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -12737,6 +12977,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Antonio Raimondo",
       "team": "Frosinone",
       "position": "Centre-Forward",
@@ -12749,7 +12990,7 @@
       "nationality": "Italy",
       "shirt_number": "9",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-03-18",
       "second_nationality": "",
       "joined_club": "2025-07-17",
@@ -12790,6 +13031,7 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Lautaro Martínez",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -12843,6 +13085,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Pio Esposito",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -12896,6 +13139,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Gustavo Varela",
       "team": "Monza",
       "position": "Centre-Forward",
@@ -12949,6 +13193,7 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Nikola Krstović",
       "team": "Atalanta",
       "position": "Centre-Forward",
@@ -12961,7 +13206,7 @@
       "nationality": "Montenegro",
       "shirt_number": "90",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-04-05",
       "second_nationality": "Serbia",
       "joined_club": "2025-08-20",
@@ -13002,8 +13247,9 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Alphadjo Cisse",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -13055,6 +13301,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Rodrigo Mora",
       "team": "Roma",
       "position": "Attacking Midfield",
@@ -13108,8 +13355,9 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Christian Pulisic",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13161,6 +13409,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Franck Kessié",
       "team": "Atalanta",
       "position": "Central Midfield",
@@ -13173,7 +13422,7 @@
       "nationality": "Ivory Coast",
       "shirt_number": "19",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-12-19",
       "second_nationality": "Italy",
       "joined_club": "2026-08-29",
@@ -13214,6 +13463,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Tijjani Noslin",
       "team": "Lazio",
       "position": "Left Winger",
@@ -13267,6 +13517,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Gustav Isaksen",
       "team": "Lazio",
       "position": "Right Winger",
@@ -13320,6 +13571,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Hakan Çalhanoğlu",
       "team": "Inter Milan",
       "position": "Defensive Midfield",
@@ -13373,6 +13625,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Mateo Pellegrino",
       "team": "Fiorentina",
       "position": "Centre-Forward",
@@ -13385,7 +13638,7 @@
       "nationality": "Argentina",
       "shirt_number": "32",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-10-22",
       "second_nationality": "Spain",
       "joined_club": "2026-08-13",
@@ -13426,6 +13679,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Vasilije Adžić",
       "team": "Sassuolo",
       "position": "Attacking Midfield",
@@ -13438,7 +13692,7 @@
       "nationality": "Montenegro",
       "shirt_number": "17",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2006-05-12",
       "second_nationality": "",
       "joined_club": "2026-08-03",
@@ -13479,6 +13733,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Nick Woltemade",
       "team": "Juventus",
       "position": "Centre-Forward",
@@ -13491,7 +13746,7 @@
       "nationality": "Germany",
       "shirt_number": "27",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-02-14",
       "second_nationality": "",
       "joined_club": "2026-09-01",
@@ -13532,6 +13787,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Ché Adams",
       "team": "Torino",
       "position": "Centre-Forward",
@@ -13544,7 +13800,7 @@
       "nationality": "Scotland",
       "shirt_number": "19",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-07-13",
       "second_nationality": "England",
       "joined_club": "2024-07-23",
@@ -13585,8 +13841,9 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Adrien Rabiot",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -13638,6 +13895,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Niccolò Pisilli",
       "team": "Roma",
       "position": "Central Midfield",
@@ -13691,6 +13949,7 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Eljif Elmas",
       "team": "Atalanta",
       "position": "Attacking Midfield",
@@ -13703,7 +13962,7 @@
       "nationality": "North Macedonia",
       "shirt_number": "99",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1999-09-24",
       "second_nationality": "",
       "joined_club": "2026-08-22",
@@ -13744,6 +14003,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Anastasios Douvikas",
       "team": "Como",
       "position": "Centre-Forward",
@@ -13797,6 +14057,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Milutin Osmajic",
       "team": "Genoa",
       "position": "Centre-Forward",
@@ -13850,6 +14111,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Mattia Zaccagni",
       "team": "Lazio",
       "position": "Left Winger",
@@ -13903,6 +14165,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Daniel Maldini",
       "team": "Cagliari",
       "position": "Attacking Midfield",
@@ -13915,7 +14178,7 @@
       "nationality": "Italy",
       "shirt_number": "70",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-10-11",
       "second_nationality": "Venezuela",
       "joined_club": "2026-08-09",
@@ -13956,6 +14219,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Kevin De Bruyne",
       "team": "Napoli",
       "position": "Attacking Midfield",
@@ -13968,7 +14232,7 @@
       "nationality": "Belgium",
       "shirt_number": "11",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-06-28",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -14009,6 +14273,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Matías Soulé",
       "team": "Roma",
       "position": "Right Winger",
@@ -14062,6 +14327,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Davide Frattesi",
       "team": "Lazio",
       "position": "Central Midfield",
@@ -14115,6 +14381,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Andrea Pinamonti",
       "team": "Lazio",
       "position": "Centre-Forward",
@@ -14168,6 +14435,7 @@
       "rank": 29
     },
     {
+      "league": "seriea",
       "player": "Nico Paz",
       "team": "Como",
       "position": "Attacking Midfield",
@@ -14223,6 +14491,7 @@
   ],
   "best_assist_ratio": [
     {
+      "league": "seriea",
       "player": "Nicola Zalewski",
       "team": "Atalanta",
       "position": "Left Midfield",
@@ -14235,7 +14504,7 @@
       "nationality": "Poland",
       "shirt_number": "59",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-01-23",
       "second_nationality": "Italy",
       "joined_club": "2025-08-18",
@@ -14276,6 +14545,7 @@
       "rank": 1
     },
     {
+      "league": "seriea",
       "player": "Lautaro Martínez",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -14329,6 +14599,7 @@
       "rank": 2
     },
     {
+      "league": "seriea",
       "player": "Mattia Zaccagni",
       "team": "Lazio",
       "position": "Left Winger",
@@ -14382,6 +14653,7 @@
       "rank": 3
     },
     {
+      "league": "seriea",
       "player": "Juan Miranda",
       "team": "Bologna",
       "position": "Left-Back",
@@ -14394,7 +14666,7 @@
       "nationality": "Spain",
       "shirt_number": "33",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-01-19",
       "second_nationality": "",
       "joined_club": "2024-07-03",
@@ -14435,6 +14707,7 @@
       "rank": 4
     },
     {
+      "league": "seriea",
       "player": "Fisayo Dele-Bashiru",
       "team": "Lazio",
       "position": "Central Midfield",
@@ -14488,6 +14761,7 @@
       "rank": 5
     },
     {
+      "league": "seriea",
       "player": "Wesley",
       "team": "Roma",
       "position": "Right-Back",
@@ -14541,8 +14815,9 @@
       "rank": 6
     },
     {
+      "league": "seriea",
       "player": "Adrien Rabiot",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -14594,6 +14869,7 @@
       "rank": 7
     },
     {
+      "league": "seriea",
       "player": "Andy Diouf",
       "team": "Inter Milan",
       "position": "Central Midfield",
@@ -14647,6 +14923,7 @@
       "rank": 8
     },
     {
+      "league": "seriea",
       "player": "Gvidas Gineitis",
       "team": "Torino",
       "position": "Central Midfield",
@@ -14659,7 +14936,7 @@
       "nationality": "Lithuania",
       "shirt_number": "66",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-04-15",
       "second_nationality": "",
       "joined_club": "2023-01-02",
@@ -14700,6 +14977,7 @@
       "rank": 9
     },
     {
+      "league": "seriea",
       "player": "Tijjani Noslin",
       "team": "Lazio",
       "position": "Left Winger",
@@ -14753,6 +15031,7 @@
       "rank": 10
     },
     {
+      "league": "seriea",
       "player": "Matteo Politano",
       "team": "Napoli",
       "position": "Right Winger",
@@ -14765,7 +15044,7 @@
       "nationality": "Italy",
       "shirt_number": "21",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-08-03",
       "second_nationality": "",
       "joined_club": "2021-07-01",
@@ -14806,6 +15085,7 @@
       "rank": 11
     },
     {
+      "league": "seriea",
       "player": "Gustav Isaksen",
       "team": "Lazio",
       "position": "Right Winger",
@@ -14859,6 +15139,7 @@
       "rank": 12
     },
     {
+      "league": "seriea",
       "player": "Paulo Dybala",
       "team": "Roma",
       "position": "Second Striker",
@@ -14912,6 +15193,7 @@
       "rank": 13
     },
     {
+      "league": "seriea",
       "player": "Rafik Belghali",
       "team": "Torino",
       "position": "Right-Back",
@@ -14924,7 +15206,7 @@
       "nationality": "Algeria",
       "shirt_number": "45",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-06-07",
       "second_nationality": "Belgium",
       "joined_club": "2026-09-01",
@@ -14965,6 +15247,7 @@
       "rank": 14
     },
     {
+      "league": "seriea",
       "player": "Federico Dimarco",
       "team": "Inter Milan",
       "position": "Left-Back",
@@ -15018,6 +15301,7 @@
       "rank": 15
     },
     {
+      "league": "seriea",
       "player": "Farès Ghedjemis",
       "team": "Frosinone",
       "position": "Right Winger",
@@ -15030,7 +15314,7 @@
       "nationality": "Algeria",
       "shirt_number": "7",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-09-06",
       "second_nationality": "France",
       "joined_club": "2024-01-02",
@@ -15071,6 +15355,7 @@
       "rank": 16
     },
     {
+      "league": "seriea",
       "player": "Nuno Tavares",
       "team": "Lazio",
       "position": "Left-Back",
@@ -15124,6 +15409,7 @@
       "rank": 17
     },
     {
+      "league": "seriea",
       "player": "Matteo Pessina",
       "team": "Monza",
       "position": "Central Midfield",
@@ -15177,6 +15463,7 @@
       "rank": 18
     },
     {
+      "league": "seriea",
       "player": "Dany Mota",
       "team": "Monza",
       "position": "Centre-Forward",
@@ -15230,6 +15517,7 @@
       "rank": 19
     },
     {
+      "league": "seriea",
       "player": "Nico Paz",
       "team": "Como",
       "position": "Attacking Midfield",
@@ -15283,8 +15571,9 @@
       "rank": 20
     },
     {
+      "league": "seriea",
       "player": "Diego Moreira",
-      "team": "Milan",
+      "team": "AC Milan",
       "position": "Left Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -15336,6 +15625,7 @@
       "rank": 21
     },
     {
+      "league": "seriea",
       "player": "Santiago Castro",
       "team": "Roma",
       "position": "Centre-Forward",
@@ -15389,6 +15679,7 @@
       "rank": 22
     },
     {
+      "league": "seriea",
       "player": "Marcus Thuram",
       "team": "Inter Milan",
       "position": "Centre-Forward",
@@ -15442,6 +15733,7 @@
       "rank": 23
     },
     {
+      "league": "seriea",
       "player": "Giorgi Kvernadze",
       "team": "Frosinone",
       "position": "Left Winger",
@@ -15454,7 +15746,7 @@
       "nationality": "Georgia",
       "shirt_number": "17",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-02-07",
       "second_nationality": "",
       "joined_club": "2024-07-01",
@@ -15495,6 +15787,7 @@
       "rank": 24
     },
     {
+      "league": "seriea",
       "player": "Gianluca Busio",
       "team": "Venezia",
       "position": "Defensive Midfield",
@@ -15507,7 +15800,7 @@
       "nationality": "United States",
       "shirt_number": "6",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-05-28",
       "second_nationality": "Italy",
       "joined_club": "2021-08-09",
@@ -15548,6 +15841,7 @@
       "rank": 25
     },
     {
+      "league": "seriea",
       "player": "Tommaso Baldanzi",
       "team": "Genoa",
       "position": "Attacking Midfield",
@@ -15601,6 +15895,7 @@
       "rank": 26
     },
     {
+      "league": "seriea",
       "player": "Romano Schmid",
       "team": "Frosinone",
       "position": "Attacking Midfield",
@@ -15613,7 +15908,7 @@
       "nationality": "Austria",
       "shirt_number": "10",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-01-27",
       "second_nationality": "",
       "joined_club": "2026-08-12",
@@ -15654,6 +15949,7 @@
       "rank": 27
     },
     {
+      "league": "seriea",
       "player": "Francisco Conceição",
       "team": "Juventus",
       "position": "Right Winger",
@@ -15666,7 +15962,7 @@
       "nationality": "Portugal",
       "shirt_number": "7",
       "tm_league": "Serie A",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-12-14",
       "second_nationality": "",
       "joined_club": "2025-07-22",
@@ -15707,6 +16003,7 @@
       "rank": 28
     },
     {
+      "league": "seriea",
       "player": "Giovanni Fabbian",
       "team": "Parma",
       "position": "Attacking Midfield",
@@ -15760,6 +16057,7 @@
       "rank": 29
     },
     {
+      "league": "seriea",
       "player": "Alfonso Pedraza",
       "team": "Lazio",
       "position": "Left-Back",

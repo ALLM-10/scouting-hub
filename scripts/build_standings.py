@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -14,11 +15,13 @@ TEAM_ALIASES: dict[str, str] = {
     "Rennes": "Stade Rennais FC",
     "PSG": "Paris Saint-Germain",
     "Paris SG": "Paris Saint-Germain",
+    "Paris": "Paris Saint-Germain",
     "OM": "Olympique de Marseille",
     "OL": "Olympique Lyonnais",
     "Lyon": "Olympique Lyonnais",
     "Monaco": "AS Monaco",
     "Lille": "LOSC Lille",
+    "LOSC": "LOSC Lille",
     "Nice": "OGC Nice",
     "Lens": "RC Lens",
     "Brest": "Stade Brestois 29",
@@ -30,7 +33,7 @@ TEAM_ALIASES: dict[str, str] = {
     "Lorient": "FC Lorient",
     "Troyes": "ESTAC Troyes",
     "Le Mans": "Le Mans FC",
-    # Premier League (à ajuster selon les variantes exactes de results_2627.csv)
+    # Premier League
     "Man Utd": "Manchester United",
     "Man City": "Manchester City",
     "Nott'm Forest": "Nottingham Forest",
@@ -44,9 +47,11 @@ TEAM_ALIASES: dict[str, str] = {
     "Hull": "Hull City",
     "Ipswich": "Ipswich Town",
     "Leeds": "Leeds United",
-        # La Liga
-    "Atlético Madrid": "Atletico Madrid",
-    "Atletico": "Atletico Madrid",
+    # La Liga
+    "Atlético Madrid": "Atlético Madrid",
+    "Atletico Madrid": "Atlético Madrid",
+    "Atletico": "Atlético Madrid",
+    "Atleti": "Atlético Madrid",
     "Athletic": "Athletic Club",
     "Betis": "Real Betis",
     "Celta": "Celta Vigo",
@@ -56,12 +61,16 @@ TEAM_ALIASES: dict[str, str] = {
     # Serie A
     "Inter": "Inter Milan",
     "Internazionale": "Inter Milan",
-    "AC Milan": "Milan",
+    "AC Milan": "AC Milan",
+    "Milan": "AC Milan",
     "Hellas Verona": "Verona",
     "Juve": "Juventus",
     # Bundesliga
     "Bayern": "Bayern Munich",
+    "Bayern München": "Bayern Munich",
+    "FC Bayern München": "Bayern Munich",
     "Dortmund": "Borussia Dortmund",
+    "B. Dortmund": "Borussia Dortmund",
     "Gladbach": "Borussia Monchengladbach",
     "M'gladbach": "Borussia Monchengladbach",
     "Leverkusen": "Bayer Leverkusen",
@@ -70,17 +79,65 @@ TEAM_ALIASES: dict[str, str] = {
     "Hoffenheim": "TSG Hoffenheim",
     "Mainz": "FSV Mainz 05",
     "Stuttgart": "VfB Stuttgart",
+    "VfB Stuttgart": "VfB Stuttgart",
     "Werder": "Werder Bremen",
     "Wolfsburg": "VfL Wolfsburg",
     "Köln": "FC Koln",
     "FC Köln": "FC Koln",
     "Schalke": "FC Schalke 04",
-        # Coupes UEFA
+    # Coupes UEFA
     "Real Madrid CF": "Real Madrid",
     "FC Barcelona": "Barcelona",
-    "Atlético de Madrid": "Atletico Madrid",
-    "Inter": "Inter Milan",
-    "AC Milan": "Milan",
+    "Fenerbahçe": "Fenerbahçe",
+    "Fenerbahce": "Fenerbahçe",
+    "FC Porto": "Porto",
+    "Porto": "Porto",
+    "Slavia Prague": "Slavia Prague",
+    "Slavia Praha": "Slavia Prague",
+    "Sabah": "Sabah FK",
+    "Sabah FK": "Sabah FK",
+}
+
+CANONICAL_TEAM_KEYS: dict[str, str] = {
+    "paris": "Paris Saint-Germain",
+    "paris sg": "Paris Saint-Germain",
+    "psg": "Paris Saint-Germain",
+    "paris saint germain": "Paris Saint-Germain",
+    "man city": "Manchester City",
+    "manchester city": "Manchester City",
+    "man utd": "Manchester United",
+    "manchester united": "Manchester United",
+    "inter": "Inter Milan",
+    "inter milan": "Inter Milan",
+    "internazionale": "Inter Milan",
+    "ac milan": "AC Milan",
+    "milan": "AC Milan",
+    "lens": "RC Lens",
+    "rc lens": "RC Lens",
+    "lille": "LOSC Lille",
+    "losc lille": "LOSC Lille",
+    "stuttgart": "VfB Stuttgart",
+    "vfb stuttgart": "VfB Stuttgart",
+    "atleti": "Atlético Madrid",
+    "atletico": "Atlético Madrid",
+    "atletico madrid": "Atlético Madrid",
+    "atletico de madrid": "Atlético Madrid",
+    "real madrid": "Real Madrid",
+    "real madrid cf": "Real Madrid",
+    "barcelona": "Barcelona",
+    "fc barcelona": "Barcelona",
+    "fenerbahce": "Fenerbahçe",
+    "fc porto": "Porto",
+    "porto": "Porto",
+    "bayern munich": "Bayern Munich",
+    "bayern munchen": "Bayern Munich",
+    "fc bayern munich": "Bayern Munich",
+    "b dortmund": "Borussia Dortmund",
+    "borussia dortmund": "Borussia Dortmund",
+    "slavia prague": "Slavia Prague",
+    "slavia praha": "Slavia Prague",
+    "sabah": "Sabah FK",
+    "sabah fk": "Sabah FK",
 }
 
 POINT_PENALTIES: dict[str, dict[str, int]] = {
@@ -91,11 +148,24 @@ POINT_PENALTIES: dict[str, dict[str, int]] = {
 }
 
 
+def norm_team_key(name: object) -> str:
+    s = str(name or "").replace("ß", "ss").replace("ẞ", "SS")
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = re.sub(r"[^a-zA-Z0-9]+", " ", s).strip().lower()
+    return re.sub(r"\s+", " ", s)
+
+
 def canonical_team(name: object) -> str:
     cleaned = re.sub(r"\s+", " ", str(name or "").strip())
     if not cleaned:
         return ""
-    return TEAM_ALIASES.get(cleaned, cleaned)
+    key = norm_team_key(cleaned)
+    if key in CANONICAL_TEAM_KEYS:
+        return CANONICAL_TEAM_KEYS[key]
+    mapped = TEAM_ALIASES.get(cleaned, cleaned)
+    m_key = norm_team_key(mapped)
+    return CANONICAL_TEAM_KEYS.get(m_key, mapped)
 
 
 def build_league(raw_csv: Path, league: str) -> tuple[list[dict], list[dict]]:

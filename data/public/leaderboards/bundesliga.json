@@ -1,6 +1,7 @@
 {
   "top_scorers": [
     {
+      "league": "bundesliga",
       "player": "Patrik Schick",
       "team": "Bayer Leverkusen",
       "position": "Centre-Forward",
@@ -54,8 +55,9 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Niclas Füllkrug",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -66,7 +68,7 @@
       "nationality": "Germany",
       "shirt_number": "10",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-02-09",
       "second_nationality": "",
       "joined_club": "2026-08-18",
@@ -107,8 +109,9 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Phillip Tietz",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -119,7 +122,7 @@
       "nationality": "Germany",
       "shirt_number": "9",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-09",
       "second_nationality": "",
       "joined_club": "2026-01-02",
@@ -160,6 +163,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Michael Gregoritsch",
       "team": "FC Augsburg",
       "position": "Centre-Forward",
@@ -213,6 +217,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Christopher Nkunku",
       "team": "Leipzig",
       "position": "Centre-Forward",
@@ -266,6 +271,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Igor Matanovic",
       "team": "SC Freiburg",
       "position": "Centre-Forward",
@@ -319,6 +325,7 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Younes Ebnoutalib",
       "team": "Eintracht Frankfurt",
       "position": "Centre-Forward",
@@ -372,6 +379,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Yuito Suzuki",
       "team": "SC Freiburg",
       "position": "Second Striker",
@@ -425,6 +433,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Said El Mala",
       "team": "FC Cologne",
       "position": "Left Winger",
@@ -478,8 +487,9 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Michael Olise",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -531,6 +541,7 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Felix Nmecha",
       "team": "Borussia Dortmund",
       "position": "Central Midfield",
@@ -584,6 +595,7 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Rômulo",
       "team": "Leipzig",
       "position": "Centre-Forward",
@@ -637,6 +649,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Jonathan Burkardt",
       "team": "Eintracht Frankfurt",
       "position": "Centre-Forward",
@@ -690,6 +703,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Francis Onyeka",
       "team": "SV Elversberg",
       "position": "Attacking Midfield",
@@ -743,6 +757,7 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Maurice Krattenmacher",
       "team": "SV Elversberg",
       "position": "Left Winger",
@@ -796,6 +811,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Adam Hlozek",
       "team": "TSG Hoffenheim",
       "position": "Centre-Forward",
@@ -849,8 +865,9 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Luis Díaz",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -902,6 +919,7 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Stefano Marino",
       "team": "SC Paderborn 07",
       "position": "Centre-Forward",
@@ -955,6 +973,7 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Ermedin Demirovic",
       "team": "VfB Stuttgart",
       "position": "Centre-Forward",
@@ -1008,6 +1027,7 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Antonio Nusa",
       "team": "Leipzig",
       "position": "Left Winger",
@@ -1061,6 +1081,7 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Serhou Guirassy",
       "team": "Borussia Dortmund",
       "position": "Centre-Forward",
@@ -1114,6 +1135,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Adam Daghim",
       "team": "TSG Hoffenheim",
       "position": "Right Winger",
@@ -1167,6 +1189,7 @@
       "rank": 22
     },
     {
+      "league": "bundesliga",
       "player": "Afonso Moreira",
       "team": "Bayer Leverkusen",
       "position": "Left Winger",
@@ -1220,6 +1243,7 @@
       "rank": 23
     },
     {
+      "league": "bundesliga",
       "player": "Christoph Baumgartner",
       "team": "Leipzig",
       "position": "Attacking Midfield",
@@ -1273,6 +1297,7 @@
       "rank": 24
     },
     {
+      "league": "bundesliga",
       "player": "Noel Futkeu",
       "team": "SV Elversberg",
       "position": "Centre-Forward",
@@ -1326,6 +1351,7 @@
       "rank": 25
     },
     {
+      "league": "bundesliga",
       "player": "Steffen Tigges",
       "team": "SC Paderborn 07",
       "position": "Centre-Forward",
@@ -1379,6 +1405,7 @@
       "rank": 26
     },
     {
+      "league": "bundesliga",
       "player": "Fábio Silva",
       "team": "Borussia Dortmund",
       "position": "Centre-Forward",
@@ -1432,6 +1459,7 @@
       "rank": 27
     },
     {
+      "league": "bundesliga",
       "player": "Marius Bülter",
       "team": "FC Cologne",
       "position": "Left Winger",
@@ -1485,8 +1513,9 @@
       "rank": 28
     },
     {
+      "league": "bundesliga",
       "player": "Harry Kane",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -1538,8 +1567,9 @@
       "rank": 29
     },
     {
+      "league": "bundesliga",
       "player": "Anthony Caci",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Ambidextre",
@@ -1550,7 +1580,7 @@
       "nationality": "France",
       "shirt_number": "19",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-01",
       "second_nationality": "",
       "joined_club": "2022-07-01",
@@ -1593,8 +1623,9 @@
   ],
   "top_assists": [
     {
+      "league": "bundesliga",
       "player": "Harry Kane",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -1646,6 +1677,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Antonio Nusa",
       "team": "Leipzig",
       "position": "Left Winger",
@@ -1699,8 +1731,9 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Marco Grüll",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -1711,7 +1744,7 @@
       "nationality": "Austria",
       "shirt_number": "17",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-07-06",
       "second_nationality": "",
       "joined_club": "2024-07-01",
@@ -1752,6 +1785,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Fabian Rieder",
       "team": "FC Augsburg",
       "position": "Central Midfield",
@@ -1805,6 +1839,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Brajan Gruda",
       "team": "Leipzig",
       "position": "Attacking Midfield",
@@ -1858,6 +1893,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Albert Grønbaek",
       "team": "Hamburg SV",
       "position": "Attacking Midfield",
@@ -1911,6 +1947,7 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Ibrahim Maza",
       "team": "Bayer Leverkusen",
       "position": "Attacking Midfield",
@@ -1964,6 +2001,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Tidiam Gomis",
       "team": "Leipzig",
       "position": "Left Winger",
@@ -2017,6 +2055,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Fisnik Asllani",
       "team": "TSG Hoffenheim",
       "position": "Centre-Forward",
@@ -2070,6 +2109,7 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Derry Scherhant",
       "team": "SC Freiburg",
       "position": "Left Winger",
@@ -2123,8 +2163,9 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Tom Bischof",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -2176,8 +2217,9 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Sheraldo Becker",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -2188,7 +2230,7 @@
       "nationality": "Suriname",
       "shirt_number": "23",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-02-09",
       "second_nationality": "Netherlands",
       "joined_club": "2026-07-01",
@@ -2229,6 +2271,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Aleix García",
       "team": "Bayer Leverkusen",
       "position": "Central Midfield",
@@ -2282,6 +2325,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Lukas Petkov",
       "team": "SV Elversberg",
       "position": "Right Winger",
@@ -2335,6 +2379,7 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Miguel Gutiérrez",
       "team": "Bayer Leverkusen",
       "position": "Left-Back",
@@ -2388,6 +2433,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Vincenzo Grifo",
       "team": "SC Freiburg",
       "position": "Left Winger",
@@ -2441,6 +2487,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Konstantinos Karetsas",
       "team": "Borussia Dortmund",
       "position": "Attacking Midfield",
@@ -2494,6 +2541,7 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Noel Futkeu",
       "team": "SV Elversberg",
       "position": "Centre-Forward",
@@ -2547,6 +2595,7 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Alexis Claude-Maurice",
       "team": "FC Augsburg",
       "position": "Attacking Midfield",
@@ -2600,6 +2649,7 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Malik Tillman",
       "team": "Bayer Leverkusen",
       "position": "Attacking Midfield",
@@ -2653,8 +2703,9 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Alphonso Davies",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -2706,6 +2757,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Christopher Nkunku",
       "team": "Leipzig",
       "position": "Centre-Forward",
@@ -2759,8 +2811,9 @@
       "rank": 22
     },
     {
+      "league": "bundesliga",
       "player": "Joshua Kimmich",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Defensive Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -2812,6 +2865,7 @@
       "rank": 23
     },
     {
+      "league": "bundesliga",
       "player": "Can Uzun",
       "team": "Eintracht Frankfurt",
       "position": "Attacking Midfield",
@@ -2865,8 +2919,9 @@
       "rank": 24
     },
     {
+      "league": "bundesliga",
       "player": "Chuki",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -2877,7 +2932,7 @@
       "nationality": "Spain",
       "shirt_number": "20",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-04-29",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -2918,8 +2973,9 @@
       "rank": 25
     },
     {
+      "league": "bundesliga",
       "player": "Anthony Caci",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Ambidextre",
@@ -2930,7 +2986,7 @@
       "nationality": "France",
       "shirt_number": "19",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-01",
       "second_nationality": "",
       "joined_club": "2022-07-01",
@@ -2971,6 +3027,7 @@
       "rank": 26
     },
     {
+      "league": "bundesliga",
       "player": "Niklas Beste",
       "team": "SC Freiburg",
       "position": "Right Winger",
@@ -3024,6 +3081,7 @@
       "rank": 27
     },
     {
+      "league": "bundesliga",
       "player": "Said El Mala",
       "team": "FC Cologne",
       "position": "Left Winger",
@@ -3077,6 +3135,7 @@
       "rank": 28
     },
     {
+      "league": "bundesliga",
       "player": "Borna Sosa",
       "team": "FC Cologne",
       "position": "Left-Back",
@@ -3130,6 +3189,7 @@
       "rank": 29
     },
     {
+      "league": "bundesliga",
       "player": "Joey Veerman",
       "team": "Borussia Dortmund",
       "position": "Central Midfield",
@@ -3185,8 +3245,9 @@
   ],
   "best_goalkeepers": [
     {
+      "league": "bundesliga",
       "player": "Loris Karius",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3197,7 +3258,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-22",
       "second_nationality": "",
       "joined_club": "2025-01-14",
@@ -3238,6 +3299,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Nahuel Noll",
       "team": "SC Paderborn 07",
       "position": "Goalkeeper",
@@ -3291,6 +3353,7 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Maarten Vandevoordt",
       "team": "Leipzig",
       "position": "Goalkeeper",
@@ -3344,6 +3407,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Marvin Schwäbe",
       "team": "FC Cologne",
       "position": "Goalkeeper",
@@ -3397,6 +3461,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Frederik Rönnow",
       "team": "1. FC Union Berlin",
       "position": "Goalkeeper",
@@ -3450,6 +3515,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Finn Dahmen",
       "team": "FC Augsburg",
       "position": "Goalkeeper",
@@ -3503,6 +3569,7 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Gregor Kobel",
       "team": "Borussia Dortmund",
       "position": "Goalkeeper",
@@ -3556,6 +3623,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Noah Atubolu",
       "team": "Eintracht Frankfurt",
       "position": "Goalkeeper",
@@ -3609,6 +3677,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Dennis Seimen",
       "team": "VfB Stuttgart",
       "position": "Goalkeeper",
@@ -3662,8 +3731,9 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Karl Hein",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -3674,7 +3744,7 @@
       "nationality": "Estonia",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-04-13",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -3715,6 +3785,7 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Mio Backhaus",
       "team": "SC Freiburg",
       "position": "Goalkeeper",
@@ -3768,6 +3839,7 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Heuer Fernandes",
       "team": "Hamburg SV",
       "position": "Goalkeeper",
@@ -3821,6 +3893,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Mark Flekken",
       "team": "Bayer Leverkusen",
       "position": "Goalkeeper",
@@ -3874,6 +3947,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Batz",
       "team": "Borussia Mönchengladbach",
       "position": "Goalkeeper",
@@ -3927,8 +4001,9 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Jonas Urbig",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Ambidextre",
@@ -3980,6 +4055,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Oliver Baumann",
       "team": "TSG Hoffenheim",
       "position": "Goalkeeper",
@@ -4033,6 +4109,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Moritz Nicolas",
       "team": "Borussia Mönchengladbach",
       "position": "Goalkeeper",
@@ -4086,8 +4163,9 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Robin Zentner",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4098,7 +4176,7 @@
       "nationality": "Germany",
       "shirt_number": "27",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-10-28",
       "second_nationality": "",
       "joined_club": "2014-07-01",
@@ -4139,6 +4217,7 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Nicolas Kristof",
       "team": "SV Elversberg",
       "position": "Goalkeeper",
@@ -4192,8 +4271,9 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Manuel Neuer",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4245,8 +4325,9 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Alexander Schwolow",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -4257,7 +4338,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-06-02",
       "second_nationality": "",
       "joined_club": "2026-07-30",
@@ -4298,6 +4379,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Fabian Bredlow",
       "team": "VfB Stuttgart",
       "position": "Goalkeeper",
@@ -4353,6 +4435,7 @@
   ],
   "most_cards": [
     {
+      "league": "bundesliga",
       "player": "Elias Baum",
       "team": "Eintracht Frankfurt",
       "position": "Right-Back",
@@ -4406,6 +4489,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Waldemar Anton",
       "team": "Borussia Dortmund",
       "position": "Centre-Back",
@@ -4459,6 +4543,7 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Felix Uduokhai",
       "team": "1. FC Union Berlin",
       "position": "Centre-Back",
@@ -4512,8 +4597,9 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Stefan Posch",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -4524,7 +4610,7 @@
       "nationality": "Austria",
       "shirt_number": "4",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-05-14",
       "second_nationality": "",
       "joined_club": "2026-08-12",
@@ -4565,6 +4651,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Julian Ryerson",
       "team": "Borussia Dortmund",
       "position": "Right-Back",
@@ -4618,6 +4705,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Ozan Kabak",
       "team": "TSG Hoffenheim",
       "position": "Centre-Back",
@@ -4671,8 +4759,9 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Marco Friedl",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -4683,7 +4772,7 @@
       "nationality": "Austria",
       "shirt_number": "32",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-03-16",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -4724,6 +4813,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Angelo Stiller",
       "team": "VfB Stuttgart",
       "position": "Defensive Midfield",
@@ -4777,6 +4867,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Yuito Suzuki",
       "team": "SC Freiburg",
       "position": "Second Striker",
@@ -4830,6 +4921,7 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Stefano Marino",
       "team": "SC Paderborn 07",
       "position": "Centre-Forward",
@@ -4883,6 +4975,7 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Juma Bah",
       "team": "FC Augsburg",
       "position": "Centre-Back",
@@ -4936,6 +5029,7 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Alexander Prass",
       "team": "TSG Hoffenheim",
       "position": "Left Midfield",
@@ -4989,6 +5083,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Derrick Köhn",
       "team": "1. FC Union Berlin",
       "position": "Left-Back",
@@ -5042,6 +5137,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Tim Kleindienst",
       "team": "Borussia Mönchengladbach",
       "position": "Centre-Forward",
@@ -5095,6 +5191,7 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Mats Rots",
       "team": "TSG Hoffenheim",
       "position": "Left-Back",
@@ -5148,8 +5245,9 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Joshua Kimmich",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Defensive Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -5201,6 +5299,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Ko Itakura",
       "team": "Borussia Mönchengladbach",
       "position": "Centre-Back",
@@ -5254,6 +5353,7 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Bernardo",
       "team": "TSG Hoffenheim",
       "position": "Left-Back",
@@ -5307,8 +5407,9 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Ron Schallenberg",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Defensive Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -5319,7 +5420,7 @@
       "nationality": "Germany",
       "shirt_number": "6",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-10-06",
       "second_nationality": "",
       "joined_club": "2023-07-01",
@@ -5360,6 +5461,7 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Samuele Inácio",
       "team": "Borussia Dortmund",
       "position": "Second Striker",
@@ -5413,6 +5515,7 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Zeno Van Den Bosch",
       "team": "1. FC Union Berlin",
       "position": "Centre-Back",
@@ -5466,6 +5569,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Raphael Onyedika",
       "team": "Eintracht Frankfurt",
       "position": "Defensive Midfield",
@@ -5519,6 +5623,7 @@
       "rank": 22
     },
     {
+      "league": "bundesliga",
       "player": "Felix Nmecha",
       "team": "Borussia Dortmund",
       "position": "Central Midfield",
@@ -5572,8 +5677,9 @@
       "rank": 23
     },
     {
+      "league": "bundesliga",
       "player": "Phillipp Mwene",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -5584,7 +5690,7 @@
       "nationality": "Austria",
       "shirt_number": "2",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-01-29",
       "second_nationality": "Kenya",
       "joined_club": "2023-08-23",
@@ -5625,6 +5731,7 @@
       "rank": 24
     },
     {
+      "league": "bundesliga",
       "player": "Wouter Burger",
       "team": "TSG Hoffenheim",
       "position": "Defensive Midfield",
@@ -5678,6 +5785,7 @@
       "rank": 25
     },
     {
+      "league": "bundesliga",
       "player": "Leon Avdullahu",
       "team": "TSG Hoffenheim",
       "position": "Defensive Midfield",
@@ -5731,6 +5839,7 @@
       "rank": 26
     },
     {
+      "league": "bundesliga",
       "player": "Philipp Lienhart",
       "team": "SC Freiburg",
       "position": "Centre-Back",
@@ -5784,6 +5893,7 @@
       "rank": 27
     },
     {
+      "league": "bundesliga",
       "player": "Hennes Behrens",
       "team": "FC Augsburg",
       "position": "Left-Back",
@@ -5837,6 +5947,7 @@
       "rank": 28
     },
     {
+      "league": "bundesliga",
       "player": "Felix Keidel",
       "team": "SV Elversberg",
       "position": "Defensive Midfield",
@@ -5890,6 +6001,7 @@
       "rank": 29
     },
     {
+      "league": "bundesliga",
       "player": "Aleix García",
       "team": "Bayer Leverkusen",
       "position": "Central Midfield",
@@ -5945,6 +6057,7 @@
   ],
   "most_minutes": [
     {
+      "league": "bundesliga",
       "player": "Finn Dahmen",
       "team": "FC Augsburg",
       "position": "Goalkeeper",
@@ -5998,6 +6111,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Jahmai Simpson-Pusey",
       "team": "FC Cologne",
       "position": "Centre-Back",
@@ -6051,8 +6165,9 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Karl Hein",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6063,7 +6178,7 @@
       "nationality": "Estonia",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-04-13",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -6104,6 +6219,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Lukasz Poreba",
       "team": "SV Elversberg",
       "position": "LM",
@@ -6157,6 +6273,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Mark Flekken",
       "team": "Bayer Leverkusen",
       "position": "Goalkeeper",
@@ -6210,6 +6327,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Matthias Ginter",
       "team": "SC Freiburg",
       "position": "Centre-Back",
@@ -6263,6 +6381,7 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Maximilian Eggestein",
       "team": "SC Freiburg",
       "position": "Central Midfield",
@@ -6316,6 +6435,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Mio Backhaus",
       "team": "SC Freiburg",
       "position": "Goalkeeper",
@@ -6369,6 +6489,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Nahuel Noll",
       "team": "SC Paderborn 07",
       "position": "Goalkeeper",
@@ -6422,6 +6543,7 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Nicolas Kristof",
       "team": "SV Elversberg",
       "position": "Goalkeeper",
@@ -6475,6 +6597,7 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Oliver Baumann",
       "team": "TSG Hoffenheim",
       "position": "Goalkeeper",
@@ -6528,6 +6651,7 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Santiago Castañeda",
       "team": "SC Paderborn 07",
       "position": "Defensive Midfield",
@@ -6581,6 +6705,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Tjark Scheller",
       "team": "SC Paderborn 07",
       "position": "Centre-Back",
@@ -6634,6 +6759,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Edmond Tapsoba",
       "team": "Bayer Leverkusen",
       "position": "Centre-Back",
@@ -6687,6 +6813,7 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Willi Orbán",
       "team": "Leipzig",
       "position": "Centre-Back",
@@ -6740,6 +6867,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Leon Avdullahu",
       "team": "TSG Hoffenheim",
       "position": "Defensive Midfield",
@@ -6793,6 +6921,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Raphael Onyedika",
       "team": "Eintracht Frankfurt",
       "position": "Defensive Midfield",
@@ -6846,6 +6975,7 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Philipp Lienhart",
       "team": "SC Freiburg",
       "position": "Centre-Back",
@@ -6899,8 +7029,9 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Nikola Katic",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -6911,7 +7042,7 @@
       "nationality": "Bosnia-Herzegovina",
       "shirt_number": "25",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1996-10-10",
       "second_nationality": "Croatia",
       "joined_club": "2025-07-01",
@@ -6952,8 +7083,9 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Loris Karius",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -6964,7 +7096,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-22",
       "second_nationality": "",
       "joined_club": "2025-01-14",
@@ -7005,8 +7137,9 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Hasan Kuruçay",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -7017,7 +7150,7 @@
       "nationality": "Turkiye",
       "shirt_number": "4",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-08-31",
       "second_nationality": "Denmark",
       "joined_club": "2025-07-29",
@@ -7058,6 +7191,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Lukas Pinckert",
       "team": "SV Elversberg",
       "position": "Centre-Back",
@@ -7111,6 +7245,7 @@
       "rank": 22
     },
     {
+      "league": "bundesliga",
       "player": "Maximilian Rohr",
       "team": "SV Elversberg",
       "position": "Centre-Back",
@@ -7164,6 +7299,7 @@
       "rank": 23
     },
     {
+      "league": "bundesliga",
       "player": "Fabian Rieder",
       "team": "FC Augsburg",
       "position": "Central Midfield",
@@ -7217,8 +7353,9 @@
       "rank": 24
     },
     {
+      "league": "bundesliga",
       "player": "Amos Pieper",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Droite",
@@ -7229,7 +7366,7 @@
       "nationality": "Germany",
       "shirt_number": "5",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-01-17",
       "second_nationality": "",
       "joined_club": "2022-07-01",
@@ -7270,6 +7407,7 @@
       "rank": 25
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Heuer Fernandes",
       "team": "Hamburg SV",
       "position": "Goalkeeper",
@@ -7323,6 +7461,7 @@
       "rank": 26
     },
     {
+      "league": "bundesliga",
       "player": "Frederik Rönnow",
       "team": "1. FC Union Berlin",
       "position": "Goalkeeper",
@@ -7376,6 +7515,7 @@
       "rank": 27
     },
     {
+      "league": "bundesliga",
       "player": "Lilian Brassier",
       "team": "Eintracht Frankfurt",
       "position": "Centre-Back",
@@ -7429,8 +7569,9 @@
       "rank": 28
     },
     {
+      "league": "bundesliga",
       "player": "Marco Friedl",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Centre-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -7441,7 +7582,7 @@
       "nationality": "Austria",
       "shirt_number": "32",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-03-16",
       "second_nationality": "",
       "joined_club": "2019-07-01",
@@ -7482,6 +7623,7 @@
       "rank": 29
     },
     {
+      "league": "bundesliga",
       "player": "Noah Atubolu",
       "team": "Eintracht Frankfurt",
       "position": "Goalkeeper",
@@ -7537,8 +7679,9 @@
   ],
   "most_clean_sheets": [
     {
+      "league": "bundesliga",
       "player": "Kevin Müller",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -7549,7 +7692,7 @@
       "nationality": "Germany",
       "shirt_number": "22",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-03-15",
       "second_nationality": "",
       "joined_club": "2026-07-08",
@@ -7590,6 +7733,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Sander Tangvik",
       "team": "Hamburg SV",
       "position": "Goalkeeper",
@@ -7643,8 +7787,9 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Manuel Neuer",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -7696,6 +7841,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Ron-Robert Zieler",
       "team": "FC Cologne",
       "position": "Goalkeeper",
@@ -7749,8 +7895,9 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Sven Ulreich",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -7802,6 +7949,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Ørjan Nyland",
       "team": "Leipzig",
       "position": "Goalkeeper",
@@ -7855,6 +8003,7 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Matheo Raab",
       "team": "1. FC Union Berlin",
       "position": "Goalkeeper",
@@ -7908,6 +8057,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Alexander Meyer",
       "team": "Borussia Dortmund",
       "position": "Goalkeeper",
@@ -7961,6 +8111,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Kauã Santos",
       "team": "Eintracht Frankfurt",
       "position": "Goalkeeper",
@@ -8014,8 +8165,9 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Jonas Urbig",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Ambidextre",
@@ -8067,6 +8219,7 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Gregor Kobel",
       "team": "Borussia Dortmund",
       "position": "Goalkeeper",
@@ -8120,8 +8273,9 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Alexander Schwolow",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8132,7 +8286,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-06-02",
       "second_nationality": "",
       "joined_club": "2026-07-30",
@@ -8173,6 +8327,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Fabian Bredlow",
       "team": "VfB Stuttgart",
       "position": "Goalkeeper",
@@ -8226,6 +8381,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Batz",
       "team": "Borussia Mönchengladbach",
       "position": "Goalkeeper",
@@ -8279,6 +8435,7 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Mio Backhaus",
       "team": "SC Freiburg",
       "position": "Goalkeeper",
@@ -8332,6 +8489,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Dennis Seimen",
       "team": "VfB Stuttgart",
       "position": "Goalkeeper",
@@ -8385,6 +8543,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Marvin Schwäbe",
       "team": "FC Cologne",
       "position": "Goalkeeper",
@@ -8438,6 +8597,7 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Mark Flekken",
       "team": "Bayer Leverkusen",
       "position": "Goalkeeper",
@@ -8491,6 +8651,7 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Maarten Vandevoordt",
       "team": "Leipzig",
       "position": "Goalkeeper",
@@ -8544,8 +8705,9 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Robin Zentner",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8556,7 +8718,7 @@
       "nationality": "Germany",
       "shirt_number": "27",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-10-28",
       "second_nationality": "",
       "joined_club": "2014-07-01",
@@ -8597,8 +8759,9 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Loris Karius",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8609,7 +8772,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-22",
       "second_nationality": "",
       "joined_club": "2025-01-14",
@@ -8650,6 +8813,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Moritz Nicolas",
       "team": "Borussia Mönchengladbach",
       "position": "Goalkeeper",
@@ -8703,6 +8867,7 @@
       "rank": 22
     },
     {
+      "league": "bundesliga",
       "player": "Nahuel Noll",
       "team": "SC Paderborn 07",
       "position": "Goalkeeper",
@@ -8756,8 +8921,9 @@
       "rank": 23
     },
     {
+      "league": "bundesliga",
       "player": "Karl Hein",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -8768,7 +8934,7 @@
       "nationality": "Estonia",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-04-13",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -8809,6 +8975,7 @@
       "rank": 24
     },
     {
+      "league": "bundesliga",
       "player": "Oliver Baumann",
       "team": "TSG Hoffenheim",
       "position": "Goalkeeper",
@@ -8862,6 +9029,7 @@
       "rank": 25
     },
     {
+      "league": "bundesliga",
       "player": "Noah Atubolu",
       "team": "Eintracht Frankfurt",
       "position": "Goalkeeper",
@@ -8915,6 +9083,7 @@
       "rank": 26
     },
     {
+      "league": "bundesliga",
       "player": "Finn Dahmen",
       "team": "FC Augsburg",
       "position": "Goalkeeper",
@@ -8968,6 +9137,7 @@
       "rank": 27
     },
     {
+      "league": "bundesliga",
       "player": "Nicolas Kristof",
       "team": "SV Elversberg",
       "position": "Goalkeeper",
@@ -9021,6 +9191,7 @@
       "rank": 28
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Heuer Fernandes",
       "team": "Hamburg SV",
       "position": "Goalkeeper",
@@ -9074,6 +9245,7 @@
       "rank": 29
     },
     {
+      "league": "bundesliga",
       "player": "Frederik Rönnow",
       "team": "1. FC Union Berlin",
       "position": "Goalkeeper",
@@ -9129,8 +9301,9 @@
   ],
   "fewest_goals_conceded": [
     {
+      "league": "bundesliga",
       "player": "Manuel Neuer",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9182,6 +9355,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Gregor Kobel",
       "team": "Borussia Dortmund",
       "position": "Goalkeeper",
@@ -9235,8 +9409,9 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Jonas Urbig",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Ambidextre",
@@ -9288,6 +9463,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Mio Backhaus",
       "team": "SC Freiburg",
       "position": "Goalkeeper",
@@ -9341,6 +9517,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Marvin Schwäbe",
       "team": "FC Cologne",
       "position": "Goalkeeper",
@@ -9394,6 +9571,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Mark Flekken",
       "team": "Bayer Leverkusen",
       "position": "Goalkeeper",
@@ -9447,8 +9625,9 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Loris Karius",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9459,7 +9638,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-22",
       "second_nationality": "",
       "joined_club": "2025-01-14",
@@ -9500,6 +9679,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Dennis Seimen",
       "team": "VfB Stuttgart",
       "position": "Goalkeeper",
@@ -9553,6 +9733,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Maarten Vandevoordt",
       "team": "Leipzig",
       "position": "Goalkeeper",
@@ -9606,6 +9787,7 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Nahuel Noll",
       "team": "SC Paderborn 07",
       "position": "Goalkeeper",
@@ -9659,8 +9841,9 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Karl Hein",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9671,7 +9854,7 @@
       "nationality": "Estonia",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-04-13",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -9712,6 +9895,7 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Oliver Baumann",
       "team": "TSG Hoffenheim",
       "position": "Goalkeeper",
@@ -9765,6 +9949,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Noah Atubolu",
       "team": "Eintracht Frankfurt",
       "position": "Goalkeeper",
@@ -9818,6 +10003,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Finn Dahmen",
       "team": "FC Augsburg",
       "position": "Goalkeeper",
@@ -9871,8 +10057,9 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Alexander Schwolow",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -9883,7 +10070,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-06-02",
       "second_nationality": "",
       "joined_club": "2026-07-30",
@@ -9924,6 +10111,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Fabian Bredlow",
       "team": "VfB Stuttgart",
       "position": "Goalkeeper",
@@ -9977,6 +10165,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Batz",
       "team": "Borussia Mönchengladbach",
       "position": "Goalkeeper",
@@ -10030,6 +10219,7 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Nicolas Kristof",
       "team": "SV Elversberg",
       "position": "Goalkeeper",
@@ -10083,6 +10273,7 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Heuer Fernandes",
       "team": "Hamburg SV",
       "position": "Goalkeeper",
@@ -10136,8 +10327,9 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Robin Zentner",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10148,7 +10340,7 @@
       "nationality": "Germany",
       "shirt_number": "27",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-10-28",
       "second_nationality": "",
       "joined_club": "2014-07-01",
@@ -10189,6 +10381,7 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Frederik Rönnow",
       "team": "1. FC Union Berlin",
       "position": "Goalkeeper",
@@ -10242,6 +10435,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Moritz Nicolas",
       "team": "Borussia Mönchengladbach",
       "position": "Goalkeeper",
@@ -10297,8 +10491,9 @@
   ],
   "most_saves": [
     {
+      "league": "bundesliga",
       "player": "Loris Karius",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10309,7 +10504,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-06-22",
       "second_nationality": "",
       "joined_club": "2025-01-14",
@@ -10350,6 +10545,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Frederik Rönnow",
       "team": "1. FC Union Berlin",
       "position": "Goalkeeper",
@@ -10403,6 +10599,7 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Nahuel Noll",
       "team": "SC Paderborn 07",
       "position": "Goalkeeper",
@@ -10456,6 +10653,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Maarten Vandevoordt",
       "team": "Leipzig",
       "position": "Goalkeeper",
@@ -10509,6 +10707,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Finn Dahmen",
       "team": "FC Augsburg",
       "position": "Goalkeeper",
@@ -10562,6 +10761,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Marvin Schwäbe",
       "team": "FC Cologne",
       "position": "Goalkeeper",
@@ -10615,6 +10815,7 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Noah Atubolu",
       "team": "Eintracht Frankfurt",
       "position": "Goalkeeper",
@@ -10668,8 +10869,9 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Karl Hein",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -10680,7 +10882,7 @@
       "nationality": "Estonia",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2002-04-13",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -10721,6 +10923,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Heuer Fernandes",
       "team": "Hamburg SV",
       "position": "Goalkeeper",
@@ -10774,6 +10977,7 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Dennis Seimen",
       "team": "VfB Stuttgart",
       "position": "Goalkeeper",
@@ -10827,6 +11031,7 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Oliver Baumann",
       "team": "TSG Hoffenheim",
       "position": "Goalkeeper",
@@ -10880,6 +11085,7 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Gregor Kobel",
       "team": "Borussia Dortmund",
       "position": "Goalkeeper",
@@ -10933,6 +11139,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Moritz Nicolas",
       "team": "Borussia Mönchengladbach",
       "position": "Goalkeeper",
@@ -10986,6 +11193,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Mark Flekken",
       "team": "Bayer Leverkusen",
       "position": "Goalkeeper",
@@ -11039,6 +11247,7 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Mio Backhaus",
       "team": "SC Freiburg",
       "position": "Goalkeeper",
@@ -11092,6 +11301,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Nicolas Kristof",
       "team": "SV Elversberg",
       "position": "Goalkeeper",
@@ -11145,6 +11355,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Daniel Batz",
       "team": "Borussia Mönchengladbach",
       "position": "Goalkeeper",
@@ -11198,8 +11409,9 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Robin Zentner",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11210,7 +11422,7 @@
       "nationality": "Germany",
       "shirt_number": "27",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1994-10-28",
       "second_nationality": "",
       "joined_club": "2014-07-01",
@@ -11251,8 +11463,9 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Jonas Urbig",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Ambidextre",
@@ -11304,8 +11517,9 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Alexander Schwolow",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11316,7 +11530,7 @@
       "nationality": "Germany",
       "shirt_number": "1",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1992-06-02",
       "second_nationality": "",
       "joined_club": "2026-07-30",
@@ -11357,6 +11571,7 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Fabian Bredlow",
       "team": "VfB Stuttgart",
       "position": "Goalkeeper",
@@ -11410,8 +11625,9 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Sven Ulreich",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11463,6 +11679,7 @@
       "rank": 22
     },
     {
+      "league": "bundesliga",
       "player": "Ron-Robert Zieler",
       "team": "FC Cologne",
       "position": "Goalkeeper",
@@ -11516,6 +11733,7 @@
       "rank": 23
     },
     {
+      "league": "bundesliga",
       "player": "Alexander Meyer",
       "team": "Borussia Dortmund",
       "position": "Goalkeeper",
@@ -11569,8 +11787,9 @@
       "rank": 24
     },
     {
+      "league": "bundesliga",
       "player": "Manuel Neuer",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11622,6 +11841,7 @@
       "rank": 25
     },
     {
+      "league": "bundesliga",
       "player": "Sander Tangvik",
       "team": "Hamburg SV",
       "position": "Goalkeeper",
@@ -11675,6 +11895,7 @@
       "rank": 26
     },
     {
+      "league": "bundesliga",
       "player": "Ørjan Nyland",
       "team": "Leipzig",
       "position": "Goalkeeper",
@@ -11728,6 +11949,7 @@
       "rank": 27
     },
     {
+      "league": "bundesliga",
       "player": "Kauã Santos",
       "team": "Eintracht Frankfurt",
       "position": "Goalkeeper",
@@ -11781,8 +12003,9 @@
       "rank": 28
     },
     {
+      "league": "bundesliga",
       "player": "Kevin Müller",
-      "team": "FC Schalke 04",
+      "team": "Schalke 04",
       "position": "Goalkeeper",
       "position_group": "Gardiens",
       "foot": "Droite",
@@ -11793,7 +12016,7 @@
       "nationality": "Germany",
       "shirt_number": "22",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1991-03-15",
       "second_nationality": "",
       "joined_club": "2026-07-08",
@@ -11834,6 +12057,7 @@
       "rank": 29
     },
     {
+      "league": "bundesliga",
       "player": "Matheo Raab",
       "team": "1. FC Union Berlin",
       "position": "Goalkeeper",
@@ -11889,6 +12113,7 @@
   ],
   "best_goal_ratio": [
     {
+      "league": "bundesliga",
       "player": "Patrik Schick",
       "team": "Bayer Leverkusen",
       "position": "Centre-Forward",
@@ -11942,6 +12167,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Michael Gregoritsch",
       "team": "FC Augsburg",
       "position": "Centre-Forward",
@@ -11995,6 +12221,7 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Christopher Nkunku",
       "team": "Leipzig",
       "position": "Centre-Forward",
@@ -12048,6 +12275,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Igor Matanovic",
       "team": "SC Freiburg",
       "position": "Centre-Forward",
@@ -12101,6 +12329,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Francis Onyeka",
       "team": "SV Elversberg",
       "position": "Attacking Midfield",
@@ -12154,8 +12383,9 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Phillip Tietz",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12166,7 +12396,7 @@
       "nationality": "Germany",
       "shirt_number": "9",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-09",
       "second_nationality": "",
       "joined_club": "2026-01-02",
@@ -12207,8 +12437,9 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Niclas Füllkrug",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12219,7 +12450,7 @@
       "nationality": "Germany",
       "shirt_number": "10",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1993-02-09",
       "second_nationality": "",
       "joined_club": "2026-08-18",
@@ -12260,6 +12491,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Younes Ebnoutalib",
       "team": "Eintracht Frankfurt",
       "position": "Centre-Forward",
@@ -12313,6 +12545,7 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Maurice Krattenmacher",
       "team": "SV Elversberg",
       "position": "Left Winger",
@@ -12366,6 +12599,7 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Rômulo",
       "team": "Leipzig",
       "position": "Centre-Forward",
@@ -12419,6 +12653,7 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Yuito Suzuki",
       "team": "SC Freiburg",
       "position": "Second Striker",
@@ -12472,6 +12707,7 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Steffen Tigges",
       "team": "SC Paderborn 07",
       "position": "Centre-Forward",
@@ -12525,6 +12761,7 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Said El Mala",
       "team": "FC Cologne",
       "position": "Left Winger",
@@ -12578,6 +12815,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Adam Hlozek",
       "team": "TSG Hoffenheim",
       "position": "Centre-Forward",
@@ -12631,8 +12869,9 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Michael Olise",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Right Winger",
       "position_group": "Attaquants",
       "foot": "Gauche",
@@ -12684,6 +12923,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Fábio Silva",
       "team": "Borussia Dortmund",
       "position": "Centre-Forward",
@@ -12737,6 +12977,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Miro Muheim",
       "team": "Hamburg SV",
       "position": "Left-Back",
@@ -12790,8 +13031,9 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Luis Díaz",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12843,8 +13085,9 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Ransford Königsdörffer",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -12855,7 +13098,7 @@
       "nationality": "Ghana",
       "shirt_number": "11",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-09-13",
       "second_nationality": "Germany",
       "joined_club": "2026-07-01",
@@ -12896,6 +13139,7 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Felix Nmecha",
       "team": "Borussia Dortmund",
       "position": "Central Midfield",
@@ -12949,6 +13193,7 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Rocco Reitz",
       "team": "Leipzig",
       "position": "Central Midfield",
@@ -13002,6 +13247,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Stefano Marino",
       "team": "SC Paderborn 07",
       "position": "Centre-Forward",
@@ -13055,6 +13301,7 @@
       "rank": 22
     },
     {
+      "league": "bundesliga",
       "player": "Jonathan Burkardt",
       "team": "Eintracht Frankfurt",
       "position": "Centre-Forward",
@@ -13108,6 +13355,7 @@
       "rank": 23
     },
     {
+      "league": "bundesliga",
       "player": "Ermedin Demirovic",
       "team": "VfB Stuttgart",
       "position": "Centre-Forward",
@@ -13161,6 +13409,7 @@
       "rank": 24
     },
     {
+      "league": "bundesliga",
       "player": "Tidiam Gomis",
       "team": "Leipzig",
       "position": "Left Winger",
@@ -13214,6 +13463,7 @@
       "rank": 25
     },
     {
+      "league": "bundesliga",
       "player": "Marius Bülter",
       "team": "FC Cologne",
       "position": "Left Winger",
@@ -13267,6 +13517,7 @@
       "rank": 26
     },
     {
+      "league": "bundesliga",
       "player": "Antonio Nusa",
       "team": "Leipzig",
       "position": "Left Winger",
@@ -13320,8 +13571,9 @@
       "rank": 27
     },
     {
+      "league": "bundesliga",
       "player": "Harry Kane",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13373,6 +13625,7 @@
       "rank": 28
     },
     {
+      "league": "bundesliga",
       "player": "Serhou Guirassy",
       "team": "Borussia Dortmund",
       "position": "Centre-Forward",
@@ -13426,6 +13679,7 @@
       "rank": 29
     },
     {
+      "league": "bundesliga",
       "player": "Ridle Baku",
       "team": "Leipzig",
       "position": "Right-Back",
@@ -13481,8 +13735,9 @@
   ],
   "best_assist_ratio": [
     {
+      "league": "bundesliga",
       "player": "Harry Kane",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Centre-Forward",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -13534,6 +13789,7 @@
       "rank": 1
     },
     {
+      "league": "bundesliga",
       "player": "Antonio Nusa",
       "team": "Leipzig",
       "position": "Left Winger",
@@ -13587,6 +13843,7 @@
       "rank": 2
     },
     {
+      "league": "bundesliga",
       "player": "Tidiam Gomis",
       "team": "Leipzig",
       "position": "Left Winger",
@@ -13640,6 +13897,7 @@
       "rank": 3
     },
     {
+      "league": "bundesliga",
       "player": "Brajan Gruda",
       "team": "Leipzig",
       "position": "Attacking Midfield",
@@ -13693,6 +13951,7 @@
       "rank": 4
     },
     {
+      "league": "bundesliga",
       "player": "Fisnik Asllani",
       "team": "TSG Hoffenheim",
       "position": "Centre-Forward",
@@ -13746,6 +14005,7 @@
       "rank": 5
     },
     {
+      "league": "bundesliga",
       "player": "Alexis Claude-Maurice",
       "team": "FC Augsburg",
       "position": "Attacking Midfield",
@@ -13799,6 +14059,7 @@
       "rank": 6
     },
     {
+      "league": "bundesliga",
       "player": "Malik Tillman",
       "team": "Bayer Leverkusen",
       "position": "Attacking Midfield",
@@ -13852,6 +14113,7 @@
       "rank": 7
     },
     {
+      "league": "bundesliga",
       "player": "Albert Grønbaek",
       "team": "Hamburg SV",
       "position": "Attacking Midfield",
@@ -13905,8 +14167,9 @@
       "rank": 8
     },
     {
+      "league": "bundesliga",
       "player": "Alphonso Davies",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Left-Back",
       "position_group": "Défenseurs",
       "foot": "Gauche",
@@ -13958,8 +14221,9 @@
       "rank": 9
     },
     {
+      "league": "bundesliga",
       "player": "Marco Grüll",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Ambidextre",
@@ -13970,7 +14234,7 @@
       "nationality": "Austria",
       "shirt_number": "17",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1998-07-06",
       "second_nationality": "",
       "joined_club": "2024-07-01",
@@ -14011,6 +14275,7 @@
       "rank": 10
     },
     {
+      "league": "bundesliga",
       "player": "Derry Scherhant",
       "team": "SC Freiburg",
       "position": "Left Winger",
@@ -14064,8 +14329,9 @@
       "rank": 11
     },
     {
+      "league": "bundesliga",
       "player": "Tom Bischof",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Central Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -14117,8 +14383,9 @@
       "rank": 12
     },
     {
+      "league": "bundesliga",
       "player": "Sheraldo Becker",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Left Winger",
       "position_group": "Attaquants",
       "foot": "Droite",
@@ -14129,7 +14396,7 @@
       "nationality": "Suriname",
       "shirt_number": "23",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1995-02-09",
       "second_nationality": "Netherlands",
       "joined_club": "2026-07-01",
@@ -14170,6 +14437,7 @@
       "rank": 13
     },
     {
+      "league": "bundesliga",
       "player": "Lukas Kübler",
       "team": "SC Freiburg",
       "position": "Right-Back",
@@ -14223,6 +14491,7 @@
       "rank": 14
     },
     {
+      "league": "bundesliga",
       "player": "Christopher Nkunku",
       "team": "Leipzig",
       "position": "Centre-Forward",
@@ -14276,6 +14545,7 @@
       "rank": 15
     },
     {
+      "league": "bundesliga",
       "player": "Fabian Rieder",
       "team": "FC Augsburg",
       "position": "Central Midfield",
@@ -14329,6 +14599,7 @@
       "rank": 16
     },
     {
+      "league": "bundesliga",
       "player": "Ibrahim Maza",
       "team": "Bayer Leverkusen",
       "position": "Attacking Midfield",
@@ -14382,6 +14653,7 @@
       "rank": 17
     },
     {
+      "league": "bundesliga",
       "player": "Andrej Kramaric",
       "team": "TSG Hoffenheim",
       "position": "Second Striker",
@@ -14435,6 +14707,7 @@
       "rank": 18
     },
     {
+      "league": "bundesliga",
       "player": "Steffen Tigges",
       "team": "SC Paderborn 07",
       "position": "Centre-Forward",
@@ -14488,6 +14761,7 @@
       "rank": 19
     },
     {
+      "league": "bundesliga",
       "player": "Dzenan Pejcinovic",
       "team": "VfB Stuttgart",
       "position": "Centre-Forward",
@@ -14541,6 +14815,7 @@
       "rank": 20
     },
     {
+      "league": "bundesliga",
       "player": "Franck Honorat",
       "team": "Borussia Mönchengladbach",
       "position": "Right Winger",
@@ -14594,6 +14869,7 @@
       "rank": 21
     },
     {
+      "league": "bundesliga",
       "player": "Can Uzun",
       "team": "Eintracht Frankfurt",
       "position": "Attacking Midfield",
@@ -14647,8 +14923,9 @@
       "rank": 22
     },
     {
+      "league": "bundesliga",
       "player": "Joshua Kimmich",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Defensive Midfield",
       "position_group": "Milieux",
       "foot": "Droite",
@@ -14700,6 +14977,7 @@
       "rank": 23
     },
     {
+      "league": "bundesliga",
       "player": "Maurice Krattenmacher",
       "team": "SV Elversberg",
       "position": "Left Winger",
@@ -14753,8 +15031,9 @@
       "rank": 24
     },
     {
+      "league": "bundesliga",
       "player": "Chuki",
-      "team": "SV Werder Bremen",
+      "team": "Werder Bremen",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -14765,7 +15044,7 @@
       "nationality": "Spain",
       "shirt_number": "20",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2004-04-29",
       "second_nationality": "",
       "joined_club": "2026-07-01",
@@ -14806,8 +15085,9 @@
       "rank": 25
     },
     {
+      "league": "bundesliga",
       "player": "Lennart Karl",
-      "team": "FC Bayern München",
+      "team": "Bayern Munich",
       "position": "Attacking Midfield",
       "position_group": "Milieux",
       "foot": "Gauche",
@@ -14859,8 +15139,9 @@
       "rank": 26
     },
     {
+      "league": "bundesliga",
       "player": "Anthony Caci",
-      "team": "1. FSV Mainz 05",
+      "team": "FSV Mainz 05",
       "position": "Right-Back",
       "position_group": "Défenseurs",
       "foot": "Ambidextre",
@@ -14871,7 +15152,7 @@
       "nationality": "France",
       "shirt_number": "19",
       "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-01",
       "second_nationality": "",
       "joined_club": "2022-07-01",
@@ -14912,6 +15193,7 @@
       "rank": 27
     },
     {
+      "league": "bundesliga",
       "player": "Niklas Beste",
       "team": "SC Freiburg",
       "position": "Right Winger",
@@ -14965,6 +15247,7 @@
       "rank": 28
     },
     {
+      "league": "bundesliga",
       "player": "Said El Mala",
       "team": "FC Cologne",
       "position": "Left Winger",
@@ -15018,6 +15301,7 @@
       "rank": 29
     },
     {
+      "league": "bundesliga",
       "player": "Fábio Silva",
       "team": "Borussia Dortmund",
       "position": "Centre-Forward",
