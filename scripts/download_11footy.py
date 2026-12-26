@@ -19,13 +19,33 @@ LEAGUE_ASSETS: dict[str, str] = {
 }
 
 
-def fetch_json(url: str, token: str = "") -> dict:
+def fetch_json(url: str, token: str = "") -> object:
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "scoutim-ci"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=60) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+
+def get_release(repo: str, token: str = "") -> dict:
+    latest_url = f"https://api.github.com/repos/{repo}/releases/latest"
+    try:
+        data = fetch_json(latest_url, token=token)
+        if isinstance(data, dict):
+            return data
+    except urllib.error.HTTPError as exc:
+        if exc.code != 404:
+            body = exc.read().decode("utf-8", errors="replace")[:400]
+            raise RuntimeError(f"API {exc.code} sur {latest_url} : {body}") from exc
+
+    list_url = f"https://api.github.com/repos/{repo}/releases?per_page=10"
+    releases = fetch_json(list_url, token=token)
+    if isinstance(releases, list):
+        for rel in releases:
+            if isinstance(rel, dict) and not rel.get("draft") and rel.get("assets"):
+                return rel
+    raise RuntimeError(f"Aucune release exploitable trouvée pour {repo}")
 
 
 def download_file(url: str, dest: Path, token: str = "") -> None:
@@ -62,15 +82,10 @@ def main() -> None:
     root = Path(__file__).resolve().parent.parent
     token = os.environ.get("GITHUB_TOKEN", "") or os.environ.get("GH_TOKEN", "")
 
-    url = f"https://api.github.com/repos/{args.repo}/releases/latest"
     try:
-        release = fetch_json(url, token=token)
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="replace")[:400]
-        print(f"[11footy] ERREUR API {exc.code} sur {url} : {body}", file=sys.stderr, flush=True)
-        sys.exit(1)
+        release = get_release(args.repo, token=token)
     except Exception as exc:
-        print(f"[11footy] ERREUR réseau sur {url} : {exc}", file=sys.stderr, flush=True)
+        print(f"[11footy] ERREUR release ({args.repo}) : {exc}", file=sys.stderr, flush=True)
         sys.exit(1)
 
     tag = str(release.get("tag_name") or "11footy-latest")

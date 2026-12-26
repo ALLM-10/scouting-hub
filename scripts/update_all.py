@@ -30,6 +30,17 @@ def run_step(cmd: list[str], cwd: Path, dry_run: bool, timeout: int = 300) -> st
     return res.stdout or ""
 
 
+def find_latest_local_dataset(root: Path) -> str:
+    ext_dir = root / "data" / "external"
+    if not ext_dir.exists():
+        return ""
+    candidates = [p for p in ext_dir.iterdir() if p.is_dir() and not p.name.startswith("_")]
+    if not candidates:
+        return ""
+    candidates.sort(key=lambda p: p.name, reverse=True)
+    return str(candidates[0])
+
+
 def validate_outputs(root: Path, leagues: list[str]) -> None:
     for lg in leagues:
         for folder in ("players", "leaderboards", "matches"):
@@ -65,6 +76,11 @@ def main() -> None:
                     dataset_dir = out.strip().splitlines()[-1]
             except Exception as exc:
                 print(f"[11footy] Avertissement téléchargement auto : {exc}", flush=True)
+
+    if not dataset_dir:
+        dataset_dir = find_latest_local_dataset(root)
+        if dataset_dir:
+            print(f"[11footy] Repli dataset local -> {dataset_dir}", flush=True)
 
     for lg in args.leagues:
         if not args.skip_ingest:
