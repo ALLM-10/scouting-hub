@@ -139,10 +139,10 @@ EXTRA_TEAM_ALIASES: dict[str, str] = {
     "mjallby aif": "Mjällby AIF",
     "aarhus": "Aarhus GF",
     "agf": "Aarhus GF",
-    "Iberia 1999": "Iberia 1999",
-    "Iberia Tbilisi": "Iberia 1999",
-    "FC Iberia 1999": "Iberia 1999",
-    "FC Iberia 1999 Tbilisi": "Iberia 1999",
+    "iberia 1999": "Iberia 1999",
+    "iberia tbilisi": "Iberia 1999",
+    "fc iberia 1999": "Iberia 1999",
+    "fc iberia 1999 tbilisi": "Iberia 1999",
 }
 
 CLUB_ID_ALIASES: dict[int, str] = {
@@ -398,6 +398,7 @@ def parse_age(dob_raw: str) -> float | None:
     return None
 
 
+# Aligné sur Ailier gauche / Ailier droit (Option A) pour éviter les micro-pools
 RAW_POSITION_CODES: dict[str, tuple[str, str]] = {
     "d": ("Défenseurs", "Non précisé"),
     "m": ("Milieux", "Non précisé"),
@@ -406,7 +407,8 @@ RAW_POSITION_CODES: dict[str, tuple[str, str]] = {
     "dm": ("Milieux", "Defensive Midfield"),
     "cm": ("Milieux", "Central Midfield"), "cm-l": ("Milieux", "Central Midfield"), "cm-r": ("Milieux", "Central Midfield"),
     "am": ("Milieux", "Attacking Midfield"), "am-l": ("Milieux", "Attacking Midfield"), "am-r": ("Milieux", "Attacking Midfield"),
-    "lm": ("Milieux", "Left Midfield"), "rm": ("Milieux", "Right Midfield"),
+    "lm": ("Attaquants", "Left Winger"), "rm": ("Attaquants", "Right Winger"),
+    "left-midfield": ("Attaquants", "Left Winger"), "right-midfield": ("Attaquants", "Right Winger"),
     "lw": ("Attaquants", "Left Winger"), "rw": ("Attaquants", "Right Winger"),
     "cf": ("Attaquants", "Centre-Forward"), "cf-l": ("Attaquants", "Centre-Forward"), "cf-r": ("Attaquants", "Centre-Forward"),
 }
@@ -414,12 +416,17 @@ RAW_POSITION_CODES: dict[str, tuple[str, str]] = {
 
 def map_tm_position(position: str, position_group: str = "") -> tuple[str, str]:
     raw_pos = re.sub(r"\s+", " ", (position or "").strip())
-    key = norm_text(f"{position_group} {position}")
     raw_norm = norm_text(raw_pos)
+    hyphen_norm = raw_norm.replace(" ", "-")
+    key = norm_text(f"{position_group} {position}")
 
     if raw_norm in {"sub", "substitutes", "bench", "remplacant"}:
         return "Poste non précisé", "Non précisé"
-    code = RAW_POSITION_CODES.get(raw_norm.replace(" ", "-"))
+    if hyphen_norm in {"left-midfield", "lm", "left-wing", "left-winger"}:
+        return "Attaquants", "Left Winger"
+    if hyphen_norm in {"right-midfield", "rm", "right-wing", "right-winger"}:
+        return "Attaquants", "Right Winger"
+    code = RAW_POSITION_CODES.get(hyphen_norm)
     if code:
         return code
     if any(k in key for k in ("goalkeeper", "keeper", "gardien", "gk")) or raw_norm in {"g", "gk"}:
@@ -684,22 +691,26 @@ def _dedupe_players(players: list[dict], name_aliases: dict[str, str]) -> list[d
     return list(merged.values())
 
 
+def average_rank_percentile(values: list[float], target: float) -> int:
+    n = len(values)
+    if n <= 1:
+        return 50 if target > 0 else 0
+    below = sum(1 for v in values if v < target)
+    equal = sum(1 for v in values if v == target)
+    pct = ((below + 0.5 * equal) / n) * 100.0
+    return int(round(max(0.0, min(100.0, pct))))
+
+
 def compute_percentiles(players: list[dict]) -> None:
     metrics = ["goals_per_90", "assists_per_90", "minutes", "matches", "saves", "clean_sheets", "save_pct"]
     active = [p for p in players if p["minutes"] > 0] or players
     for p in players:
         p["percentiles"] = {}
     for m in metrics:
-        vals = sorted(float(p.get(m) or 0.0) for p in active)
-        n = len(vals)
-        if n <= 1:
-            for p in players:
-                p["percentiles"][m] = 50 if (p.get(m) or 0) > 0 else 0
-            continue
+        vals = [float(p.get(m) or 0.0) for p in active]
         for p in players:
             v = float(p.get(m) or 0.0)
-            less_eq = sum(1 for x in vals if x <= v)
-            p["percentiles"][m] = int(round((less_eq / n) * 100))
+            p["percentiles"][m] = average_rank_percentile(vals, v)
 
 
 def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> tuple[list[dict], dict[str, list[dict]]]:
@@ -766,11 +777,15 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                 }
             )
             work = work[(work["player"] != "") & (work["team"] != "")].copy()
-            if not c_cs:
+
+            # Recalcule match par match si la colonne clean_sheets est absente ou entièrement à 0
+            cs_series_missing_or_zero = (not c_cs) or (float(work["clean_sheets"].sum()) == 0.0)
+            if cs_series_missing_or_zero and c_ga:
                 is_keeper = work["position"].str.upper().isin(GK_POSITION_CODES)
                 work["clean_sheets"] = (
                     is_keeper & (work["minutes"] >= MIN_CLEAN_SHEET_MINUTES) & (work["goals_conceded"] == 0)
                 ).astype(float)
+
             work["match_key"] = work["gw"] + "|" + work["date"] + "|" + work["team"]
             work["played_flag"] = (
                 (work["minutes"] > 0) | (work["goals"] > 0) | (work["assists"] > 0) | (work["saves"] > 0)
@@ -899,6 +914,19 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
             )
 
     players = _dedupe_players(players, name_aliases)
+    # Réaligne is_gk / gk_score après déduplication si clean_sheets a changé
+    for p in players:
+        p["is_gk"] = p.get("position_group") == "Gardiens"
+        mins = float(p.get("minutes") or 0)
+        saves = float(p.get("saves") or 0)
+        gc = float(p.get("goals_conceded") or 0)
+        cs = int(p.get("clean_sheets") or 0)
+        save_pct = round((saves / (saves + gc)) * 100.0, 1) if (saves + gc) > 0 else 0.0
+        ga_per_90 = safe_ratio(gc * 90.0, mins) if p["is_gk"] and mins > 0 else None
+        p["save_pct"] = save_pct
+        p["ga_per_90"] = ga_per_90
+        p["gk_score"] = round((cs * 4.0) + (saves * 0.35) + (save_pct * 0.25) - (ga_per_90 or 0.0) * 2.0, 2)
+
     compute_percentiles(players)
 
     def top(rows: list[dict], key_fn) -> list[dict]:

@@ -45,12 +45,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 99,
-        "assists_per_90": 82,
+        "assists_per_90": 81,
         "minutes": 71,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 1
     },
@@ -98,13 +98,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 97,
-        "assists_per_90": 65,
+        "goals_per_90": 96,
+        "assists_per_90": 64,
         "minutes": 88,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 2
     },
@@ -153,12 +153,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 97,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 76,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 3
     },
@@ -206,13 +206,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 99,
-        "assists_per_90": 62,
+        "goals_per_90": 98,
+        "assists_per_90": 31,
         "minutes": 54,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 4
     },
@@ -262,11 +262,11 @@
       "percentiles": {
         "goals_per_90": 98,
         "assists_per_90": 92,
-        "minutes": 56,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 55,
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 5
     },
@@ -315,12 +315,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 97,
-        "assists_per_90": 72,
-        "minutes": 61,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 71,
+        "minutes": 60,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 6
     },
@@ -369,12 +369,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 96,
-        "assists_per_90": 82,
+        "assists_per_90": 81,
         "minutes": 72,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 7
     },
@@ -423,12 +423,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 95,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 68,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 8
     },
@@ -476,13 +476,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 95,
+        "goals_per_90": 94,
         "assists_per_90": 88,
         "minutes": 69,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 9
     },
@@ -533,10 +533,10 @@
         "goals_per_90": 94,
         "assists_per_90": 85,
         "minutes": 79,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 10
     },
@@ -585,12 +585,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 92,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 86,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 11
     },
@@ -639,12 +639,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 96,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 60,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 12
     },
@@ -692,13 +692,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 92,
+        "goals_per_90": 91,
         "assists_per_90": 78,
-        "minutes": 82,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 81,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 13
     },
@@ -747,12 +747,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 97,
-        "assists_per_90": 81,
+        "assists_per_90": 80,
         "minutes": 45,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 14
     },
@@ -803,10 +803,10 @@
         "goals_per_90": 96,
         "assists_per_90": 89,
         "minutes": 51,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 15
     },
@@ -855,12 +855,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 94,
-        "assists_per_90": 73,
+        "assists_per_90": 72,
         "minutes": 57,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 16
     },
@@ -909,12 +909,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 72,
+        "assists_per_90": 71,
         "minutes": 63,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 17
     },
@@ -963,12 +963,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 92,
-        "assists_per_90": 62,
-        "minutes": 67,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 31,
+        "minutes": 66,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 18
     },
@@ -1019,10 +1019,10 @@
         "goals_per_90": 91,
         "assists_per_90": 69,
         "minutes": 67,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 19
     },
@@ -1073,10 +1073,10 @@
         "goals_per_90": 90,
         "assists_per_90": 98,
         "minutes": 74,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 20
     },
@@ -1124,13 +1124,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 90,
-        "assists_per_90": 81,
-        "minutes": 77,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 89,
+        "assists_per_90": 80,
+        "minutes": 76,
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 21
     },
@@ -1181,10 +1181,10 @@
         "goals_per_90": 88,
         "assists_per_90": 79,
         "minutes": 81,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 22
     },
@@ -1232,13 +1232,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 88,
+        "goals_per_90": 87,
         "assists_per_90": 78,
         "minutes": 82,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 23
     },
@@ -1287,12 +1287,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 98,
-        "assists_per_90": 85,
+        "assists_per_90": 84,
         "minutes": 34,
-        "matches": 41,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 38,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 24
     },
@@ -1343,10 +1343,10 @@
         "goals_per_90": 98,
         "assists_per_90": 98,
         "minutes": 36,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 25
     },
@@ -1395,12 +1395,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 95,
-        "assists_per_90": 91,
+        "assists_per_90": 90,
         "minutes": 47,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 26
     },
@@ -1451,10 +1451,10 @@
         "goals_per_90": 93,
         "assists_per_90": 88,
         "minutes": 53,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 27
     },
@@ -1503,12 +1503,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 90,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 59,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 28
     },
@@ -1558,11 +1558,11 @@
       "percentiles": {
         "goals_per_90": 90,
         "assists_per_90": 99,
-        "minutes": 61,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 60,
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 29
     },
@@ -1610,13 +1610,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 87,
+        "goals_per_90": 86,
         "assists_per_90": 88,
         "minutes": 71,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 30
     }
@@ -1668,11 +1668,11 @@
       "percentiles": {
         "goals_per_90": 90,
         "assists_per_90": 99,
-        "minutes": 61,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 60,
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 1
     },
@@ -1723,10 +1723,10 @@
         "goals_per_90": 90,
         "assists_per_90": 98,
         "minutes": 74,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 2
     },
@@ -1774,13 +1774,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 72,
+        "goals_per_90": 71,
         "assists_per_90": 94,
         "minutes": 84,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 3
     },
@@ -1829,12 +1829,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 80,
-        "assists_per_90": 92,
+        "assists_per_90": 91,
         "minutes": 95,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 4
     },
@@ -1883,12 +1883,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 68,
-        "assists_per_90": 97,
+        "assists_per_90": 96,
         "minutes": 63,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 5
     },
@@ -1937,12 +1937,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 75,
-        "assists_per_90": 95,
+        "assists_per_90": 94,
         "minutes": 68,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 6
     },
@@ -1990,13 +1990,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 79,
+        "goals_per_90": 78,
         "assists_per_90": 91,
-        "minutes": 87,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 86,
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 7
     },
@@ -2047,10 +2047,10 @@
         "goals_per_90": 91,
         "assists_per_90": 97,
         "minutes": 48,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 8
     },
@@ -2098,13 +2098,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 82,
+        "goals_per_90": 81,
         "assists_per_90": 96,
         "minutes": 55,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 9
     },
@@ -2152,13 +2152,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 79,
+        "goals_per_90": 78,
         "assists_per_90": 93,
         "minutes": 63,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 10
     },
@@ -2206,13 +2206,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 93,
         "minutes": 62,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 11
     },
@@ -2263,10 +2263,10 @@
         "goals_per_90": 76,
         "assists_per_90": 92,
         "minutes": 65,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 12
     },
@@ -2314,13 +2314,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 63,
-        "assists_per_90": 87,
+        "goals_per_90": 62,
+        "assists_per_90": 86,
         "minutes": 90,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 13
     },
@@ -2369,12 +2369,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 76,
-        "assists_per_90": 87,
-        "minutes": 92,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 86,
+        "minutes": 91,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 14
     },
@@ -2422,13 +2422,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 63,
+        "goals_per_90": 62,
         "assists_per_90": 85,
         "minutes": 93,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 15
     },
@@ -2476,13 +2476,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 84,
+        "goals_per_90": 83,
         "assists_per_90": 99,
         "minutes": 31,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 16
     },
@@ -2530,13 +2530,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 98,
         "minutes": 35,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 17
     },
@@ -2587,10 +2587,10 @@
         "goals_per_90": 98,
         "assists_per_90": 98,
         "minutes": 36,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 18
     },
@@ -2641,10 +2641,10 @@
         "goals_per_90": 86,
         "assists_per_90": 95,
         "minutes": 45,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 19
     },
@@ -2692,13 +2692,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 74,
+        "goals_per_90": 73,
         "assists_per_90": 95,
         "minutes": 45,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 20
     },
@@ -2746,13 +2746,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 94,
         "minutes": 49,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 21
     },
@@ -2802,11 +2802,11 @@
       "percentiles": {
         "goals_per_90": 98,
         "assists_per_90": 92,
-        "minutes": 56,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 55,
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 22
     },
@@ -2854,13 +2854,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 68,
+        "goals_per_90": 67,
         "assists_per_90": 90,
         "minutes": 66,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 23
     },
@@ -2910,11 +2910,11 @@
       "percentiles": {
         "goals_per_90": 76,
         "assists_per_90": 90,
-        "minutes": 66,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 65,
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 24
     },
@@ -2962,13 +2962,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 89,
         "minutes": 67,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 25
     },
@@ -3016,13 +3016,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 87,
+        "goals_per_90": 86,
         "assists_per_90": 88,
         "minutes": 71,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 26
     },
@@ -3070,13 +3070,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 67,
+        "goals_per_90": 66,
         "assists_per_90": 88,
         "minutes": 72,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 27
     },
@@ -3124,13 +3124,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 95,
+        "goals_per_90": 94,
         "assists_per_90": 88,
         "minutes": 69,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 28
     },
@@ -3178,13 +3178,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 87,
+        "goals_per_90": 30,
+        "assists_per_90": 86,
         "minutes": 74,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 29
     },
@@ -3232,13 +3232,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 87,
+        "goals_per_90": 30,
+        "assists_per_90": 86,
         "minutes": 75,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 30
     }
@@ -3288,13 +3288,13 @@
       "ga_per_90": 0.75,
       "gk_score": 59.1,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 97,
         "clean_sheets": 100,
-        "save_pct": 100
+        "save_pct": 99
       },
       "rank": 1
     },
@@ -3342,10 +3342,10 @@
       "ga_per_90": 1.67,
       "gk_score": 54.23,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 99,
         "clean_sheets": 100,
         "save_pct": 98
@@ -3396,12 +3396,12 @@
       "ga_per_90": 1.62,
       "gk_score": 53.76,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
+        "matches": 92,
         "saves": 100,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 98
       },
       "rank": 3
@@ -3450,11 +3450,11 @@
       "ga_per_90": 1.71,
       "gk_score": 47.43,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 99,
         "clean_sheets": 99,
         "save_pct": 97
       },
@@ -3504,13 +3504,13 @@
       "ga_per_90": 1.93,
       "gk_score": 43.24,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 99,
         "clean_sheets": 99,
-        "save_pct": 97
+        "save_pct": 96
       },
       "rank": 5
     },
@@ -3558,12 +3558,12 @@
       "ga_per_90": 1.07,
       "gk_score": 43.11,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 97
       },
       "rank": 6
@@ -3612,10 +3612,10 @@
       "ga_per_90": 1.67,
       "gk_score": 41.31,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 70,
-        "matches": 46,
+        "matches": 44,
         "saves": 98,
         "clean_sheets": 99,
         "save_pct": 98
@@ -3666,12 +3666,12 @@
       "ga_per_90": 1.43,
       "gk_score": 41.29,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 96
       },
       "rank": 8
@@ -3720,12 +3720,12 @@
       "ga_per_90": 1.42,
       "gk_score": 40.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 98
       },
       "rank": 9
@@ -3774,12 +3774,12 @@
       "ga_per_90": 2.62,
       "gk_score": 40.16,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 100,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 10
@@ -3828,12 +3828,12 @@
       "ga_per_90": 1.92,
       "gk_score": 37.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 11
@@ -3882,12 +3882,12 @@
       "ga_per_90": 1.79,
       "gk_score": 37.2,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
-        "minutes": 100,
-        "matches": 100,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 12
@@ -3936,12 +3936,12 @@
       "ga_per_90": 2.15,
       "gk_score": 34.38,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 13
@@ -3990,12 +3990,12 @@
       "ga_per_90": 0.93,
       "gk_score": 32.81,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 61,
-        "matches": 41,
+        "matches": 38,
         "saves": 96,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 99
       },
       "rank": 14
@@ -4044,10 +4044,10 @@
       "ga_per_90": 2.0,
       "gk_score": 29.1,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 59,
-        "matches": 35,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 58,
+        "matches": 32,
         "saves": 96,
         "clean_sheets": 96,
         "save_pct": 97
@@ -4098,12 +4098,12 @@
       "ga_per_90": 0.67,
       "gk_score": 28.56,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 44,
-        "matches": 26,
-        "saves": 95,
-        "clean_sheets": 98,
+        "matches": 23,
+        "saves": 94,
+        "clean_sheets": 97,
         "save_pct": 99
       },
       "rank": 16
@@ -4152,10 +4152,10 @@
       "ga_per_90": 1.79,
       "gk_score": 28.3,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
         "clean_sheets": 96,
         "save_pct": 94
@@ -4206,12 +4206,12 @@
       "ga_per_90": 2.0,
       "gk_score": 25.7,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 47,
-        "matches": 26,
+        "matches": 23,
         "saves": 96,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 18
@@ -4260,13 +4260,13 @@
       "ga_per_90": 2.22,
       "gk_score": 25.61,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 70,
-        "matches": 46,
+        "matches": 44,
         "saves": 96,
         "clean_sheets": 96,
-        "save_pct": 95
+        "save_pct": 94
       },
       "rank": 19
     },
@@ -4314,10 +4314,10 @@
       "ga_per_90": 2.0,
       "gk_score": 25.6,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
         "clean_sheets": 96,
         "save_pct": 94
@@ -4368,12 +4368,12 @@
       "ga_per_90": 3.14,
       "gk_score": 21.84,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 59,
-        "matches": 35,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 58,
+        "matches": 32,
         "saves": 97,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 95
       },
       "rank": 21
@@ -4422,12 +4422,12 @@
       "ga_per_90": 2.0,
       "gk_score": 16.25,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 47,
-        "matches": 26,
+        "matches": 23,
         "saves": 95,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 94
       },
       "rank": 22
@@ -4478,13 +4478,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 66,
+        "goals_per_90": 30,
+        "assists_per_90": 65,
         "minutes": 83,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 1
     },
@@ -4532,13 +4532,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 66,
-        "minutes": 87,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 30,
+        "assists_per_90": 65,
+        "minutes": 86,
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 2
     },
@@ -4586,13 +4586,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 53,
-        "matches": 30,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 28,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 3
     },
@@ -4640,13 +4640,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 63,
-        "assists_per_90": 76,
+        "goals_per_90": 62,
+        "assists_per_90": 75,
         "minutes": 89,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 4
     },
@@ -4694,13 +4694,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 71,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 70,
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 5
     },
@@ -4748,13 +4748,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 68,
-        "assists_per_90": 62,
+        "goals_per_90": 67,
+        "assists_per_90": 31,
         "minutes": 67,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 6
     },
@@ -4802,13 +4802,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 63,
-        "assists_per_90": 62,
+        "goals_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 7
     },
@@ -4856,13 +4856,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 81,
+        "goals_per_90": 30,
+        "assists_per_90": 80,
         "minutes": 78,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 8
     },
@@ -4911,12 +4911,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 95,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 68,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 9
     },
@@ -4965,12 +4965,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 92,
-        "assists_per_90": 62,
-        "minutes": 67,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 31,
+        "minutes": 66,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 10
     },
@@ -5019,12 +5019,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 80,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 57,
-        "matches": 41,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 38,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 11
     },
@@ -5032,8 +5032,8 @@
       "league": "bundesliga",
       "player": "Alexander Prass",
       "team": "TSG Hoffenheim",
-      "position": "Left Midfield",
-      "position_group": "Milieux",
+      "position": "Left Winger",
+      "position_group": "Attaquants",
       "foot": "Gauche",
       "market_value_eur": 9000000,
       "market_value_date": "2026-05-27",
@@ -5073,12 +5073,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 80,
-        "assists_per_90": 73,
+        "assists_per_90": 72,
         "minutes": 56,
-        "matches": 46,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 44,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 12
     },
@@ -5126,13 +5126,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 54,
-        "matches": 41,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 38,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 13
     },
@@ -5180,13 +5180,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 79,
-        "assists_per_90": 62,
+        "goals_per_90": 78,
+        "assists_per_90": 31,
         "minutes": 38,
-        "matches": 35,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 32,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 14
     },
@@ -5234,13 +5234,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 75,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 15
     },
@@ -5288,13 +5288,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 68,
+        "goals_per_90": 67,
         "assists_per_90": 90,
         "minutes": 66,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 16
     },
@@ -5342,13 +5342,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 50,
-        "matches": 41,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 38,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 17
     },
@@ -5396,13 +5396,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 40,
-        "matches": 30,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 28,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 18
     },
@@ -5450,13 +5450,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 21,
-        "matches": 16,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 20,
+        "matches": 14,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 19
     },
@@ -5504,13 +5504,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 8,
-        "matches": 13,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 7,
+        "matches": 10,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 20
     },
@@ -5558,13 +5558,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 83,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 21
     },
@@ -5613,12 +5613,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 60,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 22
     },
@@ -5667,12 +5667,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 92,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 86,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 23
     },
@@ -5720,13 +5720,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 67,
-        "assists_per_90": 82,
+        "goals_per_90": 66,
+        "assists_per_90": 81,
         "minutes": 71,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 24
     },
@@ -5774,13 +5774,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 69,
         "minutes": 70,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 25
     },
@@ -5829,12 +5829,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 60,
-        "assists_per_90": 62,
-        "minutes": 97,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 31,
+        "minutes": 96,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 26
     },
@@ -5882,13 +5882,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 27
     },
@@ -5936,13 +5936,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 73,
+        "goals_per_90": 30,
+        "assists_per_90": 72,
         "minutes": 93,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 28
     },
@@ -5990,13 +5990,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 70,
-        "assists_per_90": 65,
+        "goals_per_90": 69,
+        "assists_per_90": 64,
         "minutes": 92,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 29
     },
@@ -6044,13 +6044,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 63,
-        "assists_per_90": 87,
+        "goals_per_90": 62,
+        "assists_per_90": 86,
         "minutes": 90,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 30
     }
@@ -6100,13 +6100,13 @@
       "ga_per_90": 1.93,
       "gk_score": 43.24,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 99,
         "clean_sheets": 99,
-        "save_pct": 97
+        "save_pct": 96
       },
       "rank": 1
     },
@@ -6154,13 +6154,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 99,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 2
     },
@@ -6208,12 +6208,12 @@
       "ga_per_90": 1.79,
       "gk_score": 37.2,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
-        "minutes": 100,
-        "matches": 100,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 3
@@ -6262,12 +6262,12 @@
       "ga_per_90": 1.43,
       "gk_score": 41.29,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 96
       },
       "rank": 4
@@ -6316,13 +6316,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 81,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 30,
+        "assists_per_90": 80,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 5
     },
@@ -6370,13 +6370,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 80,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 79,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 6
     },
@@ -6424,12 +6424,12 @@
       "ga_per_90": 1.07,
       "gk_score": 43.11,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 97
       },
       "rank": 7
@@ -6478,11 +6478,11 @@
       "ga_per_90": 1.71,
       "gk_score": 47.43,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 99,
         "clean_sheets": 99,
         "save_pct": 97
       },
@@ -6532,10 +6532,10 @@
       "ga_per_90": 2.0,
       "gk_score": 25.6,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
         "clean_sheets": 96,
         "save_pct": 94
@@ -6586,10 +6586,10 @@
       "ga_per_90": 1.79,
       "gk_score": 28.3,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
         "clean_sheets": 96,
         "save_pct": 94
@@ -6641,12 +6641,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 60,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 11
     },
@@ -6694,13 +6694,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 12
     },
@@ -6748,13 +6748,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
         "minutes": 97,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 13
     },
@@ -6802,13 +6802,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
         "minutes": 97,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 14
     },
@@ -6857,12 +6857,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 60,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 97,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 15
     },
@@ -6911,12 +6911,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 60,
-        "assists_per_90": 62,
-        "minutes": 97,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 31,
+        "minutes": 96,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 16
     },
@@ -6965,12 +6965,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 60,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 17
     },
@@ -7018,13 +7018,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 18
     },
@@ -7072,13 +7072,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
         "minutes": 96,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 19
     },
@@ -7126,12 +7126,12 @@
       "ga_per_90": 1.62,
       "gk_score": 53.76,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
+        "matches": 92,
         "saves": 100,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 98
       },
       "rank": 20
@@ -7180,13 +7180,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 95,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 21
     },
@@ -7234,13 +7234,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
         "minutes": 95,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 22
     },
@@ -7288,13 +7288,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 63,
-        "assists_per_90": 62,
+        "goals_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 95,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 23
     },
@@ -7343,12 +7343,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 80,
-        "assists_per_90": 92,
+        "assists_per_90": 91,
         "minutes": 95,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 24
     },
@@ -7396,13 +7396,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 95,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 94,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 25
     },
@@ -7450,12 +7450,12 @@
       "ga_per_90": 2.15,
       "gk_score": 34.38,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 26
@@ -7504,12 +7504,12 @@
       "ga_per_90": 2.62,
       "gk_score": 40.16,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 100,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 27
@@ -7558,13 +7558,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 28
     },
@@ -7612,13 +7612,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 63,
-        "assists_per_90": 62,
+        "goals_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 29
     },
@@ -7666,12 +7666,12 @@
       "ga_per_90": 1.92,
       "gk_score": 37.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 30
@@ -7722,13 +7722,13 @@
       "ga_per_90": 0.75,
       "gk_score": 59.1,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 97,
         "clean_sheets": 100,
-        "save_pct": 100
+        "save_pct": 99
       },
       "rank": 1
     },
@@ -7776,10 +7776,10 @@
       "ga_per_90": 1.67,
       "gk_score": 54.23,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 99,
         "clean_sheets": 100,
         "save_pct": 98
@@ -7830,12 +7830,12 @@
       "ga_per_90": 1.07,
       "gk_score": 43.11,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 97
       },
       "rank": 3
@@ -7884,12 +7884,12 @@
       "ga_per_90": 1.43,
       "gk_score": 41.29,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 96
       },
       "rank": 4
@@ -7938,12 +7938,12 @@
       "ga_per_90": 1.62,
       "gk_score": 53.76,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
+        "matches": 92,
         "saves": 100,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 98
       },
       "rank": 5
@@ -7992,10 +7992,10 @@
       "ga_per_90": 1.67,
       "gk_score": 41.31,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 70,
-        "matches": 46,
+        "matches": 44,
         "saves": 98,
         "clean_sheets": 99,
         "save_pct": 98
@@ -8046,11 +8046,11 @@
       "ga_per_90": 1.71,
       "gk_score": 47.43,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 99,
         "clean_sheets": 99,
         "save_pct": 97
       },
@@ -8100,13 +8100,13 @@
       "ga_per_90": 1.93,
       "gk_score": 43.24,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 99,
         "clean_sheets": 99,
-        "save_pct": 97
+        "save_pct": 96
       },
       "rank": 8
     },
@@ -8154,12 +8154,12 @@
       "ga_per_90": 0.67,
       "gk_score": 28.56,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 44,
-        "matches": 26,
-        "saves": 95,
-        "clean_sheets": 98,
+        "matches": 23,
+        "saves": 94,
+        "clean_sheets": 97,
         "save_pct": 99
       },
       "rank": 9
@@ -8208,12 +8208,12 @@
       "ga_per_90": 0.93,
       "gk_score": 32.81,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 61,
-        "matches": 41,
+        "matches": 38,
         "saves": 96,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 99
       },
       "rank": 10
@@ -8262,12 +8262,12 @@
       "ga_per_90": 2.0,
       "gk_score": 25.7,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 47,
-        "matches": 26,
+        "matches": 23,
         "saves": 96,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 11
@@ -8316,12 +8316,12 @@
       "ga_per_90": 1.42,
       "gk_score": 40.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 98
       },
       "rank": 12
@@ -8370,12 +8370,12 @@
       "ga_per_90": 1.79,
       "gk_score": 37.2,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
-        "minutes": 100,
-        "matches": 100,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 13
@@ -8424,12 +8424,12 @@
       "ga_per_90": 1.92,
       "gk_score": 37.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 14
@@ -8478,12 +8478,12 @@
       "ga_per_90": 2.15,
       "gk_score": 34.38,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 15
@@ -8532,12 +8532,12 @@
       "ga_per_90": 2.62,
       "gk_score": 40.16,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 100,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 16
@@ -8586,10 +8586,10 @@
       "ga_per_90": 1.5,
       "gk_score": 24.5,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 26,
-        "matches": 13,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 25,
+        "matches": 10,
         "saves": 95,
         "clean_sheets": 96,
         "save_pct": 99
@@ -8640,10 +8640,10 @@
       "ga_per_90": 1.5,
       "gk_score": 18.38,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 26,
-        "matches": 13,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 25,
+        "matches": 10,
         "saves": 94,
         "clean_sheets": 96,
         "save_pct": 95
@@ -8694,10 +8694,10 @@
       "ga_per_90": 2.0,
       "gk_score": 29.1,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 59,
-        "matches": 35,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 58,
+        "matches": 32,
         "saves": 96,
         "clean_sheets": 96,
         "save_pct": 97
@@ -8748,13 +8748,13 @@
       "ga_per_90": 2.22,
       "gk_score": 25.61,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 70,
-        "matches": 46,
+        "matches": 44,
         "saves": 96,
         "clean_sheets": 96,
-        "save_pct": 95
+        "save_pct": 94
       },
       "rank": 20
     },
@@ -8802,10 +8802,10 @@
       "ga_per_90": 1.79,
       "gk_score": 28.3,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
         "clean_sheets": 96,
         "save_pct": 94
@@ -8856,10 +8856,10 @@
       "ga_per_90": 2.0,
       "gk_score": 25.6,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
         "clean_sheets": 96,
         "save_pct": 94
@@ -8910,12 +8910,12 @@
       "ga_per_90": 0.0,
       "gk_score": 25.7,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 10,
-        "matches": 7,
+        "matches": 4,
         "saves": 94,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 100
       },
       "rank": 23
@@ -8964,12 +8964,12 @@
       "ga_per_90": 1.0,
       "gk_score": 20.57,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 17,
-        "matches": 7,
+        "matches": 4,
         "saves": 94,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 100
       },
       "rank": 24
@@ -9018,12 +9018,12 @@
       "ga_per_90": 1.5,
       "gk_score": 19.73,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 26,
-        "matches": 13,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 25,
+        "matches": 10,
         "saves": 95,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 99
       },
       "rank": 25
@@ -9072,13 +9072,13 @@
       "ga_per_90": 3.0,
       "gk_score": -6.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 17,
-        "matches": 7,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 4,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 26
     },
@@ -9126,12 +9126,12 @@
       "ga_per_90": 2.0,
       "gk_score": 17.35,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 26,
-        "matches": 13,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 25,
+        "matches": 10,
         "saves": 95,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 97
       },
       "rank": 27
@@ -9180,12 +9180,12 @@
       "ga_per_90": 4.0,
       "gk_score": 3.77,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 17,
-        "matches": 7,
+        "matches": 4,
         "saves": 94,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 94
       },
       "rank": 28
@@ -9234,12 +9234,12 @@
       "ga_per_90": 2.0,
       "gk_score": 16.25,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 47,
-        "matches": 26,
+        "matches": 23,
         "saves": 95,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 94
       },
       "rank": 29
@@ -9288,12 +9288,12 @@
       "ga_per_90": 3.14,
       "gk_score": 21.84,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 59,
-        "matches": 35,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 58,
+        "matches": 32,
         "saves": 97,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 95
       },
       "rank": 30
@@ -9344,12 +9344,12 @@
       "ga_per_90": 0.67,
       "gk_score": 28.56,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 44,
-        "matches": 26,
-        "saves": 95,
-        "clean_sheets": 98,
+        "matches": 23,
+        "saves": 94,
+        "clean_sheets": 97,
         "save_pct": 99
       },
       "rank": 1
@@ -9398,13 +9398,13 @@
       "ga_per_90": 0.75,
       "gk_score": 59.1,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 97,
         "clean_sheets": 100,
-        "save_pct": 100
+        "save_pct": 99
       },
       "rank": 2
     },
@@ -9452,12 +9452,12 @@
       "ga_per_90": 0.93,
       "gk_score": 32.81,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 61,
-        "matches": 41,
+        "matches": 38,
         "saves": 96,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 99
       },
       "rank": 3
@@ -9506,12 +9506,12 @@
       "ga_per_90": 1.07,
       "gk_score": 43.11,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 97
       },
       "rank": 4
@@ -9560,12 +9560,12 @@
       "ga_per_90": 1.42,
       "gk_score": 40.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 98
       },
       "rank": 5
@@ -9614,12 +9614,12 @@
       "ga_per_90": 1.43,
       "gk_score": 41.29,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 96
       },
       "rank": 6
@@ -9668,12 +9668,12 @@
       "ga_per_90": 1.62,
       "gk_score": 53.76,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
+        "matches": 92,
         "saves": 100,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 98
       },
       "rank": 7
@@ -9722,10 +9722,10 @@
       "ga_per_90": 1.67,
       "gk_score": 41.31,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 70,
-        "matches": 46,
+        "matches": 44,
         "saves": 98,
         "clean_sheets": 99,
         "save_pct": 98
@@ -9776,10 +9776,10 @@
       "ga_per_90": 1.67,
       "gk_score": 54.23,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 99,
         "clean_sheets": 100,
         "save_pct": 98
@@ -9830,11 +9830,11 @@
       "ga_per_90": 1.71,
       "gk_score": 47.43,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 99,
         "clean_sheets": 99,
         "save_pct": 97
       },
@@ -9884,12 +9884,12 @@
       "ga_per_90": 1.79,
       "gk_score": 37.2,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
-        "minutes": 100,
-        "matches": 100,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 11
@@ -9938,10 +9938,10 @@
       "ga_per_90": 1.79,
       "gk_score": 28.3,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
         "clean_sheets": 96,
         "save_pct": 94
@@ -9992,12 +9992,12 @@
       "ga_per_90": 1.92,
       "gk_score": 37.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 13
@@ -10046,13 +10046,13 @@
       "ga_per_90": 1.93,
       "gk_score": 43.24,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 99,
         "clean_sheets": 99,
-        "save_pct": 97
+        "save_pct": 96
       },
       "rank": 14
     },
@@ -10100,12 +10100,12 @@
       "ga_per_90": 2.0,
       "gk_score": 25.7,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 47,
-        "matches": 26,
+        "matches": 23,
         "saves": 96,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 15
@@ -10154,12 +10154,12 @@
       "ga_per_90": 2.0,
       "gk_score": 16.25,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 47,
-        "matches": 26,
+        "matches": 23,
         "saves": 95,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 94
       },
       "rank": 16
@@ -10208,10 +10208,10 @@
       "ga_per_90": 2.0,
       "gk_score": 29.1,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 59,
-        "matches": 35,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 58,
+        "matches": 32,
         "saves": 96,
         "clean_sheets": 96,
         "save_pct": 97
@@ -10262,10 +10262,10 @@
       "ga_per_90": 2.0,
       "gk_score": 25.6,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
         "clean_sheets": 96,
         "save_pct": 94
@@ -10316,12 +10316,12 @@
       "ga_per_90": 2.15,
       "gk_score": 34.38,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 19
@@ -10370,13 +10370,13 @@
       "ga_per_90": 2.22,
       "gk_score": 25.61,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 70,
-        "matches": 46,
+        "matches": 44,
         "saves": 96,
         "clean_sheets": 96,
-        "save_pct": 95
+        "save_pct": 94
       },
       "rank": 20
     },
@@ -10424,12 +10424,12 @@
       "ga_per_90": 2.62,
       "gk_score": 40.16,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 100,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 21
@@ -10478,12 +10478,12 @@
       "ga_per_90": 3.14,
       "gk_score": 21.84,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 59,
-        "matches": 35,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 58,
+        "matches": 32,
         "saves": 97,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 95
       },
       "rank": 22
@@ -10534,12 +10534,12 @@
       "ga_per_90": 1.62,
       "gk_score": 53.76,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 96,
-        "matches": 100,
+        "matches": 92,
         "saves": 100,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 98
       },
       "rank": 1
@@ -10588,12 +10588,12 @@
       "ga_per_90": 2.62,
       "gk_score": 40.16,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 100,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 2
@@ -10642,11 +10642,11 @@
       "ga_per_90": 1.71,
       "gk_score": 47.43,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
-        "saves": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
+        "saves": 99,
         "clean_sheets": 99,
         "save_pct": 97
       },
@@ -10696,10 +10696,10 @@
       "ga_per_90": 1.67,
       "gk_score": 54.23,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 99,
         "clean_sheets": 100,
         "save_pct": 98
@@ -10750,13 +10750,13 @@
       "ga_per_90": 1.93,
       "gk_score": 43.24,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 99,
         "clean_sheets": 99,
-        "save_pct": 97
+        "save_pct": 96
       },
       "rank": 5
     },
@@ -10804,12 +10804,12 @@
       "ga_per_90": 1.42,
       "gk_score": 40.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 98
       },
       "rank": 6
@@ -10858,12 +10858,12 @@
       "ga_per_90": 1.92,
       "gk_score": 37.41,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 99,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 7
@@ -10912,12 +10912,12 @@
       "ga_per_90": 1.79,
       "gk_score": 37.2,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 63,
-        "minutes": 100,
-        "matches": 100,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 96
       },
       "rank": 8
@@ -10966,12 +10966,12 @@
       "ga_per_90": 2.15,
       "gk_score": 34.38,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 94,
-        "matches": 83,
+        "matches": 78,
         "saves": 98,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 9
@@ -11020,10 +11020,10 @@
       "ga_per_90": 1.67,
       "gk_score": 41.31,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 70,
-        "matches": 46,
+        "matches": 44,
         "saves": 98,
         "clean_sheets": 99,
         "save_pct": 98
@@ -11074,10 +11074,10 @@
       "ga_per_90": 1.79,
       "gk_score": 28.3,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 98,
         "clean_sheets": 96,
         "save_pct": 94
@@ -11128,13 +11128,13 @@
       "ga_per_90": 0.75,
       "gk_score": 59.1,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 90,
-        "matches": 72,
+        "matches": 67,
         "saves": 97,
         "clean_sheets": 100,
-        "save_pct": 100
+        "save_pct": 99
       },
       "rank": 12
     },
@@ -11182,12 +11182,12 @@
       "ga_per_90": 3.14,
       "gk_score": 21.84,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 59,
-        "matches": 35,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 58,
+        "matches": 32,
         "saves": 97,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 95
       },
       "rank": 13
@@ -11236,12 +11236,12 @@
       "ga_per_90": 1.43,
       "gk_score": 41.29,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 96
       },
       "rank": 14
@@ -11290,12 +11290,12 @@
       "ga_per_90": 1.07,
       "gk_score": 43.11,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
-        "clean_sheets": 100,
+        "clean_sheets": 99,
         "save_pct": 97
       },
       "rank": 15
@@ -11344,10 +11344,10 @@
       "ga_per_90": 2.0,
       "gk_score": 25.6,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 100,
-        "matches": 100,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 99,
+        "matches": 92,
         "saves": 97,
         "clean_sheets": 96,
         "save_pct": 94
@@ -11398,10 +11398,10 @@
       "ga_per_90": 2.0,
       "gk_score": 29.1,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 59,
-        "matches": 35,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 58,
+        "matches": 32,
         "saves": 96,
         "clean_sheets": 96,
         "save_pct": 97
@@ -11452,13 +11452,13 @@
       "ga_per_90": 2.22,
       "gk_score": 25.61,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 70,
-        "matches": 46,
+        "matches": 44,
         "saves": 96,
         "clean_sheets": 96,
-        "save_pct": 95
+        "save_pct": 94
       },
       "rank": 18
     },
@@ -11506,12 +11506,12 @@
       "ga_per_90": 0.93,
       "gk_score": 32.81,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 61,
-        "matches": 41,
+        "matches": 38,
         "saves": 96,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 99
       },
       "rank": 19
@@ -11560,12 +11560,12 @@
       "ga_per_90": 2.0,
       "gk_score": 25.7,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 47,
-        "matches": 26,
+        "matches": 23,
         "saves": 96,
-        "clean_sheets": 98,
+        "clean_sheets": 97,
         "save_pct": 95
       },
       "rank": 20
@@ -11614,12 +11614,12 @@
       "ga_per_90": 2.0,
       "gk_score": 16.25,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 47,
-        "matches": 26,
+        "matches": 23,
         "saves": 95,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 94
       },
       "rank": 21
@@ -11668,10 +11668,10 @@
       "ga_per_90": 1.5,
       "gk_score": 24.5,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 26,
-        "matches": 13,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 25,
+        "matches": 10,
         "saves": 95,
         "clean_sheets": 96,
         "save_pct": 99
@@ -11722,12 +11722,12 @@
       "ga_per_90": 1.5,
       "gk_score": 19.73,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 26,
-        "matches": 13,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 25,
+        "matches": 10,
         "saves": 95,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 99
       },
       "rank": 23
@@ -11776,12 +11776,12 @@
       "ga_per_90": 2.0,
       "gk_score": 17.35,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 26,
-        "matches": 13,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 25,
+        "matches": 10,
         "saves": 95,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 97
       },
       "rank": 24
@@ -11830,12 +11830,12 @@
       "ga_per_90": 0.67,
       "gk_score": 28.56,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 44,
-        "matches": 26,
-        "saves": 95,
-        "clean_sheets": 98,
+        "matches": 23,
+        "saves": 94,
+        "clean_sheets": 97,
         "save_pct": 99
       },
       "rank": 25
@@ -11884,12 +11884,12 @@
       "ga_per_90": 1.0,
       "gk_score": 20.57,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 17,
-        "matches": 7,
+        "matches": 4,
         "saves": 94,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 100
       },
       "rank": 26
@@ -11938,10 +11938,10 @@
       "ga_per_90": 1.5,
       "gk_score": 18.38,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
-        "minutes": 26,
-        "matches": 13,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
+        "minutes": 25,
+        "matches": 10,
         "saves": 94,
         "clean_sheets": 96,
         "save_pct": 95
@@ -11992,12 +11992,12 @@
       "ga_per_90": 4.0,
       "gk_score": 3.77,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 17,
-        "matches": 7,
+        "matches": 4,
         "saves": 94,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 94
       },
       "rank": 28
@@ -12046,12 +12046,12 @@
       "ga_per_90": 0.0,
       "gk_score": 25.7,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 10,
-        "matches": 7,
+        "matches": 4,
         "saves": 94,
-        "clean_sheets": 95,
+        "clean_sheets": 47,
         "save_pct": 100
       },
       "rank": 29
@@ -12100,13 +12100,13 @@
       "ga_per_90": 3.0,
       "gk_score": -6.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 62,
+        "goals_per_90": 30,
+        "assists_per_90": 31,
         "minutes": 17,
-        "matches": 7,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 4,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 30
     }
@@ -12157,12 +12157,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 99,
-        "assists_per_90": 82,
+        "assists_per_90": 81,
         "minutes": 71,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 1
     },
@@ -12210,13 +12210,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 99,
-        "assists_per_90": 62,
+        "goals_per_90": 98,
+        "assists_per_90": 31,
         "minutes": 54,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 2
     },
@@ -12266,11 +12266,11 @@
       "percentiles": {
         "goals_per_90": 98,
         "assists_per_90": 92,
-        "minutes": 56,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 55,
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 3
     },
@@ -12319,12 +12319,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 98,
-        "assists_per_90": 85,
+        "assists_per_90": 84,
         "minutes": 34,
-        "matches": 41,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 38,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 4
     },
@@ -12375,10 +12375,10 @@
         "goals_per_90": 98,
         "assists_per_90": 98,
         "minutes": 36,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 5
     },
@@ -12427,12 +12427,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 97,
-        "assists_per_90": 72,
-        "minutes": 61,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 71,
+        "minutes": 60,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 6
     },
@@ -12481,12 +12481,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 97,
-        "assists_per_90": 81,
+        "assists_per_90": 80,
         "minutes": 45,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 7
     },
@@ -12535,12 +12535,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 97,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 76,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 8
     },
@@ -12588,13 +12588,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 97,
-        "assists_per_90": 65,
+        "goals_per_90": 96,
+        "assists_per_90": 64,
         "minutes": 88,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 9
     },
@@ -12643,12 +12643,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 96,
-        "assists_per_90": 82,
+        "assists_per_90": 81,
         "minutes": 72,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 10
     },
@@ -12699,10 +12699,10 @@
         "goals_per_90": 96,
         "assists_per_90": 89,
         "minutes": 51,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 11
     },
@@ -12751,12 +12751,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 96,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 60,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 12
     },
@@ -12805,12 +12805,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 95,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 68,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 13
     },
@@ -12859,12 +12859,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 95,
-        "assists_per_90": 91,
+        "assists_per_90": 90,
         "minutes": 47,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 14
     },
@@ -12912,13 +12912,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 95,
+        "goals_per_90": 94,
         "assists_per_90": 88,
         "minutes": 69,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 15
     },
@@ -12967,12 +12967,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 94,
-        "assists_per_90": 73,
+        "assists_per_90": 72,
         "minutes": 57,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 16
     },
@@ -13023,10 +13023,10 @@
         "goals_per_90": 94,
         "assists_per_90": 85,
         "minutes": 79,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 17
     },
@@ -13077,10 +13077,10 @@
         "goals_per_90": 93,
         "assists_per_90": 88,
         "minutes": 53,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 18
     },
@@ -13129,12 +13129,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 82,
+        "assists_per_90": 81,
         "minutes": 44,
-        "matches": 30,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 28,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 19
     },
@@ -13183,12 +13183,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 72,
+        "assists_per_90": 71,
         "minutes": 63,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 20
     },
@@ -13237,12 +13237,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 45,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 21
     },
@@ -13291,12 +13291,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 93,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 33,
-        "matches": 30,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 28,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 22
     },
@@ -13345,12 +13345,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 92,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 86,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 23
     },
@@ -13399,12 +13399,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 92,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 46,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 24
     },
@@ -13453,12 +13453,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 92,
-        "assists_per_90": 62,
-        "minutes": 67,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 31,
+        "minutes": 66,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 25
     },
@@ -13506,13 +13506,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 92,
+        "goals_per_90": 91,
         "assists_per_90": 78,
-        "minutes": 82,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 81,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 26
     },
@@ -13563,10 +13563,10 @@
         "goals_per_90": 91,
         "assists_per_90": 69,
         "minutes": 67,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 27
     },
@@ -13617,10 +13617,10 @@
         "goals_per_90": 91,
         "assists_per_90": 97,
         "minutes": 48,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 28
     },
@@ -13669,12 +13669,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 91,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 36,
-        "matches": 41,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 38,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 29
     },
@@ -13723,12 +13723,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 90,
-        "assists_per_90": 62,
+        "assists_per_90": 31,
         "minutes": 59,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 30
     }
@@ -13780,11 +13780,11 @@
       "percentiles": {
         "goals_per_90": 90,
         "assists_per_90": 99,
-        "minutes": 61,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 60,
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 1
     },
@@ -13832,13 +13832,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 98,
         "minutes": 35,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 2
     },
@@ -13889,10 +13889,10 @@
         "goals_per_90": 98,
         "assists_per_90": 98,
         "minutes": 36,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 3
     },
@@ -13943,10 +13943,10 @@
         "goals_per_90": 90,
         "assists_per_90": 98,
         "minutes": 74,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 4
     },
@@ -13997,10 +13997,10 @@
         "goals_per_90": 91,
         "assists_per_90": 97,
         "minutes": 48,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 5
     },
@@ -14049,12 +14049,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 68,
-        "assists_per_90": 97,
+        "assists_per_90": 96,
         "minutes": 63,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 6
     },
@@ -14103,12 +14103,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 82,
-        "assists_per_90": 97,
+        "assists_per_90": 96,
         "minutes": 32,
-        "matches": 41,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 38,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 7
     },
@@ -14116,8 +14116,8 @@
       "league": "bundesliga",
       "player": "Ruben Müller",
       "team": "SC Paderborn 07",
-      "position": "Right Midfield",
-      "position_group": "Milieux",
+      "position": "Right Winger",
+      "position_group": "Attaquants",
       "foot": "Droite",
       "market_value_eur": 1000000,
       "market_value_date": "2026-06-01",
@@ -14156,13 +14156,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 97,
+        "goals_per_90": 30,
+        "assists_per_90": 96,
         "minutes": 33,
-        "matches": 30,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 28,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 8
     },
@@ -14210,13 +14210,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 82,
+        "goals_per_90": 81,
         "assists_per_90": 96,
         "minutes": 55,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 9
     },
@@ -14267,10 +14267,10 @@
         "goals_per_90": 86,
         "assists_per_90": 95,
         "minutes": 45,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 10
     },
@@ -14318,13 +14318,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 74,
+        "goals_per_90": 73,
         "assists_per_90": 95,
         "minutes": 45,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 11
     },
@@ -14372,13 +14372,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 95,
         "minutes": 34,
-        "matches": 26,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 23,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 12
     },
@@ -14427,12 +14427,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 75,
-        "assists_per_90": 95,
+        "assists_per_90": 94,
         "minutes": 68,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 13
     },
@@ -14480,13 +14480,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 94,
         "minutes": 49,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 14
     },
@@ -14534,13 +14534,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 72,
+        "goals_per_90": 71,
         "assists_per_90": 94,
         "minutes": 84,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 15
     },
@@ -14588,13 +14588,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 79,
+        "goals_per_90": 78,
         "assists_per_90": 93,
         "minutes": 63,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 16
     },
@@ -14642,13 +14642,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 93,
         "minutes": 62,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 17
     },
@@ -14699,10 +14699,10 @@
         "goals_per_90": 89,
         "assists_per_90": 93,
         "minutes": 38,
-        "matches": 41,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 38,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 18
     },
@@ -14753,10 +14753,10 @@
         "goals_per_90": 76,
         "assists_per_90": 92,
         "minutes": 65,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 19
     },
@@ -14804,13 +14804,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 59,
+        "goals_per_90": 30,
         "assists_per_90": 92,
         "minutes": 41,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 20
     },
@@ -14860,11 +14860,11 @@
       "percentiles": {
         "goals_per_90": 98,
         "assists_per_90": 92,
-        "minutes": 56,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 55,
+        "matches": 67,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 21
     },
@@ -14913,12 +14913,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 80,
-        "assists_per_90": 92,
+        "assists_per_90": 91,
         "minutes": 95,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 22
     },
@@ -14966,13 +14966,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 79,
+        "goals_per_90": 78,
         "assists_per_90": 91,
-        "minutes": 87,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 86,
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 23
     },
@@ -15021,12 +15021,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 73,
-        "assists_per_90": 91,
-        "minutes": 48,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "assists_per_90": 90,
+        "minutes": 47,
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 24
     },
@@ -15075,12 +15075,12 @@
       "gk_score": 0.0,
       "percentiles": {
         "goals_per_90": 95,
-        "assists_per_90": 91,
+        "assists_per_90": 90,
         "minutes": 47,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 25
     },
@@ -15130,11 +15130,11 @@
       "percentiles": {
         "goals_per_90": 72,
         "assists_per_90": 90,
-        "minutes": 49,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 48,
+        "matches": 78,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 26
     },
@@ -15185,10 +15185,10 @@
         "goals_per_90": 85,
         "assists_per_90": 90,
         "minutes": 49,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 27
     },
@@ -15238,11 +15238,11 @@
       "percentiles": {
         "goals_per_90": 76,
         "assists_per_90": 90,
-        "minutes": 66,
-        "matches": 61,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "minutes": 65,
+        "matches": 57,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 28
     },
@@ -15290,13 +15290,13 @@
       "ga_per_90": null,
       "gk_score": 0.0,
       "percentiles": {
-        "goals_per_90": 68,
+        "goals_per_90": 67,
         "assists_per_90": 90,
         "minutes": 66,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 49,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 29
     },
@@ -15347,10 +15347,10 @@
         "goals_per_90": 96,
         "assists_per_90": 89,
         "minutes": 51,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 95,
-        "save_pct": 93
+        "matches": 92,
+        "saves": 47,
+        "clean_sheets": 47,
+        "save_pct": 47
       },
       "rank": 30
     }
