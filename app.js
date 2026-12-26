@@ -83,7 +83,7 @@ const CLUB_ALIASES = {
   "slavia praha": "slavia prague",
   "sabah": "sabah fk",
   "sabah fk": "sabah fk",
-    "bayer leverkusen": "bayer 04 leverkusen",
+  "bayer leverkusen": "bayer 04 leverkusen",
   "bayer 04 leverkusen": "bayer 04 leverkusen",
   "fc cologne": "1 fc koln",
   "1 fc koln": "1 fc koln",
@@ -108,10 +108,10 @@ const CLUB_ALIASES = {
   "riga fc": "riga",
   "sk brann": "brann",
   "universitatea craiova": "u craiova",
-  "Iberia 1999": "Iberia 1999",
-  "Iberia Tbilisi": "Iberia 1999",
-  "FC Iberia 1999": "Iberia 1999",
-  "FC Iberia 1999 Tbilisi": "Iberia 1999",
+  "iberia 1999": "iberia 1999",
+  "iberia tbilisi": "iberia 1999",
+  "fc iberia 1999": "iberia 1999",
+  "fc iberia 1999 tbilisi": "iberia 1999",
 };
 
 const clubKey = (name) => {
@@ -267,13 +267,14 @@ let CURRENT_MATCHES = [];
 const matchKey = (m) => (m.id ? String(m.id) : `${m.date || ""}|${clubKey(m.home_team)}|${clubKey(m.away_team)}`);
 const matchById = (id) => CURRENT_MATCHES.find((m) => matchKey(m) === String(id));
 
-function matchList(matches) {
+function matchList(matches, { showMatchday = false } = {}) {
   if (!matches.length) return empty("Aucun match trouvé.");
   return `<ul class="matches">${matches
     .map((m) => {
       const id = esc(matchKey(m));
+      const md = showMatchday && m.matchday != null ? ` <small>J${esc(m.matchday)}</small>` : "";
       return `<li class="match-item" data-match-id="${id}">
-        <time>${esc(m.date)}</time>
+        <time>${esc(m.date)}${md}</time>
         <span class="home">${club(m.home_team)}</span>
         <span class="score ${done(m) ? "" : "todo"}">${done(m) ? `${esc(m.home_goals)} - ${esc(m.away_goals)}` : "à venir"}</span>
         <span>${club(m.away_team)}</span>
@@ -304,6 +305,10 @@ function openMatchPanel(m) {
   const goals = Array.isArray(m.goals_events) ? m.goals_events : [];
   const homeGoals = goals.filter((g) => g.side === "home");
   const awayGoals = goals.filter((g) => g.side === "away");
+  const expectedTotal = done(m) ? Number(m.home_goals) + Number(m.away_goals) : 0;
+  const partialNote = done(m) && expectedTotal > 0 && goals.length < expectedTotal
+    ? `<p class="goal-empty">Chronologie partielle : ${goals.length}/${expectedTotal} buts enregistrés dans le flux.</p>`
+    : "";
   const buildCol = (list, sideClass) => (list.length ? list.map((g) => goalRowHtml(g, sideClass)).join("") : `<p class="goal-empty">Aucun but</p>`);
   const overlay = document.createElement("div");
   overlay.className = "match-detail-overlay";
@@ -320,7 +325,14 @@ function openMatchPanel(m) {
         </div>
         <button type="button" class="match-close" aria-label="Fermer">X</button>
       </header>
-      <section><h3>Chronologie des buts</h3><div class="goal-columns"><div class="goal-col"><div class="goal-col-title">${esc(m.home_team)}</div>${buildCol(homeGoals, "home")}</div><div class="goal-col"><div class="goal-col-title">${esc(m.away_team)}</div>${buildCol(awayGoals, "away")}</div></div></section>
+      <section>
+        <h3>Chronologie des buts</h3>
+        ${partialNote}
+        <div class="goal-columns">
+          <div class="goal-col"><div class="goal-col-title">${esc(m.home_team)}</div>${buildCol(homeGoals, "home")}</div>
+          <div class="goal-col"><div class="goal-col-title">${esc(m.away_team)}</div>${buildCol(awayGoals, "away")}</div>
+        </div>
+      </section>
     </div>`;
   document.body.appendChild(overlay);
   document.body.classList.add("modal-open");
@@ -465,13 +477,77 @@ function computeTeamMetrics(team, standing, matches, squad) {
   const avgAge = ages.length ? (ages.reduce((a, b) => a + b, 0) / ages.length).toFixed(1) : "-";
   const played = standing?.played || finished.length || 1;
   return {
-    finished, upcoming, totalValue, avgAge, csCount,
+    mine, finished, upcoming, totalValue, avgAge, csCount,
     ppg: ((standing?.points ?? 0) / played).toFixed(2),
     gfPerMatch: ((standing?.gf ?? 0) / played).toFixed(2),
     gaPerMatch: ((standing?.ga ?? 0) / played).toFixed(2),
     homeSummary: `${homePts} pts (${homeW}V / ${homePlayed} MJ)`,
     awaySummary: `${awayPts} pts (${awayW}V / ${awayPlayed} MJ)`,
   };
+}
+
+function mountTeamMatchesHistory(container, teamName, allMatches) {
+  let statusFilter = "all";
+  let venueFilter = "all";
+  let sortDir = "desc";
+  let searchText = "";
+
+  const draw = () => {
+    const q = normKey(searchText);
+    const filtered = allMatches
+      .filter((m) => {
+        if (statusFilter === "finished" && !done(m)) return false;
+        if (statusFilter === "scheduled" && done(m)) return false;
+        const isHome = sameClub(m.home_team, teamName);
+        if (venueFilter === "home" && !isHome) return false;
+        if (venueFilter === "away" && isHome) return false;
+        if (q) {
+          const opp = isHome ? m.away_team : m.home_team;
+          const hay = normKey(`${opp} ${m.date || ""} ${m.matchday || ""}`);
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => {
+        const cmp = String(a.date || "").localeCompare(String(b.date || "")) || (Number(a.matchday) || 0) - (Number(b.matchday) || 0);
+        return sortDir === "desc" ? -cmp : cmp;
+      });
+
+    const listEl = container.querySelector("#team-all-matches-list");
+    listEl.innerHTML = matchList(filtered, { showMatchday: true });
+    bindMatchClicks(listEl);
+  };
+
+  container.innerHTML = `
+    <div class="days team-matches-controls">
+      <button type="button" data-status="all" class="on">Tous (${allMatches.length})</button>
+      <button type="button" data-status="finished">Terminés (${allMatches.filter(done).length})</button>
+      <button type="button" data-status="scheduled">À venir (${allMatches.filter((m) => !done(m)).length})</button>
+      <select id="team-venue-filter" aria-label="Lieu">
+        <option value="all">Dom. & Ext.</option>
+        <option value="home">Domicile</option>
+        <option value="away">Extérieur</option>
+      </select>
+      <select id="team-sort-dir" aria-label="Ordre">
+        <option value="desc">Plus récents d'abord</option>
+        <option value="asc">Plus anciens d'abord</option>
+      </select>
+      <input id="team-match-search" type="search" placeholder="Filtrer adversaire / journée…" aria-label="Filtrer les matchs">
+    </div>
+    <div id="team-all-matches-list"></div>
+  `;
+
+  container.querySelectorAll("[data-status]").forEach((btn) => {
+    btn.onclick = () => {
+      statusFilter = btn.dataset.status;
+      container.querySelectorAll("[data-status]").forEach((b) => b.classList.toggle("on", b === btn));
+      draw();
+    };
+  });
+  container.querySelector("#team-venue-filter").onchange = (e) => { venueFilter = e.target.value; draw(); };
+  container.querySelector("#team-sort-dir").onchange = (e) => { sortDir = e.target.value; draw(); };
+  container.querySelector("#team-match-search").oninput = (e) => { searchText = e.target.value; draw(); };
+  draw();
 }
 
 async function pageEquipe() {
@@ -484,7 +560,7 @@ async function pageEquipe() {
   const squad = dedupeSquadClient(rawSquad).sort((a, b) => (b.market_value_eur || 0) - (a.market_value_eur || 0) || b.minutes - a.minutes);
   const m = computeTeamMetrics(canonicalName, s, matches, squad);
 
-  CURRENT_MATCHES = [...m.finished, ...m.upcoming];
+  CURRENT_MATCHES = m.mine;
   document.title = `${canonicalName || "Club"} — ${LEAGUES[league]} — Scouting Hub`;
   app.innerHTML = `
     <h1>${esc(canonicalName || "Club introuvable")}</h1>
@@ -501,8 +577,11 @@ async function pageEquipe() {
     </div>
     <h2>Derniers résultats</h2>${matchList(m.finished.slice(-5).reverse())}
     <h2>Prochains matchs</h2>${matchList(m.upcoming.slice(0, 5))}
+    <h2>Tous les matchs (${m.mine.length})</h2>
+    <div id="team-all-matches"></div>
     <h2>Effectif (${esc(LEAGUES[league])})</h2>${squadByPosition(squad)}
   `;
+  mountTeamMatchesHistory(app.querySelector("#team-all-matches"), canonicalName, m.mine);
   bindMatchClicks(app);
 }
 
