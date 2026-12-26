@@ -1,0 +1,394 @@
+venue_id,name,city,country,capacity,home_team_id
+18,Olympiastadion Berlin,Berlin,Germany,,16
+56,RheinEnergieStadion,Cologne,Germany,46195,14
+61,Deutsche Bank Park,Frankfurt,Germany,,22
+66,MEWA ARENA,Mainz,Germany,34034,23
+78,Urartu Stadium,Yerevan,Armenia,5000,33
+80,Gundadalur,Tórshavn,Faroe Islands,5000,109
+83,Sheriff Stadium,,,14300,42
+86,Toše Proeski Arena,Skopje,North Macedonia,,182
+87,Solitude,Belfast,Northern Ireland,2530,51
+88,Maksimir,Zagreb,Croatia,60000,53
+89,Generali-Arena,Wien,Austria,,55
+90,FK Partizan Stadium,Belgrade,Serbia,32710,56
+91,KR-Vollur,,,2781,57
+92,Huvepharma Arena,Razgrad,Bulgaria,9000,59
+93,Boris Paichadze Stadium,Tbilisi,Georgia,,61
+100,Bloomfield Stadium,Tel-Aviv,Israel,29400,50
+101,Park Hall,Oswestry,Wales,2056,41
+106,Aktobe Central Stadium,Aktobe,Kazakhstan,12800,62
+107,Bolt Arena,Helsinki,Finland,10770,49
+109,Stadionul Steaua,Bucuresti,Romania,,66
+110,Ljudski vrt,Maribor,Slovenia,12994,47
+111,Richmond Park,Dublin,Republic of Ireland,5340,68
+113,Antonis Papadopoulos,Larnaca,Cyprus,9781,303
+117,Stadion Feijenoord,Rotterdam,Netherlands,,79
+124,Parken ,,Denmark,38065,73
+125,Red Bull Arena,Leipzig,Germany,42000,178
+126,Celtic Park,Glasgow,Scotland,60355,58
+132,Georgios Karaiskakis Stadium,Piraeus,Greece,33334,88
+134,Stade Louis II,Monaco,France,18523,92
+139,Stadio Olimpico,Roma,Italy,70634,132
+140,Stamford Bridge,London,England,41875,99
+141,Johan Cruijff Arena,Amsterdam,Netherlands,54990,101
+144,GSP Stadium,Nicosia,Cyprus,,74
+145,Borisov Arena,Borisov,Belarus,13121,44
+150,Lotto Park,Brussels,Belgium,21500,87
+152,St Jakob Park,,,38512,91
+153,Vasil Levski National Stadium,,,22015,301
+154,Vazgen Sargsyan Republican Stadium,Yerevan,Armenia,1500,105
+155,Seaview,Belfast,Northern Ireland,3383,108
+156,A. Le Coq Arena,Tallinn,Estonia,14336,140
+157,Estadi Comunal d'Andorra la Vella,Andorra la Vella,Andorra,1000,32
+160,MCH Arena,Herning,Denmark,11809,111
+161,Hibernians Stadium,Paola,Malta,,113
+162,Aker Stadion,Molde,Norway,11800,114
+164,Pod Dubnom,Zilina,Slovakia,,172
+165,Asim Ferhatovic Hase Stadium,Sarajevo,Bosnia-Herzegovina,30121,120
+166,Tofik Bakhramov Stadium,Baku,Azerbaijan,,39
+167,Tengiz Burjanadze Stadium,Gori,Georgia,5000,119
+168,FFA Academy Stadium,Yerevan,Armenia,1500,192
+169,Complexul Sportiv Raional,Orhei,Moldova,,112
+170,FK Zalgiris namu stadionas,Vilnius,Lithuania,5067,123
+171,Astana Arena,Astana,Kazakhstan,30000,117
+172,Stade Josy Barthel,Luxembourg City,Luxembourg,4650,60
+173,National Arena,Bucuresti,Romania,55634,66
+175,Oriel Park,Dundalk,Republic of Ireland,9000,124
+177,Enea Stadion,Poznan,Poland,42873,121
+178,Samsung völlurinn,Gardabær,Iceland,,125
+179,Stadionul Zimbru,Chisinau,Moldova,,276
+180,Apostolos Nikolaidis,Athens,Greece,16003,78
+181,Sukru Saracoglu Stadium ,,Türkiye,50530,129
+182,Stadion Wankdorf,Bern,Switzerland,32000,130
+185,Jan Breydelstadion,Brugge,Belgium,29062,128
+186,Elbasan Arena,Elbasan,Albania,,150
+187,Doosan Arena,Plzen,Czechia,11700,127
+191,Philips Stadion,Eindhoven,Netherlands,36500,136
+193,Planet Group Arena,Ghent,Belgium,,138
+194,Sammy Ofer Stadium,Haifa,Israel,30950,205
+197,San Marino Stadium,Serravalle,San Marino,6664,34
+198,Bijeli Brijeg Stadium,Mostar,Bosnia-Herzegovina,,46
+200,Lerkendal Stadium,Trondheim,Norway,21423,147
+201,Stadion Stozice,Ljubljana,Slovenia,16038,152
+202,Daugava Stadium,,,5008,146
+203,OmaSP Stadion,Seinajoki,Finland,5817,145
+204,Rajko Mitic Stadium,Belgrade,Serbia,55538,144
+205,Podgorica City Stadium,Podgorica,Montenegro,12000,166
+206,Stadion Legii Warszawa im. Jozefa Pilsudskiego,Warsaw,Poland,31106,67
+207,Stade Jos Nosbaum,Dudelange,Luxembourg,4650,60
+209,Groupama Arena,Budapest,Hungary,,151
+210,Kaplakrikavöllur,Hafnarfjöróur,Iceland,6000,153
+213,Tallaght Stadium,Dublin,,6000,243
+214,Yaakov Turner Toto Stadium,Be'er Sheva,Israel,16126,143
+215,Toumba Stadium,Thessaloniki,Greece,28703,155
+216,Aviva Stadium,Dublin,,,124
+217,Estadio de la Cerámica,Villarreal,Spain,24891,157
+220,King Power Stadium,Leicester,England,32261,158
+223,Tüpras Stadyumu,Istanbul,Türkiye,41903,80
+226,Windsor Park,Belfast,Northern Ireland,18500,164
+228,Estadio Algarve,Almancil,Portugal,,107
+229,Stadion HNK Rijeka,Rijeka,Croatia,12600,167
+230,Slokas Stadions,Jurmala,Latvia,,251
+235,Fortuna Arena,Prague,Czechia,20800,173
+236,Athens Olympic Stadium,Athens,Greece,16003,78
+237,Stadionul Central Academia Gheorghe Hagi,Ovidiu,Romania,,175
+238,Allianz Riviera,Nice,France,36178,176
+239,Istanbul Basaksehir Fatih Terim,Istanbul,Türkiye,,177
+242,Baku Olympic Stadium,Baku,Azerbaijan,,39
+244,Ramaz Shengelia Stadium,Kutaisi,Georgia,10700,181
+248,Skonto Stadions,Riga,Latvia,8087,197
+249,City Arena - Stadión Antona Malatinského,Trnava,Slovakia,19200,185
+250,Loro Borici,Shkoder,Albania,16000,352
+251,N1-vollurinn Hlidarenda,Reykjavik,Iceland,3000,186
+252,Ta' Qali National Stadium,Attard,Malta,1962,262
+253,Pancho Arena,Felcsút,Hungary,,116
+255,Gradski Niksica,Niksic,Montenegro,5214,43
+256,Stadionul Dr. Constantin Radulescu,Cluj,Romania,23500,187
+258,Marijampoles futbolo arenos stadionas,Marijampole,Lithuania,6250,184
+259,Merkur Arena,Graz,Austria,15400,188
+263,Tottenham Hotspur Stadium,London,England,62850,159
+264,Stadiumi Fadil Vokrri,Prishtina,Kosovo,15000,180
+265,Kadriorg Stadium,Tallinn,Estonia,650,194
+268,Mikheil Meskhi Stadioni,Tbilisi,Georgia,27223,196
+269,MFA Centenary Stadium,Ta'Qali,Malta,17797,332
+270,Strawberry Arena,Stockholm,Sweden,,193
+271,Liv Bona Dea Arena,Baku,Azerbaijan,,393
+272,Stadion Miejski (Piast),Gliwice,Poland,10037,195
+273,Netanya Municipal Stadium,Netanya,Israel,29400,50
+276,Cegeka Arena,Genk,Belgium,25000,200
+278,Decathlon Arena - Stade Pierre-Mauroy,Lille,France,50000,76
+280,Roazhon Park,Rennes,France,31127,202
+282,New Balance Arena,Bergamo,Italy,,201
+283,Orange Vélodrome,Marseille,France,67394,203
+284,Puskás Aréna,Budapest,Hungary,,151
+286,Ibrox Stadium,Glasgow,Scotland,51700,206
+289,Estadio Municipal de Braga,,,30286,210
+291,Stade Félix Bollaert-Delélis,Lens,France,38223,211
+292,Bosuilstadion,Antwerp,Belgium,,208
+296,Národny Futbalovy Stadión,Bratislava,Slovakia,13000,40
+298,28 Black Arena,Klagenfurt,Austria,7300,404
+299,Villa Park,Birmingham,England,42640,213
+301,Parken Stadium,Copenhagen,Denmark,38065,73
+302,Almaty Ortalyk Stadium,Almaty,Kazakhstan,23804,220
+303,Aspmyra Stadion,Bodø/Glimt,Norway,7354,219
+304,Alphamega Stadium,Kolossi,Cyprus,8878,218
+307,Tofiq Bahramov Republican Stadium,Baku,Azerbaijan,,39
+309,OPAP Arena,Athens,Greece,,174
+314,Ferenc Szusza Stadium,Budapest,Hungary,13501,371
+316,Cardiff City Stadium,Cardiff,Wales,33260,725
+317,Djúpumyrar,Klaksvík,Faroe Islands,3000,236
+318,Arena Kombetare,Tirana,Albania,,233
+319,AFAS Stadion,Alkmaar,Netherlands,17023,237
+320,Stadion Z'dezele,Celje,Slovenia,13006,232
+322,AEK Arena,Larnaca,Cyprus,7380,254
+323,Niko Dovana,Durrës,Albania,12040,245
+324,Stade Emile Mayrisch,,,4000,126
+326,Park Avenue,Aberystwyth,Wales,,234
+327,Victoria Stadium,Gibraltar,Gibraltar,5000,107
+328,Gradski Stadion Banja Luka,Banja Luka,Bosnia-Herzegovina,9730,240
+329,Mestni Stadion Fazanerija,Murska Sobota,Slovenia,3782,241
+330,Stadion Na Banovom brdu,Belgrade,Serbia,4070,313
+331,Palms Sports Arena,Baku,Azerbaijan,15000,242
+332,Allianz Stadion,Wien,Austria,,131
+335,Vikingsvöllur,Reykjavik,Iceland,,247
+336,Kostanay Central Stadium,Kostanay,Kazakhstan,8323,250
+337,DG Arena,Podgorica,Montenegro,,43
+338,Yeni Sakarya Atatürk Stadyumu,Sakarya,Türkiye,,244
+339,Batumi Arena (Adjarabet Arena),Batumi,Georgia,6000,252
+341,Stadion Letzigrund,Zürich,Switzerland,25000,253
+343,Cepheus Park Randers,Randers,Denmark,10300,299
+344,Papara Park,Trabzon,Türkiye,41500,256
+345,Kopavogsvollur,,,,258
+346,zondacrypto Arena,Czestochowa,Poland,,261
+347,Bravida Arena,Gothenburg,Sweden,,264
+348,SRC Biljanini Izvori,Ohrid,North Macedonia,,259
+349,Mezokovesdi Varosi Stadion,Mezokovesd,Hungary,22000,278
+350,Jana Dalina stadions,Valmiera,Latvia,,260
+351,Stade de Luxembourg,Luxembourg City,Luxembourg,,266
+352,Košická futbalová aréna (KFA),Kosice,Slovakia,31003,267
+353,Stade de Genève,Geneva,Switzerland,30084,268
+354,TSC Arena,Backa Topola,Serbia,,270
+355,ArcelorMittal Park,Sosnowiec,Poland,,261
+356,Aukstaitija Stadium,Panevezys,Lithuania,4000,518
+357,Estadi Nacional d'Andorra,Andorra la Vieja,Andorra,1000,272
+358,Kazhimukan Munaitpasov Stadium,Shymkent,Kazakhstan,20000,275
+360,Stadiumi Zahir Pajaziti,Podujevë,Kosovo,2000,341
+361,Europa Point Stadium,Gibraltar,Gibraltar,5000,107
+362,Stade Parc des Sports Oberkorn,Differdange,Luxembourg,,277
+363,Inver Park,Larne,Northern Ireland,1100,263
+364,Motor Lublin Arena,Lublin,Poland,,137
+365,Stockhorn Arena,Thun,Switzerland,,295
+366,Bozsik Aréna,Budapest,Hungary,,205
+367,Chorten Arena,Bialystok,Poland,,280
+369,De Grolsch Veste,Enschede,Netherlands,30000,282
+371,Vare Areena TN,Kuopion,Finland,,230
+372,Abovyan City Stadium,Abovyan,Armenia,7000,283
+373,Arena Egnatia,Rrogozhine,Albania,,279
+374,Tolka Park,Dublin,Republic of Ireland,9680,284
+375,Estadi de la FAF d'Encamp,Encamp,Andorra,3306,1159
+376,Brann Stadium,Bergen,Norway,16750,285
+377,Bank Respublika Stadium,Masazir,Azerbaijan,13000,224
+378,S. Darius and S. Gireno Stadium,Kaunas,Lithuania,15315,286
+379,Georgi Asparuhov Stadium,Sofia,Bulgaria,29200,287
+380,Stadionul Ion Oblemenco,Craiova,Romania,30944,291
+383,Tynecastle Park,Edinburgh,Scotland,17529,296
+384,Jonavos centrinis stadionas,Jonava,Lithuania,15315,286
+385,Municipal Stadium-Poznan,Poznan,Poland,42873,121
+386,Szombathelyi Haladás Stadion,Szombathely,Hungary,16126,143
+391,Viking Stadion,Stavanger,Norway,,222
+392,Stadion Strelnice,Jablonec,Czechia,,300
+393,Slavutych Arena,Zaporizhya,Ukraine,,302
+394,GelreDome,Arnhem,Netherlands,41000,298
+395,NV Arena,St. Pölten,Austria,12000,585
+396,Mestsky Fotbalovy Stadion Miroslava Valenty,Uherske Hradiste,Czechia,8121,304
+397,Artemio Franchi,Firenze,Italy,43325,307
+398,Ciutat de Valencia,Manises,Spain,26354,697
+399,BG Grup 4 Eylül Stadyumu,Sivas,Türkiye,14998,308
+400,London Stadium,London,England,62500,309
+401,Rheinpark Stadion,Vaduz,Liechtenstein,7584,310
+402,3Arena,Stockholm,Sweden,30001,231
+403,JYSK Park,Silkeborg,Denmark,,305
+404,Laugardalsvöllur,Reykjavik,Iceland,,258
+405,Gradski stadion Dubocica,Leskovac,Serbia,4070,313
+406,Pittodrie Stadium,Aberdeen,Scotland,21421,311
+407,Right to Dream Park,Farum,Denmark,10100,312
+408,Benito Villamarín,Sevilla,Spain,60721,221
+409,Estadio D. Afonso Henriques,,,30029,314
+410,Mehdi Huseynzade Stadium,Sumqayit,Azerbaijan,22000,278
+411,Voith-Arena,Heidenheim,Germany,10001,315
+412,Raiffeisen Arena,Linz,Austria,,199
+413,Kybunpark,St. Gallen,Switzerland,19694,318
+414,Lokotrans Aréna,Mladá Boleslav,Czechia,,316
+415,The Croud Meadow,Shrewsbury,England,,41
+416,Tarczynski Arena,Wroclaw,Poland,42771,345
+417,Stadion Miejski Bialystok,Bialystok,Poland,22372,280
+418,Stade de la Tuilière,Lausanne,Switzerland,,319
+419,Tammelan Stadion,Tampere,Finland,2700,230
+420,Arena Lublin,Lublin,Poland,,137
+421,Estadio de Vallecas,Madrid,Spain,14708,321
+422,Stadio Artemio Franchi,Firenze,Italy,43325,307
+423,Stade de la Meinau,Strasbourg,France,26109,324
+424,Stadion Miejski im. Henryka Reymana,Krakow,Poland,,103
+425,Gamla Ullevi,Göteborg,Sweden,18416,474
+426,Samsun 19 Mayis Stadium,Samsun,Türkiye,33919,322
+427,Andruv Stadion,Olomouc,Czechia,12566,323
+428,Selhurst Park,London,England,26255,320
+429,Trening Centar Petar Milosevski,Skopje,North Macedonia,,227
+430,Veritas Stadion,Turku,Finland,9372,329
+431,BetMcLean Oval,Belfast,Northern Ireland,26556,338
+432,MOL Aréna Sóstó,Székesfehérvár,Hungary,,116
+433,Pärnu Rannastaadion,Parnu,Estonia,,344
+434,"Sportni Park, Domzale",Domzale,Slovenia,2813,347
+435,Grbavica Stadium,Sarajevo,Bosnia-Herzegovina,16100,417
+436,Pecara Stadium,Siroki Brijeg,Bosnia-Herzegovina,10000,351
+437,Gyumri City Stadium,Gyumri,Armenia,2761,488
+438,Daugavas Stadions,Riga,Latvia,,251
+439,Svangaskard,Toftir,Faroe Islands,,334
+440,The Showgrounds,,,4500,346
+441,Mourneview Park,Lurgan,Northern Ireland,4160,520
+442,Sportni Park Siska,Ljubljana,Slovenia,,432
+443,Fisht Olympic Stadium,Sochi,Russia,,359
+444,Boras Arena,,Sweden,16200,362
+445,Tsirion,Limassol,Cyprus,,255
+446,Balgarska Armiya Stadium,Sofia,Bulgaria,22015,301
+447,"Lokomotiv Stadium, Plovdiv",Plovdiv,Bulgaria,11800,364
+448,Arena Arda,Kardzhali,Bulgaria,10000,367
+449,Easter Road,Edinburgh,Scotland,20421,370
+450,Stadion Miejski im. Floriana Krygiera,Szczecin,Poland,21163,372
+451,Stadion Poljud,Split,Croatia,35000,375
+452,Diósgyőri Stadion,Miskolc,Hungary,29400,480
+453,Kapital Bank Arena,Sumqayit,Azerbaijan,,354
+454,Inter Arena,Baku,Azerbaijan,8125,360
+455,Butovsky Vorskla Stadium,Poltava,Ukraine,24795,357
+456,Sportpark Eschen-Mauren,Eschen,Liechtenstein,,310
+457,"Stadionul Municipal, Sfantu Gheorghe",Sfantu Gheorghe,Romania,4774,365
+458,Yud-Alef Stadium,Ashdod,Israel,7800,358
+459,Intility Arena,Oslo,Norway,17333,368
+460,Centralniy Stadium,Kazan,Russia,6524,363
+461,Ha Moshava,Petah Tikva,Israel,,143
+462,Ceres Park & Arena,Aarhus,Denmark,19433,293
+463,Stadion Miejski (Bielsko-Biala),Bielsko-Biala,Poland,8000,261
+464,Karadjordje Stadium,Novi Sad,Serbia,14458,356
+465,Ion Oblemenco,Craiova,Romania,30944,291
+466,Kleánthis Vikelídis Stadium,Thessaloniki,Greece,22800,355
+467,MOL Aréna,Dunajská Streda,Slovakia,16410,374
+468,Gradski Vrt,Osijek,Croatia,,373
+469,Estádio de São Miguel,Ponta Delgada,Portugal,12500,366
+470,Helsinki Olympic Stadium,Helsinki,Finland,2700,230
+471,Estádio Capital do Móvel,Pacos de Ferreira,Portugal,9076,376
+472,Kolos Kovalivka Stadium,Kovalivka,Ukraine,,377
+473,Swissporarena,Luzern,Switzerland,,378
+474,Ak Bars Arena,Kazan,Russia,,379
+475,McDiarmid Park,Perth,Scotland,10696,380
+476,Stadion Dr. Milan Jelic,Modrica,Bosnia-Herzegovina,9730,240
+477,Stadion MFK Ruzomberok,Ruzomberok,Slovakia,4817,382
+478,Polsat Plus Arena Gdansk,Gdansk,Poland,,385
+479,Brandywell Stadium,Derry,Republic of Ireland,6300,388
+480,FFM Training Centre,Skopje,North Macedonia,,48
+481,SRC Bonifika,Koper,Slovenia,4047,395
+482,Sepsi Duna Aréna,Sfantu Gheorghe,Romania,,365
+483,Fir Park,Motherwell,Scotland,13677,401
+484,Medas Konya Büyüksehir Stadyumu,Konya,Türkiye,42276,402
+485,Stadion Várkerti,Kisvárda,Hungary,30950,205
+486,Qabala City Stadium,Qabala,Azerbaijan,4000,398
+487,"Cair Stadium, Skopje",Skopje,North Macedonia,18151,397
+488,Arasen Stadion,Lillestrøm,Norway,12250,394
+489,Lyse Arena,Stavanger,Norway,15400,222
+490,Energi Viborg Arena,Viborg,Denmark,10000,396
+491,Stadio di Cornaredo,Lugano,Switzerland,,281
+492,CalForth Construction Arena at Tannadice Park,Dundee,Scotland,14229,405
+493,Estádio Cidade de Barcelos,Barcelos,Portugal,12046,403
+494,"Stadionul Municipal, Drobeta Turnu Severin",Drobeta Turnu Severin,Romania,30944,291
+495,Tehtaan Kenttä,Valkeakoski,Finland,3516,407
+496,Brewery Field,Spennymoor,England,,412
+497,Stakkavíkurvollur-Safamyri,Reykjavik,Iceland,,416
+498,Rakvere Linnastaadion,Rakvere,Estonia,,406
+499,Myyrmäen Jalkapallostadion,Vantaa,Finland,,333
+500,Azersun Arena,Baku,Azerbaijan,,278
+501,Alcufer Stadium,Gyor,Hungary,8479,415
+502,Guldfageln Arena,Kalmar,Sweden,12500,423
+503,Széktói Stadion,Kecskeméti,Hungary,6300,424
+504,Stadion Miejski Tychy,Tychy,Poland,24795,357
+505,Opus Arena,Osijek,Croatia,13005,373
+506,Bank Respublika Arena,Masazir,Azerbaijan,13000,224
+507,ZTE Arena,Zalaegerszeg,Hungary,,228
+508,Teddi Malcha Stadium,Jerusalem,Israel,31733,426
+509,Yeni Adana Stadyumu,Adana,Türkiye,14085,425
+510,Arena Mr. Bit Arcul de Triumf,Bucuresti,Romania,55634,66
+511,Nagyerdei Stadium,Debrecen,Hungary,10200,52
+512,Estádio Municipal de Arouca,Arouca,Portugal,5600,428
+513,Arena Giulesti,Bucuresti,Romania,,137
+514,El Sadar,,Spain,23576,429
+515,Siauliai M.Savivaldybes Stadionas,Siauliai,Lithuania,,430
+516,Király Sportlétesítmény,Szombathely,Hungary,,363
+517,Lemonsoft Stadion,Vaasa,Finland,6009,435
+518,Nantporth Stadium,Bangor,Wales,3000,519
+519,De Adelaarshorst,Deventer,Netherlands,6700,445
+520,"Gradski Stadion, Lovech",Lovech,Bulgaria,16126,143
+521,Mestsky Stadion - Vitkovice Arena,Ostrava,Czechia,,448
+522,Paksi Stadion,Paksi,Hungary,,450
+523,Trening kamp FSCG,Podgorica,Montenegro,,273
+524,Romssa Arena,Tromsø,Norway,6859,441
+525,The SMISA Stadium,Paisley,Scotland,,451
+526,"Hristo Botev Stadium, Plovdiv",Plovdiv,Bulgaria,18000,389
+527,The BBSP Stadium,Kilmarnock,Scotland,,452
+528,"Stadionul Municipal, Sibiu",Sibiu,Romania,,453
+529,Stade Achilles Hamerell,Luxembourg City,Luxembourg,,337
+530,Arena Besa,Tuzi,Montenegro,,273
+531,The Ballymena Showgrounds,Ballymena,Northern Ireland,,263
+532,LNK Sports Park,Riga,Latvia,2300,251
+533,Raudondvario stadionas,Raudondvaris,Lithuania,,410
+534,Cardiff International Sports Stadium,Cardiff,Wales,,412
+535,Parc y Scarlets,Llanelli,Wales,,414
+536,Air Albania Stadium,Tirana,Albania,,279
+537,Alcufer Stadion,Gyor,Hungary,8479,415
+538,Neftçi Arena,Baku,Azerbaijan,15000,242
+539,Lerkendal Stadion,Trondheim,Norway,21423,147
+540,LFF Stadionas,Vilnius,Lithuania,5067,123
+541,Tele2 Arena,Stockholm,Sweden,,361
+542,Stadion ul. Bukowa,Katowice,Poland,,463
+543,Futbal Tatran Arena,Prešov,Slovakia,,446
+544,Gradski stadion Novi Pazar,Novi Pazar,Serbia,12000,464
+545,Stadion Cika Daca,Kragujevac,Serbia,15100,449
+546,Fehérvári úti Stadion,Paksi,Hungary,,450
+547,Stadion Andjelko Herjavec,Varazdin,Croatia,10800,467
+548,Tannadice Park,Dundee,Scotland,14229,405
+549,Tórsvøllur,Tórshavn,Faroe Islands,,236
+550,Miejski Stadion Pilkarski Raków,Czestochowa,Poland,8000,261
+551,Gargzdu Miesto Stadionas,Gargzdai,Lithuania,2000,460
+552,Stadion ETO,Gyor,Hungary,16000,289
+553,Mikheil Meskhi-2,Tbilisi,Georgia,27223,655
+554,Friends Arena,Stockholm,Sweden,,193
+555,Brondby Stadion,Brøndby,Denmark,29000,246
+556,Stadionul Illie Oana,Ploiesti,Romania,31733,426
+557,Basaksehir Fatih Terim Stadium,Istanbul,Türkiye,80597,177
+558,Szent Gellért Fórum,Szeged,Hungary,,415
+559,Stade du Pays de Charleroi,Charleroi,Belgium,14891,462
+560,Greifavöllurinn,Akureyri,Iceland,,416
+561,Stadion Pod Dubnom,Zilina,Slovakia,11258,172
+562,Vodafone Park,Istanbul,Türkiye,,80
+563,Worthersee Stadium,Klagenfurt,Austria,,404
+564,Fredrikstad Stadion,Fredrikstad,Norway,12560,469
+565,Mapei Stadium,Reggio Emilia,Italy,21525,601
+566,Stade Achille Hammerel,Luxembourg City,Luxembourg,,472
+567,Four Crosses Construction Arena,Old Colwyn,Wales,,234
+568,Bilino Polje Stadium,Zenica,Bosnia-Herzegovina,7000,348
+569,Dalymount Park,Dublin,,,353
+570,"The Oval, Caernarfon",Caernarfon,Wales,3000,436
+571,Arena Sepsi OSK,Sfantu Gheorghe,Romania,30335,459
+572,AIL Arena,Lugano,Switzerland,8093,281
+573,AVIS völlurinn,Reykjavik,Iceland,,476
+574,Stade de Tourbillon,Sion,Switzerland,16263,478
+575,Ghelamco Arena,Ghent,Belgium,,138
+576,Arena Katowice,Katowice,Poland,15048,482
+577,Stadion Beroe,Stara Zagora,Bulgaria,22000,278
+578,ETO Park,Gyor,Hungary,16000,289
+579,Stadion im. Ernesta Pohla,Zabrze,Poland,28499,294
+580,Estadio Coliseum,Getafe,Spain,16500,485
+581,Batumi Stadium (Adjarabet Arena),Batumi,Georgia,41903,80
+582,Europa-Park Stadion,Freiburg im Breisgau,Germany,34700,11
+583,Malsovická Aréna,Hradec Králové,Czechia,9300,484
+584,American Express Stadium,Falmer,England,31800,483
+788,Daio Wasabi Stayen Stadium,Sint-Truiden,Belgium,11250,663
+1357,Olympia,Helsingborg,Sweden,,292
+2658,Balgarska Armia Stadium,Sofia,Bulgaria,22015,301

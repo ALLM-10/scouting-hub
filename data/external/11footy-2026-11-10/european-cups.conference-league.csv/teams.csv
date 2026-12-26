@@ -1,0 +1,397 @@
+team_id,name,short_name,kind,country,city,founded_year,refounded_on,active_from,active_to,colour,alternate_colour,colour_luminance,alternate_colour_luminance
+11,SC Freiburg,Freiburg,club,Germany,,1904,,,,DA0308,FFFFFF,0.1499,1.0
+14,FC Cologne,Cologne,club,Germany,Cologne,1948,,,,FFFFFF,DA0308,1.0,0.1499
+22,Eintracht Frankfurt,Frankfurt,club,Germany,Frankfurt,1899,,,,FFFFFF,272726,1.0,0.0202
+23,Mainz,Mainz,club,Germany,Mainz,1905,,,,DA0308,000055,0.1499,0.0066
+32,Santa Coloma,Santa Coloma,club,Andorra,Andorra la Vella,1986,,,,,,,
+33,FC Urartu,Urartu,club,Armenia,Yerevan,1992,,,,8F00FF,FA8128,0.1306,0.3618
+34,Fiorita,Fiorita,club,San Marino,Serravalle,1967,,,,,,,
+35,FC Levadia Tallinn,Levadia Tallinn,club,Estonia,Tallinn,1998,,,,,,,
+37,HB Torshavn,HB Torshavn,club,Faroe Islands,Tórshavn,1904,,,,,,,
+38,Valletta,Valletta,club,Malta,Attard,1904,,,,FFFFFF,EC1C10,1.0,0.187
+39,FK Qarabag,FK Qarabag,club,Azerbaijan,Baku,1951,,,,000000,FFFFFF,0.0,1.0
+40,Slovan Bratislava,Slovan Bratislava,club,Slovakia,Bratislava,1919,,,,81C0FF,1A1A1A,0.4959,0.0103
+41,The New Saints,The New Saints,club,Wales,Oswestry,1959,,,,239B56,C60000,0.2447,0.1201
+42,Sheriff Tiraspol,Sheriff,club,Moldova,,1997,,,,1A1A1A,FFFF00,0.0103,0.9278
+43,FK Sutjeska,FK Sutjeska,club,Montenegro,Niksic,1927,,,,,,,
+44,BATE Borisov,BATE,club,Belarus,Borisov,1973,,,,0B419B,FFFF00,0.0622,0.9278
+46,Zrinjski Mostar,Zrinjski,club,Bosnia-Herzegovina,Mostar,,,,,,,,
+47,NK Maribor,NK Maribor,club,Slovenia,Maribor,1960,,,,391669,FFFF00,0.0246,0.9278
+48,FK Rabotnicki,Rabotnicki,club,North Macedonia,,1937,,,,,,,
+49,HJK Helsinki,HJK Helsinki,club,Finland,Helsinki,1907,,,,0000FF,000099,0.0722,0.023
+50,Maccabi Tel-Aviv,Maccabi Tel-Aviv,club,Israel,Tel-Aviv,1906,,,,FFFF00,020202,0.9278,0.0006
+51,Cliftonville,Cliftonville,club,Northern Ireland,Belfast,1879,,,,,,,
+52,Debrecen,Debrecen,club,Hungary,,1902,,,,FF0D01,000000,0.2155,0.0
+53,Dinamo Zagreb,Dinamo Zagreb,club,Croatia,Zagreb,1911,,,,0000BB,CCFF00,0.0359,0.8436
+55,Sparta Prague,Sparta,club,Czech Republic,Wien,1893,,,,791B29,FFFFFF,0.0501,1.0
+56,Partizan Belgrade,FK Partizan,club,Serbia,Belgrade,1945,,,,020202,FFFFFF,0.0006,1.0
+57,KR Reykjavik,KR Reykjavik,club,Iceland,,1899,,,,000000,FFFFFF,0.0,1.0
+58,Celtic,Celtic,club,Scotland,Glasgow,1887,,,,009921,F9E900,0.2289,0.7842
+59,Ludogorets Razgrad,Ludogorets,club,Bulgaria,Razgrad,2001,,,,008000,FFFFFF,0.1544,1.0
+60,F91 Dudelange,Dudelange,club,Luxembourg,Dudelange,1991,,,,00C0FF,FFFF00,0.4492,0.9278
+61,Dinamo Tbilisi,Dinamo Tbilisi,club,Georgia,Tbilisi,1925,,,,000099,000099,0.023,0.023
+62,Aktobe,Aktobe,club,Kazakhstan,Aktobe,1967,,,,,,,
+66,FCSB,FCSB,club,Romania,Bucuresti,1947,,,,0000DD,DC1F26,0.0522,0.1634
+67,Legia Warsaw,Legia Warsaw,club,Poland,Warsaw,1916,,,,2B6A36,FFFFFF,0.1109,1.0
+68,St Patrick's Athletic,St Patrick's,club,Republic of Ireland,Dublin,1929,,,,,,,
+70,AEL,AEL,club,Cyprus,Limassol,1930,,,,24366E,D1CCBD,0.0414,0.6042
+73,F.C. København,København,club,Denmark,,1992,,,,FFFFFF,1A1A1A,1.0,0.0103
+74,Apoel Nicosia,Apoel,club,Cyprus,Nicosia,1926,,,,000099,000000,0.023,0.0
+76,Lille,Lille,club,France,Lille,1944,,,,C2051B,E2D3D7,0.1166,0.6766
+78,Panathinaikos,Panathinaikos,club,Greece,Athens,1908,,,,2B6A36,FFFFFF,0.1109,1.0
+79,Feyenoord Rotterdam,Feyenoord,club,Netherlands,Rotterdam,1908,,,,EF2F24,000000,0.2051,0.0
+80,Beşiktaş,Beşiktaş,club,Türkiye,Istanbul,1903,,,,FFFFFF,1A1A1A,1.0,0.0103
+87,Anderlecht,Anderlecht,club,Belgium,Brussels,1908,,,,695196,FAFAFC,0.1109,0.9572
+88,Olympiacos,Olympiacos,club,Greece,Piraeus,1925,,,,D01729,0202FB,0.1418,0.0702
+91,FC Basel,FC Basel,club,Switzerland,,1893,,,,C8142F,FFFFFF,0.1298,1.0
+92,AS Monaco,Monaco,club,France,Monaco,1924,,,,E91514,004C37,0.1791,0.0544
+97,AS Roma,AS Roma,club,Italy,Roma,1927,,,,990A2C,F5F3E5,0.0717,0.8917
+99,Chelsea,Chelsea,club,England,London,1905,,,,144992,FFFFFF,0.0699,1.0
+101,Ajax Amsterdam,Ajax,club,Netherlands,Amsterdam,1900,,,,DF1B27,4D6286,0.1662,0.1203
+103,Shakhtar Donetsk,Shakhtar,club,Ukraine,Lviv,1936,,,,FF5900,1A1A1A,0.284,0.0103
+105,Pyunik,Pyunik,club,Armenia,Yerevan,1996,,,,,,,
+106,SS Folgore Falciano,SS Folgore,club,San Marino,Serravalle,1972,,,,,,,
+107,Lincoln Red Imps,Red Imps,club,Gibraltar,Gibraltar,1976,,,,C60000,FFFFFF,0.1201,1.0
+108,Crusaders,Crusaders,club,Northern Ireland,Belfast,1898,,,,,,,
+109,B36 Torshavn,B36 Torshavn,club,Faroe Islands,Tórshavn,1936,,,,0B419B,0B419B,0.0622,0.0622
+110,Vardar,Vardar,club,North Macedonia,Skopje,,,,,DA070E,000000,0.1509,0.0
+111,FC Midtjylland,Midtjylland,club,Denmark,Herning,1999,,,,000000,FF0900,0.0,0.2146
+112,FC Milsami,FC Milsami,club,Moldova,Orhei,2005,,,,,,,
+113,Hibernians,Hibernians,club,Malta,Ta'Qali,,,,,FDF900,FFFFFF,0.8863,1.0
+114,Molde,Molde,club,Norway,Molde,1911,,,,000099,FFFFFF,0.023,1.0
+116,Fehérvár,Fehérvár,club,Hungary,Felcsút,,,,,,,,
+117,FC Astana,FC Astana,club,Kazakhstan,Astana,2009,,,,FFFF00,0000FF,0.9278,0.0722
+119,Dila Gori,Dila Gori,club,Georgia,Gori,1949,,,,C60000,000000,0.1201,0.0
+120,FK Sarajevo,FK Sarajevo,club,Bosnia-Herzegovina,Sarajevo,1946,,,,,,,
+121,Lech Poznań,Lech Poznań,club,Poland,Poznan,1922,,,,004B92,FFFFFF,0.0711,1.0
+123,Zalgiris Vilnius,Zalgiris Vilnius,club,Lithuania,Vilnius,1947,,,,,,,
+124,Dundalk,Dundalk,club,Republic of Ireland,Dundalk,1903,,,,FFFFFF,000000,1.0,0.0
+125,Stjarnan,Stjarnan,club,Iceland,Gardabær,1960,,,,,,,
+126,CS Fola Esch,CS Fola Esch,club,Luxembourg,,1906,,,,,,,
+127,Viktoria Plzeň,Viktoria Plzeň,club,Czechia,Plzen,1911,,,,0000DD,000000,0.0522,0.0
+128,Club Brugge,Club Brugge,club,Belgium,Brugge,1891,,,,0081FF,FFFFFF,0.2292,1.0
+129,Fenerbahçe,Fenerbahçe,club,Türkiye,,1907,,,,FFFF00,FFFFFF,0.9278,1.0
+130,Young Boys,Young Boys,club,Switzerland,Bern,1898,,,,FFDD00,FFFFFF,0.7297,1.0
+131,Rapid Vienna,Rapid Vienna,club,Austria,Wien,1899,,,,2B6A36,DC1F26,0.1109,0.1634
+132,Lazio,Lazio,club,Italy,Roma,1900,,,,74BDE7,FFFFFF,0.4588,1.0
+136,PSV Eindhoven,PSV,club,Netherlands,Eindhoven,1913,,,,EF2F24,000000,0.2051,0.0
+137,Dynamo Kyiv,Dynamo Kyiv,club,Ukraine,Kiev,1927,,,,FFFFFF,0000BF,1.0,0.0376
+138,KAA Gent,KAA Gent,club,Belgium,Ghent,1964,,,,0000FF,FFFFFF,0.0722,1.0
+140,Flora,Flora,club,Estonia,Tallinn,1990,,,,34A66D,A9AAA9,0.2911,0.4005
+141,Alashkert FC,Alashkert,club,Armenia,Yerevan,1990,,,,FCEE33,FFFFFF,0.8208,1.0
+142,Tre Penne,Tre Penne,club,San Marino,Serravalle,1956,,,,,,,
+143,Hapoel Be'er,Hapoel Be'er,club,Israel,Be'er Sheva,1949,,,,FD0000,C60000,0.2088,0.1201
+144,Red Star Belgrade,Red Star,club,Serbia,Belgrade,1945,,,,FF0000,0000DD,0.2126,0.0522
+145,SJK,SJK,club,Finland,Seinajoki,2007,,,,,,,
+146,FK Liepaja,FK Liepaja,club,Latvia,,2014,,,,,,,
+147,Rosenborg,Rosenborg,club,Norway,Trondheim,1917,,,,FFFFFF,000000,1.0,0.0
+150,Partizani Tirana,Partizani,club,Albania,Elbasan,1946,,,,,,,
+151,Ferencvaros,Ferencvaros,club,Hungary,Budapest,1899,,,,239B56,000000,0.2447,0.0
+152,Olimpija Ljubljana,Olimpija,club,Slovenia,Ljubljana,2005,,,,FFFFFF,000000,1.0,0.0
+153,FH Hafnarfjörður,FH Hafnarfjörður,club,Iceland,Hafnarfjöróur,1929,,,,,,,
+155,PAOK,PAOK,club,Greece,Thessaloniki,1926,,,,000000,FFFFFF,0.0,1.0
+157,Villarreal,Villarreal,club,Spain,Villarreal,1923,,,,FFFF00,6CACE4,0.9278,0.3829
+158,Leicester City,Leicester,club,England,Leicester,1884,,,,0202FB,000000,0.0702,0.0
+159,Tottenham Hotspur,Spurs,club,England,London,1882,,,,FFFFFF,0B1426,1.0,0.0071
+160,Europa FC,Europa FC,club,Gibraltar,Gibraltar,1925,,,,,,,
+162,Víkingur,Víkingur,club,Faroe Islands,Klaksvík,2008,,,,BFD2E6,FFFFFF,0.6288,1.0
+164,Linfield,Linfield,club,Northern Ireland,Belfast,1886,,,,,,,
+166,Budućnost Podgorica,Budućnost Podgorica,club,Montenegro,Podgorica,1925,,,,,,,
+167,Rijeka,Rijeka,club,Croatia,Rijeka,1946,,,,42BEFD,000000,0.4508,0.0
+172,MSK Zilina,MSK Zilina,club,Slovakia,Zilina,1909,,,,,,,
+173,Slavia Prague,Slavia Prague,club,Czechia,Prague,1892,,,,DC1F26,81C0FF,0.1634,0.4959
+174,AEK Athens,AEK Athens,club,Greece,Athens,1924,,,,FFFF00,000000,0.9278,0.0
+176,Nice,Nice,club,France,Nice,1904,,,,EF2F24,E2D3D7,0.2051,0.6766
+177,İstanbul Başakşehir,İstanbul Başakşehir,club,Türkiye,Istanbul,2014,,,,FF6600,091453,0.3076,0.0118
+180,Drita Gjilan,Drita Gjilan,club,Kosovo,Prishtina,1947,,,,,,,
+181,Torpedo Kutaisi,Torpedo Kutaisi,club,Georgia,Kutaisi,1946,,,,,,,
+182,KF Shkëndija,KF Shkëndija,club,North Macedonia,Skopje,1979,,,,E91514,000000,0.1791,0.0
+184,FK Suduva,FK Suduva,club,Lithuania,,1968,,,,FF0000,000000,0.2126,0.0
+185,FC Spartak Trnava,Spartak Trnava,club,Slovakia,Trnava,1923,,,,,,,
+186,Valur Reykjavík,Valur Reykjavík,club,Iceland,Reykjavik,1911,,,,,,,
+187,CFR Cluj-Napoca,CFR Cluj,club,Romania,Cluj,1907,,,,94283F,FFFFFF,0.0817,1.0
+188,SK Sturm Graz,Sturm Graz,club,Austria,Graz,1909,,,,FFFFFF,000000,1.0,0.0
+192,Ararat-Armenia,Ararat-Armenia,club,Armenia,Yerevan,2017,,,,,,,
+193,AIK,AIK,club,Sweden,Stockholm,1891,,,,C9AD00,003155,0.423,0.0285
+194,Nomme Kalju,Nomme Kalju,club,Estonia,Tallinn,1923,,,,,,,
+196,Iberia 1999,Iberia 1999,club,Georgia,Tbilisi,1999,,,,,,,
+197,Riga FC,Riga FC,club,Latvia,Riga,2014,,,,00AAE4,000000,0.3435,0.0
+199,LASK Linz,LASK Linz,club,Austria,Linz,1908,,,,FFFFFF,000000,1.0,0.0
+200,Racing Genk,Genk,club,Belgium,Genk,1923,,,,0000FF,CCCCCC,0.0722,0.6038
+201,Atalanta,Atalanta,club,Italy,Bergamo,1907,,,,1157BF,FFFFFF,0.107,1.0
+202,Stade Rennais,Rennes,club,France,Rennes,1901,,,,EF2F24,FFFFFF,0.2051,1.0
+203,Marseille,Marseille,club,France,Marseille,1899,,,,FFFFFF,011F68,1.0,0.0199
+205,Maccabi Haifa,Maccabi Haifa,club,Israel,,1913,,,,34A66D,000000,0.2911,0.0
+206,Rangers,Rangers,club,Scotland,Glasgow,1872,,,,0046FF,FFFFFF,0.116,1.0
+208,Antwerp,Antwerp,club,Belgium,Antwerp,1880,,,,C60000,FFFFFF,0.1201,1.0
+209,1. FC Union Berlin,Union Berlin,club,Germany,Berlin,1966,,,,DA0308,D4D4D4,0.1499,0.6584
+210,Braga,Braga,club,Portugal,,1921,,,,DE1F26,2B6A36,0.1665,0.1109
+211,Lens,Lens,club,France,Lens,1906,,,,E91514,004C37,0.1791,0.0544
+213,Aston Villa,Aston Villa,club,England,Birmingham,1874,,,,660E36,000000,0.0341,0.0
+217,Union St.-Gilloise,Union SG,club,Belgium,Brussels,1897,,,,FCEE33,FFFFFF,0.8208,1.0
+218,Pafos,Pafos,club,Cyprus,Kolossi,2014,,,,82C0FE,003399,0.496,0.0467
+219,Bodø/Glimt,Bodø/Glimt,club,Norway,Bodø/Glimt,1916,,,,FCEE33,FFFFFF,0.8208,1.0
+220,Kairat Almaty,Kairat Almaty,club,Kazakhstan,Almaty,1954,,,,FCEE33,81C0FF,0.8208,0.4959
+221,Real Betis,Betis,club,Spain,Sevilla,1907,,,,288A00,0A422D,0.1863,0.0415
+222,Viking FK,Viking FK,club,Norway,Stavanger,1899,,,,000080,FFFFFF,0.0156,1.0
+224,Sabah FK,Sabah,club,Azerbaijan,Masazir,2018,,,,000000,FF1493,0.0,0.2387
+225,Tre Fiori,Tre Fiori,club,San Marino,Serravalle,1949,,,,,,,
+226,Inter D'Escaldes,Inter D'Escaldes,club,Andorra,Encamp,1991,,,,,,,
+227,FK Sileks ,FK Sileks,club,North Macedonia,Skopje,1965,,,,,,,
+228,Dinamo Brest,Dinamo Brest,club,Belarus,,1960,,,,,,,
+229,Omonia Nicosia,Omonia,club,Cyprus,Nicosia,1948,,,,025719,FFFFFF,0.069,1.0
+230,KuPS Kuopio,KuPS Kuopio,club,Finland,Kuopion,1923,,,,,,,
+231,Djurgården,Djurgården,club,Sweden,Stockholm,1899,,,,64A6E1,FFFFFF,0.3542,1.0
+232,NK Celje,NK Celje,club,Slovenia,Celje,1919,,,,000099,FF6600,0.023,0.3076
+233,SK Tirana,SK Tirana,club,Albania,Tirana,,,,,,,,
+234,Connah's Quay,Connah's Quay,club,United Kingdom,,1946,,,,CB4335,000000,0.1697,0.0
+235,Floriana FC,Floriana,club,Malta,Ta'Qali,1894,,,,3BC705,F5F126,0.4179,0.8246
+236,KI Klaksvik,KI Klaksvik,club,Faroe Islands,Klaksvík,1904,,,,,,,
+237,AZ Alkmaar,AZ Alkmaar,club,Netherlands,Alkmaar,1967,,,,EF2F24,FFFFFF,0.2051,1.0
+239,Prishtina,Prishtina,club,Kosovo,Prishtina,1922,,,,,,,
+240,Borac Banja Luka,Borac,club,Bosnia-Herzegovina,Banja Luka,1926,,,,C60000,FFFFFF,0.1201,1.0
+241,NS Mura,Mura,club,Slovenia,Murska Sobota,2012,,,,000000,FFFFFF,0.0,1.0
+242,Neftchi,Neftchi,club,Azerbaijan,Baku,1937,,,,,,,
+243,Shamrock Rovers,Shamrock,club,Ireland,Dublin,1901,,,,288A00,000000,0.1863,0.0
+244,Shakhter Soligorsk,Shakhter Soligorsk,club,,Soligorsk,,,,,,,,
+245,KS Teuta,KS Teuta,club,Albania,Durrës,1920,,,,,,,
+246,Brøndby IF,Brøndby,club,Denmark,Brøndby,1964,,,,FFFF00,43473D,0.9278,0.0604
+247,Vikingur Reykjavik,Vikingur,club,Iceland,Reykjavik,1908,,,,C60000,FFFFFF,0.1201,1.0
+248,Ballkani,Ballkani,club,Kosovo,Prishtina,1947,,,,,,,
+249,Shkupi,Shkupi,club,North Macedonia,Skopje,2012,,,,,,,
+250,Tobol Kostanay,Tobol Kostanay,club,Kazakhstan,Kostanay,1967,,,,,,,
+251,Rigas Futbola Skola,RFS,club,Latvia,Riga,1962,,,,0000DD,FFFFFF,0.0522,1.0
+252,Dinamo Batumi,Dinamo Batumi,club,Georgia,Batumi,1923,,,,,,,
+253,FC Zürich,FC Zürich,club,Switzerland,Zürich,1896,,,,5BA5E2,0B1433,0.3463,0.0081
+254,AEK Larnaca,AEK Larnaca,club,Cyprus,Larnaca,1994,,,,FDE100,008741,0.7473,0.1771
+255,Apollon Limassol,Apollon Limassol,club,Cyprus,Nicosia,1954,,,,161A2E,000000,0.0111,0.0
+256,Trabzonspor,Trabzonspor,club,Türkiye,Trabzon,1967,,,,5699EB,8E003B,0.3076,0.0607
+257,Atlètic Club d'Escaldes,Escaldes,club,Andorra,Andorra la Vieja,2002,,,,,,,
+258,Breidablik,Breidablik,club,Iceland,,1950,,,,,,,
+259,Struga,Struga,club,North Macedonia,Ohrid,2015,,,,,,,
+260,Valmiera,Valmiera,club,Latvia,Valmiera,,,,,,,,
+261,Raków Częstochowa,Raków,club,Poland,Sosnowiec,1921,,,,EE2E24,164BA0,0.2026,0.0774
+262,Hamrun Spartans,Hamrun,club,Malta,Attard,1907,,,,C60000,000000,0.1201,0.0
+263,Larne,Larne,club,Northern Ireland,Larne,1889,,,,C60000,FFFFFF,0.1201,1.0
+264,BK Häcken,BK Häcken,club,Sweden,Gothenburg,1940,,,,000000,F7EE09,0.0,0.8094
+265,FC Farul Constanta,Farul Constanta,club,Romania,Ovidiu,2016,,,,,,,
+266,Swift Hesperange,Hesperange,club,Luxembourg,Luxembourg City,1916,,,,,,,
+267,SC Dnipro-1,Dnipro-1,club,Ukraine,Kosice,2015,,,,,,,
+268,Servette,Servette,club,Switzerland,Geneva,1890,,,,B8273B,F7E8A6,0.1196,0.8024
+269,Aris Limassol,Aris Limassol,club,Cyprus,Kolossi,1930,,,,2E6F40,483248,0.1232,0.0413
+270,FK TSC,FK TSC,club,Serbia,Backa Topola,1913,,,,000066,FFFFFF,0.0096,1.0
+271,Panevezys,Panevezys,club,Lithuania,Panevezys,2015,,,,,,,
+272,UE Santa Coloma,Santa Coloma,club,Andorra,Andorra la Vieja,1986,,,,,,,
+273,Decic,Decic,club,Montenegro,Tuzi,1926,,,,,,,
+274,AC Virtus,AC Virtus,club,San Marino,Serravalle,1964,,,,,,,
+275,Ordabasy Shymkent,Ordabasy,club,Kazakhstan,Shymkent,1960,,,,C60000,000000,0.1201,0.0
+276,Petrocub,Petrocub,club,Moldova,Chisinau,1994,,,,000000,FFFFFF,0.0,1.0
+277,FC Differdange 03,Differdange 03,club,Luxembourg,Differdange,2003,,,,,,,
+278,Dinamo Minsk,Dinamo Minsk,club,Belarus,Minsk,1927,,,,5F65BB,000000,0.1533,0.0
+279,Egnatia,Egnatia,club,Albania,Rrogozhine,1964,,,,,,,
+280,Jagiellonia Białystok,Jagiellonia Białystok,club,Poland,Bialystok,1920,,,,FFED00,D81921,0.8183,0.154
+281,FC Lugano,FC Lugano,club,Switzerland,Thun,1908,,,,000000,FFFFFF,0.0,1.0
+282,FC Twente,FC Twente,club,Netherlands,Enschede,1965,,,,F31522,9DF9F7,0.1971,0.8163
+283,FC Noah,FC Noah,club,Armenia,Abovyan,2017,,,,000000,FFFFFF,0.0,1.0
+284,Shelbourne,Shelbourne,club,Republic of Ireland,Dublin,1895,,,,,,,
+285,SK Brann,SK Brann,club,Norway,Bergen,1908,,,,FF0000,32CD32,0.2126,0.4457
+286,Kauno Zalgiris,Kauno Zalgiris,club,Lithuania,Kaunas,2005,,,,,,,
+287,Levski Sofia,Levski Sofia,club,Bulgaria,,1914,,,,6182CF,FCFCFC,0.2301,0.9734
+288,FC Atert Bissen,Atert,club,Luxembourg,Luxembourg City,1945,,,,,,,
+289,Győri ETO FC,Győri ETO,club,Hungary,Gyor,1904,,,,,,,
+290,ML Vitebsk,ML Vitebsk,club,Hungary,Mezokovesd,,,,,,,,
+291,CSU Craiova,CSU Craiova,club,Romania,Craiova,2013,,,,,,,
+292,Mjällby AIF,Mjällby,club,Sweden,Helsingborg,1939,,,,231F20,FFD400,0.0144,0.6835
+293,AGF,AGF,club,Denmark,Randers,1880,,,,,,,
+294,Górnik Zabrze,Górnik Zabrze,club,Poland,Zabrze,1948,,,,,,,
+295,FC Thun,FC Thun,club,Switzerland,Thun,1898,,,,FF0900,FCD116,0.2146,0.6635
+296,Heart of Midlothian,Hearts,club,Scotland,Edinburgh,1874,,,,8E003B,EAD6B7,0.0607,0.69
+298,Vitesse,Vitesse,club,Netherlands,Arnhem,1892,,,,FCEE33,FFFFFF,0.8208,1.0
+299,Randers FC,Randers,club,Denmark,Randers,2003,,,,81C0FF,FF6600,0.4959,0.3076
+300,Jablonec,Jablonec,club,Czechia,Jablonec,1945,,,,025719,000000,0.069,0.0
+301,CSKA Sofia,CSKA Sofia,club,Bulgaria,,1948,,,,C60000,FFFFFF,0.1201,1.0
+302,FC Zorya Luhansk,FC Zorya Luhansk,club,Ukraine,Zaporizhya,1923,,,,C60000,1A1A1A,0.1201,0.0103
+303,Anorthosis,Anorthosis,club,Cyprus,Larnaca,1911,,,,0000FF,FFFFFF,0.0722,1.0
+304,Slovacko,Slovacko,club,Czechia,Uherske Hradiste,2000,,,,,,,
+305,Silkeborg IF,Silkeborg,club,Denmark,Silkeborg,1917,,,,,,,
+306,Austria Vienna,Vienna,club,Austria,,1911,,,,745692,1A1A1A,0.1244,0.0103
+307,Fiorentina,Fiorentina,club,Italy,Firenze,1926,,,,4C1D84,FFFFFF,0.0408,1.0
+308,Sivasspor,Sivasspor,club,Türkiye,Sivas,1967,,,,BC0E17,000000,0.1107,0.0
+309,West Ham United,West Ham,club,England,London,1895,,,,7C2C3B,F1E7E0,0.064,0.8123
+310,FC Vaduz,FC Vaduz,club,Liechtenstein,Vaduz,1932,,,,FF0900,000099,0.2146,0.023
+311,Aberdeen,Aberdeen,club,Scotland,Aberdeen,1903,,,,C8142F,F9E900,0.1298,0.7842
+312,FC Nordsjælland,Nordsjælland,club,Denmark,Farum,1991,,,,CF010E,0093EC,0.1332,0.2692
+313,Cukaricki Belgrade,Cukaricki,club,Serbia,Belgrade,1926,,,,,,,
+314,Vitória de Guimarães,Vitória de Guimarães,club,Portugal,,1922,,,,FFFFFF,000000,1.0,0.0
+315,1. FC Heidenheim 1846,Heidenheim,club,Germany,Heidenheim,2007,,,,DA0308,003399,0.1499,0.0467
+316,Mlada Boleslav,Mlada Boleslav,club,Czechia,Mladá Boleslav,1902,,,,0000FF,FFFFFF,0.0722,1.0
+317,Cercle Brugge KSV,Cercle Brugge,club,Belgium,Brugge,1899,,,,048A28,CCCCCC,0.1836,0.6038
+318,St. Gallen,St. Gallen,club,Switzerland,St. Gallen,1879,,,,007C27,FCD116,0.1456,0.6635
+319,Lausanne Sports,Lausanne Sports,club,Switzerland,Lausanne,2003,,,,000099,C60000,0.023,0.1201
+320,Crystal Palace,Crystal Palace,club,England,London,1905,,,,0202FB,000000,0.0702,0.0
+321,Rayo Vallecano,Rayo,club,Spain,Madrid,1924,,,,FFFFFF,CD0000,1.0,0.1298
+322,Samsunspor,Samsunspor,club,Türkiye,Samsun,1965,,,,,,,
+323,Sigma Olomouc,Sigma Olomouc,club,Czechia,Olomouc,1919,,,,,,,
+324,Strasbourg,Strasbourg,club,France,Strasbourg,1906,,,,0000BF,FFFFFF,0.0376,1.0
+325,Mosta FC,Mosta FC,club,Malta,Ta'Qali,1935,,,,4169E1,FFFFFF,0.1666,1.0
+326,Mons Calpe,Mons Calpe,club,Gibraltar,Gibraltar,2013,,,,,,,
+327,Podgorika,Podgorika,club,Montenegro,Podgorica,,,,,,,,
+328,KF Laci,Laci,club,Albania,Elbasan,1960,,,,,,,
+329,FC Inter Turku,Inter Turku,club,Finland,Turku,1990,,,,,,,
+330,Puskas Akademia,Akademia,club,Hungary,Felcsút,,,,,,,,
+331,UE Sant Julia,Sant Julia,club,Andorra,,1982,,,,,,,
+332,Gzira United,Gzira Utd,club,Malta,Ta'Qali,1947,,,,800000,87CEEB,0.0459,0.5529
+333,FC Honka,FC Honka,club,Finland,Helsinki,1957,,,,,,,
+334,NSI Runavik,NSI Runavik,club,Faroe Islands,Toftir,1957,,,,,,,
+335,St. Joseph's,St. Joseph's,club,Gibraltar,Gibraltar,1912,,,,,,,
+336,Newtown,Newtown,club,Wales,Oswestry,1875,,,,C60000,DFC60A,0.1201,0.561
+337,Racing Luxembourg,Racing Luxembourg,club,Luxembourg,Luxembourg City,,,,,,,,
+338,Glentoran,Glentoran,club,Northern Ireland,Belfast,1882,,,,,,,
+339,Ararat Yerevan,Ararat,club,Armenia,Gyumri,1935,,,,,,,
+340,Bala Town,Bala Town,club,Wales,Oswestry,1884,,,,,,,
+341,Llapi,Llapi,club,Kosovo,Podujevë,1932,,,,,,,
+342,Birkirkara,Birkirkara,club,Malta,,1950,,,,F4360E,FDF900,0.219,0.8863
+343,Sfintul Gheorghe,Sfintul,club,Moldova,Chisinau,2003,,,,,,,
+344,Paide Linnameeskond,Paide,club,Estonia,Parnu,1990,,,,,,,
+345,Slask Wroclaw,Slask Wroclaw,club,Poland,Wroclaw,1947,,,,,,,
+346,Sligo Rovers,Sligo Rovers,club,Ireland,,1928,,,,,,,
+347,NK Domzale,NK Domzale,club,Slovenia,Domzale,1921,,,,,,,
+348,Velez Mostar,Velez Mostar,club,Bosnia-Herzegovina,Sarajevo,1922,,,,,,,
+349,Coleraine,Coleraine,club,Northern Ireland,Coleraine,1927,,,,,,,
+350,FC Gagra,FC Gagra,club,Georgia,Tbilisi,2004,,,,,,,
+351,Široki Brijeg,Široki Brijeg,club,Bosnia and Herzegovina,,1948,,,,,,,
+352,Vllaznia Shkoder,Vllaznia Shkoder,club,Albania,Shkoder,1919,,,,C60000,000000,0.1201,0.0
+353,Bohemians,Bohemians,club,Czech Republic,Dublin,1905,,,,,,,
+354,Sumgayit,Sumgayit,club,Azerbaijan,Sumqayit,2010,,,,,,,
+355,Aris,Aris,club,Greece,Thessaloniki,1914,,,,,,,
+356,Vojvodina,Vojvodina,club,Serbia,Novi Sad,1914,,,,,,,
+357,Vorskla,Vorskla,club,Ukraine,,1955,,,,,,,
+358,Moadon Sport Ashdod,Moadon Sport,club,Israel,Ashdod,1999,,,,,,,
+359,Sochi,Sochi,club,Russia,Sochi,2018,,,,2965CC,EAEAEA,0.1414,0.8228
+360,Inter Baku,Inter Baku,club,Azerbaijan,Baku,1997,,,,,,,
+361,Hammarby IF,Hammarby,club,Sweden,Stockholm,1915,,,,FFCC00,007A43,0.6445,0.1432
+362,IF Elfsborg,Elfsborg,club,Sweden,,1904,,,,FFEF32,FF0900,0.8322,0.2146
+363,Torpedo Zhodino,Torpedo Zhodino,club,Belarus,Zhodino,1961,,,,E91514,000000,0.1791,0.0
+364,Lokomotiv Plovdiv,Lokomotiv Plovdiv,club,Bulgaria,Plovdiv,1926,,,,000000,D62612,0.0,0.1573
+365,Sepsi Sfântu Gheorghe,Sepsi OSK,club,Romania,Sfantu Gheorghe,2011,,,,,,,
+366,Santa Clara,Santa Clara,club,Portugal,Ponta Delgada,1927,,,,C60000,DDBF64,0.1201,0.5355
+367,Arda,Arda,club,Bulgaria,Kardzhali,1924,,,,,,,
+368,Vålerenga,Vålerenga,club,Norway,,1913,,,,,,,
+369,Shakhter Karagandy,Karagandy,club,Kazakhstan,,1958,,,,,,,
+370,Hibernian,Hibernian,club,Scotland,Edinburgh,1875,,,,009F00,FFFFFF,0.248,1.0
+371,Ujpesti,Ujpesti,club,Hungary,Budapest,1885,,,,,,,
+372,Pogon Szczecin,Pogon Szczecin,club,Poland,Szczecin,1948,,,,,,,
+373,Osijek,Osijek,club,Croatia,Osijek,1947,,,,,,,
+374,Dunajska Streda,Dunajska Streda,club,Slovakia,Dunajská Streda,1904,,,,,,,
+375,Hajduk Split,Hajduk Split,club,Croatia,Split,1911,,,,,,,
+376,Paços de Ferreira,Paços de Ferreira,club,Portugal,,1950,,,,FFEA01,FDFDF7,0.8011,0.9785
+377,FC Kolos Kovalivka,FC Kolos Kovalivka,club,Ukraine,Kovalivka,2012,,,,,,,
+378,FC Luzern,Luzern,club,Switzerland,Luzern,1901,,,,0D3996,FCD116,0.0521,0.6635
+379,Rubin Kazan,Rubin Kazan,club,Russia,,1958,,,,8E003B,378464,0.0607,0.1823
+380,St Johnstone,St Johnstone,club,Scotland,Perth,1884,,,,0046FF,9E0000,0.116,0.0727
+381,Magpies,Magpies,club,Australia,Gibraltar,,,,,,,,
+382,MFK Ruzomberok,Ruzomberok,club,Slovakia,Ruzomberok,1906,,,,,,,
+383,Gjilani,Gjilani,club,Kosovo,Prishtina,1995,,,,,,,
+384,Iskra,Iskra,club,Montenegro,Podgorica,1919,,,,,,,
+385,Lechia Gdansk,Lechia,club,Poland,Gdansk,,,,,,,,
+386,Akademija Pandev,Akademija,club,North Macedonia,Skopje,2010,,,,,,,
+387,Tuzla City,Tuzla City,club,Bosnia-Herzegovina,Sarajevo,1955,,,,,,,
+388,Derry City,Derry City,club,Republic of Ireland,Derry,1928,,,,FF0000,FF0000,0.2126,0.2126
+389,Botev Plovdiv,Botev Plovdiv,club,Bulgaria,Plovdiv,1912,,,,,,,
+390,Kyzylzhar,Kyzylzhar,club,Kazakhstan,Astana,,,,,,,,
+391,Kisvárda FC,Kisvárda,club,Hungary,Kisvárda,1911,,,,,,,
+392,FK Makedonija,Makedonija,club,North Macedonia,Skopje,1932,,,,,,,
+393,Zira FK,Zira,club,Azerbaijan,Baku,2014,,,,,,,
+394,Lillestrøm,Lillestrøm,club,Norway,Lillestrøm,1917,,,,E8E337,FF0000,0.7237,0.2126
+395,FC Koper,Koper,club,Slovenia,Koper,1955,,,,,,,
+396,Viborg FF,Viborg,club,Denmark,Viborg,1896,,,,,,,
+397,Radnicki Nis,Radnicki Nis,club,Serbia,Skopje,1923,,,,,,,
+398,FK Qabala,FK Qabala,club,Azerbaijan,Baku,2005,,,,,,,
+399,Maccabi Netanya,Maccabi Netanya,club,Israel,,1934,,,,,,,
+400,Gomel,Gomel,club,Belarus,,1959,,,,,,,
+401,Motherwell,Motherwell,club,Scotland,,1886,,,,F7AA25,535E64,0.4866,0.1076
+402,Konyaspor,Konyaspor,club,Türkiye,Konya,1922,,,,288A00,000000,0.1863,0.0
+403,Gil Vicente,Gil Vicente,club,Portugal,Barcelos,1924,,,,DE1F26,FFFFFF,0.1665,1.0
+404,Wolfsberger,Wolfsberger,club,Austria,Klagenfurt,1931,,,,1A1A1A,FFFFFF,0.0103,1.0
+405,Dundee United,Dundee Utd,club,Scotland,Dundee,1909,,,,FF621A,009F00,0.3007,0.248
+406,JK Narva Trans,Narva Trans,club,Estonia,Rakvere,1979,,,,,,,
+407,FC Haka,FC Haka,club,Finland,,1934,,,,,,,
+408,Arsenal Tivat,Arsenal Tivat,club,Montenegro,Podgorica,1914,,,,,,,
+409,Dukagjini,Dukagjini,club,Kosovo,Prishtina,1958,,,,,,,
+410,Hegelmann,Hegelmann,club,Lithuania,Raudondvaris,2009,,,,,,,
+411,Balzan FC,Balzan FC,club,Malta,Ta'Qali,1937,,,,008000,C60000,0.1544,0.1201
+412,Penybont FC,Penybont,club,Wales,Cardiff,2013,,,,,,,
+413,Progres Niederkorn,Niederkorn,club,Luxembourg,,1919,,,,,,,
+414,Haverfordwest,Haverfordwest,club,Wales,Cardiff,1899,,,,,,,
+415,Neman Grodno,Neman Grodno,club,Belarus,Gyor,1964,,,,,,,
+416,KA Akureyri,KA Akureyri,club,Iceland,Reykjavik,1928,,,,,,,
+417,Željezničar Sarajevo,Željezničar Sarajevo,club,Bosnia-Herzegovina,Sarajevo,1921,,,,,,,
+418,Cosmos,Cosmos,club,United States,Serravalle,1970,,,,,,,
+419,Zimbru Chisinau,Zimbru,club,Moldova,Chisinau,1947,,,,,,,
+420,CSKA 1948 Sofia,CSKA 1948,club,Bulgaria,,2016,,,,,,,
+421,Bohemians 1905,Bohemians 1905,club,Czech Republic,Wien,1905,,,,,,,
+422,FK Auda,Auda,club,Latvia,Riga,1969,,,,,,,
+423,Kalmar FF,Kalmar FF,club,Sweden,,1910,,,,DB1B30,C6870F,0.1606,0.2937
+424,Kecskemeti TE,Kecskemeti,club,Hungary,Kecskeméti,1911,,,,,,,
+425,Adana Demirspor,Adana Demirspor,club,Türkiye,Adana,1940,,,,000080,87CEEB,0.0156,0.5529
+426,Beitar Jerusalem,Beitar,club,Israel,Jerusalem,1936,,,,C60000,C60000,0.1201,0.1201
+427,Zalaegerszegi TE,Zalaegerszegi,club,Hungary,Zalaegerszeg,1920,,,,059EF7,FCFCFA,0.312,0.9722
+428,Arouca,Arouca,club,Portugal,Arouca,1951,,,,FFEA01,293DC2,0.8011,0.077
+429,Osasuna,Osasuna,club,Spain,,1920,,,,CD0000,FFFFFF,0.1298,1.0
+430,FA Siauliai,Siauliai,club,Lithuania,Siauliai,2007,,,,,,,
+431,KF Malisheva,Malisheva,club,Kosovo,Prishtina,,,,,,,,
+432,NK Bravo,Bravo,club,Slovenia,Ljubljana,2006,,,,,,,
+433,JK Tallinna Kalev,Kalev,club,Estonia,Tallinn,1911,,,,,,,
+434,UNA Strassen,Strassen,club,Luxembourg,Differdange,1922,,,,,,,
+435,VPS Vaasa,VPS Vaasa,club,Finland,Vaasa,1924,,,,,,,
+436,Caernarfon,Caernarfon,club,Wales,Bangor,1876,,,,,,,
+437,Marsaxlokk FC,Marsaxlokk,club,Malta,Ta'Qali,1949,,,,FDF900,000000,0.8863,0.0
+438,Tikvesh,Tikvesh,club,North Macedonia,Skopje,1930,,,,,,,
+439,Isloch Minsk,Isloch,club,Belarus,Mezokovesd,2007,,,,,,,
+440,Mornar,Mornar,club,Montenegro,Podgorica,,,,,,,,
+441,Tromso,Tromso,club,Norway,Tromsø,1920,,,,,,,
+442,FC Ilves,FC Ilves,club,Finland,Tampere,1931,,,,,,,
+443,TransINVEST Vilnius,TransINVEST,club,Lithuania,Vilnius,,,,,,,,
+444,Sliema Wanderers,Wanderers,club,Malta,,,,,,0091FD,FFFFFF,0.2734,1.0
+445,Go Ahead Eagles,Go Ahead Eagles,club,Netherlands,Deventer,1902,,,,F80017,8F0058,0.2002,0.0654
+446,Polissya Zhitomir,Polissya,club,Slovakia,Prešov,,,,,,,,
+447,Cherno More,Cherno More,club,Bulgaria,,1945,,,,,,,
+448,Banik Ostrava,Banik Ostrava,club,Czech Republic,,1922,,,,,,,
+449,Radnicki 1923,Radnicki 1923,club,Serbia,Kragujevac,1923,,,,,,,
+450,Paksi SE,Paksi SE,club,Hungary,Paksi,1952,,,,,,,
+451,St Mirren,St Mirren,club,Scotland,Paisley,1877,,,,000000,10D5F8,0.0,0.5448
+452,Kilmarnock,Kilmarnock,club,Scotland,Kilmarnock,1869,,,,0046FF,BABBBF,0.116,0.4974
+453,Corvinul Hunedoara,Corvinul,club,Romania,Sibiu,1921,,,,,,,
+454,Maccabi Petah-Tikva,Maccabi Petah-Tikva,club,Israel,Sofia,1912,,,,,,,
+455,Wisla Krakow,Wisla Krakow,club,Poland,,1906,,,,,,,
+456,Kryvbas KR,Kryvbas,club,Ukraine,Kosice,1959,,,,,,,
+457,BFC Daugavpils,Daugavpils,club,Latvia,Riga,2009,,,,E2BE66,000435,0.5395,0.0034
+458,Dinamo City,Dinamo City,club,Albania,Elbasan,1950,,,,,,,
+459,Universitatea Cluj,Universitatea Cluj,club,Romania,Sfantu Gheorghe,1919,,,,,,,
+460,Banga,Banga,club,Lithuania,Gargzdai,1966,,,,,,,
+461,Araz Naxcivan,Araz Naxcivan,club,Azerbaijan,Baku,1967,,,,,,,
+462,Royal Charleroi SC,Royal Charleroi,club,Belgium,Charleroi,1904,,,,000000,FE2A9B,0.0,0.2509
+463,FC Olexandriya,Olexandriya,club,Ukraine,Lviv,,,,,FFD100,FFFFFF,0.6686,1.0
+464,Novi Pazar,Novi Pazar,club,Serbia,Novi Pazar,1928,,,,,,,
+465,Dungannon Swifts,Dungannon,club,Northern Ireland,Belfast,1949,,,,,,,
+466,MFK Kosice,MFK Kosice,club,Slovakia,Kosice,2005,,,,,,,
+467,Varteks,Varteks,club,Croatia,,1931,,,,2D2F8D,F7F7F7,0.0451,0.9301
+468,Spaeri,Spaeri,club,Georgia,Tbilisi,2017,,,,,,,
+469,Fredrikstad,Fredrikstad,club,Norway,Fredrikstad,1903,,,,,,,
+470,AF Elbasani,AF Elbasani,club,Albania,Elbasan,2021,,,,,,,
+471,Yelimay,Yelimay,club,,,,,,,,,,
+472,Mondorf-les-Bains,Mondorf,club,Luxembourg,Luxembourg City,1915,,,,,,,
+473,OFK Petrovac,OFK Petrovac,club,Montenegro,Podgorica,1969,,,,,,,
+474,IFK Göteborg,Göteborg,club,Sweden,Göteborg,1904,,,,FABD00,214A99,0.5672,0.0752
+475,Zeleznicar Pancevo,Pancevo,club,Serbia,,,,,,,,,
+476,Vestri,Vestri,club,Iceland,Reykjavik,2006,,,,,,,
+477,GAIS,GAIS,club,Sweden,Göteborg,1894,,,,009D58,EE293C,0.2482,0.2009
+478,FC Sion,FC Sion,club,Switzerland,Sion,1909,,,,FF0900,000000,0.2146,0.0
+479,Aluminij,Aluminij,club,Slovenia,Maribor,1946,,,,,,,
+480,Hapoel Tel Aviv,Hapoel Tel Aviv,club,Israel,Ramat Gan,1923,,,,,,,
+481,LNZ Cherkasy,LNZ Cherkasy,club,Ukraine,,2006,,,,,,,
+482,GKS Katowice,Katowice,club,Poland,Katowice,1964,,,,,,,
+483,Brighton & Hove Albion,Brighton,club,England,Falmer,1901,,,,0606FA,005F60,0.0707,0.0903
+484,FC Hradec Králové,Hradec Králové,club,Czechia,Hradec Králové,1905,,,,,,,
+485,Getafe,Getafe,club,Spain,Getafe,1983,,,,0000FF,7F1734,0.0722,0.0537
+663,Sint-Truidense,Sint-Truidense,club,Belgium,Sint-Truiden,1924,,,,F8EA2C,000000,0.7898,0.0

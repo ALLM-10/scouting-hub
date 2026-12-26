@@ -177,6 +177,10 @@ async function load(type, fallback) {
   }
 }
 
+async function loadScouting() {
+  return load("scouting", {});
+}
+
 function scopeLeaguePlayers(players) {
   if (!Array.isArray(players)) return [];
   const scoped = players.filter((row) => !row.league || row.league === league);
@@ -592,8 +596,34 @@ function metricScoreAndRaw(p, key) {
   return { score: v, raw: v };
 }
 
-function computeRolePercentiles(players, target) {
+function computeRolePercentiles(players, target, scoutingMap = {}) {
   const gk = isGkPlayer(target);
+  const scEntry = scoutingMap[normKey(target.player)] || null;
+  const has11footy = !gk && scEntry && scEntry.percentiles_11footy && (Number(target.minutes) || 0) >= 270;
+
+  if (has11footy) {
+    const pcts = scEntry.percentiles_11footy;
+    const defs11 = [
+      { key: "xg_per_90", label: "xG / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
+      { key: "shots_per_90", label: "Tirs / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
+      { key: "sot_per_90", label: "Cadrés / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
+      { key: "key_passes_per_90", label: "Passes clés / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
+      { key: "assists_per_90", label: "PD / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
+      { key: "big_chances_per_90", label: "Grosses occ. / 90", fmt: (v) => Number(v ?? 0).toFixed(2) },
+      { key: "xg_diff_per_90", label: "Buts-xG / 90", fmt: (v) => signed(Number(Number(v ?? 0).toFixed(2))) },
+    ];
+    return {
+      source: "11footy",
+      poolSize: scEntry.pool_size || null,
+      items: defs11.map((d) => ({
+        key: d.key,
+        label: d.label,
+        pct: Math.max(0, Math.min(100, Number(pcts[d.key] ?? 50))),
+        valueText: d.fmt(scEntry[d.key]),
+      })),
+    };
+  }
+
   const defs = gk
     ? [
         { key: "saves", label: "Arrêts", fmt: (_s, r) => String(Math.round(r)) },
@@ -617,33 +647,42 @@ function computeRolePercentiles(players, target) {
   let pool = (players || []).filter((p) => isGkPlayer(p) === gk && tmGroup(p) === tmGroup(target) && (Number(p.minutes) || 0) > 0);
   if (pool.length < 5) pool = (players || []).filter((p) => isGkPlayer(p) === gk && (Number(p.minutes) || 0) > 0);
   if (!pool.length) pool = [target];
-  return defs.map((d) => {
-    const t = metricScoreAndRaw(target, d.key);
-    const vals = pool.map((p) => metricScoreAndRaw(p, d.key).score).sort((a, b) => a - b);
-    const le = vals.filter((x) => x <= t.score).length;
-    return { ...d, pct: vals.length > 1 ? Math.round((le / vals.length) * 100) : t.score > 0 ? 50 : 0, valueText: d.fmt(t.score, t.raw) };
-  });
+  return {
+    source: "base",
+    poolSize: pool.length,
+    items: defs.map((d) => {
+      const t = metricScoreAndRaw(target, d.key);
+      const vals = pool.map((p) => metricScoreAndRaw(p, d.key).score).sort((a, b) => a - b);
+      const le = vals.filter((x) => x <= t.score).length;
+      return { ...d, pct: vals.length > 1 ? Math.round((le / vals.length) * 100) : t.score > 0 ? 50 : 0, valueText: d.fmt(t.score, t.raw) };
+    }),
+  };
 }
 
-function percentilePieSvg(player, allPlayers = []) {
-  const items = computeRolePercentiles(allPlayers, player);
+function percentilePieSvg(player, allPlayers = [], scoutingMap = {}) {
+  const { items, source, poolSize } = computeRolePercentiles(allPlayers, player, scoutingMap);
   const R = 200, size = 510, c = size / 2, sector = (2 * Math.PI) / items.length;
   const P = (r, a) => [c + Math.cos(a) * r, c + Math.sin(a) * r].map((v) => v.toFixed(1));
   const colorFor = (v) => (v >= 90 ? "#10b981" : v >= 80 ? "#22c55e" : v >= 65 ? "#84cc16" : v >= 50 ? "#eab308" : v >= 35 ? "#f97316" : "#ef4444");
+  const poolSuffix = poolSize ? ` · n=${poolSize}` : "";
   const slices = items.map((it, i) => {
     const start = -Math.PI / 2 + i * sector, end = start + sector, mid = start + sector / 2, r = R * Math.max(0.08, it.pct / 100);
     const [tx, ty] = P(Math.max(32, r * 0.64), mid);
-    return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct)}"><title>${esc(it.label)} : ${esc(it.valueText)}</title></path><text x="${tx}" y="${ty}" class="pie-value">${it.pct}</text>`;
+    return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct)}"><title>${esc(it.label)} : ${esc(it.valueText)} (P${it.pct}${poolSuffix})</title></path><text x="${tx}" y="${ty}" class="pie-value">${it.pct}</text>`;
   }).join("");
   const spokes = items.map((_, i) => { const [x, y] = P(R, -Math.PI / 2 + i * sector); return `<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" class="pie-spoke"/>`; }).join("");
   const labels = items.map((it, i) => { const a = -Math.PI / 2 + (i + 0.5) * sector; const [x, y] = P(R + 26, a); const turn = (a * 180) / Math.PI + (Math.sin(a) > 0.01 ? -90 : 90); return `<text transform="translate(${x} ${y}) rotate(${turn.toFixed(1)})" class="pie-label">${esc(it.label)}</text>`; }).join("");
-  return `<div class="scout-card"><svg viewBox="0 0 ${size} ${size}" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg></div>`;
+  const caption = source === "11footy"
+    ? `<p class="meta">Centiles 11footy (xG / tirs / création${poolSize ? `, n=${poolSize}` : ""})</p>`
+    : `<p class="meta">Centiles stats de base${poolSize ? ` (n=${poolSize})` : ""}</p>`;
+  return `<div class="scout-card"><svg viewBox="0 0 ${size} ${size}" role="img">${slices}${spokes}<circle cx="${c}" cy="${c}" r="${R}" class="pie-ring"/><circle cx="${c}" cy="${c}" r="7" class="pie-core"/>${labels}</svg>${caption}</div>`;
 }
 
 async function pageJoueur() {
   const targetName = params.get("p") || "";
   const targetTeam = params.get("c") || "";
-  const players = scopeLeaguePlayers(await load("players", []));
+  const [rawPlayers, scoutingMap] = await Promise.all([load("players", []), loadScouting()]);
+  const players = scopeLeaguePlayers(rawPlayers);
   const p = players.find((row) => playerDedupeKey(row.player) === playerDedupeKey(targetName) && (!targetTeam || sameClub(row.team, targetTeam))) || players.find((row) => playerDedupeKey(row.player) === playerDedupeKey(targetName));
   if (!p) return (app.innerHTML = `<h1>Joueur introuvable</h1>${empty("Aucun profil trouvé pour ce joueur dans cette compétition.")}`);
   const safeUrl = /^https?:\/\//i.test(p.url || "") ? p.url : "";
@@ -661,7 +700,7 @@ async function pageJoueur() {
       <div class="kpi"><span>Buts</span><b>${esc(p.goals)}</b></div>
       <div class="kpi"><span>Passes D</span><b>${esc(p.assists)}</b></div>
     </div>
-    ${percentilePieSvg(p, players)}
+    ${percentilePieSvg(p, players, scoutingMap)}
   `;
 }
 
