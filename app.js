@@ -128,7 +128,7 @@ async function load(type, fallback) {
 function table(cols, rows, rowClass = () => "") {
   if (!rows.length) return empty("Aucune donnée disponible pour cette ligue.");
   const cls = (c) => c[2] || "";
-  return '<div class="table-wrap"><table>
+  return '<div class="table-wrap"><table>'
     <thead><tr>${cols.map((c) => '<th class="${cls(c)}">${c[0]}</th>').join("")}</tr></thead>
     <tbody>${rows.map((r, i) => '<tr class="${rowClass(r)}">${cols.map((c) => '<td class="${cls(c)}">${c[1](r, i)}</td>').join("")}</tr>').join("")}</tbody>
   </table></div>';
