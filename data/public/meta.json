@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:21:48.630386+00:00",
+  "updated_at": "2026-12-26T21:49:24.255194+00:00",
   "leagues": {
     "ligue1": {
       "matches_count": 306,
@@ -10,19 +10,19 @@
       "teams_count": 20
     },
     "laliga": {
-      "matches_count": 380,
+      "matches_count": 172,
       "teams_count": 20
     },
     "seriea": {
-      "matches_count": 380,
+      "matches_count": 220,
       "teams_count": 20
     },
     "bundesliga": {
-      "matches_count": 306,
+      "matches_count": 180,
       "teams_count": 18
     },
     "ucl": {
-      "matches_count": 144,
+      "matches_count": 36,
       "teams_count": 36
     },
     "uel": {
@@ -30,7 +30,7 @@
       "teams_count": 36
     },
     "uecl": {
-      "matches_count": 144,
+      "matches_count": 108,
       "teams_count": 36
     }
   }
