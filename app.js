@@ -42,10 +42,17 @@ const CLUB_ALIASES = {
 };
 const clubKey = (name) => {
   const k = normKey(name);
+  if (!k) return "";
   return CLUB_ALIASES[k] || k;
 };
 
-const sameClub = (a, b) => clubKey(a) === clubKey(b);
+const sameClub = (a, b) => {
+  const ka = normKey(a);
+  const kb = normKey(b);
+  if (!ka || !kb) return false;
+  if (ka === kb) return true;
+  return clubKey(a) === clubKey(b);
+};
 
 const POSITION_LABELS = {
   "goalkeeper": "Gardien",
@@ -207,34 +214,6 @@ function matchKey(m) {
 
 function matchById(id) {
   return CURRENT_MATCHES.find((m) => matchKey(m) === String(id));
-}
-
-function renderMatchEventsBlock(m) {
-  const goals = Array.isArray(m.goals_events) ? m.goals_events : [];
-  const homeY = m.home_yellow ?? m.yellow_home ?? null;
-  const awayY = m.away_yellow ?? m.yellow_away ?? null;
-  const homeR = m.home_red ?? m.red_home ?? null;
-  const awayR = m.away_red ?? m.red_away ?? null;
-  const hasCards = [homeY, awayY, homeR, awayR].some((v) => v != null && v !== "");
-
-  if (!goals.length && !hasCards && !done(m)) return "";
-
-  const goalsHtml = goals.length
-    ? goals
-        .map((g) => {
-          const min = g.minute ? `<b>${esc(g.minute)}'</b>` : "<b>But</b>";
-          const assist = g.assist ? ` <small>(PD: ${esc(g.assist)})</small>` : "";
-          const side = g.team ? ` <small>[${esc(g.team)}]</small>` : "";
-          return `<div class="goal-row">⚽ ${min} ${esc(g.player || g.scorer || "Joueur")}${assist}${side}</div>`;
-        })
-        .join("")
-    : `<small>Aucun but horodaté dans l'export.</small>`;
-
-  const cardsHtml = hasCards
-    ? `<div class="match-cards-note"><small>🟨 Cartons (totaux équipe) : <b>${esc(m.home_team)}</b> ${homeY ?? 0}J / ${homeR ?? 0}R · <b>${esc(m.away_team)}</b> ${awayY ?? 0}J / ${awayR ?? 0}R — minutes individuelles non fournies par open-matchday.</small></div>`
-    : "";
-
-  return `<div class="match-events">${goalsHtml}${cardsHtml}</div>`;
 }
 
 function matchList(matches) {
@@ -559,8 +538,8 @@ function computeTeamMetrics(team, standing, matches, squad) {
 async function pageEquipe() {
   const team = params.get("c");
   const [standings, matches, players] = await Promise.all([load("standings", []), load("matches", []), load("players", [])]);
-  const s = standings.find((r) => sameClub(r.team, team));
-  const rawSquad = players.filter((p) => sameClub(p.team, team));
+  const s = team ? standings.find((r) => sameClub(r.team, team)) : null;
+  const rawSquad = team ? players.filter((p) => sameClub(p.team, team)) : [];
   const squad = dedupeSquadClient(rawSquad)
     .sort((a, b) => (b.market_value_eur || 0) - (a.market_value_eur || 0) || b.minutes - a.minutes);
   const m = computeTeamMetrics(team, s, matches, squad);
@@ -673,7 +652,6 @@ function percentilePieSvg(player, allPlayers = []) {
     return `<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" class="pie-spoke"/>`;
   }).join("");
 
-  // Libellés tournés le long du cercle, remis à l'endroit dans la moitié basse
   const labels = items.map((it, i) => {
     const a = -Math.PI / 2 + (i + 0.5) * sector;
     const [x, y] = P(R + 26, a);
@@ -768,3 +746,4 @@ async function pageJoueur() {
 
 renderHeader();
 ({ classement: isHome ? pageAccueil : pageClassement, matchs: pageMatchs, joueurs: pageJoueurs, equipe: pageEquipe, joueur: pageJoueur })[PAGE]();
+```[cite: 9]

@@ -1,0 +1,74 @@
+name: Update matches auto
+
+on:
+  schedule:
+    - cron: "30 22 * * 0,1,2,3,5,6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-matches:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          python -c "import requests, pandas" 2>/dev/null || pip install requests pandas
+
+      - name: Download latest open-matchday CSVs
+        run: |
+          python3 - <<'EOF'
+          from pathlib import Path
+          import requests
+
+          BASE = "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data"
+          COMPETITIONS = {
+              "ligue1": "FRA_1_ligue-1",
+              "epl": "ENG_1_premier-league",
+              "laliga": "ESP_1_la-liga",
+              "seriea": "ITA_1_serie-a",
+              "bundesliga": "GER_1_bundesliga",
+          }
+          FILES = ("results_2627.csv", "goals_2627.csv", "fixtures_2627.csv")
+
+          for league, folder in COMPETITIONS.items():
+              out_dir = Path("data/raw") / league
+              out_dir.mkdir(parents=True, exist_ok=True)
+              for fname in FILES:
+                  url = f"{BASE}/{folder}/{fname}"
+                  r = requests.get(url, timeout=30)
+                  if r.status_code == 200:
+                      (out_dir / fname).write_bytes(r.content)
+                      print(f"OK {league}/{fname}")
+                  else:
+                      print(f"SKIP {league}/{fname} (HTTP {r.status_code})")
+          EOF
+
+      - name: Build public JSON files
+        run: |
+          if [ -f scripts/build_matches.py ]; then python3 scripts/build_matches.py; fi
+          if [ -f scripts/build_standings.py ]; then python3 scripts/build_standings.py; fi
+          if [ -f scripts/build_players.py ]; then python3 scripts/build_players.py; fi
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/public/
+          if git diff --staged --quiet; then
+            echo "Aucun changement dans data/public/"
+            exit 0
+          fi
+          git commit -m "chore(data): update matches $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
