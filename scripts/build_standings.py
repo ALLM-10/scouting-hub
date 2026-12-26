@@ -107,6 +107,16 @@ TEAM_ALIASES: dict[str, str] = {
     "RB Salzburg": "RB Salzburg",
     "Lillestrom": "Lillestrøm",
     "Lillestrøm": "Lillestrøm",
+    "Copenhagen": "F.C. København",
+    "FC Copenhagen": "F.C. København",
+    "F.C. København": "F.C. København",
+    "Crvena Zvezda": "Red Star Belgrade",
+    "Red Star Belgrade": "Red Star Belgrade",
+    "Mjällby": "Mjällby AIF",
+    "Mjallby": "Mjällby AIF",
+    "Mjällby AIF": "Mjällby AIF",
+    "Aarhus": "Aarhus GF",
+    "AGF": "Aarhus GF",
 }
 
 CANONICAL_TEAM_KEYS: dict[str, str] = {
@@ -187,6 +197,15 @@ CANONICAL_TEAM_KEYS: dict[str, str] = {
     "riga fc": "Riga",
     "sk brann": "Brann",
     "universitatea craiova": "U. Craiova",
+    "copenhagen": "F.C. København",
+    "fc copenhagen": "F.C. København",
+    "f c kobenhavn": "F.C. København",
+    "crvena zvezda": "Red Star Belgrade",
+    "red star belgrade": "Red Star Belgrade",
+    "mjallby": "Mjällby AIF",
+    "mjallby aif": "Mjällby AIF",
+    "aarhus": "Aarhus GF",
+    "agf": "Aarhus GF",
 }
 
 POINT_PENALTIES: dict[str, dict[str, int]] = {

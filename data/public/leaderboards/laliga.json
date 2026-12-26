@@ -1310,7 +1310,7 @@
       "nationality": "Morocco",
       "shirt_number": "10",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2001-12-17",
       "second_nationality": "Spain",
       "joined_club": "2023-09-01",
@@ -3312,7 +3312,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -5906,7 +5906,7 @@
       "nationality": "Uruguay",
       "shirt_number": "6",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2003-08-21",
       "second_nationality": "Italy",
       "joined_club": "2026-07-06",
@@ -6880,7 +6880,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -8934,7 +8934,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -9908,7 +9908,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -10774,7 +10774,7 @@
       "nationality": "Spain",
       "shirt_number": "1",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "1997-07-25",
       "second_nationality": "",
       "joined_club": "2025-07-01",
@@ -13302,6 +13302,60 @@
     },
     {
       "league": "laliga",
+      "player": "Karl Etta Eyong",
+      "team": "Levante UD",
+      "position": "Centre-Forward",
+      "position_group": "Attaquants",
+      "foot": "Droite",
+      "market_value_eur": 9000000,
+      "market_value_date": "2026-10-05",
+      "height_cm": 181,
+      "age": 23.2,
+      "nationality": "Cameroon",
+      "shirt_number": "21",
+      "tm_league": "LaLiga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "2003-10-14",
+      "second_nationality": "",
+      "joined_club": "2025-09-01",
+      "previous_market_value_eur": 15000000,
+      "previous_market_value_date": "2026-06-05",
+      "market_value_change_pct": -40.0,
+      "highest_market_value_eur": 20000000,
+      "highest_market_value_date": "2025-12-12",
+      "url": "https://www.transfermarkt.com/karl-etta-eyong/profil/spieler/1038950",
+      "is_gk": false,
+      "matches": 12,
+      "minutes": 332,
+      "goals": 2,
+      "assists": 1,
+      "yellow_cards": 2,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 7,
+      "save_pct": 0.0,
+      "shots": 15,
+      "sot": 4,
+      "goals_per_match": 0.17,
+      "assists_per_match": 0.08,
+      "goals_per_90": 0.54,
+      "assists_per_90": 0.27,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 93,
+        "assists_per_90": 88,
+        "minutes": 31,
+        "matches": 54,
+        "saves": 94,
+        "clean_sheets": 100,
+        "save_pct": 94
+      },
+      "rank": 21
+    },
+    {
+      "league": "laliga",
       "player": "Alejandro Grimaldo",
       "team": "Atlético Madrid",
       "position": "Left-Back",
@@ -13352,7 +13406,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 21
+      "rank": 22
     },
     {
       "league": "laliga",
@@ -13406,7 +13460,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 22
+      "rank": 23
     },
     {
       "league": "laliga",
@@ -13460,7 +13514,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 23
+      "rank": 24
     },
     {
       "league": "laliga",
@@ -13514,7 +13568,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 24
+      "rank": 25
     },
     {
       "league": "laliga",
@@ -13530,7 +13584,7 @@
       "nationality": "Spain",
       "shirt_number": "17",
       "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
+      "tm_club_mismatch": true,
       "date_of_birth": "2000-04-02",
       "second_nationality": "",
       "joined_club": "2025-07-04",
@@ -13568,7 +13622,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 25
+      "rank": 26
     },
     {
       "league": "laliga",
@@ -13622,7 +13676,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 26
+      "rank": 27
     },
     {
       "league": "laliga",
@@ -13676,7 +13730,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 27
+      "rank": 28
     },
     {
       "league": "laliga",
@@ -13730,7 +13784,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 28
+      "rank": 29
     },
     {
       "league": "laliga",
@@ -13780,60 +13834,6 @@
         "assists_per_90": 82,
         "minutes": 73,
         "matches": 79,
-        "saves": 94,
-        "clean_sheets": 100,
-        "save_pct": 94
-      },
-      "rank": 29
-    },
-    {
-      "league": "laliga",
-      "player": "Luka Sucic",
-      "team": "Real Sociedad",
-      "position": "Attacking Midfield",
-      "position_group": "Milieux",
-      "foot": "Gauche",
-      "market_value_eur": 15000000,
-      "market_value_date": "2026-10-05",
-      "height_cm": 185,
-      "age": 24.3,
-      "nationality": "Croatia",
-      "shirt_number": "24",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2002-09-08",
-      "second_nationality": "",
-      "joined_club": "2024-08-02",
-      "previous_market_value_eur": 10000000,
-      "previous_market_value_date": "2026-06-05",
-      "market_value_change_pct": 50.0,
-      "highest_market_value_eur": 20000000,
-      "highest_market_value_date": "2022-11-10",
-      "url": "https://www.transfermarkt.com/luka-sucic/profil/spieler/502722",
-      "is_gk": false,
-      "matches": 17,
-      "minutes": 1213,
-      "goals": 6,
-      "assists": 0,
-      "yellow_cards": 3,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 35,
-      "save_pct": 0.0,
-      "shots": 38,
-      "sot": 17,
-      "goals_per_match": 0.35,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.45,
-      "assists_per_90": 0.0,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 91,
-        "assists_per_90": 65,
-        "minutes": 88,
-        "matches": 98,
         "saves": 94,
         "clean_sheets": 100,
         "save_pct": 94
@@ -14276,6 +14276,114 @@
     },
     {
       "league": "laliga",
+      "player": "Dani Ceballos",
+      "team": "Real Betis",
+      "position": "Central Midfield",
+      "position_group": "Milieux",
+      "foot": "Droite",
+      "market_value_eur": 6000000,
+      "market_value_date": "2026-10-05",
+      "height_cm": 179,
+      "age": 30.4,
+      "nationality": "Spain",
+      "shirt_number": "25",
+      "tm_league": "LaLiga",
+      "tm_club_mismatch": true,
+      "date_of_birth": "1996-08-07",
+      "second_nationality": "",
+      "joined_club": "2026-09-01",
+      "previous_market_value_eur": 7000000,
+      "previous_market_value_date": "2026-06-05",
+      "market_value_change_pct": -14.3,
+      "highest_market_value_eur": 45000000,
+      "highest_market_value_date": "2019-09-12",
+      "url": "https://www.transfermarkt.com/dani-ceballos/profil/spieler/319745",
+      "is_gk": false,
+      "matches": 9,
+      "minutes": 290,
+      "goals": 0,
+      "assists": 2,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 7,
+      "save_pct": 0.0,
+      "shots": 1,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.22,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.62,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 60,
+        "assists_per_90": 97,
+        "minutes": 28,
+        "matches": 37,
+        "saves": 94,
+        "clean_sheets": 100,
+        "save_pct": 94
+      },
+      "rank": 9
+    },
+    {
+      "league": "laliga",
+      "player": "Hugo González",
+      "team": "Celta Vigo",
+      "position": "Right Winger",
+      "position_group": "Attaquants",
+      "foot": "Droite",
+      "market_value_eur": 3000000,
+      "market_value_date": "2026-10-05",
+      "height_cm": 177,
+      "age": 23.9,
+      "nationality": "Spain",
+      "shirt_number": "16",
+      "tm_league": "LaLiga",
+      "tm_club_mismatch": true,
+      "date_of_birth": "2003-02-07",
+      "second_nationality": "",
+      "joined_club": "2026-07-01",
+      "previous_market_value_eur": 700000,
+      "previous_market_value_date": "2026-06-23",
+      "market_value_change_pct": 328.6,
+      "highest_market_value_eur": 3000000,
+      "highest_market_value_date": "2026-10-05",
+      "url": "https://www.transfermarkt.com/hugo-gonzalez/profil/spieler/707279",
+      "is_gk": false,
+      "matches": 8,
+      "minutes": 291,
+      "goals": 1,
+      "assists": 2,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 4,
+      "save_pct": 0.0,
+      "shots": 12,
+      "sot": 7,
+      "goals_per_match": 0.12,
+      "assists_per_match": 0.25,
+      "goals_per_90": 0.31,
+      "assists_per_90": 0.62,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 86,
+        "assists_per_90": 97,
+        "minutes": 28,
+        "matches": 34,
+        "saves": 94,
+        "clean_sheets": 100,
+        "save_pct": 94
+      },
+      "rank": 10
+    },
+    {
+      "league": "laliga",
       "player": "Fermín López",
       "team": "Barcelona",
       "position": "Attacking Midfield",
@@ -14326,7 +14434,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 9
+      "rank": 11
     },
     {
       "league": "laliga",
@@ -14380,7 +14488,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 10
+      "rank": 12
     },
     {
       "league": "laliga",
@@ -14434,7 +14542,61 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 11
+      "rank": 13
+    },
+    {
+      "league": "laliga",
+      "player": "Ilias Akhomach",
+      "team": "Villarreal CF",
+      "position": "Right Winger",
+      "position_group": "Attaquants",
+      "foot": "Gauche",
+      "market_value_eur": 12000000,
+      "market_value_date": "2026-06-05",
+      "height_cm": 175,
+      "age": 22.7,
+      "nationality": "Morocco",
+      "shirt_number": "11",
+      "tm_league": "LaLiga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "2004-04-16",
+      "second_nationality": "Spain",
+      "joined_club": "2023-07-03",
+      "previous_market_value_eur": 12000000,
+      "previous_market_value_date": "2025-12-12",
+      "market_value_change_pct": 0.0,
+      "highest_market_value_eur": 15000000,
+      "highest_market_value_date": "2025-06-09",
+      "url": "https://www.transfermarkt.com/ilias-akhomach/profil/spieler/709969",
+      "is_gk": false,
+      "matches": 10,
+      "minutes": 353,
+      "goals": 0,
+      "assists": 2,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 0.0,
+      "shots": 11,
+      "sot": 2,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.2,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.51,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 60,
+        "assists_per_90": 96,
+        "minutes": 32,
+        "matches": 41,
+        "saves": 94,
+        "clean_sheets": 100,
+        "save_pct": 94
+      },
+      "rank": 14
     },
     {
       "league": "laliga",
@@ -14488,7 +14650,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 12
+      "rank": 15
     },
     {
       "league": "laliga",
@@ -14542,7 +14704,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 13
+      "rank": 16
     },
     {
       "league": "laliga",
@@ -14596,7 +14758,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 14
+      "rank": 17
     },
     {
       "league": "laliga",
@@ -14650,7 +14812,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 15
+      "rank": 18
     },
     {
       "league": "laliga",
@@ -14704,7 +14866,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 16
+      "rank": 19
     },
     {
       "league": "laliga",
@@ -14758,7 +14920,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 17
+      "rank": 20
     },
     {
       "league": "laliga",
@@ -14812,7 +14974,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 18
+      "rank": 21
     },
     {
       "league": "laliga",
@@ -14866,7 +15028,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 19
+      "rank": 22
     },
     {
       "league": "laliga",
@@ -14920,7 +15082,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 20
+      "rank": 23
     },
     {
       "league": "laliga",
@@ -14974,7 +15136,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 21
+      "rank": 24
     },
     {
       "league": "laliga",
@@ -15028,7 +15190,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 22
+      "rank": 25
     },
     {
       "league": "laliga",
@@ -15082,7 +15244,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 23
+      "rank": 26
     },
     {
       "league": "laliga",
@@ -15136,7 +15298,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 24
+      "rank": 27
     },
     {
       "league": "laliga",
@@ -15190,7 +15352,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 25
+      "rank": 28
     },
     {
       "league": "laliga",
@@ -15244,7 +15406,7 @@
         "clean_sheets": 100,
         "save_pct": 94
       },
-      "rank": 26
+      "rank": 29
     },
     {
       "league": "laliga",
@@ -15294,168 +15456,6 @@
         "assists_per_90": 93,
         "minutes": 42,
         "matches": 79,
-        "saves": 94,
-        "clean_sheets": 100,
-        "save_pct": 94
-      },
-      "rank": 27
-    },
-    {
-      "league": "laliga",
-      "player": "Marc Bernal",
-      "team": "Barcelona",
-      "position": "Defensive Midfield",
-      "position_group": "Milieux",
-      "foot": "Gauche",
-      "market_value_eur": 40000000,
-      "market_value_date": "2026-10-05",
-      "height_cm": 193,
-      "age": 19.6,
-      "nationality": "Spain",
-      "shirt_number": "22",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2007-05-26",
-      "second_nationality": "",
-      "joined_club": "2024-07-01",
-      "previous_market_value_eur": 30000000,
-      "previous_market_value_date": "2026-06-05",
-      "market_value_change_pct": 33.3,
-      "highest_market_value_eur": 40000000,
-      "highest_market_value_date": "2026-10-05",
-      "url": "https://www.transfermarkt.com/marc-bernal/profil/spieler/1018920",
-      "is_gk": false,
-      "matches": 12,
-      "minutes": 512,
-      "goals": 0,
-      "assists": 2,
-      "yellow_cards": 2,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 9,
-      "save_pct": 0.0,
-      "shots": 7,
-      "sot": 1,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.17,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.35,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 60,
-        "assists_per_90": 92,
-        "minutes": 44,
-        "matches": 54,
-        "saves": 94,
-        "clean_sheets": 100,
-        "save_pct": 94
-      },
-      "rank": 28
-    },
-    {
-      "league": "laliga",
-      "player": "Javi Guerra",
-      "team": "Valencia CF",
-      "position": "Central Midfield",
-      "position_group": "Milieux",
-      "foot": "Droite",
-      "market_value_eur": 25000000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 187,
-      "age": 23.6,
-      "nationality": "Spain",
-      "shirt_number": "8",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2003-05-13",
-      "second_nationality": "",
-      "joined_club": "2023-07-01",
-      "previous_market_value_eur": 25000000,
-      "previous_market_value_date": "2025-12-12",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 25000000,
-      "highest_market_value_date": "2026-06-05",
-      "url": "https://www.transfermarkt.com/javi-guerra/profil/spieler/834764",
-      "is_gk": false,
-      "matches": 17,
-      "minutes": 1321,
-      "goals": 0,
-      "assists": 5,
-      "yellow_cards": 4,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 22,
-      "save_pct": 0.0,
-      "shots": 22,
-      "sot": 4,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.29,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.34,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 60,
-        "assists_per_90": 92,
-        "minutes": 92,
-        "matches": 98,
-        "saves": 94,
-        "clean_sheets": 100,
-        "save_pct": 94
-      },
-      "rank": 29
-    },
-    {
-      "league": "laliga",
-      "player": "Ander Barrenetxea",
-      "team": "Real Sociedad",
-      "position": "Left Winger",
-      "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 18000000,
-      "market_value_date": "2026-06-05",
-      "height_cm": 175,
-      "age": 25.0,
-      "nationality": "Spain",
-      "shirt_number": "7",
-      "tm_league": "LaLiga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2001-12-27",
-      "second_nationality": "",
-      "joined_club": "2019-07-01",
-      "previous_market_value_eur": 18000000,
-      "previous_market_value_date": "2026-03-16",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 20000000,
-      "highest_market_value_date": "2025-12-12",
-      "url": "https://www.transfermarkt.com/ander-barrenetxea/profil/spieler/616369",
-      "is_gk": false,
-      "matches": 11,
-      "minutes": 529,
-      "goals": 2,
-      "assists": 2,
-      "yellow_cards": 0,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 9,
-      "save_pct": 0.0,
-      "shots": 13,
-      "sot": 4,
-      "goals_per_match": 0.18,
-      "assists_per_match": 0.18,
-      "goals_per_90": 0.34,
-      "assists_per_90": 0.34,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 88,
-        "assists_per_90": 92,
-        "minutes": 45,
-        "matches": 47,
         "saves": 94,
         "clean_sheets": 100,
         "save_pct": 94

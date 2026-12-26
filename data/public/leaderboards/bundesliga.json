@@ -12276,6 +12276,114 @@
     },
     {
       "league": "bundesliga",
+      "player": "Christoph Baumgartner",
+      "team": "Leipzig",
+      "position": "Attacking Midfield",
+      "position_group": "Milieux",
+      "foot": "Droite",
+      "market_value_eur": 40000000,
+      "market_value_date": "2026-05-27",
+      "height_cm": 180,
+      "age": 27.4,
+      "nationality": "Austria",
+      "shirt_number": "14",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "1999-08-01",
+      "second_nationality": "",
+      "joined_club": "2023-07-01",
+      "previous_market_value_eur": 30000000,
+      "previous_market_value_date": "2026-03-20",
+      "market_value_change_pct": 33.3,
+      "highest_market_value_eur": 40000000,
+      "highest_market_value_date": "2026-05-27",
+      "url": "https://www.transfermarkt.com/christoph-baumgartner/profil/spieler/324278",
+      "is_gk": false,
+      "matches": 8,
+      "minutes": 308,
+      "goals": 4,
+      "assists": 1,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 7,
+      "save_pct": 0.0,
+      "shots": 21,
+      "sot": 8,
+      "goals_per_match": 0.5,
+      "assists_per_match": 0.12,
+      "goals_per_90": 1.17,
+      "assists_per_90": 0.29,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 98,
+        "assists_per_90": 85,
+        "minutes": 34,
+        "matches": 41,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 4
+    },
+    {
+      "league": "bundesliga",
+      "player": "Noel Futkeu",
+      "team": "SV 07 Elversberg",
+      "position": "Centre-Forward",
+      "position_group": "Attaquants",
+      "foot": "Droite",
+      "market_value_eur": 6000000,
+      "market_value_date": "2026-10-02",
+      "height_cm": 183,
+      "age": 24.1,
+      "nationality": "Germany",
+      "shirt_number": "9",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "2002-12-06",
+      "second_nationality": "Cameroon",
+      "joined_club": "2026-08-15",
+      "previous_market_value_eur": 7500000,
+      "previous_market_value_date": "2026-06-01",
+      "market_value_change_pct": -20.0,
+      "highest_market_value_eur": 7500000,
+      "highest_market_value_date": "2026-06-01",
+      "url": "https://www.transfermarkt.com/noel-futkeu/profil/spieler/675535",
+      "is_gk": false,
+      "matches": 11,
+      "minutes": 312,
+      "goals": 4,
+      "assists": 3,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 0.0,
+      "shots": 16,
+      "sot": 8,
+      "goals_per_match": 0.36,
+      "assists_per_match": 0.27,
+      "goals_per_90": 1.15,
+      "assists_per_90": 0.87,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 98,
+        "assists_per_90": 98,
+        "minutes": 36,
+        "matches": 61,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 5
+    },
+    {
+      "league": "bundesliga",
       "player": "Igor Matanovic",
       "team": "SC Freiburg",
       "position": "Centre-Forward",
@@ -12326,7 +12434,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 4
+      "rank": 6
     },
     {
       "league": "bundesliga",
@@ -12380,7 +12488,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 5
+      "rank": 7
     },
     {
       "league": "bundesliga",
@@ -12434,7 +12542,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 6
+      "rank": 8
     },
     {
       "league": "bundesliga",
@@ -12488,7 +12596,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 7
+      "rank": 9
     },
     {
       "league": "bundesliga",
@@ -12542,7 +12650,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 8
+      "rank": 10
     },
     {
       "league": "bundesliga",
@@ -12596,7 +12704,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 9
+      "rank": 11
     },
     {
       "league": "bundesliga",
@@ -12650,7 +12758,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 10
+      "rank": 12
     },
     {
       "league": "bundesliga",
@@ -12704,7 +12812,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 11
+      "rank": 13
     },
     {
       "league": "bundesliga",
@@ -12758,7 +12866,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 12
+      "rank": 14
     },
     {
       "league": "bundesliga",
@@ -12812,7 +12920,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 13
+      "rank": 15
     },
     {
       "league": "bundesliga",
@@ -12866,7 +12974,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 14
+      "rank": 16
     },
     {
       "league": "bundesliga",
@@ -12920,7 +13028,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 15
+      "rank": 17
     },
     {
       "league": "bundesliga",
@@ -12974,7 +13082,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 16
+      "rank": 18
     },
     {
       "league": "bundesliga",
@@ -13028,7 +13136,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 17
+      "rank": 19
     },
     {
       "league": "bundesliga",
@@ -13082,7 +13190,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 18
+      "rank": 20
     },
     {
       "league": "bundesliga",
@@ -13136,7 +13244,61 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 19
+      "rank": 21
+    },
+    {
+      "league": "bundesliga",
+      "player": "Deniz Zeitler",
+      "team": "SC Paderborn 07",
+      "position": "Left Winger",
+      "position_group": "Attaquants",
+      "foot": "Ambidextre",
+      "market_value_eur": 4000000,
+      "market_value_date": "2026-05-29",
+      "height_cm": 181,
+      "age": 20.0,
+      "nationality": "Germany",
+      "shirt_number": "38",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "2006-12-13",
+      "second_nationality": "Turkiye",
+      "joined_club": "2026-08-10",
+      "previous_market_value_eur": 2500000,
+      "previous_market_value_date": "2026-03-19",
+      "market_value_change_pct": 60.0,
+      "highest_market_value_eur": 4000000,
+      "highest_market_value_date": "2026-05-29",
+      "url": "https://www.transfermarkt.com/deniz-zeitler/profil/spieler/1108022",
+      "is_gk": false,
+      "matches": 6,
+      "minutes": 283,
+      "goals": 2,
+      "assists": 0,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 0.0,
+      "shots": 12,
+      "sot": 7,
+      "goals_per_match": 0.33,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.64,
+      "assists_per_90": 0.0,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 93,
+        "assists_per_90": 62,
+        "minutes": 33,
+        "matches": 30,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 22
     },
     {
       "league": "bundesliga",
@@ -13190,7 +13352,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 20
+      "rank": 23
     },
     {
       "league": "bundesliga",
@@ -13244,7 +13406,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 21
+      "rank": 24
     },
     {
       "league": "bundesliga",
@@ -13298,7 +13460,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 22
+      "rank": 25
     },
     {
       "league": "bundesliga",
@@ -13352,7 +13514,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 23
+      "rank": 26
     },
     {
       "league": "bundesliga",
@@ -13406,7 +13568,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 24
+      "rank": 27
     },
     {
       "league": "bundesliga",
@@ -13460,7 +13622,61 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 25
+      "rank": 28
+    },
+    {
+      "league": "bundesliga",
+      "player": "Ragnar Ache",
+      "team": "1. FC Köln",
+      "position": "Centre-Forward",
+      "position_group": "Attaquants",
+      "foot": "Droite",
+      "market_value_eur": 9000000,
+      "market_value_date": "2026-05-27",
+      "height_cm": 183,
+      "age": 28.4,
+      "nationality": "Germany",
+      "shirt_number": "9",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "1998-07-28",
+      "second_nationality": "Ghana",
+      "joined_club": "2025-07-01",
+      "previous_market_value_eur": 8000000,
+      "previous_market_value_date": "2026-03-20",
+      "market_value_change_pct": 12.5,
+      "highest_market_value_eur": 9000000,
+      "highest_market_value_date": "2026-05-27",
+      "url": "https://www.transfermarkt.com/ragnar-ache/profil/spieler/416380",
+      "is_gk": false,
+      "matches": 8,
+      "minutes": 318,
+      "goals": 2,
+      "assists": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 8,
+      "save_pct": 0.0,
+      "shots": 12,
+      "sot": 4,
+      "goals_per_match": 0.25,
+      "assists_per_match": 0.0,
+      "goals_per_90": 0.57,
+      "assists_per_90": 0.0,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 91,
+        "assists_per_90": 62,
+        "minutes": 36,
+        "matches": 41,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 29
     },
     {
       "league": "bundesliga",
@@ -13510,222 +13726,6 @@
         "assists_per_90": 62,
         "minutes": 59,
         "matches": 83,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 26
-    },
-    {
-      "league": "bundesliga",
-      "player": "Antonio Nusa",
-      "team": "Leipzig",
-      "position": "Left Winger",
-      "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 45000000,
-      "market_value_date": "2026-10-02",
-      "height_cm": 183,
-      "age": 21.7,
-      "nationality": "Norway",
-      "shirt_number": "7",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2005-04-17",
-      "second_nationality": "Nigeria",
-      "joined_club": "2024-08-13",
-      "previous_market_value_eur": 32000000,
-      "previous_market_value_date": "2026-05-27",
-      "market_value_change_pct": 40.6,
-      "highest_market_value_eur": 45000000,
-      "highest_market_value_date": "2026-10-02",
-      "url": "https://www.transfermarkt.com/antonio-nusa/profil/spieler/894914",
-      "is_gk": false,
-      "matches": 14,
-      "minutes": 834,
-      "goals": 5,
-      "assists": 8,
-      "yellow_cards": 2,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 20,
-      "save_pct": 0.0,
-      "shots": 36,
-      "sot": 16,
-      "goals_per_match": 0.36,
-      "assists_per_match": 0.57,
-      "goals_per_90": 0.54,
-      "assists_per_90": 0.86,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 90,
-        "assists_per_90": 98,
-        "minutes": 74,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 27
-    },
-    {
-      "league": "bundesliga",
-      "player": "Harry Kane",
-      "team": "Bayern Munich",
-      "position": "Centre-Forward",
-      "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 60000000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 188,
-      "age": 33.4,
-      "nationality": "England",
-      "shirt_number": "9",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "1993-07-28",
-      "second_nationality": "Republic of Ireland",
-      "joined_club": "2023-08-12",
-      "previous_market_value_eur": 65000000,
-      "previous_market_value_date": "2025-12-19",
-      "market_value_change_pct": -7.7,
-      "highest_market_value_eur": 150000000,
-      "highest_market_value_date": "2019-12-10",
-      "url": "https://www.transfermarkt.com/harry-kane/profil/spieler/132098",
-      "is_gk": false,
-      "matches": 10,
-      "minutes": 672,
-      "goals": 4,
-      "assists": 8,
-      "yellow_cards": 0,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 9,
-      "save_pct": 0.0,
-      "shots": 43,
-      "sot": 11,
-      "goals_per_match": 0.4,
-      "assists_per_match": 0.8,
-      "goals_per_90": 0.54,
-      "assists_per_90": 1.07,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 90,
-        "assists_per_90": 99,
-        "minutes": 61,
-        "matches": 53,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 28
-    },
-    {
-      "league": "bundesliga",
-      "player": "Serhou Guirassy",
-      "team": "Borussia Dortmund",
-      "position": "Centre-Forward",
-      "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 32000000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 187,
-      "age": 30.8,
-      "nationality": "Guinea",
-      "shirt_number": "9",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "1996-03-12",
-      "second_nationality": "France",
-      "joined_club": "2024-07-18",
-      "previous_market_value_eur": 40000000,
-      "previous_market_value_date": "2025-12-19",
-      "market_value_change_pct": -20.0,
-      "highest_market_value_eur": 45000000,
-      "highest_market_value_date": "2025-06-05",
-      "url": "https://www.transfermarkt.com/serhou-guirassy/profil/spieler/270541",
-      "is_gk": false,
-      "matches": 12,
-      "minutes": 859,
-      "goals": 5,
-      "assists": 2,
-      "yellow_cards": 1,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 9,
-      "save_pct": 0.0,
-      "shots": 33,
-      "sot": 15,
-      "goals_per_match": 0.42,
-      "assists_per_match": 0.17,
-      "goals_per_90": 0.52,
-      "assists_per_90": 0.21,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 90,
-        "assists_per_90": 81,
-        "minutes": 77,
-        "matches": 72,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 29
-    },
-    {
-      "league": "bundesliga",
-      "player": "Ridle Baku",
-      "team": "Leipzig",
-      "position": "Right-Back",
-      "position_group": "Défenseurs",
-      "foot": "Droite",
-      "market_value_eur": 12000000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 176,
-      "age": 28.7,
-      "nationality": "Germany",
-      "shirt_number": "17",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "1998-04-08",
-      "second_nationality": "Democratic Republic of the Congo",
-      "joined_club": "2025-01-10",
-      "previous_market_value_eur": 12000000,
-      "previous_market_value_date": "2025-12-19",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 25000000,
-      "highest_market_value_date": "2021-12-22",
-      "url": "https://www.transfermarkt.com/ridle-baku/profil/spieler/327251",
-      "is_gk": false,
-      "matches": 10,
-      "minutes": 537,
-      "goals": 3,
-      "assists": 0,
-      "yellow_cards": 0,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 11,
-      "save_pct": 0.0,
-      "shots": 14,
-      "sot": 5,
-      "goals_per_match": 0.3,
-      "assists_per_match": 0.0,
-      "goals_per_90": 0.5,
-      "assists_per_90": 0.0,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 89,
-        "assists_per_90": 62,
-        "minutes": 52,
-        "matches": 53,
         "saves": 93,
         "clean_sheets": 100,
         "save_pct": 93
@@ -13790,6 +13790,114 @@
     },
     {
       "league": "bundesliga",
+      "player": "Konstantinos Karetsas",
+      "team": "Borussia Dortmund",
+      "position": "Attacking Midfield",
+      "position_group": "Milieux",
+      "foot": "Gauche",
+      "market_value_eur": 35000000,
+      "market_value_date": "2026-06-04",
+      "height_cm": 173,
+      "age": 19.1,
+      "nationality": "Greece",
+      "shirt_number": "19",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "2007-11-19",
+      "second_nationality": "Belgium",
+      "joined_club": "2026-08-03",
+      "previous_market_value_eur": 35000000,
+      "previous_market_value_date": "2026-03-13",
+      "market_value_change_pct": 0.0,
+      "highest_market_value_eur": 35000000,
+      "highest_market_value_date": "2026-06-04",
+      "url": "https://www.transfermarkt.com/konstantinos-karetsas/profil/spieler/990148",
+      "is_gk": false,
+      "matches": 10,
+      "minutes": 311,
+      "goals": 0,
+      "assists": 3,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 5,
+      "save_pct": 0.0,
+      "shots": 14,
+      "sot": 6,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.3,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.87,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 59,
+        "assists_per_90": 98,
+        "minutes": 35,
+        "matches": 53,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 2
+    },
+    {
+      "league": "bundesliga",
+      "player": "Noel Futkeu",
+      "team": "SV 07 Elversberg",
+      "position": "Centre-Forward",
+      "position_group": "Attaquants",
+      "foot": "Droite",
+      "market_value_eur": 6000000,
+      "market_value_date": "2026-10-02",
+      "height_cm": 183,
+      "age": 24.1,
+      "nationality": "Germany",
+      "shirt_number": "9",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "2002-12-06",
+      "second_nationality": "Cameroon",
+      "joined_club": "2026-08-15",
+      "previous_market_value_eur": 7500000,
+      "previous_market_value_date": "2026-06-01",
+      "market_value_change_pct": -20.0,
+      "highest_market_value_eur": 7500000,
+      "highest_market_value_date": "2026-06-01",
+      "url": "https://www.transfermarkt.com/noel-futkeu/profil/spieler/675535",
+      "is_gk": false,
+      "matches": 11,
+      "minutes": 312,
+      "goals": 4,
+      "assists": 3,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 6,
+      "save_pct": 0.0,
+      "shots": 16,
+      "sot": 8,
+      "goals_per_match": 0.36,
+      "assists_per_match": 0.27,
+      "goals_per_90": 1.15,
+      "assists_per_90": 0.87,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 98,
+        "assists_per_90": 98,
+        "minutes": 36,
+        "matches": 61,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 3
+    },
+    {
+      "league": "bundesliga",
       "player": "Antonio Nusa",
       "team": "Leipzig",
       "position": "Left Winger",
@@ -13840,7 +13948,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 2
+      "rank": 4
     },
     {
       "league": "bundesliga",
@@ -13894,7 +14002,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "league": "bundesliga",
@@ -13948,7 +14056,115 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 4
+      "rank": 6
+    },
+    {
+      "league": "bundesliga",
+      "player": "Nathan Tella",
+      "team": "Bayer 04 Leverkusen",
+      "position": "Right Winger",
+      "position_group": "Attaquants",
+      "foot": "Droite",
+      "market_value_eur": 15000000,
+      "market_value_date": "2026-05-27",
+      "height_cm": 173,
+      "age": 27.5,
+      "nationality": "Nigeria",
+      "shirt_number": "23",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "1999-07-05",
+      "second_nationality": "England",
+      "joined_club": "2023-08-27",
+      "previous_market_value_eur": 15000000,
+      "previous_market_value_date": "2025-12-19",
+      "market_value_change_pct": 0.0,
+      "highest_market_value_eur": 23000000,
+      "highest_market_value_date": "2024-05-29",
+      "url": "https://www.transfermarkt.com/nathan-tella/profil/spieler/340322",
+      "is_gk": false,
+      "matches": 8,
+      "minutes": 276,
+      "goals": 1,
+      "assists": 2,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 3,
+      "save_pct": 0.0,
+      "shots": 20,
+      "sot": 6,
+      "goals_per_match": 0.12,
+      "assists_per_match": 0.25,
+      "goals_per_90": 0.33,
+      "assists_per_90": 0.65,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 82,
+        "assists_per_90": 97,
+        "minutes": 32,
+        "matches": 41,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 7
+    },
+    {
+      "league": "bundesliga",
+      "player": "Ruben Müller",
+      "team": "SC Paderborn 07",
+      "position": "Right Midfield",
+      "position_group": "Milieux",
+      "foot": "Droite",
+      "market_value_eur": 1000000,
+      "market_value_date": "2026-06-01",
+      "height_cm": 179,
+      "age": 21.3,
+      "nationality": "Germany",
+      "shirt_number": "2",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "2005-08-24",
+      "second_nationality": "Spain",
+      "joined_club": "2025-07-01",
+      "previous_market_value_eur": 600000,
+      "previous_market_value_date": "2026-03-13",
+      "market_value_change_pct": 66.7,
+      "highest_market_value_eur": 1000000,
+      "highest_market_value_date": "2026-06-01",
+      "url": "https://www.transfermarkt.com/ruben-mueller/profil/spieler/907085",
+      "is_gk": false,
+      "matches": 6,
+      "minutes": 278,
+      "goals": 0,
+      "assists": 2,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 7,
+      "save_pct": 0.0,
+      "shots": 8,
+      "sot": 0,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.33,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.65,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 59,
+        "assists_per_90": 97,
+        "minutes": 33,
+        "matches": 30,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 8
     },
     {
       "league": "bundesliga",
@@ -14002,7 +14218,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 5
+      "rank": 9
     },
     {
       "league": "bundesliga",
@@ -14056,7 +14272,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 6
+      "rank": 10
     },
     {
       "league": "bundesliga",
@@ -14110,7 +14326,61 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 7
+      "rank": 11
+    },
+    {
+      "league": "bundesliga",
+      "player": "Ellyes Skhiri",
+      "team": "1. FC Köln",
+      "position": "Defensive Midfield",
+      "position_group": "Milieux",
+      "foot": "Droite",
+      "market_value_eur": 2500000,
+      "market_value_date": "2026-10-02",
+      "height_cm": 185,
+      "age": 31.6,
+      "nationality": "Tunisia",
+      "shirt_number": "6",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "1995-05-10",
+      "second_nationality": "France",
+      "joined_club": "2026-08-21",
+      "previous_market_value_eur": 5000000,
+      "previous_market_value_date": "2026-05-27",
+      "market_value_change_pct": -50.0,
+      "highest_market_value_eur": 13000000,
+      "highest_market_value_date": "2023-12-14",
+      "url": "https://www.transfermarkt.com/ellyes-skhiri/profil/spieler/290587",
+      "is_gk": false,
+      "matches": 5,
+      "minutes": 295,
+      "goals": 0,
+      "assists": 2,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 8,
+      "save_pct": 0.0,
+      "shots": 3,
+      "sot": 1,
+      "goals_per_match": 0.0,
+      "assists_per_match": 0.4,
+      "goals_per_90": 0.0,
+      "assists_per_90": 0.61,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 59,
+        "assists_per_90": 95,
+        "minutes": 34,
+        "matches": 26,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 12
     },
     {
       "league": "bundesliga",
@@ -14164,7 +14434,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 8
+      "rank": 13
     },
     {
       "league": "bundesliga",
@@ -14218,7 +14488,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 9
+      "rank": 14
     },
     {
       "league": "bundesliga",
@@ -14272,7 +14542,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 10
+      "rank": 15
     },
     {
       "league": "bundesliga",
@@ -14326,7 +14596,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 11
+      "rank": 16
     },
     {
       "league": "bundesliga",
@@ -14380,7 +14650,61 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 12
+      "rank": 17
+    },
+    {
+      "league": "bundesliga",
+      "player": "Ismael Saibari",
+      "team": "Bayern Munich",
+      "position": "Attacking Midfield",
+      "position_group": "Milieux",
+      "foot": "Droite",
+      "market_value_eur": 55000000,
+      "market_value_date": "2026-07-22",
+      "height_cm": 185,
+      "age": 25.9,
+      "nationality": "Morocco",
+      "shirt_number": "34",
+      "tm_league": "Bundesliga",
+      "tm_club_mismatch": false,
+      "date_of_birth": "2001-01-28",
+      "second_nationality": "Belgium",
+      "joined_club": "2026-07-01",
+      "previous_market_value_eur": 40000000,
+      "previous_market_value_date": "2026-05-28",
+      "market_value_change_pct": 37.5,
+      "highest_market_value_eur": 55000000,
+      "highest_market_value_date": "2026-07-22",
+      "url": "https://www.transfermarkt.com/ismael-saibari/profil/spieler/702869",
+      "is_gk": false,
+      "matches": 8,
+      "minutes": 350,
+      "goals": 2,
+      "assists": 2,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 4,
+      "save_pct": 0.0,
+      "shots": 22,
+      "sot": 9,
+      "goals_per_match": 0.25,
+      "assists_per_match": 0.25,
+      "goals_per_90": 0.51,
+      "assists_per_90": 0.51,
+      "ga_per_90": null,
+      "gk_score": 0.0,
+      "percentiles": {
+        "goals_per_90": 89,
+        "assists_per_90": 93,
+        "minutes": 38,
+        "matches": 41,
+        "saves": 93,
+        "clean_sheets": 100,
+        "save_pct": 93
+      },
+      "rank": 18
     },
     {
       "league": "bundesliga",
@@ -14434,7 +14758,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 13
+      "rank": 19
     },
     {
       "league": "bundesliga",
@@ -14488,7 +14812,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 14
+      "rank": 20
     },
     {
       "league": "bundesliga",
@@ -14542,7 +14866,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 15
+      "rank": 21
     },
     {
       "league": "bundesliga",
@@ -14596,7 +14920,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 16
+      "rank": 22
     },
     {
       "league": "bundesliga",
@@ -14650,7 +14974,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 17
+      "rank": 23
     },
     {
       "league": "bundesliga",
@@ -14704,7 +15028,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 18
+      "rank": 24
     },
     {
       "league": "bundesliga",
@@ -14758,7 +15082,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 19
+      "rank": 25
     },
     {
       "league": "bundesliga",
@@ -14812,7 +15136,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 20
+      "rank": 26
     },
     {
       "league": "bundesliga",
@@ -14866,7 +15190,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 21
+      "rank": 27
     },
     {
       "league": "bundesliga",
@@ -14920,7 +15244,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 22
+      "rank": 28
     },
     {
       "league": "bundesliga",
@@ -14974,7 +15298,7 @@
         "clean_sheets": 100,
         "save_pct": 93
       },
-      "rank": 23
+      "rank": 29
     },
     {
       "league": "bundesliga",
@@ -15024,330 +15348,6 @@
         "assists_per_90": 89,
         "minutes": 51,
         "matches": 100,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 24
-    },
-    {
-      "league": "bundesliga",
-      "player": "Chuki",
-      "team": "SV Werder Bremen",
-      "position": "Attacking Midfield",
-      "position_group": "Milieux",
-      "foot": "Gauche",
-      "market_value_eur": 10000000,
-      "market_value_date": "2026-10-02",
-      "height_cm": 176,
-      "age": 22.7,
-      "nationality": "Spain",
-      "shirt_number": "20",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2004-04-29",
-      "second_nationality": "",
-      "joined_club": "2026-07-01",
-      "previous_market_value_eur": 8000000,
-      "previous_market_value_date": "2026-06-22",
-      "market_value_change_pct": 25.0,
-      "highest_market_value_eur": 10000000,
-      "highest_market_value_date": "2026-10-02",
-      "url": "https://www.transfermarkt.com/chuki/profil/spieler/926763",
-      "is_gk": false,
-      "matches": 14,
-      "minutes": 792,
-      "goals": 0,
-      "assists": 3,
-      "yellow_cards": 2,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 18,
-      "save_pct": 0.0,
-      "shots": 21,
-      "sot": 8,
-      "goals_per_match": 0.0,
-      "assists_per_match": 0.21,
-      "goals_per_90": 0.0,
-      "assists_per_90": 0.34,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 59,
-        "assists_per_90": 89,
-        "minutes": 67,
-        "matches": 100,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 25
-    },
-    {
-      "league": "bundesliga",
-      "player": "Lennart Karl",
-      "team": "Bayern Munich",
-      "position": "Attacking Midfield",
-      "position_group": "Milieux",
-      "foot": "Gauche",
-      "market_value_eur": 60000000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 168,
-      "age": 18.8,
-      "nationality": "Germany",
-      "shirt_number": "42",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2008-02-22",
-      "second_nationality": "",
-      "joined_club": "2025-06-01",
-      "previous_market_value_eur": 60000000,
-      "previous_market_value_date": "2025-12-19",
-      "market_value_change_pct": 0.0,
-      "highest_market_value_eur": 60000000,
-      "highest_market_value_date": "2026-05-27",
-      "url": "https://www.transfermarkt.com/lennart-karl/profil/spieler/1075147",
-      "is_gk": false,
-      "matches": 13,
-      "minutes": 535,
-      "goals": 2,
-      "assists": 2,
-      "yellow_cards": 0,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 7,
-      "save_pct": 0.0,
-      "shots": 23,
-      "sot": 5,
-      "goals_per_match": 0.15,
-      "assists_per_match": 0.15,
-      "goals_per_90": 0.34,
-      "assists_per_90": 0.34,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 83,
-        "assists_per_90": 89,
-        "minutes": 52,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 26
-    },
-    {
-      "league": "bundesliga",
-      "player": "Anthony Caci",
-      "team": "1. FSV Mainz 05",
-      "position": "Right-Back",
-      "position_group": "Défenseurs",
-      "foot": "Ambidextre",
-      "market_value_eur": 7000000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 184,
-      "age": 29.5,
-      "nationality": "France",
-      "shirt_number": "19",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "1997-07-01",
-      "second_nationality": "",
-      "joined_club": "2022-07-01",
-      "previous_market_value_eur": 8000000,
-      "previous_market_value_date": "2026-03-20",
-      "market_value_change_pct": -12.5,
-      "highest_market_value_eur": 12000000,
-      "highest_market_value_date": "2025-06-05",
-      "url": "https://www.transfermarkt.com/anthony-caci/profil/spieler/453016",
-      "is_gk": false,
-      "matches": 13,
-      "minutes": 812,
-      "goals": 4,
-      "assists": 3,
-      "yellow_cards": 3,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 27,
-      "save_pct": 0.0,
-      "shots": 11,
-      "sot": 7,
-      "goals_per_match": 0.31,
-      "assists_per_match": 0.23,
-      "goals_per_90": 0.44,
-      "assists_per_90": 0.33,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 87,
-        "assists_per_90": 88,
-        "minutes": 71,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 27
-    },
-    {
-      "league": "bundesliga",
-      "player": "Niklas Beste",
-      "team": "SC Freiburg",
-      "position": "Right Winger",
-      "position_group": "Attaquants",
-      "foot": "Gauche",
-      "market_value_eur": 10000000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 175,
-      "age": 28.0,
-      "nationality": "Germany",
-      "shirt_number": "19",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "1999-01-04",
-      "second_nationality": "",
-      "joined_club": "2025-01-31",
-      "previous_market_value_eur": 7000000,
-      "previous_market_value_date": "2025-12-19",
-      "market_value_change_pct": 42.9,
-      "highest_market_value_eur": 15000000,
-      "highest_market_value_date": "2024-05-29",
-      "url": "https://www.transfermarkt.com/niklas-beste/profil/spieler/342967",
-      "is_gk": false,
-      "matches": 13,
-      "minutes": 820,
-      "goals": 1,
-      "assists": 3,
-      "yellow_cards": 2,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 11,
-      "save_pct": 0.0,
-      "shots": 16,
-      "sot": 4,
-      "goals_per_match": 0.08,
-      "assists_per_match": 0.23,
-      "goals_per_90": 0.11,
-      "assists_per_90": 0.33,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 67,
-        "assists_per_90": 88,
-        "minutes": 72,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 28
-    },
-    {
-      "league": "bundesliga",
-      "player": "Said El Mala",
-      "team": "1. FC Köln",
-      "position": "Left Winger",
-      "position_group": "Attaquants",
-      "foot": "Ambidextre",
-      "market_value_eur": 50000000,
-      "market_value_date": "2026-10-02",
-      "height_cm": 187,
-      "age": 20.3,
-      "nationality": "Germany",
-      "shirt_number": "10",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2006-08-26",
-      "second_nationality": "",
-      "joined_club": "2024-07-01",
-      "previous_market_value_eur": 45000000,
-      "previous_market_value_date": "2026-05-27",
-      "market_value_change_pct": 11.1,
-      "highest_market_value_eur": 50000000,
-      "highest_market_value_date": "2026-10-02",
-      "url": "https://www.transfermarkt.com/said-el-mala/profil/spieler/1168219",
-      "is_gk": false,
-      "matches": 13,
-      "minutes": 808,
-      "goals": 7,
-      "assists": 3,
-      "yellow_cards": 2,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 14,
-      "save_pct": 0.0,
-      "shots": 50,
-      "sot": 17,
-      "goals_per_match": 0.54,
-      "assists_per_match": 0.23,
-      "goals_per_90": 0.78,
-      "assists_per_90": 0.33,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 95,
-        "assists_per_90": 88,
-        "minutes": 69,
-        "matches": 83,
-        "saves": 93,
-        "clean_sheets": 100,
-        "save_pct": 93
-      },
-      "rank": 29
-    },
-    {
-      "league": "bundesliga",
-      "player": "Fábio Silva",
-      "team": "Borussia Dortmund",
-      "position": "Centre-Forward",
-      "position_group": "Attaquants",
-      "foot": "Droite",
-      "market_value_eur": 22000000,
-      "market_value_date": "2026-05-27",
-      "height_cm": 185,
-      "age": 24.4,
-      "nationality": "Portugal",
-      "shirt_number": "21",
-      "tm_league": "Bundesliga",
-      "tm_club_mismatch": false,
-      "date_of_birth": "2002-07-19",
-      "second_nationality": "",
-      "joined_club": "2025-08-29",
-      "previous_market_value_eur": 28000000,
-      "previous_market_value_date": "2025-12-19",
-      "market_value_change_pct": -21.4,
-      "highest_market_value_eur": 28000000,
-      "highest_market_value_date": "2025-12-19",
-      "url": "https://www.transfermarkt.com/fabio-silva/profil/spieler/505653",
-      "is_gk": false,
-      "matches": 13,
-      "minutes": 544,
-      "goals": 4,
-      "assists": 2,
-      "yellow_cards": 1,
-      "red_cards": 0,
-      "saves": 0,
-      "clean_sheets": 0,
-      "goals_conceded": 9,
-      "save_pct": 0.0,
-      "shots": 20,
-      "sot": 7,
-      "goals_per_match": 0.31,
-      "assists_per_match": 0.15,
-      "goals_per_90": 0.66,
-      "assists_per_90": 0.33,
-      "ga_per_90": null,
-      "gk_score": 0.0,
-      "percentiles": {
-        "goals_per_90": 93,
-        "assists_per_90": 88,
-        "minutes": 53,
-        "matches": 83,
         "saves": 93,
         "clean_sheets": 100,
         "save_pct": 93

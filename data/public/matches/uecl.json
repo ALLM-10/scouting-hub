@@ -164,12 +164,12 @@
     ]
   },
   {
-    "id": "2026-10-15_copenhagen_braga",
+    "id": "2026-10-15_f_c_k_benhavn_braga",
     "league": "uecl",
     "matchday": 1,
     "date": "2026-10-15",
     "status": "finished",
-    "home_team": "Copenhagen",
+    "home_team": "F.C. København",
     "away_team": "Braga",
     "home_goals": 3,
     "away_goals": 0,
@@ -184,7 +184,7 @@
     "goals_events": [
       {
         "minute": 79,
-        "team": "Copenhagen",
+        "team": "F.C. København",
         "side": "home",
         "player": "Andreas Cornelius",
         "assist": "Birger Meling",
@@ -192,7 +192,7 @@
       },
       {
         "minute": 86,
-        "team": "Copenhagen",
+        "team": "F.C. København",
         "side": "home",
         "player": "Andreas Cornelius",
         "assist": "Thapelo Maseko",
@@ -274,13 +274,13 @@
     ]
   },
   {
-    "id": "2026-10-15_gent_aarhus",
+    "id": "2026-10-15_gent_aarhus_gf",
     "league": "uecl",
     "matchday": 1,
     "date": "2026-10-15",
     "status": "finished",
     "home_team": "Gent",
-    "away_team": "Aarhus",
+    "away_team": "Aarhus GF",
     "home_goals": 1,
     "away_goals": 0,
     "home_yellow": null,
@@ -445,13 +445,13 @@
     ]
   },
   {
-    "id": "2026-10-15_lugano_crvena_zvezda",
+    "id": "2026-10-15_lugano_red_star_belgrade",
     "league": "uecl",
     "matchday": 1,
     "date": "2026-10-15",
     "status": "finished",
     "home_team": "Lugano",
-    "away_team": "Crvena Zvezda",
+    "away_team": "Red Star Belgrade",
     "home_goals": 3,
     "away_goals": 2,
     "home_yellow": null,
@@ -473,7 +473,7 @@
       },
       {
         "minute": 32,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "away",
         "player": "Timi Elsnik",
         "assist": "Matej Gashtarov",
@@ -481,7 +481,7 @@
       },
       {
         "minute": 67,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "away",
         "player": "Rade Krunic",
         "assist": "Muhammed-Cham Saracevic",
@@ -506,12 +506,12 @@
     ]
   },
   {
-    "id": "2026-10-15_mjallby_inter_escaldes",
+    "id": "2026-10-15_mjallby_aif_inter_escaldes",
     "league": "uecl",
     "matchday": 1,
     "date": "2026-10-15",
     "status": "finished",
-    "home_team": "Mjällby",
+    "home_team": "Mjällby AIF",
     "away_team": "Inter Escaldes",
     "home_goals": 2,
     "away_goals": 0,
@@ -526,7 +526,7 @@
     "goals_events": [
       {
         "minute": 54,
-        "team": "Mjällby",
+        "team": "Mjällby AIF",
         "side": "home",
         "player": "Jacob Bergstrom",
         "assist": null,
@@ -740,12 +740,12 @@
     ]
   },
   {
-    "id": "2026-10-22_aarhus_egnatia",
+    "id": "2026-10-22_aarhus_gf_egnatia",
     "league": "uecl",
     "matchday": 2,
     "date": "2026-10-22",
     "status": "finished",
-    "home_team": "Aarhus",
+    "home_team": "Aarhus GF",
     "away_team": "Egnatia",
     "home_goals": 1,
     "away_goals": 1,
@@ -768,7 +768,7 @@
       },
       {
         "minute": 49,
-        "team": "Aarhus",
+        "team": "Aarhus GF",
         "side": "home",
         "player": "James Bogere",
         "assist": "Sebastian Jorgensen",
@@ -888,13 +888,13 @@
     ]
   },
   {
-    "id": "2026-10-22_crvena_zvezda_copenhagen",
+    "id": "2026-10-22_red_star_belgrade_f_c_k_benhavn",
     "league": "uecl",
     "matchday": 2,
     "date": "2026-10-22",
     "status": "finished",
-    "home_team": "Crvena Zvezda",
-    "away_team": "Copenhagen",
+    "home_team": "Red Star Belgrade",
+    "away_team": "F.C. København",
     "home_goals": 2,
     "away_goals": 2,
     "home_yellow": null,
@@ -908,7 +908,7 @@
     "goals_events": [
       {
         "minute": 29,
-        "team": "Copenhagen",
+        "team": "F.C. København",
         "side": "away",
         "player": "Matej Gashtarov",
         "assist": null,
@@ -916,7 +916,7 @@
       },
       {
         "minute": 34,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "home",
         "player": "Timi Elsnik",
         "assist": "Vladimir Lucic",
@@ -924,7 +924,7 @@
       },
       {
         "minute": 41,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "home",
         "player": "Vasilije Kostov",
         "assist": "Mihailo Ristic",
@@ -932,7 +932,7 @@
       },
       {
         "minute": 70,
-        "team": "Copenhagen",
+        "team": "F.C. København",
         "side": "away",
         "player": "Maher Carrizo",
         "assist": "Ákos Markgráf",
@@ -1047,13 +1047,13 @@
     ]
   },
   {
-    "id": "2026-10-22_iberia_tbilisi_mjallby",
+    "id": "2026-10-22_iberia_tbilisi_mjallby_aif",
     "league": "uecl",
     "matchday": 2,
     "date": "2026-10-22",
     "status": "finished",
     "home_team": "Iberia Tbilisi",
-    "away_team": "Mjällby",
+    "away_team": "Mjällby AIF",
     "home_goals": 1,
     "away_goals": 1,
     "home_yellow": null,
@@ -1496,12 +1496,12 @@
     ]
   },
   {
-    "id": "2026-11-05_aarhus_braga",
+    "id": "2026-11-05_aarhus_gf_braga",
     "league": "uecl",
     "matchday": 3,
     "date": "2026-11-05",
     "status": "finished",
-    "home_team": "Aarhus",
+    "home_team": "Aarhus GF",
     "away_team": "Braga",
     "home_goals": 0,
     "away_goals": 0,
@@ -1553,12 +1553,12 @@
     ]
   },
   {
-    "id": "2026-11-05_copenhagen_iberia_tbilisi",
+    "id": "2026-11-05_f_c_k_benhavn_iberia_tbilisi",
     "league": "uecl",
     "matchday": 3,
     "date": "2026-11-05",
     "status": "finished",
-    "home_team": "Copenhagen",
+    "home_team": "F.C. København",
     "away_team": "Iberia Tbilisi",
     "home_goals": 2,
     "away_goals": 1,
@@ -1573,12 +1573,12 @@
     "goals_events": []
   },
   {
-    "id": "2026-11-05_crvena_zvezda_inter_escaldes",
+    "id": "2026-11-05_red_star_belgrade_inter_escaldes",
     "league": "uecl",
     "matchday": 3,
     "date": "2026-11-05",
     "status": "finished",
-    "home_team": "Crvena Zvezda",
+    "home_team": "Red Star Belgrade",
     "away_team": "Inter Escaldes",
     "home_goals": 2,
     "away_goals": 1,
@@ -1601,7 +1601,7 @@
       },
       {
         "minute": 80,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "home",
         "player": "Vladimir Lucic",
         "assist": "Rade Krunic",
@@ -1609,7 +1609,7 @@
       },
       {
         "minute": 92,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "home",
         "player": "Javier Díaz",
         "assist": null,
@@ -1814,12 +1814,12 @@
     ]
   },
   {
-    "id": "2026-11-05_mjallby_borac",
+    "id": "2026-11-05_mjallby_aif_borac",
     "league": "uecl",
     "matchday": 3,
     "date": "2026-11-05",
     "status": "finished",
-    "home_team": "Mjällby",
+    "home_team": "Mjällby AIF",
     "away_team": "Borac",
     "home_goals": 2,
     "away_goals": 0,
@@ -1834,7 +1834,7 @@
     "goals_events": [
       {
         "minute": 54,
-        "team": "Mjällby",
+        "team": "Mjällby AIF",
         "side": "home",
         "player": "Jacob Bergstrom",
         "assist": null,
@@ -1842,7 +1842,7 @@
       },
       {
         "minute": 88,
-        "team": "Mjällby",
+        "team": "Mjällby AIF",
         "side": "home",
         "player": "Mads Enggård",
         "assist": "Áki Debes Samuelsen",
@@ -2306,13 +2306,13 @@
     ]
   },
   {
-    "id": "2026-11-26_brann_aarhus",
+    "id": "2026-11-26_brann_aarhus_gf",
     "league": "uecl",
     "matchday": 4,
     "date": "2026-11-26",
     "status": "finished",
     "home_team": "Brann",
-    "away_team": "Aarhus",
+    "away_team": "Aarhus GF",
     "home_goals": 1,
     "away_goals": 4,
     "home_yellow": null,
@@ -2326,7 +2326,7 @@
     "goals_events": [
       {
         "minute": 25,
-        "team": "Aarhus",
+        "team": "Aarhus GF",
         "side": "away",
         "player": "Tobias Bech",
         "assist": null,
@@ -2342,7 +2342,7 @@
       },
       {
         "minute": 56,
-        "team": "Aarhus",
+        "team": "Aarhus GF",
         "side": "away",
         "player": "Stefen Tchamche",
         "assist": "Callum McCowatt",
@@ -2350,7 +2350,7 @@
       },
       {
         "minute": 60,
-        "team": "Aarhus",
+        "team": "Aarhus GF",
         "side": "away",
         "player": "Magnus Knudsen",
         "assist": null,
@@ -2539,13 +2539,13 @@
     ]
   },
   {
-    "id": "2026-11-26_gent_crvena_zvezda",
+    "id": "2026-11-26_gent_red_star_belgrade",
     "league": "uecl",
     "matchday": 4,
     "date": "2026-11-26",
     "status": "finished",
     "home_team": "Gent",
-    "away_team": "Crvena Zvezda",
+    "away_team": "Red Star Belgrade",
     "home_goals": 1,
     "away_goals": 1,
     "home_yellow": null,
@@ -2567,7 +2567,7 @@
       },
       {
         "minute": 85,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "away",
         "player": "Matej Gashtarov",
         "assist": "Tomás Händel",
@@ -2723,13 +2723,13 @@
     "goals_events": []
   },
   {
-    "id": "2026-11-26_inter_escaldes_copenhagen",
+    "id": "2026-11-26_inter_escaldes_f_c_k_benhavn",
     "league": "uecl",
     "matchday": 4,
     "date": "2026-11-26",
     "status": "finished",
     "home_team": "Inter Escaldes",
-    "away_team": "Copenhagen",
+    "away_team": "F.C. København",
     "home_goals": 2,
     "away_goals": 0,
     "home_yellow": null,
@@ -2797,13 +2797,13 @@
     ]
   },
   {
-    "id": "2026-11-26_kairat_almaty_mjallby",
+    "id": "2026-11-26_kairat_almaty_mjallby_aif",
     "league": "uecl",
     "matchday": 4,
     "date": "2026-11-26",
     "status": "finished",
     "home_team": "Kairat Almaty",
-    "away_team": "Mjällby",
+    "away_team": "Mjällby AIF",
     "home_goals": 1,
     "away_goals": 0,
     "home_yellow": null,
@@ -2961,12 +2961,12 @@
     ]
   },
   {
-    "id": "2026-12-10_aarhus_twente",
+    "id": "2026-12-10_aarhus_gf_twente",
     "league": "uecl",
     "matchday": 5,
     "date": "2026-12-10",
     "status": "finished",
-    "home_team": "Aarhus",
+    "home_team": "Aarhus GF",
     "away_team": "Twente",
     "home_goals": 1,
     "away_goals": 0,
@@ -2981,7 +2981,7 @@
     "goals_events": [
       {
         "minute": 71,
-        "team": "Aarhus",
+        "team": "Aarhus GF",
         "side": "home",
         "player": "Frederik Emmery",
         "assist": "Magnus Knudsen",
@@ -3064,12 +3064,12 @@
     ]
   },
   {
-    "id": "2026-12-10_copenhagen_lugano",
+    "id": "2026-12-10_f_c_k_benhavn_lugano",
     "league": "uecl",
     "matchday": 5,
     "date": "2026-12-10",
     "status": "finished",
-    "home_team": "Copenhagen",
+    "home_team": "F.C. København",
     "away_team": "Lugano",
     "home_goals": 1,
     "away_goals": 1,
@@ -3092,7 +3092,7 @@
       },
       {
         "minute": 10,
-        "team": "Copenhagen",
+        "team": "F.C. København",
         "side": "home",
         "player": "Andreas Cornelius",
         "assist": null,
@@ -3339,13 +3339,13 @@
     ]
   },
   {
-    "id": "2026-12-10_iberia_tbilisi_crvena_zvezda",
+    "id": "2026-12-10_iberia_tbilisi_red_star_belgrade",
     "league": "uecl",
     "matchday": 5,
     "date": "2026-12-10",
     "status": "finished",
     "home_team": "Iberia Tbilisi",
-    "away_team": "Crvena Zvezda",
+    "away_team": "Red Star Belgrade",
     "home_goals": 0,
     "away_goals": 1,
     "home_yellow": null,
@@ -3478,12 +3478,12 @@
     ]
   },
   {
-    "id": "2026-12-10_mjallby_pafos",
+    "id": "2026-12-10_mjallby_aif_pafos",
     "league": "uecl",
     "matchday": 5,
     "date": "2026-12-10",
     "status": "finished",
-    "home_team": "Mjällby",
+    "home_team": "Mjällby AIF",
     "away_team": "Pafos",
     "home_goals": 0,
     "away_goals": 1,
@@ -3724,13 +3724,13 @@
     ]
   },
   {
-    "id": "2026-12-17_atalanta_mjallby",
+    "id": "2026-12-17_atalanta_mjallby_aif",
     "league": "uecl",
     "matchday": 6,
     "date": "2026-12-17",
     "status": "finished",
     "home_team": "Atalanta",
-    "away_team": "Mjällby",
+    "away_team": "Mjällby AIF",
     "home_goals": 4,
     "away_goals": 0,
     "home_yellow": null,
@@ -3968,12 +3968,12 @@
     ]
   },
   {
-    "id": "2026-12-17_crvena_zvezda_trabzonspor",
+    "id": "2026-12-17_red_star_belgrade_trabzonspor",
     "league": "uecl",
     "matchday": 6,
     "date": "2026-12-17",
     "status": "finished",
-    "home_team": "Crvena Zvezda",
+    "home_team": "Red Star Belgrade",
     "away_team": "Trabzonspor",
     "home_goals": 2,
     "away_goals": 1,
@@ -3996,7 +3996,7 @@
       },
       {
         "minute": 64,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "home",
         "player": "Bamba Dieng",
         "assist": "Vladimir Lucic",
@@ -4004,7 +4004,7 @@
       },
       {
         "minute": 85,
-        "team": "Crvena Zvezda",
+        "team": "Red Star Belgrade",
         "side": "home",
         "player": "Tomás Händel",
         "assist": "Rade Krunic",
@@ -4050,13 +4050,13 @@
     ]
   },
   {
-    "id": "2026-12-17_inter_escaldes_aarhus",
+    "id": "2026-12-17_inter_escaldes_aarhus_gf",
     "league": "uecl",
     "matchday": 6,
     "date": "2026-12-17",
     "status": "finished",
     "home_team": "Inter Escaldes",
-    "away_team": "Aarhus",
+    "away_team": "Aarhus GF",
     "home_goals": 0,
     "away_goals": 0,
     "home_yellow": null,
@@ -4445,13 +4445,13 @@
     "goals_events": []
   },
   {
-    "id": "2026-12-17_u_craiova_copenhagen",
+    "id": "2026-12-17_u_craiova_f_c_k_benhavn",
     "league": "uecl",
     "matchday": 6,
     "date": "2026-12-17",
     "status": "finished",
     "home_team": "U. Craiova",
-    "away_team": "Copenhagen",
+    "away_team": "F.C. København",
     "home_goals": 0,
     "away_goals": 3,
     "home_yellow": null,
@@ -4465,7 +4465,7 @@
     "goals_events": [
       {
         "minute": 50,
-        "team": "Copenhagen",
+        "team": "F.C. København",
         "side": "away",
         "player": "Robert",
         "assist": "William Clem",
@@ -4473,7 +4473,7 @@
       },
       {
         "minute": 71,
-        "team": "Copenhagen",
+        "team": "F.C. København",
         "side": "away",
         "player": "Mohamed Elyounoussi",
         "assist": "Felix Beijmo",

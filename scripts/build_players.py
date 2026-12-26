@@ -18,6 +18,7 @@ except Exception:
     standings_canonical_team = None
 
 EUROPE_LEAGUES = {"ucl", "uel", "uecl"}
+DOMESTIC_LEAGUES = ("ligue1", "epl", "laliga", "seriea", "bundesliga")
 
 EXTRA_TEAM_ALIASES: dict[str, str] = {
     # Ligue 1
@@ -85,17 +86,23 @@ EXTRA_TEAM_ALIASES: dict[str, str] = {
     "koln": "1. FC Köln",
     "fc koln": "1. FC Köln",
     "1 fc koln": "1. FC Köln",
+    "fc cologne": "1. FC Köln",
     "mainz": "1. FSV Mainz 05",
     "mainz 05": "1. FSV Mainz 05",
     "fsv mainz 05": "1. FSV Mainz 05",
     "1 fsv mainz 05": "1. FSV Mainz 05",
     "hamburger sv": "Hamburger SV",
+    "hamburg sv": "Hamburger SV",
     "hamburg": "Hamburger SV",
     "schalke": "FC Schalke 04",
     "schalke 04": "FC Schalke 04",
     "fc schalke 04": "FC Schalke 04",
     "elversberg": "SV 07 Elversberg",
+    "sv elversberg": "SV 07 Elversberg",
     "sv 07 elversberg": "SV 07 Elversberg",
+    "leverkusen": "Bayer 04 Leverkusen",
+    "bayer leverkusen": "Bayer 04 Leverkusen",
+    "bayer 04 leverkusen": "Bayer 04 Leverkusen",
     # Serie A & UEFA
     "as roma": "Roma",
     "roma": "Roma",
@@ -113,8 +120,22 @@ EXTRA_TEAM_ALIASES: dict[str, str] = {
     "porto": "Porto",
     "slavia prague": "Slavia Prague",
     "slavia praha": "Slavia Prague",
+    "sparta prague": "Sparta Prague",
+    "sparta praha": "Sparta Prague",
     "sabah": "Sabah FK",
     "sabah fk": "Sabah FK",
+    "salzburg": "RB Salzburg",
+    "rb salzburg": "RB Salzburg",
+    "lillestrom": "Lillestrøm",
+    "copenhagen": "F.C. København",
+    "fc copenhagen": "F.C. København",
+    "f c kobenhavn": "F.C. København",
+    "crvena zvezda": "Red Star Belgrade",
+    "red star belgrade": "Red Star Belgrade",
+    "mjallby": "Mjällby AIF",
+    "mjallby aif": "Mjällby AIF",
+    "aarhus": "Aarhus GF",
+    "agf": "Aarhus GF",
 }
 
 CLUB_ID_ALIASES: dict[int, str] = {
@@ -235,6 +256,34 @@ def load_standings_team_map(root: Path, league: str) -> dict[str, str]:
         return {}
 
 
+def load_domestic_metadata_fallback(root: Path, name_aliases: dict[str, str]) -> dict[str, dict]:
+    by_norm: dict[str, dict] = {}
+    by_key: dict[str, dict] = {}
+    for lg in DOMESTIC_LEAGUES:
+        path = root / "data" / "public" / "players" / f"{lg}.json"
+        if not path.exists():
+            continue
+        try:
+            rows = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for r in rows:
+            if not isinstance(r, dict):
+                continue
+            val = r.get("market_value_eur")
+            foot = _clean_str(r.get("foot"))
+            url = _safe_url(r.get("url"))
+            if not val and not foot and not url:
+                continue
+            p_norm = canonical_player_norm(r.get("player"), name_aliases)
+            p_key = player_match_key(r.get("player"), name_aliases)
+            if p_norm and ((val or 0) > (by_norm.get(p_norm, {}).get("market_value_eur") or 0)):
+                by_norm[p_norm] = r
+            if p_key and ((val or 0) > (by_key.get(p_key, {}).get("market_value_eur") or 0)):
+                by_key[p_key] = r
+    return {"by_norm": by_norm, "by_key": by_key}
+
+
 def canonical_team(
     name: object,
     club_id: object = None,
@@ -266,10 +315,6 @@ def canonical_team(
     m_key = norm_text(mapped)
     if m_key in standings_map:
         return standings_map[m_key]
-
-    for s_key, s_label in standings_map.items():
-        if len(s_key) >= 6 and (s_key in m_key or m_key in s_key):
-            return s_label
 
     return mapped
 
@@ -637,7 +682,9 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
     raw_csv = root / "data" / "raw" / f"{league}_players.csv"
     standings_map = load_standings_team_map(root, league)
     name_aliases = load_name_aliases(root)
-    allow_global_fallback = league not in EUROPE_LEAGUES
+    is_europe = league in EUROPE_LEAGUES
+    allow_global_fallback = not is_europe
+    domestic_meta = load_domestic_metadata_fallback(root, name_aliases) if is_europe else {"by_norm": {}, "by_key": {}}
 
     tm_lookup = load_transfermarkt_lookup(root, standings_map=standings_map, name_aliases=name_aliases)
     tm_by_team: dict[str, list[tuple[str, dict]]] = {}
@@ -730,9 +777,15 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                     tm_lookup, tm_by_team, tm_by_norm_name, tm_by_key,
                     team, name, name_aliases, allow_global_fallback=allow_global_fallback,
                 )
+                dom_meta = {}
+                if not tm and is_europe:
+                    p_norm = canonical_player_norm(name, name_aliases)
+                    p_mk = player_match_key(name, name_aliases)
+                    dom_meta = domestic_meta["by_norm"].get(p_norm) or domestic_meta["by_key"].get(p_mk) or {}
+
                 fallback_group, fallback_label = map_tm_position(raw_pos)
-                pos_group = tm["position_group"] if tm and tm.get("position_group") else fallback_group
-                pos_label = tm["position"] if tm and tm.get("position") else fallback_label
+                pos_group = tm.get("position_group") or dom_meta.get("position_group") or fallback_group
+                pos_label = tm.get("position") or dom_meta.get("position") or fallback_label
                 is_gk = pos_group == "Gardiens"
 
                 denom_matches = float(matches if matches > 0 else (1 if minutes > 0 else 0))
@@ -742,6 +795,7 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
 
                 seen_keys.add((norm_text(team), player_match_key(name, name_aliases) or canonical_player_norm(name, name_aliases)))
 
+                meta_src = tm or dom_meta
                 players.append(
                     {
                         "league": league,
@@ -749,14 +803,14 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                         "team": team,
                         "position": pos_label,
                         "position_group": pos_group,
-                        "foot": tm.get("foot", ""),
-                        "market_value_eur": tm.get("market_value_eur"),
-                        "market_value_date": tm.get("market_value_date", ""),
-                        "height_cm": tm.get("height_cm"),
-                        "age": tm.get("age"),
-                        "nationality": tm.get("nationality", ""),
-                        "shirt_number": tm.get("shirt_number", ""),
-                        **_tm_fields(tm, club_mismatch=is_fallback),
+                        "foot": meta_src.get("foot", ""),
+                        "market_value_eur": meta_src.get("market_value_eur"),
+                        "market_value_date": meta_src.get("market_value_date", ""),
+                        "height_cm": meta_src.get("height_cm"),
+                        "age": meta_src.get("age"),
+                        "nationality": meta_src.get("nationality", ""),
+                        "shirt_number": meta_src.get("shirt_number", ""),
+                        **_tm_fields(meta_src, club_mismatch=is_fallback),
                         "_from_tm": bool(tm),
                         "is_gk": is_gk,
                         "matches": matches,
@@ -780,39 +834,40 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                     }
                 )
 
-    league_teams = set(standings_map.keys())
-    for (t_norm, _), tm in tm_lookup.items():
-        if league_teams and t_norm not in league_teams:
-            continue
-        key = (t_norm, player_match_key(tm["player"], name_aliases) or canonical_player_norm(tm["player"], name_aliases))
-        if key in seen_keys:
-            continue
-        seen_keys.add(key)
-        is_gk = tm["position_group"] == "Gardiens"
-        players.append(
-            {
-                "league": league,
-                "player": tm["player"],
-                "team": tm["team"],
-                "position": tm["position"],
-                "position_group": tm["position_group"],
-                "foot": tm.get("foot", ""),
-                "market_value_eur": tm.get("market_value_eur"),
-                "market_value_date": tm.get("market_value_date", ""),
-                "height_cm": tm.get("height_cm"),
-                "age": tm.get("age"),
-                "nationality": tm.get("nationality", ""),
-                "shirt_number": tm.get("shirt_number", ""),
-                **_tm_fields(tm, club_mismatch=False),
-                "_from_tm": True,
-                "is_gk": is_gk,
-                "matches": 0, "minutes": 0, "goals": 0, "assists": 0,
-                "yellow_cards": 0, "red_cards": 0, "saves": 0, "clean_sheets": 0,
-                "goals_conceded": 0, "save_pct": 0.0, "shots": 0, "sot": 0,
-                "goals_per_match": 0.0, "assists_per_match": 0.0,
-                "goals_per_90": 0.0, "assists_per_90": 0.0, "ga_per_90": None, "gk_score": 0.0,
-            }
-        )
+    if not is_europe:
+        league_teams = set(standings_map.keys())
+        for (t_norm, _), tm in tm_lookup.items():
+            if league_teams and t_norm not in league_teams:
+                continue
+            key = (t_norm, player_match_key(tm["player"], name_aliases) or canonical_player_norm(tm["player"], name_aliases))
+            if key in seen_keys:
+                continue
+            seen_keys.add(key)
+            is_gk = tm["position_group"] == "Gardiens"
+            players.append(
+                {
+                    "league": league,
+                    "player": tm["player"],
+                    "team": tm["team"],
+                    "position": tm["position"],
+                    "position_group": tm["position_group"],
+                    "foot": tm.get("foot", ""),
+                    "market_value_eur": tm.get("market_value_eur"),
+                    "market_value_date": tm.get("market_value_date", ""),
+                    "height_cm": tm.get("height_cm"),
+                    "age": tm.get("age"),
+                    "nationality": tm.get("nationality", ""),
+                    "shirt_number": tm.get("shirt_number", ""),
+                    **_tm_fields(tm, club_mismatch=False),
+                    "_from_tm": True,
+                    "is_gk": is_gk,
+                    "matches": 0, "minutes": 0, "goals": 0, "assists": 0,
+                    "yellow_cards": 0, "red_cards": 0, "saves": 0, "clean_sheets": 0,
+                    "goals_conceded": 0, "save_pct": 0.0, "shots": 0, "sot": 0,
+                    "goals_per_match": 0.0, "assists_per_match": 0.0,
+                    "goals_per_90": 0.0, "assists_per_90": 0.0, "ga_per_90": None, "gk_score": 0.0,
+                }
+            )
 
     players = _dedupe_players(players, name_aliases)
     compute_percentiles(players)
@@ -823,7 +878,7 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
 
     gks = [p for p in players if p["is_gk"] and p["minutes"] > 0]
     qualified_gks = [p for p in gks if p["minutes"] >= 270] or gks
-    ratio_pool = [p for p in players if not p["is_gk"] and p["minutes"] >= 360] or [p for p in players if p["minutes"] > 0]
+    ratio_pool = [p for p in players if not p["is_gk"] and p["minutes"] >= 270] or [p for p in players if p["minutes"] > 0]
 
     leaderboards = {
         "top_scorers": top(players, lambda p: (-p["goals"], -p["goals_per_90"], p["matches"], p["player"])),
