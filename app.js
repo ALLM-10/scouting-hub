@@ -616,12 +616,12 @@ async function pageJoueurs() {
 
 const TM_GROUPS = ["Gardiens", "Défenseurs", "Milieux", "Attaquants", "Poste non précisé"];
 function tmGroup(p) {
-  if (TM_GROUPS.includes(p.position_group) && p.position_group !== "Poste non précisé") return p.position_group;
   const label = normKey(formatPosition(p));
   if (label.includes("gardien") || label.includes("keeper") || label === "gk") return "Gardiens";
   if (label.includes("defenseur") || label.includes("lateral") || label.includes("back") || label.includes("cb")) return "Défenseurs";
+  if (label.includes("ailier") || label.includes("avant centre") || label.includes("attaquant") || label.includes("forward") || label.includes("wing")) return "Attaquants";
   if (label.includes("milieu") || label.includes("midfield")) return "Milieux";
-  if (label.includes("attaquant") || label.includes("avant centre") || label.includes("ailier") || label.includes("forward") || label.includes("wing")) return "Attaquants";
+  if (TM_GROUPS.includes(p.position_group) && p.position_group !== "Poste non précisé") return p.position_group;
   return "Poste non précisé";
 }
 
