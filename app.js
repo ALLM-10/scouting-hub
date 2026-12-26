@@ -242,7 +242,7 @@ function renderHeader() {
   const target = ["equipe", "joueur"].includes(PAGE) ? "index.html" : location.pathname.split("/").pop() || "index.html";
   document.querySelector("#top").innerHTML = `
     <div class="bar">
-      <a class="brand" href="index.html">Scouting Hub <small>2026/27</small></a>
+      <a class="brand" href="index.html">ScouTim<small>2026/27</small></a>
       <div class="leagues">${Object.entries(LEAGUES).map(([id, label]) => `<a href="${target}?l=${id}" class="${!isHome && id === league ? "on" : ""}">${label}</a>`).join("")}</div>
     </div>
     ${isHome ? "" : `<nav>${nav.map(([href, id, label]) => `<a href="${url(href)}" class="${PAGE === id ? "on" : ""}">${label}</a>`).join("")}</nav>`}`;
@@ -722,13 +722,13 @@ const OUTFIELD_CHART_GROUPS = [
       { key: "goals", label: "Buts", fmt: (v) => String(Math.round(v)), desc: "Total de buts inscrits sur la saison." },
       { key: "goals_per_match", label: "Buts / MJ", fmt: (v) => v.toFixed(2), desc: "Moyenne de buts marqués par match joué." },
       { key: "goals_per_90", label: "Buts / 90", fmt: (v) => v.toFixed(2), desc: "Rythme de buts rapporté à 90 minutes." },
-      { key: "xg", label: "xG total", fmt: (v) => v.toFixed(2), desc: "Buts attendus cumulés selon la qualité des tirs (11footy)." },
+      { key: "xg", label: "xG total", fmt: (v) => v.toFixed(2), desc: "Buts attendus cumulés selon la qualité des tirs." },
       { key: "xg_per_90", label: "xG / 90", fmt: (v) => v.toFixed(2), desc: "Qualité d'occasions créées/conclues par 90 min." },
       { key: "shots_per_90", label: "Tirs / 90", fmt: (v) => v.toFixed(2), desc: "Volume de tirs tentés par 90 minutes." },
       { key: "sot_per_90", label: "Cadrés / 90", fmt: (v) => v.toFixed(2), desc: "Tirs cadrés par 90 minutes." },
-      { key: "big_chances_per_90", label: "Grosses occ. / 90", fmt: (v) => v.toFixed(2), desc: "Grosses occasions franches par 90 min (11footy)." },
-      { key: "attempts_inside_box_per_90", label: "Tirs surface / 90", fmt: (v) => v.toFixed(2), desc: "Frappes dans la surface par 90 min (11footy)." },
-      { key: "headed_attempts_per_90", label: "Têtes / 90", fmt: (v) => v.toFixed(2), desc: "Tentatives de la tête par 90 min (11footy)." },
+      { key: "big_chances_per_90", label: "Grosses occ. / 90", fmt: (v) => v.toFixed(2), desc: "Grosses occasions franches par 90 min." },
+      { key: "attempts_inside_box_per_90", label: "Tirs surface / 90", fmt: (v) => v.toFixed(2), desc: "Frappes dans la surface par 90 min." },
+      { key: "headed_attempts_per_90", label: "Têtes / 90", fmt: (v) => v.toFixed(2), desc: "Tentatives de la tête par 90 min." },
       { key: "xg_diff_per_90", label: "Buts - xG / 90", fmt: (v) => signed(Number(v.toFixed(2))), desc: "Écart de finition par 90 min (positif = surperformance)." },
     ],
   },
@@ -738,7 +738,7 @@ const OUTFIELD_CHART_GROUPS = [
       { key: "assists", label: "Passes D", fmt: (v) => String(Math.round(v)), desc: "Total de passes décisives." },
       { key: "assists_per_match", label: "PD / MJ", fmt: (v) => v.toFixed(2), desc: "Passes décisives par match joué." },
       { key: "assists_per_90", label: "PD / 90", fmt: (v) => v.toFixed(2), desc: "Passes décisives par 90 minutes." },
-      { key: "key_passes_per_90", label: "Passes clés / 90", fmt: (v) => v.toFixed(2), desc: "Passes menant à un tir par 90 min (11footy)." },
+      { key: "key_passes_per_90", label: "Passes clés / 90", fmt: (v) => v.toFixed(2), desc: "Passes menant à un tir par 90 min." },
       { key: "fouls_suffered_per_90", label: "Fautes subies / 90", fmt: (v) => v.toFixed(2), desc: "Capacité à fixer et obtenir des fautes par 90 min." },
     ],
   },
@@ -758,7 +758,7 @@ const OUTFIELD_CHART_GROUPS = [
 
 const GK_CHART_GROUPS = [
   {
-    title: "Gardiennage, Arrêts & Buts évités",
+    title: "Gardiennage, Arrêts & Discipline",
     metrics: [
       { key: "saves", label: "Arrêts", fmt: (v) => String(Math.round(v)), desc: "Total d'arrêts effectués." },
       { key: "save_pct", label: "% Arrêts", fmt: (v) => `${v.toFixed(1)}%`, desc: "Pourcentage de tirs cadrés repoussés." },
@@ -766,7 +766,6 @@ const GK_CHART_GROUPS = [
       { key: "goals_conceded", label: "Buts encaissés", fmt: (v) => String(Math.round(v)), desc: "Total de buts encaissés." },
       { key: "ga_per_90", label: "BC / 90", fmt: (v) => v.toFixed(2), desc: "Buts encaissés par 90 minutes." },
       { key: "gk_score", label: "Score GK", fmt: (v) => v.toFixed(1), desc: "Indice composite gardien calculé par le pipeline." },
-      { key: "xg_prevented", label: "xG évités", fmt: (v) => signed(Number(v.toFixed(2))), desc: "Différence entre xG adverses et buts encaissés (11footy)." },
     ],
   },
   {
@@ -937,7 +936,7 @@ function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = n
 
   const mins = Number(player.minutes) || 0;
   const warningHtml = mins < MIN_MINUTES_RELIABILITY
-    ? `<p class="meta warn">Attention : ce joueur totalise ${esc(mins)} minutes (seuil : ${MIN_MINUTES_RELIABILITY} min) ; certaines statistiques sont à prendre avec précaution.</p>`
+    ? `<p class="meta warn">Attention : ce joueur totalise ${esc(mins)} minutes (seuil : ${MIN_MINUTES_RELIABILITY} min) ! Certaines de ses statistiques sont donc à prendre avec précaution.</p>`
     : "";
 
   return `
