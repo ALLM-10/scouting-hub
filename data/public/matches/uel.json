@@ -1,1370 +1,5355 @@
 [
   {
-    "date": "2026-09-16",
+    "id": "2026-09-16_anderlecht_olympique_lyonnais",
+    "league": "uel",
     "matchday": 1,
-    "home_team": "AC Milan",
-    "away_team": "Benfica",
-    "home_goals": 0,
-    "away_goals": 2,
-    "status": "finished"
-  },
-  {
     "date": "2026-09-16",
-    "matchday": 1,
+    "status": "finished",
     "home_team": "Anderlecht",
     "away_team": "Olympique Lyonnais",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 8,
+        "team": "Olympique Lyonnais",
+        "side": "away",
+        "player": "Noah Nartey",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 22,
+        "team": "Olympique Lyonnais",
+        "side": "away",
+        "player": "Keito Nakamura",
+        "assist": "Mohamed Ouédraogo",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-16",
+    "id": "2026-09-16_ararat_armenia_sparta_prague",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-16",
+    "status": "finished",
     "home_team": "Ararat-Armenia",
     "away_team": "Sparta Prague",
     "home_goals": 1,
     "away_goals": 4,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 22,
+        "team": "Sparta Prague",
+        "side": "away",
+        "player": "Tobias Guddal",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 53,
+        "team": "Sparta Prague",
+        "side": "away",
+        "player": "John Mercado",
+        "assist": "Josimar Alcócer",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-16",
+    "id": "2026-09-16_ararat_armenia_sparta_praha",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-16",
+    "status": "finished",
     "home_team": "Ararat-Armenia",
     "away_team": "Sparta Praha",
     "home_goals": 1,
     "away_goals": 4,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-09-16",
+    "id": "2026-09-16_h_beer_sheva_gnk_dinamo",
+    "league": "uel",
     "matchday": 1,
-    "home_team": "Bayer Leverkusen",
-    "away_team": "Celje",
-    "home_goals": 2,
-    "away_goals": 0,
-    "status": "finished"
-  },
-  {
     "date": "2026-09-16",
-    "matchday": 1,
+    "status": "finished",
     "home_team": "H. Beer-Sheva",
     "away_team": "GNK Dinamo",
     "home_goals": 0,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-09-16",
+    "id": "2026-09-16_bayer_leverkusen_celje",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-16",
+    "status": "finished",
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Celje",
+    "home_goals": 2,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 15,
+        "team": "Bayer Leverkusen",
+        "side": "home",
+        "player": "Svit Seslar",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-16_ac_milan_benfica",
+    "league": "uel",
+    "matchday": 1,
+    "date": "2026-09-16",
+    "status": "finished",
+    "home_team": "AC Milan",
+    "away_team": "Benfica",
+    "home_goals": 0,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 16,
+        "team": "Benfica",
+        "side": "away",
+        "player": "Dodi Lukébakio",
+        "assist": "Jakub Kaminski",
+        "type": "goal"
+      },
+      {
+        "minute": 53,
+        "team": "Benfica",
+        "side": "away",
+        "player": "Jakub Kaminski",
+        "assist": "Souffian El Karouani",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-09-16_olympiacos_jagiellonia",
+    "league": "uel",
+    "matchday": 1,
+    "date": "2026-09-16",
+    "status": "finished",
     "home_team": "Olympiacos",
     "away_team": "Jagiellonia",
     "home_goals": 2,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 20,
+        "team": "Jagiellonia",
+        "side": "away",
+        "player": "Kajetan Szmyt",
+        "assist": "Nik Prelec",
+        "type": "goal"
+      },
+      {
+        "minute": 43,
+        "team": "Olympiacos",
+        "side": "home",
+        "player": "Armando González",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-16",
+    "id": "2026-09-16_omonia_celta_vigo",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-16",
+    "status": "finished",
     "home_team": "Omonia",
     "away_team": "Celta Vigo",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 88,
+        "team": "Omonia",
+        "side": "home",
+        "player": "Jure Balkovec",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-16",
+    "id": "2026-09-16_sturm_graz_stade_rennais_fc",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-16",
+    "status": "finished",
     "home_team": "Sturm Graz",
     "away_team": "Stade Rennais FC",
     "home_goals": 0,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-09-16",
+    "id": "2026-09-16_sunderland_az_alkmaar",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-16",
+    "status": "finished",
     "home_team": "Sunderland",
     "away_team": "AZ Alkmaar",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 66,
+        "team": "Sunderland",
+        "side": "home",
+        "player": "Enzo Le Fée",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_besiktas_marseille",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "Besiktas",
     "away_team": "Marseille",
     "home_goals": 4,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 15,
+        "team": "Besiktas",
+        "side": "home",
+        "player": "Ilhan Fakili",
+        "assist": "Junior Olaitan",
+        "type": "goal"
+      },
+      {
+        "minute": 29,
+        "team": "Marseille",
+        "side": "away",
+        "player": "Keyliane Abdallah",
+        "assist": "Himad Abdelli",
+        "type": "goal"
+      },
+      {
+        "minute": 56,
+        "team": "Besiktas",
+        "side": "home",
+        "player": "Václav Cerný",
+        "assist": "Orkun Kökçü",
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "Besiktas",
+        "side": "home",
+        "player": "Ernest Poku",
+        "assist": "Junior Olaitan",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_celtic_ferencvaros",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "Celtic",
     "away_team": "Ferencváros",
     "home_goals": 1,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 20,
+        "team": "Ferencváros",
+        "side": "away",
+        "player": "Bamidele Isa Yusuf",
+        "assist": "Kristoffer Zachariassen",
+        "type": "goal"
+      },
+      {
+        "minute": 44,
+        "team": "Celtic",
+        "side": "home",
+        "player": "Mika Baur",
+        "assist": "Kieran Tierney",
+        "type": "goal"
+      },
+      {
+        "minute": 46,
+        "team": "Ferencváros",
+        "side": "away",
+        "player": "Kristoffer Zachariassen",
+        "assist": "Bamidele Isa Yusuf",
+        "type": "goal"
+      },
+      {
+        "minute": 47,
+        "team": "Ferencváros",
+        "side": "away",
+        "player": "Daniel Arzani",
+        "assist": "Bamidele Isa Yusuf",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_crystal_palace_lech_poznan",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "Crystal Palace",
     "away_team": "Lech Poznan",
     "home_goals": 4,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 10,
+        "team": "Crystal Palace",
+        "side": "home",
+        "player": "Yéremy Pino",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 34,
+        "team": "Crystal Palace",
+        "side": "home",
+        "player": "Jørgen Strand Larsen",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 89,
+        "team": "Crystal Palace",
+        "side": "home",
+        "player": "Eddie Nketiah",
+        "assist": "Dwight McNeil",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_juventus_n_e_c",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "Juventus",
     "away_team": "N.E.C.",
     "home_goals": 5,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 9,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Nico González",
+        "assist": "Kamil Grabara",
+        "type": "goal"
+      },
+      {
+        "minute": 24,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Kerim Alajbegovic",
+        "assist": "Weston McKennie",
+        "type": "goal"
+      },
+      {
+        "minute": 35,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Nick Woltemade",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 75,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Zeki Çelik",
+        "assist": "Randal Kolo Muani",
+        "type": "goal"
+      },
+      {
+        "minute": 82,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Randal Kolo Muani",
+        "assist": "Jhon Lucumí",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_levski_sofia_salzburg",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "Levski Sofia",
     "away_team": "Salzburg",
     "home_goals": 0,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 39,
+        "team": "Salzburg",
+        "side": "away",
+        "player": "Haris Tabakovic",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_lillestr_m_torreense",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "Lillestrøm",
     "away_team": "Torreense",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 49,
+        "team": "Torreense",
+        "side": "away",
+        "player": "Manuel Pozo",
+        "assist": "Javier Vazquez",
+        "type": "goal"
+      },
+      {
+        "minute": 79,
+        "team": "Lillestrøm",
+        "side": "home",
+        "player": "Thomas Lehne Olsen",
+        "assist": "Vá",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_ofi_crete_tsg_hoffenheim",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "OFI Crete",
     "away_team": "TSG Hoffenheim",
     "home_goals": 2,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 30,
+        "team": "OFI Crete",
+        "side": "home",
+        "player": "Aitor Cantalapiedra",
+        "assist": "Kenan Kodro",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_real_sociedad_bournemouth",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "Real Sociedad",
     "away_team": "Bournemouth",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 11,
+        "team": "Bournemouth",
+        "side": "away",
+        "player": "Justin Kluivert",
+        "assist": "Adrien Truffert",
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "Real Sociedad",
+        "side": "home",
+        "player": "Sergio Gómez",
+        "assist": "Luken Beitia",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-09-17",
+    "id": "2026-09-17_viktoria_plzen_union_sg",
+    "league": "uel",
     "matchday": 1,
+    "date": "2026-09-17",
+    "status": "finished",
     "home_team": "Viktoria Plzen",
     "away_team": "Union SG",
     "home_goals": 0,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 17,
+        "team": "Union SG",
+        "side": "away",
+        "player": "Relebohile Mofokeng",
+        "assist": "Massiré Sylla",
+        "type": "goal"
+      },
+      {
+        "minute": 43,
+        "team": "Union SG",
+        "side": "away",
+        "player": "Mateo Biondic",
+        "assist": "Louis Patris",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_az_alkmaar_h_beer_sheva",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "AZ Alkmaar",
     "away_team": "H. Beer-Sheva",
     "home_goals": 2,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 49,
+        "team": "AZ Alkmaar",
+        "side": "home",
+        "player": "Peer Koopmeiners",
+        "assist": "Valdemar Byskov",
+        "type": "goal"
+      },
+      {
+        "minute": 55,
+        "team": "H. Beer-Sheva",
+        "side": "away",
+        "player": "Forson Amankwah",
+        "assist": "Zahi Ahmed",
+        "type": "goal"
+      },
+      {
+        "minute": 77,
+        "team": "AZ Alkmaar",
+        "side": "home",
+        "player": "Mexx Meerdink",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_benfica_celtic",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Benfica",
     "away_team": "Celtic",
     "home_goals": 4,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 5,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Jhon Durán",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 23,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Alexander Bah",
+        "assist": "Gianluca Prestianni",
+        "type": "goal"
+      },
+      {
+        "minute": 36,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Jhon Durán",
+        "assist": "Gianluca Prestianni",
+        "type": "goal"
+      },
+      {
+        "minute": 89,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Vangelis Pavlidis",
+        "assist": "Tomás Araújo",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_bournemouth_sturm_graz",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Bournemouth",
     "away_team": "Sturm Graz",
     "home_goals": 3,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 76,
+        "team": "Bournemouth",
+        "side": "home",
+        "player": "Rayan",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 92,
+        "team": "Bournemouth",
+        "side": "home",
+        "player": "Álvaro Rodríguez",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_celje_omonia",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Celje",
     "away_team": "Omonia",
     "home_goals": 0,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 16,
+        "team": "Omonia",
+        "side": "away",
+        "player": "Jaden Montnor",
+        "assist": "Ewandro",
+        "type": "goal"
+      },
+      {
+        "minute": 59,
+        "team": "Omonia",
+        "side": "away",
+        "player": "Muamer Tankovic",
+        "assist": "Jean-Kévin Duverne",
+        "type": "goal"
+      },
+      {
+        "minute": 84,
+        "team": "Omonia",
+        "side": "away",
+        "player": "Senou Coulibaly",
+        "assist": "Mihlali Mayambela",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_celta_vigo_juventus",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Celta Vigo",
     "away_team": "Juventus",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 18,
+        "team": "Celta Vigo",
+        "side": "home",
+        "player": "Hugo Álvarez",
+        "assist": "Williot Swedberg",
+        "type": "goal"
+      },
+      {
+        "minute": 58,
+        "team": "Juventus",
+        "side": "away",
+        "player": "Nick Woltemade",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_ferencvaros_viktoria_plzen",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Ferencváros",
     "away_team": "Viktoria Plzen",
     "home_goals": 2,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 49,
+        "team": "Ferencváros",
+        "side": "home",
+        "player": "Kristoffer Zachariassen",
+        "assist": "Veljko Birmancevic",
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "Ferencváros",
+        "side": "home",
+        "player": "Kristoffer Zachariassen",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 90,
+        "team": "Viktoria Plzen",
+        "side": "away",
+        "player": "Denis Visinský",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_gnk_dinamo_anderlecht",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "GNK Dinamo",
     "away_team": "Anderlecht",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 96,
+        "team": "GNK Dinamo",
+        "side": "home",
+        "player": "Dion Drena Beljo",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_tsg_hoffenheim_besiktas",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
+    "home_team": "TSG Hoffenheim",
+    "away_team": "Besiktas",
+    "home_goals": 2,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 60,
+        "team": "Besiktas",
+        "side": "away",
+        "player": "Amir Murillo",
+        "assist": "Oh Hyeon-Gyu",
+        "type": "goal"
+      },
+      {
+        "minute": 68,
+        "team": "TSG Hoffenheim",
+        "side": "home",
+        "player": "Fisnik Asllani",
+        "assist": "Tim Lemperle",
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "Besiktas",
+        "side": "away",
+        "player": "Oh Hyeon-Gyu",
+        "assist": "Junior Olaitan",
+        "type": "goal"
+      },
+      {
+        "minute": 79,
+        "team": "Besiktas",
+        "side": "away",
+        "player": "Oh Hyeon-Gyu",
+        "assist": "Ilhan Fakili",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-15_jagiellonia_ararat_armenia",
+    "league": "uel",
+    "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Jagiellonia",
     "away_team": "Ararat-Armenia",
     "home_goals": 3,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 11,
+        "team": "Ararat-Armenia",
+        "side": "away",
+        "player": "Zidane Banjaqui",
+        "assist": "Maxence Carlier",
+        "type": "goal"
+      },
+      {
+        "minute": 13,
+        "team": "Jagiellonia",
+        "side": "home",
+        "player": "Kamil Jozwiak",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 38,
+        "team": "Jagiellonia",
+        "side": "home",
+        "player": "Rodrigo Conceição",
+        "assist": "Anders Klynge",
+        "type": "goal"
+      },
+      {
+        "minute": 51,
+        "team": "Jagiellonia",
+        "side": "home",
+        "player": "Ousmane Sow",
+        "assist": "Jesus Imaz",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_lech_poznan_bayer_leverkusen",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Lech Poznan",
     "away_team": "Bayer Leverkusen",
     "home_goals": 0,
     "away_goals": 4,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 29,
+        "team": "Bayer Leverkusen",
+        "side": "away",
+        "player": "Patrik Schick",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 32,
+        "team": "Bayer Leverkusen",
+        "side": "away",
+        "player": "Malik Tillman",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 41,
+        "team": "Bayer Leverkusen",
+        "side": "away",
+        "player": "Patrik Schick",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 88,
+        "team": "Bayer Leverkusen",
+        "side": "away",
+        "player": "Ibrahim Maza",
+        "assist": "Afonso Moreira",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_olympique_lyonnais_crystal_palace",
+    "league": "uel",
     "matchday": 2,
-    "home_team": "Marseille",
-    "away_team": "Olympiacos",
-    "home_goals": 0,
-    "away_goals": 1,
-    "status": "finished"
-  },
-  {
     "date": "2026-10-15",
-    "matchday": 2,
-    "home_team": "N.E.C.",
-    "away_team": "Levski Sofia",
-    "home_goals": 1,
-    "away_goals": 1,
-    "status": "finished"
-  },
-  {
-    "date": "2026-10-15",
-    "matchday": 2,
+    "status": "finished",
     "home_team": "Olympique Lyonnais",
     "away_team": "Crystal Palace",
     "home_goals": 3,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 8,
+        "team": "Olympique Lyonnais",
+        "side": "home",
+        "player": "Corentin Tolisso",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 47,
+        "team": "Olympique Lyonnais",
+        "side": "home",
+        "player": "Ernest Nuamah",
+        "assist": "Keito Nakamura",
+        "type": "goal"
+      },
+      {
+        "minute": 50,
+        "team": "Crystal Palace",
+        "side": "away",
+        "player": "Yéremy Pino",
+        "assist": "Adam Wharton",
+        "type": "goal"
+      },
+      {
+        "minute": 76,
+        "team": "Olympique Lyonnais",
+        "side": "home",
+        "player": "Pavel Sulc",
+        "assist": "Keito Nakamura",
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "Crystal Palace",
+        "side": "away",
+        "player": "Daichi Kamada",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_marseille_olympiacos",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
+    "home_team": "Marseille",
+    "away_team": "Olympiacos",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-10-15_n_e_c_levski_sofia",
+    "league": "uel",
+    "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
+    "home_team": "N.E.C.",
+    "away_team": "Levski Sofia",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 35,
+        "team": "Levski Sofia",
+        "side": "away",
+        "player": "Reinaldo",
+        "assist": "Svetoslav Vutsov",
+        "type": "goal"
+      },
+      {
+        "minute": 64,
+        "team": "N.E.C.",
+        "side": "home",
+        "player": "Tjaronn Chery",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-15_stade_rennais_fc_ofi_crete",
+    "league": "uel",
+    "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
+    "home_team": "Stade Rennais FC",
+    "away_team": "OFI Crete",
+    "home_goals": 2,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 76,
+        "team": "Stade Rennais FC",
+        "side": "home",
+        "player": "Mahamadou Nagida",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-15_salzburg_ac_milan",
+    "league": "uel",
+    "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Salzburg",
     "away_team": "AC Milan",
     "home_goals": 0,
     "away_goals": 4,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 49,
+        "team": "AC Milan",
+        "side": "away",
+        "player": "Alphadjo Cissè",
+        "assist": "Adrien Rabiot",
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "AC Milan",
+        "side": "away",
+        "player": "Gonçalo Ramos",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_sparta_prague_lillestrom",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Sparta Prague",
     "away_team": "Lillestrom",
     "home_goals": 1,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 56,
+        "team": "Sparta Prague",
+        "side": "home",
+        "player": "Josimar Alcócer",
+        "assist": "Jonatan Brunes",
+        "type": "goal"
+      },
+      {
+        "minute": 91,
+        "team": "Lillestrom",
+        "side": "away",
+        "player": "Thomas Lehne Olsen",
+        "assist": "Gustav Nordh",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_sparta_praha_lillestr_m",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Sparta Praha",
     "away_team": "Lillestrøm",
     "home_goals": 1,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_torreense_sunderland",
+    "league": "uel",
     "matchday": 2,
-    "home_team": "Stade Rennais FC",
-    "away_team": "OFI Crete",
-    "home_goals": 2,
-    "away_goals": 1,
-    "status": "finished"
-  },
-  {
     "date": "2026-10-15",
-    "matchday": 2,
-    "home_team": "TSG Hoffenheim",
-    "away_team": "Besiktas",
-    "home_goals": 2,
-    "away_goals": 3,
-    "status": "finished"
-  },
-  {
-    "date": "2026-10-15",
-    "matchday": 2,
+    "status": "finished",
     "home_team": "Torreense",
     "away_team": "Sunderland",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 37,
+        "team": "Torreense",
+        "side": "home",
+        "player": "Volnei Feltes",
+        "assist": "Amine Oudrhiri",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-15",
+    "id": "2026-10-15_union_sg_real_sociedad",
+    "league": "uel",
     "matchday": 2,
+    "date": "2026-10-15",
+    "status": "finished",
     "home_team": "Union SG",
     "away_team": "Real Sociedad",
     "home_goals": 1,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 46,
+        "team": "Real Sociedad",
+        "side": "away",
+        "player": "Beñat Turrientes",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 88,
+        "team": "Union SG",
+        "side": "home",
+        "player": "Sekou Keita",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_ararat_armenia_az_alkmaar",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Ararat-Armenia",
     "away_team": "AZ Alkmaar",
     "home_goals": 0,
     "away_goals": 4,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 27,
+        "team": "AZ Alkmaar",
+        "side": "away",
+        "player": "Weslley Patati",
+        "assist": "Seiya Maikuma",
+        "type": "goal"
+      },
+      {
+        "minute": 76,
+        "team": "AZ Alkmaar",
+        "side": "away",
+        "player": "Weslley Patati",
+        "assist": "Ro-Zangelo Daal",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_besiktas_crystal_palace",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Besiktas",
     "away_team": "Crystal Palace",
     "home_goals": 2,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 47,
+        "team": "Besiktas",
+        "side": "home",
+        "player": "Wilfred Ndidi",
+        "assist": "Salih Özcan",
+        "type": "goal"
+      },
+      {
+        "minute": 51,
+        "team": "Crystal Palace",
+        "side": "away",
+        "player": "Yéremy Pino",
+        "assist": "Anan Khalaili",
+        "type": "goal"
+      },
+      {
+        "minute": 55,
+        "team": "Crystal Palace",
+        "side": "away",
+        "player": "Jean-Philippe Mateta",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "team": "Besiktas",
+        "side": "home",
+        "player": "Junior Olaitan",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_bournemouth_ac_milan",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Bournemouth",
     "away_team": "AC Milan",
     "home_goals": 3,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 8,
+        "team": "Bournemouth",
+        "side": "home",
+        "player": "Justin Kluivert",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 32,
+        "team": "Bournemouth",
+        "side": "home",
+        "player": "Marcus Tavernier",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_celje_salzburg",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Celje",
     "away_team": "Salzburg",
     "home_goals": 2,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 9,
+        "team": "Salzburg",
+        "side": "away",
+        "player": "Sota Kitano",
+        "assist": "Damir Redzic",
+        "type": "goal"
+      },
+      {
+        "minute": 46,
+        "team": "Salzburg",
+        "side": "away",
+        "player": "Jesper Lindstrom",
+        "assist": "Damir Redzic",
+        "type": "goal"
+      },
+      {
+        "minute": 50,
+        "team": "Celje",
+        "side": "home",
+        "player": "Blaz Kramer",
+        "assist": "Svit Seslar",
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Celje",
+        "side": "home",
+        "player": "Armandas Kucys",
+        "assist": "Yaya Dukuly",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_celtic_celta_vigo",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Celtic",
     "away_team": "Celta Vigo",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 47,
+        "team": "Celtic",
+        "side": "home",
+        "player": "Mika Baur",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 71,
+        "team": "Celta Vigo",
+        "side": "away",
+        "player": "Javi Rodríguez",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_ferencvaros_torreense",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Ferencváros",
     "away_team": "Torreense",
     "home_goals": 4,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 20,
+        "team": "Ferencváros",
+        "side": "home",
+        "player": "Bamidele Isa Yusuf",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "Ferencváros",
+        "side": "home",
+        "player": "Mohamed Diadié",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 89,
+        "team": "Ferencváros",
+        "side": "home",
+        "player": "Krisztián Lisztes",
+        "assist": "Lenny Joseph",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_gnk_dinamo_n_e_c",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "GNK Dinamo",
     "away_team": "N.E.C.",
     "home_goals": 2,
     "away_goals": 4,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 25,
+        "team": "N.E.C.",
+        "side": "away",
+        "player": "Clement Bischoff",
+        "assist": "Noé Lebreton",
+        "type": "goal"
+      },
+      {
+        "minute": 37,
+        "team": "GNK Dinamo",
+        "side": "home",
+        "player": "Dion Drena Beljo",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 54,
+        "team": "N.E.C.",
+        "side": "away",
+        "player": "Bryan Linssen",
+        "assist": "Darko Nejasmic",
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "N.E.C.",
+        "side": "away",
+        "player": "Tjaronn Chery",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_tsg_hoffenheim_olympique_lyonnais",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
+    "home_team": "TSG Hoffenheim",
+    "away_team": "Olympique Lyonnais",
+    "home_goals": 3,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 49,
+        "team": "TSG Hoffenheim",
+        "side": "home",
+        "player": "Adam Daghim",
+        "assist": "Andrej Kramaric",
+        "type": "goal"
+      },
+      {
+        "minute": 83,
+        "team": "TSG Hoffenheim",
+        "side": "home",
+        "player": "Adam Hlozek",
+        "assist": "Andrej Kramaric",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-10-22_jagiellonia_anderlecht",
+    "league": "uel",
+    "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Jagiellonia",
     "away_team": "Anderlecht",
     "home_goals": 0,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 21,
+        "team": "Anderlecht",
+        "side": "away",
+        "player": "Mihajlo Cvetkovic",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "Anderlecht",
+        "side": "away",
+        "player": "Marten Winkler",
+        "assist": "Enric Llansana",
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "Anderlecht",
+        "side": "away",
+        "player": "Jayden Onia-Seke",
+        "assist": "Enric Llansana",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_juventus_stade_rennais_fc",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Juventus",
     "away_team": "Stade Rennais FC",
     "home_goals": 2,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 5,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Zeki Çelik",
+        "assist": "Nick Woltemade",
+        "type": "goal"
+      },
+      {
+        "minute": 15,
+        "team": "Stade Rennais FC",
+        "side": "away",
+        "player": "Mousa Al-Tamari",
+        "assist": "Bryan Reynolds",
+        "type": "goal"
+      },
+      {
+        "minute": 43,
+        "team": "Stade Rennais FC",
+        "side": "away",
+        "player": "Boulaye Dia",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 67,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Nick Woltemade",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_lech_poznan_sunderland",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Lech Poznan",
     "away_team": "Sunderland",
     "home_goals": 1,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 70,
+        "team": "Lech Poznan",
+        "side": "home",
+        "player": "Leo Bengtsson",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_lillestr_m_real_sociedad",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Lillestrøm",
     "away_team": "Real Sociedad",
     "home_goals": 0,
     "away_goals": 6,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 25,
+        "team": "Real Sociedad",
+        "side": "away",
+        "player": "Sergio Gómez",
+        "assist": "Mikel Oyarzabal",
+        "type": "goal"
+      },
+      {
+        "minute": 27,
+        "team": "Real Sociedad",
+        "side": "away",
+        "player": "Sergio Gómez",
+        "assist": "Mikel Oyarzabal",
+        "type": "goal"
+      },
+      {
+        "minute": 33,
+        "team": "Real Sociedad",
+        "side": "away",
+        "player": "Luka Sucic",
+        "assist": "Mikel Oyarzabal",
+        "type": "goal"
+      },
+      {
+        "minute": 64,
+        "team": "Real Sociedad",
+        "side": "away",
+        "player": "Orri Óskarsson",
+        "assist": "Gonçalo Guedes",
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "Real Sociedad",
+        "side": "away",
+        "player": "Luka Sucic",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "Real Sociedad",
+        "side": "away",
+        "player": "Arsen Zakharyan",
+        "assist": "Beñat Turrientes",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_ofi_crete_bayer_leverkusen",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "OFI Crete",
     "away_team": "Bayer Leverkusen",
     "home_goals": 0,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 35,
+        "team": "Bayer Leverkusen",
+        "side": "away",
+        "player": "Jonas Hofmann",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 37,
+        "team": "Bayer Leverkusen",
+        "side": "away",
+        "player": "Jonas Hofmann",
+        "assist": "Malik Tillman",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_olympiacos_sparta_prague",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Olympiacos",
     "away_team": "Sparta Prague",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 78,
+        "team": "Olympiacos",
+        "side": "home",
+        "player": "Sivert Mannsverk",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_olympiacos_sparta_praha",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Olympiacos",
     "away_team": "Sparta Praha",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_omonia_benfica",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Omonia",
     "away_team": "Benfica",
     "home_goals": 1,
     "away_goals": 4,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 14,
+        "team": "Benfica",
+        "side": "away",
+        "player": "Loïc Négo",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 76,
+        "team": "Benfica",
+        "side": "away",
+        "player": "Fredrik Aursnes",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 85,
+        "team": "Benfica",
+        "side": "away",
+        "player": "Gianluca Prestianni",
+        "assist": "Dodi Lukébakio",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_sturm_graz_marseille",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Sturm Graz",
     "away_team": "Marseille",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 13,
+        "team": "Sturm Graz",
+        "side": "home",
+        "player": "Oumar Diakité",
+        "assist": "Luca Weinhandl",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_union_sg_h_beer_sheva",
+    "league": "uel",
     "matchday": 3,
-    "home_team": "TSG Hoffenheim",
-    "away_team": "Olympique Lyonnais",
-    "home_goals": 3,
-    "away_goals": 0,
-    "status": "finished"
-  },
-  {
     "date": "2026-10-22",
-    "matchday": 3,
+    "status": "finished",
     "home_team": "Union SG",
     "away_team": "H. Beer-Sheva",
     "home_goals": 4,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 46,
+        "team": "Union SG",
+        "side": "home",
+        "player": "Raul Florucz",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 60,
+        "team": "Union SG",
+        "side": "home",
+        "player": "Guilherme Smith",
+        "assist": "Relebohile Mofokeng",
+        "type": "goal"
+      },
+      {
+        "minute": 77,
+        "team": "Union SG",
+        "side": "home",
+        "player": "Dylan Aquino",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "Union SG",
+        "side": "home",
+        "player": "Guilherme Smith",
+        "assist": "Denzel De Roeve",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-10-22",
+    "id": "2026-10-22_viktoria_plzen_levski_sofia",
+    "league": "uel",
     "matchday": 3,
+    "date": "2026-10-22",
+    "status": "finished",
     "home_team": "Viktoria Plzen",
     "away_team": "Levski Sofia",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 44,
+        "team": "Levski Sofia",
+        "side": "away",
+        "player": "Everton Bala",
+        "assist": "Reinaldo",
+        "type": "goal"
+      },
+      {
+        "minute": 62,
+        "team": "Viktoria Plzen",
+        "side": "home",
+        "player": "Christophe Kabongo",
+        "assist": "Cheick Souare",
+        "type": "goal"
+      },
+      {
+        "minute": 65,
+        "team": "Levski Sofia",
+        "side": "away",
+        "player": "Reinaldo",
+        "assist": "Maicon",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-04",
+    "id": "2026-11-04_stade_rennais_fc_olympiacos",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-04",
+    "status": "finished",
     "home_team": "Stade Rennais FC",
     "away_team": "Olympiacos",
     "home_goals": 0,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_az_alkmaar_juventus",
+    "league": "uel",
     "matchday": 4,
-    "home_team": "AC Milan",
-    "away_team": "Ferencváros",
-    "home_goals": 0,
-    "away_goals": 2,
-    "status": "finished"
-  },
-  {
     "date": "2026-11-05",
-    "matchday": 4,
+    "status": "finished",
     "home_team": "AZ Alkmaar",
     "away_team": "Juventus",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 19,
+        "team": "Juventus",
+        "side": "away",
+        "player": "Teun Koopmeiners",
+        "assist": "Randal Kolo Muani",
+        "type": "goal"
+      },
+      {
+        "minute": 37,
+        "team": "Juventus",
+        "side": "away",
+        "player": "Randal Kolo Muani",
+        "assist": "Nick Woltemade",
+        "type": "goal"
+      },
+      {
+        "minute": 88,
+        "team": "AZ Alkmaar",
+        "side": "home",
+        "player": "Mexx Meerdink",
+        "assist": "Elijah Dijkstra",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_anderlecht_salzburg",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Anderlecht",
     "away_team": "Salzburg",
     "home_goals": 2,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 90,
+        "team": "Anderlecht",
+        "side": "home",
+        "player": "Marten Winkler",
+        "assist": "Oliver Antman",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_benfica_lech_poznan",
+    "league": "uel",
     "matchday": 4,
-    "home_team": "Bayer Leverkusen",
-    "away_team": "Marseille",
-    "home_goals": 0,
-    "away_goals": 1,
-    "status": "finished"
-  },
-  {
     "date": "2026-11-05",
-    "matchday": 4,
+    "status": "finished",
     "home_team": "Benfica",
     "away_team": "Lech Poznan",
     "home_goals": 3,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 6,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Rafa Silva",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 67,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Gianluca Prestianni",
+        "assist": "Georgiy Sudakov",
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "Lech Poznan",
+        "side": "away",
+        "player": "Leo Bengtsson",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Georgiy Sudakov",
+        "assist": "Enzo Barrenechea",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_celta_vigo_union_sg",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Celta Vigo",
     "away_team": "Union SG",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 11,
+        "team": "Celta Vigo",
+        "side": "home",
+        "player": "Pablo Durán",
+        "assist": "Sergio Carreira",
+        "type": "goal"
+      },
+      {
+        "minute": 35,
+        "team": "Union SG",
+        "side": "away",
+        "player": "Besfort Zeneli",
+        "assist": "Adem Zorgane",
+        "type": "goal"
+      },
+      {
+        "minute": 49,
+        "team": "Union SG",
+        "side": "away",
+        "player": "Besfort Zeneli",
+        "assist": "Kevin Rodríguez",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_celtic_besiktas",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Celtic",
     "away_team": "Besiktas",
     "home_goals": 3,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 54,
+        "team": "Besiktas",
+        "side": "away",
+        "player": "Junior Olaitan",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 62,
+        "team": "Celtic",
+        "side": "home",
+        "player": "Callum Osmand",
+        "assist": "Callum McGregor",
+        "type": "goal"
+      },
+      {
+        "minute": 78,
+        "team": "Celtic",
+        "side": "home",
+        "player": "Camilo Durán",
+        "assist": "Callum Osmand",
+        "type": "goal"
+      },
+      {
+        "minute": 85,
+        "team": "Besiktas",
+        "side": "away",
+        "player": "Orkun Kökçü",
+        "assist": "Ernest Poku",
+        "type": "goal"
+      },
+      {
+        "minute": 87,
+        "team": "Celtic",
+        "side": "home",
+        "player": "Camilo Durán",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_crystal_palace_tsg_hoffenheim",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Crystal Palace",
     "away_team": "TSG Hoffenheim",
     "home_goals": 1,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 7,
+        "team": "TSG Hoffenheim",
+        "side": "away",
+        "player": "Alexander Prass",
+        "assist": "Tim Lemperle",
+        "type": "goal"
+      },
+      {
+        "minute": 91,
+        "team": "Crystal Palace",
+        "side": "home",
+        "player": "Daichi Kamada",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_h_beer_sheva_ofi_crete",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "H. Beer-Sheva",
     "away_team": "OFI Crete",
     "home_goals": 0,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 47,
+        "team": "OFI Crete",
+        "side": "away",
+        "player": "Achilleas Poungouras",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 56,
+        "team": "OFI Crete",
+        "side": "away",
+        "player": "Taxiarchis Fountas",
+        "assist": "Nicolaos Athanasiou",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_bayer_leverkusen_marseille",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Marseille",
+    "home_goals": 0,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 77,
+        "team": "Marseille",
+        "side": "away",
+        "player": "Amine Gouiri",
+        "assist": "Ulisses Garcia",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-05_levski_sofia_jagiellonia",
+    "league": "uel",
+    "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Levski Sofia",
     "away_team": "Jagiellonia",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_lillestr_m_viktoria_plzen",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Lillestrøm",
     "away_team": "Viktoria Plzen",
     "home_goals": 0,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 10,
+        "team": "Viktoria Plzen",
+        "side": "away",
+        "player": "Prince Adu",
+        "assist": "Patrik Hrosovský",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_ac_milan_ferencvaros",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
+    "home_team": "AC Milan",
+    "away_team": "Ferencváros",
+    "home_goals": 0,
+    "away_goals": 2,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 52,
+        "team": "Ferencváros",
+        "side": "away",
+        "player": "Lenny Joseph",
+        "assist": "Kristoffer Zachariassen",
+        "type": "goal"
+      },
+      {
+        "minute": 66,
+        "team": "Ferencváros",
+        "side": "away",
+        "player": "Lenny Joseph",
+        "assist": "Kristoffer Zachariassen",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-05_n_e_c_omonia",
+    "league": "uel",
+    "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "N.E.C.",
     "away_team": "Omonia",
     "home_goals": 3,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 23,
+        "team": "Omonia",
+        "side": "away",
+        "player": "Loïs Diony",
+        "assist": "Panagiotis Andreou",
+        "type": "goal"
+      },
+      {
+        "minute": 74,
+        "team": "N.E.C.",
+        "side": "home",
+        "player": "Clement Bischoff",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 76,
+        "team": "N.E.C.",
+        "side": "home",
+        "player": "Bryan Linssen",
+        "assist": "Dusan Tadic",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_real_sociedad_olympique_lyonnais",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Real Sociedad",
     "away_team": "Olympique Lyonnais",
     "home_goals": 1,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_sparta_prague_afc_bournemouth",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Sparta Prague",
     "away_team": "AFC Bournemouth",
     "home_goals": 1,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 35,
+        "team": "Sparta Prague",
+        "side": "home",
+        "player": "Ebrima Singhateh",
+        "assist": "Jakub Surovcik",
+        "type": "goal"
+      },
+      {
+        "minute": 57,
+        "team": "AFC Bournemouth",
+        "side": "away",
+        "player": "Tyler Adams",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "AFC Bournemouth",
+        "side": "away",
+        "player": "Evanilson",
+        "assist": "Ryan Christie",
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "AFC Bournemouth",
+        "side": "away",
+        "player": "Rayan",
+        "assist": "Evanilson",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_sparta_praha_bournemouth",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Sparta Praha",
     "away_team": "Bournemouth",
     "home_goals": 1,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_sturm_graz_celje",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Sturm Graz",
     "away_team": "Celje",
     "home_goals": 2,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 29,
+        "team": "Celje",
+        "side": "away",
+        "player": "Svit Seslar",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 40,
+        "team": "Sturm Graz",
+        "side": "home",
+        "player": "Oumar Diakité",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 45,
+        "team": "Celje",
+        "side": "away",
+        "player": "Benjamin Verbic",
+        "assist": "Milot Avdyli",
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "team": "Celje",
+        "side": "away",
+        "player": "Svit Seslar",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 93,
+        "team": "Sturm Graz",
+        "side": "home",
+        "player": "Oumar Diakité",
+        "assist": "Gizo Mamageishvili",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_sunderland_gnk_dinamo",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Sunderland",
     "away_team": "GNK Dinamo",
     "home_goals": 0,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-11-05",
+    "id": "2026-11-05_torreense_ararat_armenia",
+    "league": "uel",
     "matchday": 4,
+    "date": "2026-11-05",
+    "status": "finished",
     "home_team": "Torreense",
     "away_team": "Ararat-Armenia",
     "home_goals": 3,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 13,
+        "team": "Torreense",
+        "side": "home",
+        "player": "Jorge Aguirre",
+        "assist": "Javier Vazquez",
+        "type": "goal"
+      },
+      {
+        "minute": 41,
+        "team": "Ararat-Armenia",
+        "side": "away",
+        "player": "Karen Muradyan",
+        "assist": "Zhirayr Shaghoyan",
+        "type": "goal"
+      },
+      {
+        "minute": 95,
+        "team": "Torreense",
+        "side": "home",
+        "player": "Musa Drammeh",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_besiktas_h_beer_sheva",
+    "league": "uel",
     "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
     "home_team": "Besiktas",
     "away_team": "H. Beer-Sheva",
     "home_goals": 2,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 75,
+        "team": "Besiktas",
+        "side": "home",
+        "player": "Junior Olaitan",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "Besiktas",
+        "side": "home",
+        "player": "Orkun Kökçü",
+        "assist": "Dusan Vlahovic",
+        "type": "goal"
+      },
+      {
+        "minute": 93,
+        "team": "H. Beer-Sheva",
+        "side": "away",
+        "player": "Javon East",
+        "assist": "João Victor",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_celta_vigo_bournemouth",
+    "league": "uel",
     "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
     "home_team": "Celta Vigo",
     "away_team": "Bournemouth",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 19,
+        "team": "Celta Vigo",
+        "side": "home",
+        "player": "Iago Aspas",
+        "assist": "Javi Rueda",
+        "type": "goal"
+      },
+      {
+        "minute": 78,
+        "team": "Bournemouth",
+        "side": "away",
+        "player": "Rayan",
+        "assist": "Marcus Tavernier",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_crystal_palace_real_sociedad",
+    "league": "uel",
     "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
     "home_team": "Crystal Palace",
     "away_team": "Real Sociedad",
     "home_goals": 2,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 66,
+        "team": "Real Sociedad",
+        "side": "away",
+        "player": "Mamadou Sarr",
+        "assist": "Job Ochieng",
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "team": "Crystal Palace",
+        "side": "home",
+        "player": "Jean-Philippe Mateta",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 81,
+        "team": "Crystal Palace",
+        "side": "home",
+        "player": "Dwight McNeil",
+        "assist": "Jørgen Strand Larsen",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_ferencvaros_celje",
+    "league": "uel",
     "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
     "home_team": "Ferencváros",
     "away_team": "Celje",
     "home_goals": 0,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_gnk_dinamo_bayer_leverkusen",
+    "league": "uel",
     "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
     "home_team": "GNK Dinamo",
     "away_team": "Bayer Leverkusen",
     "home_goals": 0,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 10,
+        "team": "Bayer Leverkusen",
+        "side": "away",
+        "player": "Malik Tillman",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 45,
+        "team": "Bayer Leverkusen",
+        "side": "away",
+        "player": "Jarell Quansah",
+        "assist": "Moussa Diaby",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_tsg_hoffenheim_sturm_graz",
+    "league": "uel",
     "matchday": 5,
-    "home_team": "Juventus",
-    "away_team": "Omonia",
-    "home_goals": 4,
-    "away_goals": 1,
-    "status": "finished"
-  },
-  {
     "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "Marseille",
-    "away_team": "Levski Sofia",
-    "home_goals": 1,
-    "away_goals": 0,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "N.E.C.",
-    "away_team": "Stade Rennais FC",
-    "home_goals": 3,
-    "away_goals": 1,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "OFI Crete",
-    "away_team": "Anderlecht",
-    "home_goals": 1,
-    "away_goals": 3,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "Olympiacos",
-    "away_team": "AC Milan",
-    "home_goals": 2,
-    "away_goals": 4,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "Olympique Lyonnais",
-    "away_team": "Lillestrøm",
-    "home_goals": 0,
-    "away_goals": 0,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "Salzburg",
-    "away_team": "Ararat-Armenia",
-    "home_goals": 2,
-    "away_goals": 0,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "Sparta Prague",
-    "away_team": "AZ Alkmaar",
-    "home_goals": 2,
-    "away_goals": 4,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "Sparta Praha",
-    "away_team": "AZ Alkmaar",
-    "home_goals": 2,
-    "away_goals": 4,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
-    "home_team": "Sunderland",
-    "away_team": "Jagiellonia",
-    "home_goals": 1,
-    "away_goals": 1,
-    "status": "finished"
-  },
-  {
-    "date": "2026-11-26",
-    "matchday": 5,
+    "status": "finished",
     "home_team": "TSG Hoffenheim",
     "away_team": "Sturm Graz",
     "home_goals": 3,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 43,
+        "team": "Sturm Graz",
+        "side": "away",
+        "player": "Oumar Diakité",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "TSG Hoffenheim",
+        "side": "home",
+        "player": "Adam Hlozek",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "TSG Hoffenheim",
+        "side": "home",
+        "player": "Bambasé Conté",
+        "assist": "Tim Lemperle",
+        "type": "goal"
+      },
+      {
+        "minute": 90,
+        "team": "TSG Hoffenheim",
+        "side": "home",
+        "player": "Max Moerstedt",
+        "assist": "Andrej Kramaric",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_juventus_omonia",
+    "league": "uel",
     "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "Juventus",
+    "away_team": "Omonia",
+    "home_goals": 4,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 37,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Andrea Cambiaso",
+        "assist": "Francisco Conceição",
+        "type": "goal"
+      },
+      {
+        "minute": 43,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Jeff Ekhator",
+        "assist": "Francisco Conceição",
+        "type": "goal"
+      },
+      {
+        "minute": 68,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Francisco Conceição",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "team": "Juventus",
+        "side": "home",
+        "player": "Jérémie Boga",
+        "assist": "Andrea Cambiaso",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26_olympique_lyonnais_lillestr_m",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "Olympique Lyonnais",
+    "away_team": "Lillestrøm",
+    "home_goals": 0,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-11-26_marseille_levski_sofia",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "Marseille",
+    "away_team": "Levski Sofia",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 28,
+        "team": "Marseille",
+        "side": "home",
+        "player": "Amine Gouiri",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26_n_e_c_stade_rennais_fc",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "N.E.C.",
+    "away_team": "Stade Rennais FC",
+    "home_goals": 3,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 29,
+        "team": "N.E.C.",
+        "side": "home",
+        "player": "Bryan Linssen",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 36,
+        "team": "Stade Rennais FC",
+        "side": "away",
+        "player": "Adrien Thomasson",
+        "assist": "Sebastian Szymanski",
+        "type": "goal"
+      },
+      {
+        "minute": 81,
+        "team": "N.E.C.",
+        "side": "home",
+        "player": "Tjaronn Chery",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26_ofi_crete_anderlecht",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "OFI Crete",
+    "away_team": "Anderlecht",
+    "home_goals": 1,
+    "away_goals": 3,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 20,
+        "team": "Anderlecht",
+        "side": "away",
+        "player": "Tawfik Bentayeb",
+        "assist": "Mihajlo Cvetkovic",
+        "type": "goal"
+      },
+      {
+        "minute": 39,
+        "team": "Anderlecht",
+        "side": "away",
+        "player": "Thelo Aasgaard",
+        "assist": "Oleg Reabciuk",
+        "type": "goal"
+      },
+      {
+        "minute": 54,
+        "team": "OFI Crete",
+        "side": "home",
+        "player": "Taxiarchis Fountas",
+        "assist": null,
+        "type": "penalty - scored"
+      },
+      {
+        "minute": 95,
+        "team": "Anderlecht",
+        "side": "away",
+        "player": "Adriano Bertaccini",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26_olympiacos_ac_milan",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "Olympiacos",
+    "away_team": "AC Milan",
+    "home_goals": 2,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 31,
+        "team": "Olympiacos",
+        "side": "home",
+        "player": "Mike Maignan",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 49,
+        "team": "Olympiacos",
+        "side": "home",
+        "player": "Jota Silva",
+        "assist": "Remo Freuler",
+        "type": "goal"
+      },
+      {
+        "minute": 56,
+        "team": "AC Milan",
+        "side": "away",
+        "player": "Omari Hutchinson",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 71,
+        "team": "AC Milan",
+        "side": "away",
+        "player": "Christian Pulisic",
+        "assist": "Omari Hutchinson",
+        "type": "goal"
+      },
+      {
+        "minute": 95,
+        "team": "AC Milan",
+        "side": "away",
+        "player": "Diego Moreira",
+        "assist": "Christian Pulisic",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26_salzburg_ararat_armenia",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "Salzburg",
+    "away_team": "Ararat-Armenia",
+    "home_goals": 2,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 47,
+        "team": "Salzburg",
+        "side": "home",
+        "player": "Bartosz Mazurek",
+        "assist": "Leandro Morgalla",
+        "type": "goal"
+      },
+      {
+        "minute": 51,
+        "team": "Salzburg",
+        "side": "home",
+        "player": "Bartosz Mazurek",
+        "assist": "Soumaïla Diabaté",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26_sparta_prague_az_alkmaar",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "Sparta Prague",
+    "away_team": "AZ Alkmaar",
+    "home_goals": 2,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 27,
+        "team": "Sparta Prague",
+        "side": "home",
+        "player": "Patrik Vydra",
+        "assist": "Jonatan Brunes",
+        "type": "goal"
+      },
+      {
+        "minute": 52,
+        "team": "AZ Alkmaar",
+        "side": "away",
+        "player": "Peer Koopmeiners",
+        "assist": "Wassim Bouziane",
+        "type": "goal"
+      },
+      {
+        "minute": 68,
+        "team": "AZ Alkmaar",
+        "side": "away",
+        "player": "Ro-Zangelo Daal",
+        "assist": "Dave Kwakman",
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "team": "AZ Alkmaar",
+        "side": "away",
+        "player": "Ayoub Oufkir",
+        "assist": "Ro-Zangelo Daal",
+        "type": "goal"
+      },
+      {
+        "minute": 84,
+        "team": "AZ Alkmaar",
+        "side": "away",
+        "player": "Ayoub Oufkir",
+        "assist": "Calvin Stengs",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26_sparta_praha_az_alkmaar",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "Sparta Praha",
+    "away_team": "AZ Alkmaar",
+    "home_goals": 2,
+    "away_goals": 4,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2026-11-26_sunderland_jagiellonia",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
+    "home_team": "Sunderland",
+    "away_team": "Jagiellonia",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 52,
+        "team": "Jagiellonia",
+        "side": "away",
+        "player": "Kamil Jozwiak",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26_torreense_celtic",
+    "league": "uel",
+    "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
     "home_team": "Torreense",
     "away_team": "Celtic",
     "home_goals": 1,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 9,
+        "team": "Celtic",
+        "side": "away",
+        "player": "Javier Vazquez",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 19,
+        "team": "Torreense",
+        "side": "home",
+        "player": "Dany Jean",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_union_sg_lech_poznan",
+    "league": "uel",
     "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
     "home_team": "Union SG",
     "away_team": "Lech Poznan",
     "home_goals": 2,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 15,
+        "team": "Lech Poznan",
+        "side": "away",
+        "player": "Yannick Agnero",
+        "assist": "Luis Palma",
+        "type": "goal"
+      },
+      {
+        "minute": 18,
+        "team": "Lech Poznan",
+        "side": "away",
+        "player": "Luis Palma",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 54,
+        "team": "Union SG",
+        "side": "home",
+        "player": "Raul Florucz",
+        "assist": "Louis Patris",
+        "type": "goal"
+      },
+      {
+        "minute": 66,
+        "team": "Union SG",
+        "side": "home",
+        "player": "Kevin Rodríguez",
+        "assist": "Louis Patris",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-11-26",
+    "id": "2026-11-26_viktoria_plzen_benfica",
+    "league": "uel",
     "matchday": 5,
+    "date": "2026-11-26",
+    "status": "finished",
     "home_team": "Viktoria Plzen",
     "away_team": "Benfica",
     "home_goals": 4,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 30,
+        "team": "Viktoria Plzen",
+        "side": "home",
+        "player": "Patrik Hrosovský",
+        "assist": "Lukás Cerv",
+        "type": "goal"
+      },
+      {
+        "minute": 43,
+        "team": "Viktoria Plzen",
+        "side": "home",
+        "player": "Prince Adu",
+        "assist": "Christophe Kabongo",
+        "type": "goal"
+      },
+      {
+        "minute": 44,
+        "team": "Viktoria Plzen",
+        "side": "home",
+        "player": "Christophe Kabongo",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 46,
+        "team": "Viktoria Plzen",
+        "side": "home",
+        "player": "Christophe Kabongo",
+        "assist": "Patrik Hrosovský",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_az_alkmaar_sturm_graz",
+    "league": "uel",
     "matchday": 6,
-    "home_team": "AC Milan",
-    "away_team": "Sunderland",
-    "home_goals": 3,
-    "away_goals": 0,
-    "status": "finished"
-  },
-  {
     "date": "2026-12-10",
-    "matchday": 6,
+    "status": "finished",
     "home_team": "AZ Alkmaar",
     "away_team": "Sturm Graz",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_anderlecht_tsg_hoffenheim",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Anderlecht",
     "away_team": "TSG Hoffenheim",
     "home_goals": 1,
     "away_goals": 4,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 22,
+        "team": "TSG Hoffenheim",
+        "side": "away",
+        "player": "Adam Hlozek",
+        "assist": "Fisnik Asllani",
+        "type": "goal"
+      },
+      {
+        "minute": 29,
+        "team": "TSG Hoffenheim",
+        "side": "away",
+        "player": "Fisnik Asllani",
+        "assist": "Adam Hlozek",
+        "type": "goal"
+      },
+      {
+        "minute": 43,
+        "team": "TSG Hoffenheim",
+        "side": "away",
+        "player": "Fisnik Asllani",
+        "assist": "Alexander Prass",
+        "type": "goal"
+      },
+      {
+        "minute": 55,
+        "team": "TSG Hoffenheim",
+        "side": "away",
+        "player": "Fisnik Asllani",
+        "assist": "Alexander Prass",
+        "type": "goal"
+      },
+      {
+        "minute": 92,
+        "team": "Anderlecht",
+        "side": "home",
+        "player": "Ali Maamar",
+        "assist": "Marco Kana",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_ararat_armenia_n_e_c",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Ararat-Armenia",
     "away_team": "N.E.C.",
     "home_goals": 2,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 6,
+        "team": "Ararat-Armenia",
+        "side": "home",
+        "player": "Carlos França",
+        "assist": "Sandro Lima",
+        "type": "goal"
+      },
+      {
+        "minute": 32,
+        "team": "N.E.C.",
+        "side": "away",
+        "player": "Noé Lebreton",
+        "assist": "Tjaronn Chery",
+        "type": "goal"
+      },
+      {
+        "minute": 35,
+        "team": "Ararat-Armenia",
+        "side": "home",
+        "player": "Carlos França",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 72,
+        "team": "N.E.C.",
+        "side": "away",
+        "player": "Kaj Sierhuis",
+        "assist": "Jamiro Monteiro",
+        "type": "goal"
+      },
+      {
+        "minute": 89,
+        "team": "N.E.C.",
+        "side": "away",
+        "player": "Bryan Linssen",
+        "assist": "Kevin Kers",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_benfica_ofi_crete",
+    "league": "uel",
     "matchday": 6,
-    "home_team": "Bayer Leverkusen",
-    "away_team": "Besiktas",
-    "home_goals": 4,
-    "away_goals": 0,
-    "status": "finished"
-  },
-  {
     "date": "2026-12-10",
-    "matchday": 6,
+    "status": "finished",
     "home_team": "Benfica",
     "away_team": "OFI Crete",
     "home_goals": 6,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 6,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Vangelis Pavlidis",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 12,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Claudio Echeverri",
+        "assist": "Andreas Schjelderup",
+        "type": "goal"
+      },
+      {
+        "minute": 29,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Alexander Bah",
+        "assist": "Gianluca Prestianni",
+        "type": "goal"
+      },
+      {
+        "minute": 49,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Fredrik Aursnes",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 52,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Andreas Schjelderup",
+        "assist": "João Palhinha",
+        "type": "goal"
+      },
+      {
+        "minute": 66,
+        "team": "OFI Crete",
+        "side": "away",
+        "player": "Taxiarchis Fountas",
+        "assist": "Nicolaos Athanasiou",
+        "type": "goal"
+      },
+      {
+        "minute": 82,
+        "team": "Benfica",
+        "side": "home",
+        "player": "Dodi Lukébakio",
+        "assist": "Anísio Cabral",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_bournemouth_viktoria_plzen",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Bournemouth",
     "away_team": "Viktoria Plzen",
     "home_goals": 2,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 7,
+        "team": "Bournemouth",
+        "side": "home",
+        "player": "Junior Kroupi",
+        "assist": "David Brooks",
+        "type": "goal"
+      },
+      {
+        "minute": 17,
+        "team": "Viktoria Plzen",
+        "side": "away",
+        "player": "Christophe Kabongo",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 46,
+        "team": "Viktoria Plzen",
+        "side": "away",
+        "player": "Filip Prebsl",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 66,
+        "team": "Viktoria Plzen",
+        "side": "away",
+        "player": "Tobiás Paliscák",
+        "assist": "Matej Vydra",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_celje_olympiacos",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Celje",
     "away_team": "Olympiacos",
     "home_goals": 1,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 25,
+        "team": "Celje",
+        "side": "home",
+        "player": "Benjamin Verbic",
+        "assist": "Svit Seslar",
+        "type": "goal"
+      },
+      {
+        "minute": 48,
+        "team": "Olympiacos",
+        "side": "away",
+        "player": "Jota Silva",
+        "assist": "Roman Yaremchuk",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_h_beer_sheva_juventus",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "H. Beer-Sheva",
     "away_team": "Juventus",
     "home_goals": 1,
     "away_goals": 5,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 1,
+        "team": "Juventus",
+        "side": "away",
+        "player": "Jeff Ekhator",
+        "assist": "Randal Kolo Muani",
+        "type": "goal"
+      },
+      {
+        "minute": 7,
+        "team": "Juventus",
+        "side": "away",
+        "player": "Nico González",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 32,
+        "team": "Juventus",
+        "side": "away",
+        "player": "Randal Kolo Muani",
+        "assist": "Jeff Ekhator",
+        "type": "goal"
+      },
+      {
+        "minute": 53,
+        "team": "Juventus",
+        "side": "away",
+        "player": "Jeff Ekhator",
+        "assist": "Zeki Çelik",
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "Juventus",
+        "side": "away",
+        "player": "Randal Kolo Muani",
+        "assist": "Jeff Ekhator",
+        "type": "goal"
+      },
+      {
+        "minute": 87,
+        "team": "H. Beer-Sheva",
+        "side": "home",
+        "player": "João Victor",
+        "assist": "Zahi Ahmed",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_jagiellonia_crystal_palace",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Jagiellonia",
     "away_team": "Crystal Palace",
     "home_goals": 2,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 16,
+        "team": "Crystal Palace",
+        "side": "away",
+        "player": "Jørgen Strand Larsen",
+        "assist": "Quinten Timber",
+        "type": "goal"
+      },
+      {
+        "minute": 50,
+        "team": "Jagiellonia",
+        "side": "home",
+        "player": "Kajetan Szmyt",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_lech_poznan_ferencvaros",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Lech Poznan",
     "away_team": "Ferencváros",
     "home_goals": 2,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 5,
+        "team": "Lech Poznan",
+        "side": "home",
+        "player": "Nathan Zohoré",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 56,
+        "team": "Lech Poznan",
+        "side": "home",
+        "player": "Toon Raemaekers",
+        "assist": null,
+        "type": "own goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_bayer_leverkusen_besiktas",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Besiktas",
+    "home_goals": 4,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 18,
+        "team": "Bayer Leverkusen",
+        "side": "home",
+        "player": "Afonso Moreira",
+        "assist": "Patrik Schick",
+        "type": "goal"
+      },
+      {
+        "minute": 55,
+        "team": "Bayer Leverkusen",
+        "side": "home",
+        "player": "Christian Kofane",
+        "assist": "Nathan Tella",
+        "type": "goal"
+      },
+      {
+        "minute": 86,
+        "team": "Bayer Leverkusen",
+        "side": "home",
+        "player": "Jarell Quansah",
+        "assist": null,
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10_levski_sofia_lillestr_m",
+    "league": "uel",
+    "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Levski Sofia",
     "away_team": "Lillestrøm",
     "home_goals": 3,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 7,
+        "team": "Levski Sofia",
+        "side": "home",
+        "player": "Serginho",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 21,
+        "team": "Lillestrøm",
+        "side": "away",
+        "player": "Thomas Lehne Olsen",
+        "assist": "Ruben Gabrielsen",
+        "type": "goal"
+      },
+      {
+        "minute": 49,
+        "team": "Levski Sofia",
+        "side": "home",
+        "player": "El Mehdi El Moubarik",
+        "assist": "Marko Grujic",
+        "type": "goal"
+      },
+      {
+        "minute": 76,
+        "team": "Lillestrøm",
+        "side": "away",
+        "player": "Gustav Nyheim",
+        "assist": "Ylldren Ibrahimaj",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_olympique_lyonnais_union_sg",
+    "league": "uel",
     "matchday": 6,
-    "home_team": "Marseille",
-    "away_team": "Celta Vigo",
-    "home_goals": 1,
-    "away_goals": 1,
-    "status": "finished"
-  },
-  {
     "date": "2026-12-10",
-    "matchday": 6,
+    "status": "finished",
     "home_team": "Olympique Lyonnais",
     "away_team": "Union SG",
     "home_goals": 2,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 22,
+        "team": "Union SG",
+        "side": "away",
+        "player": "Guilherme Smith",
+        "assist": "Relebohile Mofokeng",
+        "type": "goal"
+      },
+      {
+        "minute": 83,
+        "team": "Union SG",
+        "side": "away",
+        "player": "Massiré Sylla",
+        "assist": "Denzel De Roeve",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_marseille_celta_vigo",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
+    "home_team": "Marseille",
+    "away_team": "Celta Vigo",
+    "home_goals": 1,
+    "away_goals": 1,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 70,
+        "team": "Celta Vigo",
+        "side": "away",
+        "player": "Hugo Álvarez",
+        "assist": "Pablo Durán",
+        "type": "goal"
+      },
+      {
+        "minute": 74,
+        "team": "Marseille",
+        "side": "home",
+        "player": "Igor Paixão",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10_ac_milan_sunderland",
+    "league": "uel",
+    "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
+    "home_team": "AC Milan",
+    "away_team": "Sunderland",
+    "home_goals": 3,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 12,
+        "team": "AC Milan",
+        "side": "home",
+        "player": "Gonçalo Ramos",
+        "assist": "Ardon Jashari",
+        "type": "goal"
+      },
+      {
+        "minute": 34,
+        "team": "AC Milan",
+        "side": "home",
+        "player": "Ardon Jashari",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 38,
+        "team": "AC Milan",
+        "side": "home",
+        "player": "Francesco Camarda",
+        "assist": "Omari Hutchinson",
+        "type": "goal"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10_omonia_celtic",
+    "league": "uel",
+    "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Omonia",
     "away_team": "Celtic",
     "home_goals": 2,
     "away_goals": 3,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 11,
+        "team": "Omonia",
+        "side": "home",
+        "player": "Muamer Tankovic",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 23,
+        "team": "Celtic",
+        "side": "away",
+        "player": "Camilo Durán",
+        "assist": "Benjamin Nygren",
+        "type": "goal"
+      },
+      {
+        "minute": 34,
+        "team": "Omonia",
+        "side": "home",
+        "player": "Ewandro",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 89,
+        "team": "Celtic",
+        "side": "away",
+        "player": "Kasper Høgh",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_rb_salzburg_sparta_prague",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "RB Salzburg",
     "away_team": "Sparta Prague",
     "home_goals": 1,
     "away_goals": 0,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_real_sociedad_torreense",
+    "league": "uel",
     "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
     "home_team": "Real Sociedad",
     "away_team": "Torreense",
     "home_goals": 3,
     "away_goals": 2,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 43,
+        "team": "Torreense",
+        "side": "away",
+        "player": "Jorge Aguirre",
+        "assist": "Dany Jean",
+        "type": "goal"
+      },
+      {
+        "minute": 67,
+        "team": "Torreense",
+        "side": "away",
+        "player": "Malik Abubakari",
+        "assist": "Alejandro Alfaro",
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "team": "Real Sociedad",
+        "side": "home",
+        "player": "Lucas Paes",
+        "assist": null,
+        "type": "own goal"
+      },
+      {
+        "minute": 86,
+        "team": "Real Sociedad",
+        "side": "home",
+        "player": "Orri Óskarsson",
+        "assist": "Takefusa Kubo",
+        "type": "goal"
+      }
+    ]
   },
   {
-    "date": "2026-12-10",
+    "id": "2026-12-10_stade_rennais_fc_gnk_dinamo",
+    "league": "uel",
     "matchday": 6,
-    "home_team": "Salzburg",
-    "away_team": "Sparta Praha",
-    "home_goals": 1,
-    "away_goals": 0,
-    "status": "finished"
-  },
-  {
     "date": "2026-12-10",
-    "matchday": 6,
+    "status": "finished",
     "home_team": "Stade Rennais FC",
     "away_team": "GNK Dinamo",
     "home_goals": 2,
     "away_goals": 1,
-    "status": "finished"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": [
+      {
+        "minute": 15,
+        "team": "GNK Dinamo",
+        "side": "away",
+        "player": "Daniel Rodríguez",
+        "assist": null,
+        "type": "goal"
+      },
+      {
+        "minute": 60,
+        "team": "Stade Rennais FC",
+        "side": "home",
+        "player": "Sebastian Szymanski",
+        "assist": "Mahamadou Nagida",
+        "type": "goal"
+      },
+      {
+        "minute": 80,
+        "team": "Stade Rennais FC",
+        "side": "home",
+        "player": "Esteban Lepaul",
+        "assist": null,
+        "type": "penalty - scored"
+      }
+    ]
   },
   {
-    "date": "2027-01-21",
+    "id": "2026-12-10_salzburg_sparta_praha",
+    "league": "uel",
+    "matchday": 6,
+    "date": "2026-12-10",
+    "status": "finished",
+    "home_team": "Salzburg",
+    "away_team": "Sparta Praha",
+    "home_goals": 1,
+    "away_goals": 0,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-21_az_alkmaar_gnk_dinamo",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "AZ Alkmaar",
     "away_team": "GNK Dinamo",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_anderlecht_sunderland",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Anderlecht",
     "away_team": "Sunderland",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_ararat_armenia_celje",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Ararat-Armenia",
     "away_team": "Celje",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_besiktas_union_sg",
+    "league": "uel",
     "matchday": 7,
-    "home_team": "Bayer Leverkusen",
-    "away_team": "Salzburg",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
     "date": "2027-01-21",
-    "matchday": 7,
+    "status": "scheduled",
     "home_team": "Besiktas",
     "away_team": "Union SG",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_celtic_marseille",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Celtic",
     "away_team": "Marseille",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_crystal_palace_sparta_prague",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Crystal Palace",
     "away_team": "Sparta Prague",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_crystal_palace_sparta_praha",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Crystal Palace",
     "away_team": "Sparta Praha",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_ferencvaros_juventus",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Ferencváros",
     "away_team": "Juventus",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_h_beer_sheva_celta_vigo",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "H. Beer-Sheva",
     "away_team": "Celta Vigo",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_jagiellonia_olympique_lyonnais",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Jagiellonia",
     "away_team": "Olympique Lyonnais",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_lech_poznan_torreense",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Lech Poznan",
     "away_team": "Torreense",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_bayer_leverkusen_salzburg",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Salzburg",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-21_levski_sofia_ac_milan",
+    "league": "uel",
+    "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Levski Sofia",
     "away_team": "AC Milan",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_lillestr_m_bournemouth",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Lillestrøm",
     "away_team": "Bournemouth",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_n_e_c_benfica",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "N.E.C.",
     "away_team": "Benfica",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_olympiacos_tsg_hoffenheim",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Olympiacos",
     "away_team": "TSG Hoffenheim",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_real_sociedad_viktoria_plzen",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Real Sociedad",
     "away_team": "Viktoria Plzen",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_stade_rennais_fc_omonia",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Stade Rennais FC",
     "away_team": "Omonia",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-21",
+    "id": "2027-01-21_sturm_graz_ofi_crete",
+    "league": "uel",
     "matchday": 7,
+    "date": "2027-01-21",
+    "status": "scheduled",
     "home_team": "Sturm Graz",
     "away_team": "OFI Crete",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_benfica_az_alkmaar",
+    "league": "uel",
     "matchday": 8,
-    "home_team": "AC Milan",
-    "away_team": "Ararat-Armenia",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
     "date": "2027-01-28",
-    "matchday": 8,
+    "status": "scheduled",
     "home_team": "Benfica",
     "away_team": "AZ Alkmaar",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_bournemouth_h_beer_sheva",
+    "league": "uel",
     "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
     "home_team": "Bournemouth",
     "away_team": "H. Beer-Sheva",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_celje_n_e_c",
+    "league": "uel",
     "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
     "home_team": "Celje",
     "away_team": "N.E.C.",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_celta_vigo_lillestr_m",
+    "league": "uel",
     "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
     "home_team": "Celta Vigo",
     "away_team": "Lillestrøm",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_gnk_dinamo_sturm_graz",
+    "league": "uel",
     "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
     "home_team": "GNK Dinamo",
     "away_team": "Sturm Graz",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_tsg_hoffenheim_ferencvaros",
+    "league": "uel",
     "matchday": 8,
-    "home_team": "Juventus",
-    "away_team": "Real Sociedad",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
     "date": "2027-01-28",
-    "matchday": 8,
-    "home_team": "Marseille",
-    "away_team": "Anderlecht",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
-    "date": "2027-01-28",
-    "matchday": 8,
-    "home_team": "OFI Crete",
-    "away_team": "Lech Poznan",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
-    "date": "2027-01-28",
-    "matchday": 8,
-    "home_team": "Olympique Lyonnais",
-    "away_team": "Bayer Leverkusen",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
-    "date": "2027-01-28",
-    "matchday": 8,
-    "home_team": "Omonia",
-    "away_team": "Besiktas",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
-    "date": "2027-01-28",
-    "matchday": 8,
-    "home_team": "Salzburg",
-    "away_team": "Crystal Palace",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
-    "date": "2027-01-28",
-    "matchday": 8,
-    "home_team": "Sparta Prague",
-    "away_team": "Stade Rennais FC",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
-    "date": "2027-01-28",
-    "matchday": 8,
-    "home_team": "Sparta Praha",
-    "away_team": "Stade Rennais FC",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
-    "date": "2027-01-28",
-    "matchday": 8,
-    "home_team": "Sunderland",
-    "away_team": "Levski Sofia",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
-  },
-  {
-    "date": "2027-01-28",
-    "matchday": 8,
+    "status": "scheduled",
     "home_team": "TSG Hoffenheim",
     "away_team": "Ferencváros",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_juventus_real_sociedad",
+    "league": "uel",
     "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "Juventus",
+    "away_team": "Real Sociedad",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_olympique_lyonnais_bayer_leverkusen",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "Olympique Lyonnais",
+    "away_team": "Bayer Leverkusen",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_marseille_anderlecht",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "Marseille",
+    "away_team": "Anderlecht",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_ac_milan_ararat_armenia",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "AC Milan",
+    "away_team": "Ararat-Armenia",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_ofi_crete_lech_poznan",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "OFI Crete",
+    "away_team": "Lech Poznan",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_omonia_besiktas",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "Omonia",
+    "away_team": "Besiktas",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_salzburg_crystal_palace",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "Salzburg",
+    "away_team": "Crystal Palace",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_sparta_prague_stade_rennais_fc",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "Sparta Prague",
+    "away_team": "Stade Rennais FC",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_sparta_praha_stade_rennais_fc",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "Sparta Praha",
+    "away_team": "Stade Rennais FC",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_sunderland_levski_sofia",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
+    "home_team": "Sunderland",
+    "away_team": "Levski Sofia",
+    "home_goals": null,
+    "away_goals": null,
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
+  },
+  {
+    "id": "2027-01-28_torreense_olympiacos",
+    "league": "uel",
+    "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
     "home_team": "Torreense",
     "away_team": "Olympiacos",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_union_sg_celtic",
+    "league": "uel",
     "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
     "home_team": "Union SG",
     "away_team": "Celtic",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   },
   {
-    "date": "2027-01-28",
+    "id": "2027-01-28_viktoria_plzen_jagiellonia",
+    "league": "uel",
     "matchday": 8,
+    "date": "2027-01-28",
+    "status": "scheduled",
     "home_team": "Viktoria Plzen",
     "away_team": "Jagiellonia",
     "home_goals": null,
     "away_goals": null,
-    "status": "scheduled"
+    "home_yellow": null,
+    "away_yellow": null,
+    "home_red": null,
+    "away_red": null,
+    "home_shots": null,
+    "away_shots": null,
+    "home_sot": null,
+    "away_sot": null,
+    "goals_events": []
   }
 ]
