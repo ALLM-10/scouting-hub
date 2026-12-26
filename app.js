@@ -416,6 +416,8 @@ const BOARDS = {
   "Attaque": {
     top_scorers: ["Buteurs (Top 30)", [...who(), num("MJ", "matches"), strong("Buts", "goals"), num("Buts/90", "goals_per_90")]],
     top_assists: ["Passeurs (Top 30)", [...who(), num("MJ", "matches"), strong("PD", "assists"), num("PD/90", "assists_per_90")]],
+    top_xg: ["xG (Top 30)", [...who(), min, strong("xG", "xg"), num("xG/90", "xg_per_90")]],
+    top_key_passes: ["Passes clés (Top 30)", [...who(), min, strong("Passes clés", "key_passes"), num("PC/90", "key_passes_per_90")]],
     best_goal_ratio: ["Ratio buts", [...who(), strong("Buts/90", "goals_per_90"), num("Buts/MJ", "goals_per_match"), num("Buts", "goals"), min]],
     best_assist_ratio: ["Ratio passes D", [...who(), strong("PD/90", "assists_per_90"), num("PD/MJ", "assists_per_match"), num("PD", "assists"), min]],
   },
@@ -431,13 +433,52 @@ const BOARDS = {
   },
 };
 
+function buildScoutingBoard(scoutingMap, players, totalKey, per90Key) {
+  if (!has11Footy || !scoutingMap || typeof scoutingMap !== "object") return [];
+  const playerByKey = new Map();
+  for (const p of Array.isArray(players) ? players : []) {
+    const nk = normKey(p.player);
+    const dk = playerDedupeKey(p.player);
+    if (nk && !playerByKey.has(nk)) playerByKey.set(nk, p);
+    if (dk && !playerByKey.has(dk)) playerByKey.set(dk, p);
+  }
+  const rows = Object.entries(scoutingMap)
+    .map(([k, entry]) => {
+      if (!entry || typeof entry !== "object") return null;
+      const name = entry.player || k;
+      const matched = playerByKey.get(normKey(name)) || playerByKey.get(playerDedupeKey(name)) || null;
+      const totalVal = Number(entry[totalKey] ?? 0);
+      const mins = Number(entry.minutes ?? matched?.minutes ?? 0);
+      const per90Val = Number(entry[per90Key] ?? (mins > 0 ? (totalVal * 90) / mins : 0));
+      return {
+        player: name,
+        team: matched?.team || entry.team || "-",
+        minutes: mins,
+        [totalKey]: Number(totalVal.toFixed(2)),
+        [per90Key]: Number(per90Val.toFixed(2)),
+      };
+    })
+    .filter((r) => r && Number(r[totalKey]) > 0)
+    .sort((a, b) => Number(b[totalKey]) - Number(a[totalKey]) || Number(b[per90Key]) - Number(a[per90Key]) || a.player.localeCompare(b.player))
+    .slice(0, 30);
+  return rows.map((r, i) => ({ ...r, rank: i + 1 }));
+}
+
 async function pageJoueurs() {
-  const data = await load("leaderboards", {});
+  const [data, scoutingMap, rawPlayers] = await Promise.all([load("leaderboards", {}), loadScouting(), load("players", [])]);
+  const players = scopeLeaguePlayers(rawPlayers);
+  const boardsData = { ...data };
+  if (!Array.isArray(boardsData.top_xg) || !boardsData.top_xg.length) {
+    boardsData.top_xg = buildScoutingBoard(scoutingMap, players, "xg", "xg_per_90");
+  }
+  if (!Array.isArray(boardsData.top_key_passes) || !boardsData.top_key_passes.length) {
+    boardsData.top_key_passes = buildScoutingBoard(scoutingMap, players, "key_passes", "key_passes_per_90");
+  }
   const flat = Object.assign({}, ...Object.values(BOARDS));
   app.innerHTML = `<h1>Joueurs ${LEAGUES[league]}</h1><div class="split"><aside>${Object.entries(BOARDS).map(([group, list]) => `<div><h2>${group}</h2>${Object.entries(list).map(([k, [label]]) => `<button data-k="${k}">${label}</button>`).join("")}</div>`).join("")}</aside><section id="board"></section></div>`;
   const show = (key) => {
     app.querySelectorAll("[data-k]").forEach((b) => b.classList.toggle("on", b.dataset.k === key));
-    app.querySelector("#board").innerHTML = table(flat[key][1], (data[key] || []).slice(0, 30));
+    app.querySelector("#board").innerHTML = table(flat[key][1], (boardsData[key] || []).slice(0, 30));
     history.replaceState(null, "", url("joueurs.html", { t: key }));
   };
   app.querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => show(b.dataset.k)));
@@ -527,7 +568,7 @@ function computeTeamMetrics(team, standing, matches, squad) {
 function mountTeamMatchesHistory(container, teamName, allMatches) {
   let statusFilter = "all";
   let venueFilter = "all";
-  let sortMode = "played_first";
+  let sortMode = "asc";
   let searchText = "";
 
   const draw = () => {
@@ -572,9 +613,9 @@ function mountTeamMatchesHistory(container, teamName, allMatches) {
         <option value="away">Extérieur</option>
       </select>
       <select id="team-sort-dir" aria-label="Ordre">
-        <option value="played_first">Joués puis à venir</option>
+        <option value="asc" selected>Plus anciens d'abord</option>
         <option value="desc">Plus récents d'abord</option>
-        <option value="asc">Plus anciens d'abord</option>
+        <option value="played_first">Joués puis à venir</option>
       </select>
       <input id="team-match-search" type="search" placeholder="Filtrer adversaire / journée…" aria-label="Filtrer les matchs">
     </div>
@@ -605,7 +646,7 @@ async function pageEquipe() {
   const m = computeTeamMetrics(canonicalName, s, matches, squad);
 
   CURRENT_MATCHES = m.mine;
-  document.title = `${canonicalName || "Club"} — ${LEAGUES[league]} — Scouting Hub`;
+  document.title = `${canonicalName || "Club"} — ${LEAGUES[league]} — ScouTim`;
   app.innerHTML = `
     <h1>${esc(canonicalName || "Club introuvable")}</h1>
     <p class="meta">${esc(LEAGUES[league])}${s ? ` · ${esc(s.rank)}<sup>e</sup> · ${esc(s.points)} pts en ${esc(s.played)} MJ · DB ${signed(s.gd)} · Forme : ${(s.form || []).join(" ")}` : ""}</p>
