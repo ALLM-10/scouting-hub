@@ -18,6 +18,9 @@ except Exception:
     standings_canonical_team = None
 
 EUROPE_LEAGUES = {"ucl", "uel", "uecl"}
+# Un gardien compte un clean sheet s'il a joué au moins 60 min sans encaisser de but
+MIN_CLEAN_SHEET_MINUTES = 60
+GK_POSITION_CODES = {"G", "GK", "GOALKEEPER"}
 DOMESTIC_LEAGUES = ("ligue1", "epl", "laliga", "seriea", "bundesliga")
 
 EXTRA_TEAM_ALIASES: dict[str, str] = {
@@ -395,6 +398,20 @@ def parse_age(dob_raw: str) -> float | None:
     return None
 
 
+RAW_POSITION_CODES: dict[str, tuple[str, str]] = {
+    "d": ("Défenseurs", "Non précisé"),
+    "m": ("Milieux", "Non précisé"),
+    "cd": ("Défenseurs", "Centre-Back"), "cd-l": ("Défenseurs", "Centre-Back"), "cd-r": ("Défenseurs", "Centre-Back"),
+    "lb": ("Défenseurs", "Left-Back"), "rb": ("Défenseurs", "Right-Back"),
+    "dm": ("Milieux", "Defensive Midfield"),
+    "cm": ("Milieux", "Central Midfield"), "cm-l": ("Milieux", "Central Midfield"), "cm-r": ("Milieux", "Central Midfield"),
+    "am": ("Milieux", "Attacking Midfield"), "am-l": ("Milieux", "Attacking Midfield"), "am-r": ("Milieux", "Attacking Midfield"),
+    "lm": ("Milieux", "Left Midfield"), "rm": ("Milieux", "Right Midfield"),
+    "lw": ("Attaquants", "Left Winger"), "rw": ("Attaquants", "Right Winger"),
+    "cf": ("Attaquants", "Centre-Forward"), "cf-l": ("Attaquants", "Centre-Forward"), "cf-r": ("Attaquants", "Centre-Forward"),
+}
+
+
 def map_tm_position(position: str, position_group: str = "") -> tuple[str, str]:
     raw_pos = re.sub(r"\s+", " ", (position or "").strip())
     key = norm_text(f"{position_group} {position}")
@@ -402,6 +419,9 @@ def map_tm_position(position: str, position_group: str = "") -> tuple[str, str]:
 
     if raw_norm in {"sub", "substitutes", "bench", "remplacant"}:
         return "Poste non précisé", "Non précisé"
+    code = RAW_POSITION_CODES.get(raw_norm.replace(" ", "-"))
+    if code:
+        return code
     if any(k in key for k in ("goalkeeper", "keeper", "gardien", "gk")) or raw_norm in {"g", "gk"}:
         return "Gardiens", raw_pos or "Goalkeeper"
     if any(
@@ -746,6 +766,11 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                 }
             )
             work = work[(work["player"] != "") & (work["team"] != "")].copy()
+            if not c_cs:
+                is_keeper = work["position"].str.upper().isin(GK_POSITION_CODES)
+                work["clean_sheets"] = (
+                    is_keeper & (work["minutes"] >= MIN_CLEAN_SHEET_MINUTES) & (work["goals_conceded"] == 0)
+                ).astype(float)
             work["match_key"] = work["gw"] + "|" + work["date"] + "|" + work["team"]
             work["played_flag"] = (
                 (work["minutes"] > 0) | (work["goals"] > 0) | (work["assists"] > 0) | (work["saves"] > 0)

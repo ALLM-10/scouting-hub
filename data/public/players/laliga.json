@@ -31,7 +31,7 @@
     "yellow_cards": 2,
     "red_cards": 1,
     "saves": 45,
-    "clean_sheets": 0,
+    "clean_sheets": 4,
     "goals_conceded": 24,
     "save_pct": 65.2,
     "shots": 0,
@@ -41,14 +41,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.06,
     "ga_per_90": 1.5,
-    "gk_score": 29.05,
+    "gk_score": 45.05,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 96,
       "matches": 86,
       "saves": 97,
-      "clean_sheets": 100,
+      "clean_sheets": 98,
       "save_pct": 97
     }
   },
@@ -101,7 +101,7 @@
       "minutes": 96,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -154,7 +154,7 @@
       "minutes": 84,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -207,7 +207,7 @@
       "minutes": 96,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -260,7 +260,7 @@
       "minutes": 66,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -313,7 +313,7 @@
       "minutes": 89,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -366,7 +366,7 @@
       "minutes": 87,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -419,7 +419,7 @@
       "minutes": 84,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -472,7 +472,7 @@
       "minutes": 80,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -525,7 +525,7 @@
       "minutes": 20,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -578,7 +578,7 @@
       "minutes": 76,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -631,7 +631,7 @@
       "minutes": 26,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -684,7 +684,7 @@
       "minutes": 53,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -737,7 +737,7 @@
       "minutes": 18,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -745,7 +745,7 @@
     "league": "laliga",
     "player": "Youssef Lekhedim",
     "team": "Deportivo Alavés",
-    "position": "LB",
+    "position": "Left-Back",
     "position_group": "Défenseurs",
     "foot": "",
     "market_value_eur": null,
@@ -790,7 +790,7 @@
       "minutes": 41,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -843,7 +843,7 @@
       "minutes": 36,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -879,7 +879,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 55,
-    "clean_sheets": 0,
+    "clean_sheets": 4,
     "goals_conceded": 26,
     "save_pct": 67.9,
     "shots": 0,
@@ -889,14 +889,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.53,
-    "gk_score": 33.16,
+    "gk_score": 49.16,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 100,
       "matches": 98,
       "saves": 99,
-      "clean_sheets": 100,
+      "clean_sheets": 98,
       "save_pct": 97
     }
   },
@@ -949,7 +949,7 @@
       "minutes": 22,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1002,7 +1002,7 @@
       "minutes": 78,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1055,7 +1055,7 @@
       "minutes": 82,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1108,7 +1108,7 @@
       "minutes": 67,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1161,7 +1161,7 @@
       "minutes": 78,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1214,7 +1214,7 @@
       "minutes": 73,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1267,7 +1267,7 @@
       "minutes": 21,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1320,7 +1320,7 @@
       "minutes": 31,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1373,7 +1373,7 @@
       "minutes": 90,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1426,7 +1426,7 @@
       "minutes": 90,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1479,7 +1479,7 @@
       "minutes": 28,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1532,7 +1532,7 @@
       "minutes": 11,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1585,7 +1585,7 @@
       "minutes": 52,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1638,7 +1638,7 @@
       "minutes": 84,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1691,7 +1691,7 @@
       "minutes": 19,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1727,7 +1727,7 @@
     "yellow_cards": 1,
     "red_cards": 0,
     "saves": 49,
-    "clean_sheets": 0,
+    "clean_sheets": 6,
     "goals_conceded": 23,
     "save_pct": 68.1,
     "shots": 0,
@@ -1737,7 +1737,7 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.35,
-    "gk_score": 31.47,
+    "gk_score": 55.47,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
@@ -1797,7 +1797,7 @@
       "minutes": 94,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1850,7 +1850,7 @@
       "minutes": 34,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1903,7 +1903,7 @@
       "minutes": 97,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -1956,7 +1956,7 @@
       "minutes": 96,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2009,7 +2009,7 @@
       "minutes": 43,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2017,8 +2017,8 @@
     "league": "laliga",
     "player": "Nico Guillén",
     "team": "Sevilla FC",
-    "position": "LM",
-    "position_group": "Poste non précisé",
+    "position": "Left Midfield",
+    "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
     "market_value_date": "",
@@ -2062,7 +2062,7 @@
       "minutes": 13,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2115,7 +2115,7 @@
       "minutes": 95,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2168,7 +2168,7 @@
       "minutes": 42,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2221,7 +2221,7 @@
       "minutes": 14,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2274,7 +2274,7 @@
       "minutes": 41,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2327,7 +2327,7 @@
       "minutes": 47,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2380,7 +2380,7 @@
       "minutes": 23,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2433,7 +2433,7 @@
       "minutes": 18,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2486,7 +2486,7 @@
       "minutes": 34,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2539,7 +2539,7 @@
       "minutes": 48,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2575,7 +2575,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 3,
-    "clean_sheets": 0,
+    "clean_sheets": 1,
     "goals_conceded": 2,
     "save_pct": 60.0,
     "shots": 0,
@@ -2585,14 +2585,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.2,
-    "gk_score": 13.65,
+    "gk_score": 17.65,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 18,
       "matches": 10,
       "saves": 95,
-      "clean_sheets": 100,
+      "clean_sheets": 96,
       "save_pct": 95
     }
   },
@@ -2645,7 +2645,7 @@
       "minutes": 96,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2698,7 +2698,7 @@
       "minutes": 95,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2751,7 +2751,7 @@
       "minutes": 32,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2804,7 +2804,7 @@
       "minutes": 89,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2857,7 +2857,7 @@
       "minutes": 53,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2910,7 +2910,7 @@
       "minutes": 51,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -2963,7 +2963,7 @@
       "minutes": 85,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3016,7 +3016,7 @@
       "minutes": 30,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3069,7 +3069,7 @@
       "minutes": 70,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3122,7 +3122,7 @@
       "minutes": 73,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3175,7 +3175,7 @@
       "minutes": 10,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3228,7 +3228,7 @@
       "minutes": 22,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3281,7 +3281,7 @@
       "minutes": 20,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3334,7 +3334,7 @@
       "minutes": 70,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3387,7 +3387,7 @@
       "minutes": 64,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3440,7 +3440,7 @@
       "minutes": 100,
       "matches": 98,
       "saves": 100,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 96
     }
   },
@@ -3493,7 +3493,7 @@
       "minutes": 69,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3546,7 +3546,7 @@
       "minutes": 50,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3599,7 +3599,7 @@
       "minutes": 92,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3652,7 +3652,7 @@
       "minutes": 64,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3705,7 +3705,7 @@
       "minutes": 90,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3713,8 +3713,8 @@
     "league": "laliga",
     "player": "Sergio Martínez",
     "team": "R. Racing Club",
-    "position": "RM",
-    "position_group": "Poste non précisé",
+    "position": "Right Midfield",
+    "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
     "market_value_date": "",
@@ -3758,7 +3758,7 @@
       "minutes": 11,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3766,8 +3766,8 @@
     "league": "laliga",
     "player": "Gustavo Puerta",
     "team": "R. Racing Club",
-    "position": "LM",
-    "position_group": "Poste non précisé",
+    "position": "Left Midfield",
+    "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
     "market_value_date": "",
@@ -3811,7 +3811,7 @@
       "minutes": 26,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3864,7 +3864,7 @@
       "minutes": 29,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3917,7 +3917,7 @@
       "minutes": 85,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -3970,7 +3970,7 @@
       "minutes": 36,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4023,7 +4023,7 @@
       "minutes": 71,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4076,7 +4076,7 @@
       "minutes": 19,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4129,7 +4129,7 @@
       "minutes": 4,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4182,7 +4182,7 @@
       "minutes": 34,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4235,7 +4235,7 @@
       "minutes": 29,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4271,7 +4271,7 @@
     "yellow_cards": 1,
     "red_cards": 0,
     "saves": 13,
-    "clean_sheets": 0,
+    "clean_sheets": 1,
     "goals_conceded": 9,
     "save_pct": 59.1,
     "shots": 0,
@@ -4281,14 +4281,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.5,
-    "gk_score": 16.32,
+    "gk_score": 20.33,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 46,
       "matches": 24,
       "saves": 96,
-      "clean_sheets": 100,
+      "clean_sheets": 96,
       "save_pct": 95
     }
   },
@@ -4341,7 +4341,7 @@
       "minutes": 82,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4394,7 +4394,7 @@
       "minutes": 44,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4447,7 +4447,7 @@
       "minutes": 66,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4500,7 +4500,7 @@
       "minutes": 68,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4553,7 +4553,7 @@
       "minutes": 86,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4606,7 +4606,7 @@
       "minutes": 63,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4659,7 +4659,7 @@
       "minutes": 65,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4712,7 +4712,7 @@
       "minutes": 46,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4765,7 +4765,7 @@
       "minutes": 75,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4818,7 +4818,7 @@
       "minutes": 52,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4871,7 +4871,7 @@
       "minutes": 42,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4924,7 +4924,7 @@
       "minutes": 55,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -4977,7 +4977,7 @@
       "minutes": 79,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5030,7 +5030,7 @@
       "minutes": 32,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5083,7 +5083,7 @@
       "minutes": 62,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5119,7 +5119,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 22,
-    "clean_sheets": 0,
+    "clean_sheets": 2,
     "goals_conceded": 10,
     "save_pct": 68.8,
     "shots": 0,
@@ -5129,14 +5129,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.43,
-    "gk_score": 22.04,
+    "gk_score": 30.04,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 54,
       "matches": 29,
       "saves": 96,
-      "clean_sheets": 100,
+      "clean_sheets": 97,
       "save_pct": 97
     }
   },
@@ -5189,7 +5189,7 @@
       "minutes": 40,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5242,7 +5242,7 @@
       "minutes": 68,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5295,7 +5295,7 @@
       "minutes": 76,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5348,7 +5348,7 @@
       "minutes": 93,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5401,7 +5401,7 @@
       "minutes": 72,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5454,7 +5454,7 @@
       "minutes": 90,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5507,7 +5507,7 @@
       "minutes": 40,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5560,7 +5560,7 @@
       "minutes": 91,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5613,7 +5613,7 @@
       "minutes": 60,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5621,7 +5621,7 @@
     "league": "laliga",
     "player": "Cala",
     "team": "RCD Espanyol de Barcelona",
-    "position": "AM",
+    "position": "Attacking Midfield",
     "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
@@ -5666,7 +5666,7 @@
       "minutes": 42,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5719,7 +5719,7 @@
       "minutes": 11,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5772,7 +5772,7 @@
       "minutes": 57,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5825,7 +5825,7 @@
       "minutes": 27,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5878,7 +5878,7 @@
       "minutes": 28,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5931,7 +5931,7 @@
       "minutes": 25,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -5967,7 +5967,7 @@
     "yellow_cards": 1,
     "red_cards": 0,
     "saves": 57,
-    "clean_sheets": 0,
+    "clean_sheets": 3,
     "goals_conceded": 31,
     "save_pct": 64.8,
     "shots": 0,
@@ -5977,14 +5977,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.82,
-    "gk_score": 32.51,
+    "gk_score": 44.51,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 100,
       "matches": 98,
       "saves": 99,
-      "clean_sheets": 100,
+      "clean_sheets": 97,
       "save_pct": 96
     }
   },
@@ -6037,7 +6037,7 @@
       "minutes": 91,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6090,7 +6090,7 @@
       "minutes": 88,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6143,7 +6143,7 @@
       "minutes": 73,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6196,7 +6196,7 @@
       "minutes": 77,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6204,7 +6204,7 @@
     "league": "laliga",
     "player": "Carlos Álvarez",
     "team": "Levante UD",
-    "position": "AM",
+    "position": "Attacking Midfield",
     "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
@@ -6249,7 +6249,7 @@
       "minutes": 8,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6302,7 +6302,7 @@
       "minutes": 63,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6355,7 +6355,7 @@
       "minutes": 95,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6408,7 +6408,7 @@
       "minutes": 79,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6461,7 +6461,7 @@
       "minutes": 15,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6514,7 +6514,7 @@
       "minutes": 48,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6567,7 +6567,7 @@
       "minutes": 39,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6620,7 +6620,7 @@
       "minutes": 54,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6673,7 +6673,7 @@
       "minutes": 5,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6726,7 +6726,7 @@
       "minutes": 31,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6779,7 +6779,7 @@
       "minutes": 52,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6815,7 +6815,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 60,
-    "clean_sheets": 0,
+    "clean_sheets": 1,
     "goals_conceded": 27,
     "save_pct": 69.0,
     "shots": 0,
@@ -6825,14 +6825,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.59,
-    "gk_score": 35.07,
+    "gk_score": 39.07,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 100,
       "matches": 98,
       "saves": 99,
-      "clean_sheets": 100,
+      "clean_sheets": 96,
       "save_pct": 98
     }
   },
@@ -6885,7 +6885,7 @@
       "minutes": 41,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6938,7 +6938,7 @@
       "minutes": 54,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -6991,7 +6991,7 @@
       "minutes": 93,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7044,7 +7044,7 @@
       "minutes": 55,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7097,7 +7097,7 @@
       "minutes": 83,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7150,7 +7150,7 @@
       "minutes": 85,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7203,7 +7203,7 @@
       "minutes": 82,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7256,7 +7256,7 @@
       "minutes": 76,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7309,7 +7309,7 @@
       "minutes": 27,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7362,7 +7362,7 @@
       "minutes": 72,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7415,7 +7415,7 @@
       "minutes": 43,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7468,7 +7468,7 @@
       "minutes": 11,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7521,7 +7521,7 @@
       "minutes": 56,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7574,7 +7574,7 @@
       "minutes": 5,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7627,7 +7627,7 @@
       "minutes": 57,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7663,7 +7663,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 49,
-    "clean_sheets": 0,
+    "clean_sheets": 4,
     "goals_conceded": 28,
     "save_pct": 63.6,
     "shots": 1,
@@ -7673,14 +7673,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.65,
-    "gk_score": 29.75,
+    "gk_score": 45.75,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 100,
       "matches": 98,
       "saves": 98,
-      "clean_sheets": 100,
+      "clean_sheets": 98,
       "save_pct": 96
     }
   },
@@ -7733,7 +7733,7 @@
       "minutes": 75,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7786,7 +7786,7 @@
       "minutes": 100,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7839,7 +7839,7 @@
       "minutes": 26,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7892,7 +7892,7 @@
       "minutes": 95,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7945,7 +7945,7 @@
       "minutes": 87,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -7998,7 +7998,7 @@
       "minutes": 43,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8051,7 +8051,7 @@
       "minutes": 52,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8104,7 +8104,7 @@
       "minutes": 22,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8157,7 +8157,7 @@
       "minutes": 83,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8210,7 +8210,7 @@
       "minutes": 82,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8263,7 +8263,7 @@
       "minutes": 59,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8316,7 +8316,7 @@
       "minutes": 2,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8369,7 +8369,7 @@
       "minutes": 5,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8422,7 +8422,7 @@
       "minutes": 60,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8475,7 +8475,7 @@
       "minutes": 79,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8511,7 +8511,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 47,
-    "clean_sheets": 0,
+    "clean_sheets": 8,
     "goals_conceded": 22,
     "save_pct": 68.1,
     "shots": 0,
@@ -8521,7 +8521,7 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.22,
-    "gk_score": 31.03,
+    "gk_score": 63.03,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
@@ -8581,7 +8581,7 @@
       "minutes": 97,
       "matches": 100,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8634,7 +8634,7 @@
       "minutes": 51,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8687,7 +8687,7 @@
       "minutes": 69,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8740,7 +8740,7 @@
       "minutes": 22,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8748,7 +8748,7 @@
     "league": "laliga",
     "player": "Jorge Domínguez",
     "team": "Atlético Madrid",
-    "position": "RB",
+    "position": "Right-Back",
     "position_group": "Défenseurs",
     "foot": "",
     "market_value_eur": null,
@@ -8793,7 +8793,7 @@
       "minutes": 7,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8846,7 +8846,7 @@
       "minutes": 77,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8899,7 +8899,7 @@
       "minutes": 25,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8952,7 +8952,7 @@
       "minutes": 27,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -8960,8 +8960,8 @@
     "league": "laliga",
     "player": "Carlos Martín",
     "team": "Atlético Madrid",
-    "position": "RM",
-    "position_group": "Poste non précisé",
+    "position": "Right Midfield",
+    "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
     "market_value_date": "",
@@ -9005,7 +9005,7 @@
       "minutes": 9,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9058,7 +9058,7 @@
       "minutes": 48,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9111,7 +9111,7 @@
       "minutes": 57,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9164,7 +9164,7 @@
       "minutes": 93,
       "matches": 100,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9217,7 +9217,7 @@
       "minutes": 91,
       "matches": 100,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9270,7 +9270,7 @@
       "minutes": 65,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9323,7 +9323,7 @@
       "minutes": 71,
       "matches": 100,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9359,7 +9359,7 @@
     "yellow_cards": 2,
     "red_cards": 0,
     "saves": 64,
-    "clean_sheets": 0,
+    "clean_sheets": 1,
     "goals_conceded": 43,
     "save_pct": 59.8,
     "shots": 0,
@@ -9369,14 +9369,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 2.53,
-    "gk_score": 32.29,
+    "gk_score": 36.29,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 100,
       "matches": 98,
       "saves": 100,
-      "clean_sheets": 100,
+      "clean_sheets": 96,
       "save_pct": 95
     }
   },
@@ -9429,7 +9429,7 @@
       "minutes": 56,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9482,7 +9482,7 @@
       "minutes": 92,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9535,7 +9535,7 @@
       "minutes": 55,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9588,7 +9588,7 @@
       "minutes": 70,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9641,7 +9641,7 @@
       "minutes": 63,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9694,7 +9694,7 @@
       "minutes": 67,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9747,7 +9747,7 @@
       "minutes": 62,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9800,7 +9800,7 @@
       "minutes": 59,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9853,7 +9853,7 @@
       "minutes": 92,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9906,7 +9906,7 @@
       "minutes": 86,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -9959,7 +9959,7 @@
       "minutes": 10,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10012,7 +10012,7 @@
       "minutes": 38,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10065,7 +10065,7 @@
       "minutes": 51,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10118,7 +10118,7 @@
       "minutes": 39,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10171,7 +10171,7 @@
       "minutes": 31,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10224,7 +10224,7 @@
       "minutes": 25,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10277,7 +10277,7 @@
       "minutes": 21,
       "matches": 14,
       "saves": 95,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10330,7 +10330,7 @@
       "minutes": 73,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10383,7 +10383,7 @@
       "minutes": 53,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10419,7 +10419,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 62,
-    "clean_sheets": 0,
+    "clean_sheets": 6,
     "goals_conceded": 25,
     "save_pct": 71.3,
     "shots": 0,
@@ -10429,7 +10429,7 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.47,
-    "gk_score": 36.59,
+    "gk_score": 60.59,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
@@ -10489,7 +10489,7 @@
       "minutes": 91,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10542,7 +10542,7 @@
       "minutes": 75,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10595,7 +10595,7 @@
       "minutes": 85,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10648,7 +10648,7 @@
       "minutes": 80,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10701,7 +10701,7 @@
       "minutes": 71,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10754,7 +10754,7 @@
       "minutes": 87,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10807,7 +10807,7 @@
       "minutes": 44,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10860,7 +10860,7 @@
       "minutes": 60,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10913,7 +10913,7 @@
       "minutes": 46,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -10966,7 +10966,7 @@
       "minutes": 64,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11019,7 +11019,7 @@
       "minutes": 68,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11072,7 +11072,7 @@
       "minutes": 58,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11125,7 +11125,7 @@
       "minutes": 36,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11161,7 +11161,7 @@
     "yellow_cards": 1,
     "red_cards": 0,
     "saves": 59,
-    "clean_sheets": 0,
+    "clean_sheets": 3,
     "goals_conceded": 35,
     "save_pct": 62.8,
     "shots": 0,
@@ -11171,14 +11171,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 2.06,
-    "gk_score": 32.23,
+    "gk_score": 44.23,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 100,
       "matches": 98,
       "saves": 99,
-      "clean_sheets": 100,
+      "clean_sheets": 97,
       "save_pct": 96
     }
   },
@@ -11231,7 +11231,7 @@
       "minutes": 94,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11284,7 +11284,7 @@
       "minutes": 60,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11337,7 +11337,7 @@
       "minutes": 87,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11390,7 +11390,7 @@
       "minutes": 74,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11443,7 +11443,7 @@
       "minutes": 88,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11496,7 +11496,7 @@
       "minutes": 78,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11549,7 +11549,7 @@
       "minutes": 37,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11602,7 +11602,7 @@
       "minutes": 58,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11655,7 +11655,7 @@
       "minutes": 45,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11708,7 +11708,7 @@
       "minutes": 47,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11761,7 +11761,7 @@
       "minutes": 32,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11814,7 +11814,7 @@
       "minutes": 16,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11867,7 +11867,7 @@
       "minutes": 48,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11920,7 +11920,7 @@
       "minutes": 84,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -11973,7 +11973,7 @@
       "minutes": 17,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12009,7 +12009,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 49,
-    "clean_sheets": 0,
+    "clean_sheets": 6,
     "goals_conceded": 18,
     "save_pct": 73.1,
     "shots": 0,
@@ -12019,7 +12019,7 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.06,
-    "gk_score": 33.3,
+    "gk_score": 57.3,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
@@ -12079,7 +12079,7 @@
       "minutes": 64,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12132,7 +12132,7 @@
       "minutes": 45,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12185,7 +12185,7 @@
       "minutes": 91,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12238,7 +12238,7 @@
       "minutes": 49,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12291,7 +12291,7 @@
       "minutes": 69,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12344,7 +12344,7 @@
       "minutes": 69,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12397,7 +12397,7 @@
       "minutes": 66,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12450,7 +12450,7 @@
       "minutes": 16,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12503,7 +12503,7 @@
       "minutes": 80,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12556,7 +12556,7 @@
       "minutes": 83,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12609,7 +12609,7 @@
       "minutes": 65,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12662,7 +12662,7 @@
       "minutes": 55,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12715,7 +12715,7 @@
       "minutes": 26,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12768,7 +12768,7 @@
       "minutes": 94,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12821,7 +12821,7 @@
       "minutes": 75,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12874,7 +12874,7 @@
       "minutes": 92,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12927,7 +12927,7 @@
       "minutes": 15,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -12980,7 +12980,7 @@
       "minutes": 12,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13016,7 +13016,7 @@
     "yellow_cards": 2,
     "red_cards": 0,
     "saves": 64,
-    "clean_sheets": 0,
+    "clean_sheets": 6,
     "goals_conceded": 25,
     "save_pct": 71.9,
     "shots": 0,
@@ -13026,7 +13026,7 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.47,
-    "gk_score": 37.44,
+    "gk_score": 61.44,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
@@ -13086,7 +13086,7 @@
       "minutes": 92,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13139,7 +13139,7 @@
       "minutes": 43,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13192,7 +13192,7 @@
       "minutes": 83,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13245,7 +13245,7 @@
       "minutes": 80,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13298,7 +13298,7 @@
       "minutes": 35,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13351,7 +13351,7 @@
       "minutes": 74,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13404,7 +13404,7 @@
       "minutes": 67,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13457,7 +13457,7 @@
       "minutes": 92,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13510,7 +13510,7 @@
       "minutes": 25,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13563,7 +13563,7 @@
       "minutes": 83,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13616,7 +13616,7 @@
       "minutes": 32,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13669,7 +13669,7 @@
       "minutes": 67,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13722,7 +13722,7 @@
       "minutes": 24,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13775,7 +13775,7 @@
       "minutes": 53,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13828,7 +13828,7 @@
       "minutes": 40,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13864,7 +13864,7 @@
     "yellow_cards": 1,
     "red_cards": 0,
     "saves": 55,
-    "clean_sheets": 0,
+    "clean_sheets": 6,
     "goals_conceded": 21,
     "save_pct": 72.4,
     "shots": 0,
@@ -13874,7 +13874,7 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.24,
-    "gk_score": 34.87,
+    "gk_score": 58.87,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
@@ -13934,7 +13934,7 @@
       "minutes": 88,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -13987,7 +13987,7 @@
       "minutes": 80,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14040,7 +14040,7 @@
       "minutes": 65,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14093,7 +14093,7 @@
       "minutes": 49,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14146,7 +14146,7 @@
       "minutes": 45,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14199,7 +14199,7 @@
       "minutes": 61,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14252,7 +14252,7 @@
       "minutes": 77,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14305,7 +14305,7 @@
       "minutes": 63,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14358,7 +14358,7 @@
       "minutes": 72,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14411,7 +14411,7 @@
       "minutes": 20,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14464,7 +14464,7 @@
       "minutes": 89,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14517,7 +14517,7 @@
       "minutes": 49,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14570,7 +14570,7 @@
       "minutes": 62,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14623,7 +14623,7 @@
       "minutes": 79,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14676,7 +14676,7 @@
       "minutes": 35,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14729,7 +14729,7 @@
       "minutes": 50,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14765,7 +14765,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 49,
-    "clean_sheets": 0,
+    "clean_sheets": 7,
     "goals_conceded": 13,
     "save_pct": 79.0,
     "shots": 0,
@@ -14775,7 +14775,7 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 0.76,
-    "gk_score": 35.38,
+    "gk_score": 63.38,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
@@ -14835,7 +14835,7 @@
       "minutes": 93,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14888,7 +14888,7 @@
       "minutes": 91,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14941,7 +14941,7 @@
       "minutes": 32,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -14994,7 +14994,7 @@
       "minutes": 42,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15047,7 +15047,7 @@
       "minutes": 86,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15100,7 +15100,7 @@
       "minutes": 94,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15153,7 +15153,7 @@
       "minutes": 61,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15206,7 +15206,7 @@
       "minutes": 93,
       "matches": 100,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15259,7 +15259,7 @@
       "minutes": 70,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15312,7 +15312,7 @@
       "minutes": 72,
       "matches": 100,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15365,7 +15365,7 @@
       "minutes": 55,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15418,7 +15418,7 @@
       "minutes": 37,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15471,7 +15471,7 @@
       "minutes": 14,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15524,7 +15524,7 @@
       "minutes": 68,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15577,7 +15577,7 @@
       "minutes": 89,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15630,7 +15630,7 @@
       "minutes": 95,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15683,7 +15683,7 @@
       "minutes": 74,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15736,7 +15736,7 @@
       "minutes": 54,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15789,7 +15789,7 @@
       "minutes": 82,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15842,7 +15842,7 @@
       "minutes": 41,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15895,7 +15895,7 @@
       "minutes": 62,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -15948,7 +15948,7 @@
       "minutes": 89,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16001,7 +16001,7 @@
       "minutes": 9,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16054,7 +16054,7 @@
       "minutes": 84,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16107,7 +16107,7 @@
       "minutes": 10,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16160,7 +16160,7 @@
       "minutes": 28,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16213,7 +16213,7 @@
       "minutes": 19,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16266,7 +16266,7 @@
       "minutes": 31,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16302,7 +16302,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 38,
-    "clean_sheets": 0,
+    "clean_sheets": 6,
     "goals_conceded": 16,
     "save_pct": 70.4,
     "shots": 0,
@@ -16312,7 +16312,7 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 0.99,
-    "gk_score": 28.92,
+    "gk_score": 52.92,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
@@ -16372,7 +16372,7 @@
       "minutes": 89,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16425,7 +16425,7 @@
       "minutes": 38,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16478,7 +16478,7 @@
       "minutes": 50,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16531,7 +16531,7 @@
       "minutes": 81,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16584,7 +16584,7 @@
       "minutes": 67,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16637,7 +16637,7 @@
       "minutes": 25,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16690,7 +16690,7 @@
       "minutes": 44,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16743,7 +16743,7 @@
       "minutes": 63,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16796,7 +16796,7 @@
       "minutes": 59,
       "matches": 100,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16849,7 +16849,7 @@
       "minutes": 79,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16902,7 +16902,7 @@
       "minutes": 69,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -16955,7 +16955,7 @@
       "minutes": 81,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17008,7 +17008,7 @@
       "minutes": 60,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17061,7 +17061,7 @@
       "minutes": 52,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17114,7 +17114,7 @@
       "minutes": 50,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17150,7 +17150,7 @@
     "yellow_cards": 2,
     "red_cards": 0,
     "saves": 25,
-    "clean_sheets": 0,
+    "clean_sheets": 4,
     "goals_conceded": 19,
     "save_pct": 56.8,
     "shots": 0,
@@ -17160,14 +17160,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.73,
-    "gk_score": 19.49,
+    "gk_score": 35.49,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 75,
       "matches": 47,
       "saves": 96,
-      "clean_sheets": 100,
+      "clean_sheets": 98,
       "save_pct": 95
     }
   },
@@ -17220,7 +17220,7 @@
       "minutes": 36,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17273,7 +17273,7 @@
       "minutes": 94,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17326,7 +17326,7 @@
       "minutes": 74,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17379,7 +17379,7 @@
       "minutes": 58,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17432,7 +17432,7 @@
       "minutes": 59,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17485,7 +17485,7 @@
       "minutes": 86,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17538,7 +17538,7 @@
       "minutes": 62,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17591,7 +17591,7 @@
       "minutes": 71,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17644,7 +17644,7 @@
       "minutes": 40,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17697,7 +17697,7 @@
       "minutes": 81,
       "matches": 98,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17750,7 +17750,7 @@
       "minutes": 56,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17758,7 +17758,7 @@
     "league": "laliga",
     "player": "Enrique Barja",
     "team": "CA Osasuna",
-    "position": "AM-L",
+    "position": "Attacking Midfield",
     "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
@@ -17803,7 +17803,7 @@
       "minutes": 29,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17856,7 +17856,7 @@
       "minutes": 49,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17909,7 +17909,7 @@
       "minutes": 48,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -17962,7 +17962,7 @@
       "minutes": 72,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18015,7 +18015,7 @@
       "minutes": 87,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18068,7 +18068,7 @@
       "minutes": 23,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18121,7 +18121,7 @@
       "minutes": 1,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18174,7 +18174,7 @@
       "minutes": 8,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18227,7 +18227,7 @@
       "minutes": 70,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18280,7 +18280,7 @@
       "minutes": 58,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18333,7 +18333,7 @@
       "minutes": 37,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18386,7 +18386,7 @@
       "minutes": 49,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18439,7 +18439,7 @@
       "minutes": 39,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18492,7 +18492,7 @@
       "minutes": 39,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18545,7 +18545,7 @@
       "minutes": 23,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18598,7 +18598,7 @@
       "minutes": 27,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18651,7 +18651,7 @@
       "minutes": 41,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18704,7 +18704,7 @@
       "minutes": 21,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18757,7 +18757,7 @@
       "minutes": 26,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18810,7 +18810,7 @@
       "minutes": 38,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18863,7 +18863,7 @@
       "minutes": 66,
       "matches": 86,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18916,7 +18916,7 @@
       "minutes": 25,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -18969,7 +18969,7 @@
       "minutes": 39,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19022,7 +19022,7 @@
       "minutes": 88,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19075,7 +19075,7 @@
       "minutes": 76,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19128,7 +19128,7 @@
       "minutes": 31,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19181,7 +19181,7 @@
       "minutes": 30,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19234,7 +19234,7 @@
       "minutes": 61,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19287,7 +19287,7 @@
       "minutes": 2,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19340,7 +19340,7 @@
       "minutes": 5,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19393,7 +19393,7 @@
       "minutes": 14,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19446,7 +19446,7 @@
       "minutes": 76,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19499,7 +19499,7 @@
       "minutes": 11,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19552,7 +19552,7 @@
       "minutes": 23,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19605,7 +19605,7 @@
       "minutes": 77,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19658,7 +19658,7 @@
       "minutes": 59,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19711,7 +19711,7 @@
       "minutes": 24,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19764,7 +19764,7 @@
       "minutes": 10,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19817,7 +19817,7 @@
       "minutes": 41,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19870,7 +19870,7 @@
       "minutes": 55,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19923,7 +19923,7 @@
       "minutes": 56,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -19976,7 +19976,7 @@
       "minutes": 65,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20029,7 +20029,7 @@
       "minutes": 38,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20082,7 +20082,7 @@
       "minutes": 6,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20135,7 +20135,7 @@
       "minutes": 62,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20188,7 +20188,7 @@
       "minutes": 24,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20241,7 +20241,7 @@
       "minutes": 8,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20294,7 +20294,7 @@
       "minutes": 43,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20347,7 +20347,7 @@
       "minutes": 28,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20400,7 +20400,7 @@
       "minutes": 75,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20453,7 +20453,7 @@
       "minutes": 86,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20506,7 +20506,7 @@
       "minutes": 3,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20559,7 +20559,7 @@
       "minutes": 44,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20612,7 +20612,7 @@
       "minutes": 81,
       "matches": 79,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20620,7 +20620,7 @@
     "league": "laliga",
     "player": "Andrés Antañón",
     "team": "Celta Vigo",
-    "position": "CM-R",
+    "position": "Central Midfield",
     "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
@@ -20665,7 +20665,7 @@
       "minutes": 30,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20718,7 +20718,7 @@
       "minutes": 30,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20771,7 +20771,7 @@
       "minutes": 15,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20824,7 +20824,7 @@
       "minutes": 42,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20877,7 +20877,7 @@
       "minutes": 50,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20930,7 +20930,7 @@
       "minutes": 78,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -20983,7 +20983,7 @@
       "minutes": 44,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21036,7 +21036,7 @@
       "minutes": 53,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21089,7 +21089,7 @@
       "minutes": 58,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21142,7 +21142,7 @@
       "minutes": 33,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21195,7 +21195,7 @@
       "minutes": 37,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21248,7 +21248,7 @@
       "minutes": 34,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21301,7 +21301,7 @@
       "minutes": 20,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21354,7 +21354,7 @@
       "minutes": 14,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21407,7 +21407,7 @@
       "minutes": 24,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21460,7 +21460,7 @@
       "minutes": 7,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21513,7 +21513,7 @@
       "minutes": 22,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21566,7 +21566,7 @@
       "minutes": 19,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21619,7 +21619,7 @@
       "minutes": 17,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21672,7 +21672,7 @@
       "minutes": 66,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21725,7 +21725,7 @@
       "minutes": 77,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21778,7 +21778,7 @@
       "minutes": 61,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21831,7 +21831,7 @@
       "minutes": 47,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21884,7 +21884,7 @@
       "minutes": 81,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21937,7 +21937,7 @@
       "minutes": 56,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -21990,7 +21990,7 @@
       "minutes": 3,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22043,7 +22043,7 @@
       "minutes": 52,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22096,7 +22096,7 @@
       "minutes": 12,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22149,7 +22149,7 @@
       "minutes": 43,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22202,7 +22202,7 @@
       "minutes": 38,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22255,7 +22255,7 @@
       "minutes": 79,
       "matches": 70,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22308,7 +22308,7 @@
       "minutes": 13,
       "matches": 7,
       "saves": 95,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 99
     }
   },
@@ -22361,7 +22361,7 @@
       "minutes": 71,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22414,7 +22414,7 @@
       "minutes": 33,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22467,7 +22467,7 @@
       "minutes": 10,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22520,7 +22520,7 @@
       "minutes": 58,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22573,7 +22573,7 @@
       "minutes": 52,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22626,7 +22626,7 @@
       "minutes": 48,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22679,7 +22679,7 @@
       "minutes": 12,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22732,7 +22732,7 @@
       "minutes": 29,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22785,7 +22785,7 @@
       "minutes": 73,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22821,7 +22821,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 39,
-    "clean_sheets": 0,
+    "clean_sheets": 2,
     "goals_conceded": 22,
     "save_pct": 63.9,
     "shots": 0,
@@ -22831,14 +22831,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.69,
-    "gk_score": 26.25,
+    "gk_score": 34.24,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 85,
       "matches": 62,
       "saves": 97,
-      "clean_sheets": 100,
+      "clean_sheets": 97,
       "save_pct": 96
     }
   },
@@ -22891,7 +22891,7 @@
       "minutes": 6,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22944,7 +22944,7 @@
       "minutes": 57,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -22997,7 +22997,7 @@
       "minutes": 45,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23050,7 +23050,7 @@
       "minutes": 35,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23103,7 +23103,7 @@
       "minutes": 21,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23156,7 +23156,7 @@
       "minutes": 64,
       "matches": 62,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23209,7 +23209,7 @@
       "minutes": 35,
       "matches": 47,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23262,7 +23262,7 @@
       "minutes": 46,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23315,7 +23315,7 @@
       "minutes": 2,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23368,7 +23368,7 @@
       "minutes": 47,
       "matches": 54,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23404,7 +23404,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 31,
-    "clean_sheets": 0,
+    "clean_sheets": 2,
     "goals_conceded": 12,
     "save_pct": 72.1,
     "shots": 0,
@@ -23414,14 +23414,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 1.09,
-    "gk_score": 26.7,
+    "gk_score": 34.7,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 75,
       "matches": 47,
       "saves": 96,
-      "clean_sheets": 100,
+      "clean_sheets": 97,
       "save_pct": 98
     }
   },
@@ -23474,7 +23474,7 @@
       "minutes": 45,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23527,7 +23527,7 @@
       "minutes": 12,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23580,7 +23580,7 @@
       "minutes": 28,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23633,7 +23633,7 @@
       "minutes": 36,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23686,7 +23686,7 @@
       "minutes": 16,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23722,7 +23722,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 20,
-    "clean_sheets": 0,
+    "clean_sheets": 1,
     "goals_conceded": 13,
     "save_pct": 60.6,
     "shots": 0,
@@ -23732,14 +23732,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 2.17,
-    "gk_score": 17.81,
+    "gk_score": 21.81,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 46,
       "matches": 24,
       "saves": 96,
-      "clean_sheets": 100,
+      "clean_sheets": 96,
       "save_pct": 95
     }
   },
@@ -23792,7 +23792,7 @@
       "minutes": 21,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23845,7 +23845,7 @@
       "minutes": 14,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23898,7 +23898,7 @@
       "minutes": 8,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -23951,7 +23951,7 @@
       "minutes": 17,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24004,7 +24004,7 @@
       "minutes": 17,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24012,7 +24012,7 @@
     "league": "laliga",
     "player": "José Ángel López",
     "team": "RCD Espanyol de Barcelona",
-    "position": "RB",
+    "position": "Right-Back",
     "position_group": "Défenseurs",
     "foot": "",
     "market_value_eur": null,
@@ -24057,7 +24057,7 @@
       "minutes": 17,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24110,7 +24110,7 @@
       "minutes": 6,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24163,7 +24163,7 @@
       "minutes": 4,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24216,7 +24216,7 @@
       "minutes": 16,
       "matches": 10,
       "saves": 95,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 100
     }
   },
@@ -24269,7 +24269,7 @@
       "minutes": 8,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24322,7 +24322,7 @@
       "minutes": 35,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24375,7 +24375,7 @@
       "minutes": 30,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24411,7 +24411,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 44,
-    "clean_sheets": 0,
+    "clean_sheets": 5,
     "goals_conceded": 7,
     "save_pct": 86.3,
     "shots": 0,
@@ -24421,14 +24421,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 0.7,
-    "gk_score": 35.57,
+    "gk_score": 55.57,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 69,
       "matches": 41,
       "saves": 97,
-      "clean_sheets": 100,
+      "clean_sheets": 98,
       "save_pct": 100
     }
   },
@@ -24481,7 +24481,7 @@
       "minutes": 15,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24534,7 +24534,7 @@
       "minutes": 7,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24587,7 +24587,7 @@
       "minutes": 23,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24640,7 +24640,7 @@
       "minutes": 10,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24693,7 +24693,7 @@
       "minutes": 57,
       "matches": 41,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24746,7 +24746,7 @@
       "minutes": 6,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24799,7 +24799,7 @@
       "minutes": 15,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24852,7 +24852,7 @@
       "minutes": 18,
       "matches": 34,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24905,7 +24905,7 @@
       "minutes": 14,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -24958,7 +24958,7 @@
       "minutes": 4,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25011,7 +25011,7 @@
       "minutes": 34,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25064,7 +25064,7 @@
       "minutes": 33,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25117,7 +25117,7 @@
       "minutes": 27,
       "matches": 37,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25170,7 +25170,7 @@
       "minutes": 6,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25223,7 +25223,7 @@
       "minutes": 5,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25276,7 +25276,7 @@
       "minutes": 7,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25329,7 +25329,7 @@
       "minutes": 29,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25382,7 +25382,7 @@
       "minutes": 13,
       "matches": 7,
       "saves": 95,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 100
     }
   },
@@ -25390,8 +25390,8 @@
     "league": "laliga",
     "player": "Alejandro Santiago",
     "team": "RCD Espanyol de Barcelona",
-    "position": "RM",
-    "position_group": "Poste non précisé",
+    "position": "Right Midfield",
+    "position_group": "Milieux",
     "foot": "",
     "market_value_eur": null,
     "market_value_date": "",
@@ -25435,7 +25435,7 @@
       "minutes": 37,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25488,7 +25488,7 @@
       "minutes": 4,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25541,7 +25541,7 @@
       "minutes": 24,
       "matches": 24,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25594,7 +25594,7 @@
       "minutes": 3,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25647,7 +25647,7 @@
       "minutes": 18,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25700,7 +25700,7 @@
       "minutes": 19,
       "matches": 29,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25753,7 +25753,7 @@
       "minutes": 20,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25806,7 +25806,7 @@
       "minutes": 3,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25859,7 +25859,7 @@
       "minutes": 33,
       "matches": 21,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25912,7 +25912,7 @@
       "minutes": 33,
       "matches": 16,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -25965,7 +25965,7 @@
       "minutes": 1,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26018,7 +26018,7 @@
       "minutes": 9,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26071,7 +26071,7 @@
       "minutes": 6,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26124,7 +26124,7 @@
       "minutes": 7,
       "matches": 14,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26177,7 +26177,7 @@
       "minutes": 3,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26230,7 +26230,7 @@
       "minutes": 1,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26283,7 +26283,7 @@
       "minutes": 2,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26291,7 +26291,7 @@
     "league": "laliga",
     "player": "Óscar González",
     "team": "Málaga CF",
-    "position": "LB",
+    "position": "Left-Back",
     "position_group": "Défenseurs",
     "foot": "",
     "market_value_eur": null,
@@ -26336,7 +26336,7 @@
       "minutes": 16,
       "matches": 10,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26389,7 +26389,7 @@
       "minutes": 2,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26442,7 +26442,7 @@
       "minutes": 1,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26495,7 +26495,7 @@
       "minutes": 8,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26548,7 +26548,7 @@
       "minutes": 1,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26601,7 +26601,7 @@
       "minutes": 1,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26654,7 +26654,7 @@
       "minutes": 1,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26662,7 +26662,7 @@
     "league": "laliga",
     "player": "Ángel Arcos",
     "team": "Celta Vigo",
-    "position": "CF-L",
+    "position": "Centre-Forward",
     "position_group": "Attaquants",
     "foot": "",
     "market_value_eur": null,
@@ -26707,7 +26707,7 @@
       "minutes": 13,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26743,7 +26743,7 @@
     "yellow_cards": 0,
     "red_cards": 0,
     "saves": 2,
-    "clean_sheets": 0,
+    "clean_sheets": 1,
     "goals_conceded": 0,
     "save_pct": 100.0,
     "shots": 0,
@@ -26753,14 +26753,14 @@
     "goals_per_90": 0.0,
     "assists_per_90": 0.0,
     "ga_per_90": 0.0,
-    "gk_score": 25.7,
+    "gk_score": 29.7,
     "percentiles": {
       "goals_per_90": 60,
       "assists_per_90": 65,
       "minutes": 13,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 96,
       "save_pct": 100
     }
   },
@@ -26813,7 +26813,7 @@
       "minutes": 9,
       "matches": 7,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26866,7 +26866,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26919,7 +26919,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -26972,7 +26972,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27025,7 +27025,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27078,7 +27078,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27131,7 +27131,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27184,7 +27184,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27237,7 +27237,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27290,7 +27290,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27343,7 +27343,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27396,7 +27396,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27449,7 +27449,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27502,7 +27502,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27555,7 +27555,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27608,7 +27608,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27661,7 +27661,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27714,7 +27714,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27767,7 +27767,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27820,7 +27820,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27873,7 +27873,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27926,7 +27926,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -27979,7 +27979,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28032,7 +28032,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28085,7 +28085,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28138,7 +28138,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28191,7 +28191,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28244,7 +28244,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28297,7 +28297,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28350,7 +28350,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28403,7 +28403,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28456,7 +28456,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28509,7 +28509,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28562,7 +28562,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28615,7 +28615,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28668,7 +28668,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28721,7 +28721,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28774,7 +28774,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28827,7 +28827,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28880,7 +28880,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28933,7 +28933,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -28986,7 +28986,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   },
@@ -29039,7 +29039,7 @@
       "minutes": 0,
       "matches": 0,
       "saves": 94,
-      "clean_sheets": 100,
+      "clean_sheets": 95,
       "save_pct": 94
     }
   }

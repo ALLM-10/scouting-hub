@@ -1307,5 +1307,6 @@ async function pageJoueur() {
   `;
 }
 
+document.body.insertAdjacentHTML("beforeend", '<footer class="site-footer">Statistiques : 11footy (licence CC BY-NC 4.0, usage non commercial). Valeurs marchandes : Transfermarkt.</footer>');
 renderHeader();
 ({ classement: isHome ? pageAccueil : pageClassement, matchs: pageMatchs, joueurs: pageJoueurs, equipe: pageEquipe, joueur: pageJoueur })[PAGE]?.();
