@@ -20,26 +20,6 @@
     "rank": 1
   },
   {
-    "team": "Sint-Truidense",
-    "played": 7,
-    "won": 5,
-    "drawn": 1,
-    "lost": 1,
-    "gf": 10,
-    "ga": 3,
-    "gd": 7,
-    "penalty": 0,
-    "points": 16,
-    "form": [
-      "V",
-      "N",
-      "V",
-      "V",
-      "D"
-    ],
-    "rank": 2
-  },
-  {
     "team": "Freiburg",
     "played": 6,
     "won": 5,
@@ -57,47 +37,7 @@
       "V",
       "V"
     ],
-    "rank": 3
-  },
-  {
-    "team": "F.C. København",
-    "played": 7,
-    "won": 4,
-    "drawn": 2,
-    "lost": 1,
-    "gf": 13,
-    "ga": 7,
-    "gd": 6,
-    "penalty": 0,
-    "points": 14,
-    "form": [
-      "V",
-      "V",
-      "D",
-      "N",
-      "V"
-    ],
-    "rank": 4
-  },
-  {
-    "team": "Red Star Belgrade",
-    "played": 7,
-    "won": 4,
-    "drawn": 2,
-    "lost": 1,
-    "gf": 11,
-    "ga": 8,
-    "gd": 3,
-    "penalty": 0,
-    "points": 14,
-    "form": [
-      "V",
-      "N",
-      "V",
-      "V",
-      "V"
-    ],
-    "rank": 5
+    "rank": 2
   },
   {
     "team": "Atalanta",
@@ -117,7 +57,7 @@
       "V",
       "V"
     ],
-    "rank": 6
+    "rank": 3
   },
   {
     "team": "Lugano",
@@ -137,7 +77,27 @@
       "N",
       "V"
     ],
-    "rank": 7
+    "rank": 4
+  },
+  {
+    "team": "Sint-Truidense",
+    "played": 6,
+    "won": 4,
+    "drawn": 1,
+    "lost": 1,
+    "gf": 8,
+    "ga": 3,
+    "gd": 5,
+    "penalty": 0,
+    "points": 13,
+    "form": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "D"
+    ],
+    "rank": 5
   },
   {
     "team": "Brighton & Hove Albion",
@@ -157,7 +117,7 @@
       "N",
       "N"
     ],
-    "rank": 8
+    "rank": 6
   },
   {
     "team": "Trabzonspor",
@@ -177,7 +137,7 @@
       "V",
       "D"
     ],
-    "rank": 9
+    "rank": 7
   },
   {
     "team": "Twente",
@@ -197,7 +157,7 @@
       "D",
       "V"
     ],
-    "rank": 10
+    "rank": 8
   },
   {
     "team": "Nordsjælland",
@@ -214,6 +174,46 @@
       "N",
       "D",
       "V",
+      "V",
+      "V"
+    ],
+    "rank": 9
+  },
+  {
+    "team": "F.C. København",
+    "played": 6,
+    "won": 3,
+    "drawn": 2,
+    "lost": 1,
+    "gf": 11,
+    "ga": 6,
+    "gd": 5,
+    "penalty": 0,
+    "points": 11,
+    "form": [
+      "N",
+      "V",
+      "D",
+      "N",
+      "V"
+    ],
+    "rank": 10
+  },
+  {
+    "team": "Red Star Belgrade",
+    "played": 6,
+    "won": 3,
+    "drawn": 2,
+    "lost": 1,
+    "gf": 10,
+    "ga": 8,
+    "gd": 2,
+    "penalty": 0,
+    "points": 11,
+    "form": [
+      "N",
+      "V",
+      "N",
       "V",
       "V"
     ],
@@ -240,26 +240,6 @@
     "rank": 12
   },
   {
-    "team": "Jablonec",
-    "played": 7,
-    "won": 3,
-    "drawn": 2,
-    "lost": 2,
-    "gf": 7,
-    "ga": 6,
-    "gd": 1,
-    "penalty": 0,
-    "points": 11,
-    "form": [
-      "N",
-      "V",
-      "D",
-      "V",
-      "V"
-    ],
-    "rank": 13
-  },
-  {
     "team": "Panathinaikos",
     "played": 6,
     "won": 3,
@@ -277,7 +257,7 @@
       "D",
       "N"
     ],
-    "rank": 14
+    "rank": 13
   },
   {
     "team": "Braga",
@@ -297,7 +277,7 @@
       "D",
       "V"
     ],
-    "rank": 15
+    "rank": 14
   },
   {
     "team": "Brann",
@@ -317,7 +297,7 @@
       "V",
       "D"
     ],
-    "rank": 16
+    "rank": 15
   },
   {
     "team": "U. Craiova",
@@ -337,7 +317,7 @@
       "V",
       "D"
     ],
-    "rank": 17
+    "rank": 16
   },
   {
     "team": "Ajax",
@@ -357,7 +337,7 @@
       "D",
       "D"
     ],
-    "rank": 18
+    "rank": 17
   },
   {
     "team": "Aarhus GF",
@@ -377,7 +357,7 @@
       "V",
       "N"
     ],
-    "rank": 19
+    "rank": 18
   },
   {
     "team": "Midtjylland",
@@ -396,6 +376,26 @@
       "V",
       "V",
       "N"
+    ],
+    "rank": 19
+  },
+  {
+    "team": "Jablonec",
+    "played": 6,
+    "won": 2,
+    "drawn": 2,
+    "lost": 2,
+    "gf": 6,
+    "ga": 6,
+    "gd": 0,
+    "penalty": 0,
+    "points": 8,
+    "form": [
+      "N",
+      "N",
+      "V",
+      "D",
+      "V"
     ],
     "rank": 20
   },
@@ -420,26 +420,6 @@
     "rank": 21
   },
   {
-    "team": "Mjällby AIF",
-    "played": 7,
-    "won": 2,
-    "drawn": 2,
-    "lost": 3,
-    "gf": 6,
-    "ga": 8,
-    "gd": -2,
-    "penalty": 0,
-    "points": 8,
-    "form": [
-      "N",
-      "V",
-      "D",
-      "D",
-      "D"
-    ],
-    "rank": 22
-  },
-  {
     "team": "CSKA Sofia",
     "played": 6,
     "won": 2,
@@ -457,17 +437,17 @@
       "V",
       "V"
     ],
-    "rank": 23
+    "rank": 22
   },
   {
     "team": "Getafe",
-    "played": 7,
+    "played": 6,
     "won": 2,
     "drawn": 1,
-    "lost": 4,
+    "lost": 3,
     "gf": 9,
-    "ga": 11,
-    "gd": -2,
+    "ga": 10,
+    "gd": -1,
     "penalty": 0,
     "points": 7,
     "form": [
@@ -477,7 +457,7 @@
       "V",
       "V"
     ],
-    "rank": 24
+    "rank": 23
   },
   {
     "team": "Hearts",
@@ -496,6 +476,26 @@
       "D",
       "V",
       "V"
+    ],
+    "rank": 24
+  },
+  {
+    "team": "Mjällby AIF",
+    "played": 6,
+    "won": 2,
+    "drawn": 1,
+    "lost": 3,
+    "gf": 5,
+    "ga": 7,
+    "gd": -2,
+    "penalty": 0,
+    "points": 7,
+    "form": [
+      "N",
+      "V",
+      "D",
+      "D",
+      "D"
     ],
     "rank": 25
   },
@@ -580,26 +580,6 @@
     "rank": 29
   },
   {
-    "team": "Iberia Tbilisi",
-    "played": 6,
-    "won": 1,
-    "drawn": 1,
-    "lost": 4,
-    "gf": 3,
-    "ga": 7,
-    "gd": -4,
-    "penalty": 0,
-    "points": 4,
-    "form": [
-      "N",
-      "D",
-      "V",
-      "D",
-      "D"
-    ],
-    "rank": 30
-  },
-  {
     "team": "Inter Escaldes",
     "played": 6,
     "won": 1,
@@ -617,7 +597,7 @@
       "D",
       "N"
     ],
-    "rank": 31
+    "rank": 30
   },
   {
     "team": "Pafos",
@@ -637,7 +617,7 @@
       "V",
       "D"
     ],
-    "rank": 32
+    "rank": 31
   },
   {
     "team": "Thun",
@@ -657,7 +637,7 @@
       "D",
       "D"
     ],
-    "rank": 33
+    "rank": 32
   },
   {
     "team": "Borac",
@@ -677,7 +657,7 @@
       "D",
       "D"
     ],
-    "rank": 34
+    "rank": 33
   },
   {
     "team": "Kauno Žalgiris",
@@ -697,7 +677,7 @@
       "D",
       "D"
     ],
-    "rank": 35
+    "rank": 34
   },
   {
     "team": "L. Red Imps",
@@ -717,7 +697,7 @@
       "D",
       "D"
     ],
-    "rank": 36
+    "rank": 35
   },
   {
     "team": "KuPS Kuopio",
@@ -737,6 +717,6 @@
       "D",
       "D"
     ],
-    "rank": 37
+    "rank": 36
   }
 ]
