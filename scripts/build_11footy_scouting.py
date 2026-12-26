@@ -9,6 +9,14 @@ from pathlib import Path
 
 import pandas as pd
 
+FOOTY_11_LEAGUES: set[str] = {
+    "ligue1",
+    "epl",
+    "laliga",
+    "seriea",
+    "bundesliga",
+}
+
 LEAGUE_DIRS: dict[str, str] = {
     "ligue1": "france.ligue-1.csv",
     "epl": "england.premier-league.csv",
@@ -19,9 +27,24 @@ LEAGUE_DIRS: dict[str, str] = {
     "uecl": "european-cups.conference-league.csv",
 }
 
+CHAR_TRANSLATIONS = str.maketrans(
+    {
+        "ø": "o",
+        "Ø": "O",
+        "ð": "d",
+        "Ð": "D",
+        "đ": "d",
+        "Đ": "D",
+        "ł": "l",
+        "Ł": "L",
+        "ß": "ss",
+        "ẞ": "SS",
+    }
+)
+
 
 def norm_name(val: object) -> str:
-    s = str(val or "").replace("ß", "ss").replace("ẞ", "SS")
+    s = str(val or "").translate(CHAR_TRANSLATIONS)
     s = unicodedata.normalize("NFKD", s)
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
@@ -114,7 +137,14 @@ def detect_coverage_through(comp_dir: Path, season_id: int) -> str:
     return "2026-11-10"
 
 
-def build_league_scouting(ext_root: Path, league: str, season_name: str = "2026-27") -> dict[str, dict]:
+def build_league_scouting(
+    ext_root: Path,
+    league: str,
+    season_name: str = "2026-27",
+    allow_euro: bool = False,
+) -> dict[str, dict]:
+    if league not in FOOTY_11_LEAGUES and not allow_euro:
+        return {}
     folder = LEAGUE_DIRS.get(league)
     if not folder:
         return {}
@@ -174,7 +204,6 @@ def build_league_scouting(ext_root: Path, league: str, season_name: str = "2026-
         mdf = pd.read_csv(matches_path, usecols=lambda c: c in {"match_id", "season_id"})
         valid_mids = set(mdf.loc[mdf["season_id"] == season_id, "match_id"].dropna())
 
-    # xG par joueur depuis shots.csv
     shots_path = comp_dir / "shots.csv"
     xg_by_pid: dict[int, float] = {}
     if valid_mids and shots_path.exists():
@@ -185,7 +214,6 @@ def build_league_scouting(ext_root: Path, league: str, season_name: str = "2026-
             sdf["xg"] = pd.to_numeric(sdf["xg"], errors="coerce").fillna(0.0)
             xg_by_pid = sdf.groupby("pid")["xg"].sum().to_dict()
 
-    # Événements détaillés par joueur
     ev_path = comp_dir / "player_match_event_counts.csv"
     ev_by_pid: dict[int, dict[str, float]] = {}
     ev_cols = ["big_chances", "attempts_inside_box", "headed_attempts"]
@@ -203,12 +231,14 @@ def build_league_scouting(ext_root: Path, league: str, season_name: str = "2026-
             for r in grouped_ev.to_dict(orient="records"):
                 ev_by_pid[int(r["pid"])] = {c: float(r.get(c) or 0.0) for c in ev_cols}
 
-    # Position dominante depuis match_players.csv
     pos_by_pid: dict[int, str] = {}
     starts_mp_by_pid: dict[int, float] = {}
     mp_path = comp_dir / "match_players.csv"
     if valid_mids and mp_path.exists():
-        mp = pd.read_csv(mp_path, usecols=lambda c: c in {"match_id", "player_id", "position_group", "minutes_played", "started"})
+        mp = pd.read_csv(
+            mp_path,
+            usecols=lambda c: c in {"match_id", "player_id", "position_group", "minutes_played", "started"},
+        )
         mp = mp[mp["match_id"].isin(valid_mids) & mp["player_id"].notna()].copy()
         if not mp.empty:
             mp["pid"] = mp["player_id"].map(remap_pid)
@@ -332,16 +362,19 @@ def main() -> None:
     parser.add_argument("--league", default="ligue1")
     parser.add_argument("--season", default="2026-27")
     parser.add_argument("--dataset-dir", default="")
+    parser.add_argument("--allow-euro", action="store_true")
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parent.parent
     ext_root = Path(args.dataset_dir) if args.dataset_dir else (root / "data" / "external" / "11footy-2026-11-10")
-    data = build_league_scouting(ext_root, args.league.lower(), args.season)
+    league = args.league.lower()
+    data = build_league_scouting(ext_root, league, args.season, allow_euro=args.allow_euro)
 
-    out_path = root / "data" / "public" / "scouting" / f"{args.league.lower()}.json"
+    out_path = root / "data" / "public" / "scouting" / f"{league}.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"OK scouting 11footy {args.league}: {len(data)} joueurs -> {out_path}")
+    mode = "11footy" if (league in FOOTY_11_LEAGUES or args.allow_euro) else "skipped (euro fallback)"
+    print(f"OK scouting {league} [{mode}]: {len(data)} joueurs -> {out_path}")
 
 
 if __name__ == "__main__":

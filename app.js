@@ -8,9 +8,11 @@ const LEAGUES = {
   uel: "Europa League",
   uecl: "Conference League",
 };
+const FOOTY_11_LEAGUES = new Set(["ligue1", "epl", "laliga", "seriea", "bundesliga"]);
 const PAGE = document.body.dataset.page;
 const params = new URLSearchParams(location.search);
 const league = LEAGUES[params.get("l")] ? params.get("l") : "ligue1";
+const has11Footy = FOOTY_11_LEAGUES.has(league);
 const app = document.querySelector("#app");
 
 const esc = (v) => String(v ?? "-").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -22,6 +24,9 @@ const empty = (text) => `<p class="empty">${text}</p>`;
 
 const normKey = (s) =>
   String(s || "")
+    .replace(/[øØ]/g, "o")
+    .replace(/[ðđÐĐ]/g, "d")
+    .replace(/[łŁ]/g, "l")
     .replace(/ß/g, "ss")
     .replace(/ẞ/g, "SS")
     .normalize("NFKD")
@@ -178,12 +183,13 @@ async function load(type, fallback) {
 }
 
 async function loadScouting() {
+  if (!has11Footy) return {};
   return load("scouting", {});
 }
 
 function buildScoutingIndex(rawMap) {
   const idx = new Map();
-  if (!rawMap || typeof rawMap !== "object") return idx;
+  if (!has11Footy || !rawMap || typeof rawMap !== "object") return idx;
   for (const [k, entry] of Object.entries(rawMap)) {
     if (!entry || typeof entry !== "object") continue;
     const nk = normKey(entry.player || k);
@@ -195,7 +201,7 @@ function buildScoutingIndex(rawMap) {
 }
 
 function findScoutingEntry(scoutingIndex, player) {
-  if (!scoutingIndex || !player) return null;
+  if (!has11Footy || !scoutingIndex || !player) return null;
   if (scoutingIndex instanceof Map) {
     return scoutingIndex.get(normKey(player.player)) || scoutingIndex.get(playerDedupeKey(player.player)) || null;
   }
@@ -616,7 +622,24 @@ function safeDiv(a, b) {
   return numA / numB;
 }
 
+const FOOTY_11_ONLY_KEYS = new Set([
+  "xg",
+  "xg_per_90",
+  "shots_per_90",
+  "sot_per_90",
+  "big_chances_per_90",
+  "attempts_inside_box_per_90",
+  "headed_attempts_per_90",
+  "xg_diff_per_90",
+  "key_passes_per_90",
+  "fouls_suffered_per_90",
+  "fouls_committed_per_90",
+  "starts",
+  "xg_prevented",
+]);
+
 function hasMetricData(p, sc, key) {
+  if (!has11Footy && FOOTY_11_ONLY_KEYS.has(key)) return false;
   if (sc && Object.prototype.hasOwnProperty.call(sc, key) && sc[key] != null) return true;
   if (p && Object.prototype.hasOwnProperty.call(p, key) && p[key] != null) return true;
   return [
@@ -745,6 +768,59 @@ const GK_CHART_GROUPS = [
   },
 ];
 
+const EURO_OUTFIELD_CHART_GROUPS = [
+  {
+    title: "Offensif & Finition (base)",
+    metrics: [
+      { key: "goals", label: "Buts", fmt: (v) => String(Math.round(v)), desc: "Total de buts inscrits dans la compétition." },
+      { key: "goals_per_match", label: "Buts / MJ", fmt: (v) => v.toFixed(2), desc: "Moyenne de buts marqués par match joué." },
+      { key: "goals_per_90", label: "Buts / 90", fmt: (v) => v.toFixed(2), desc: "Rythme de buts rapporté à 90 minutes." },
+    ],
+  },
+  {
+    title: "Passes & Création (base)",
+    metrics: [
+      { key: "assists", label: "Passes D", fmt: (v) => String(Math.round(v)), desc: "Total de passes décisives dans la compétition." },
+      { key: "assists_per_match", label: "PD / MJ", fmt: (v) => v.toFixed(2), desc: "Passes décisives par match joué." },
+      { key: "assists_per_90", label: "PD / 90", fmt: (v) => v.toFixed(2), desc: "Passes décisives par 90 minutes." },
+    ],
+  },
+  {
+    title: "Temps de jeu & Discipline (base)",
+    metrics: [
+      { key: "matches", label: "Matchs", fmt: (v) => String(Math.round(v)), desc: "Nombre de matchs disputés." },
+      { key: "minutes", label: "Minutes", fmt: (v) => String(Math.round(v)), desc: "Temps de jeu total cumulé." },
+      { key: "yellow_cards", label: "Cartons jaunes", fmt: (v) => String(Math.round(v)), desc: "Volume de cartons jaunes reçus." },
+      { key: "red_cards", label: "Cartons rouges", fmt: (v) => String(Math.round(v)), desc: "Volume de cartons rouges reçus." },
+      { key: "cards_total", label: "Indice cartons", fmt: (v) => v.toFixed(1), desc: "Score pondéré (jaune = 1, rouge = 2)." },
+    ],
+  },
+];
+
+const EURO_GK_CHART_GROUPS = [
+  {
+    title: "Gardiennage (base)",
+    metrics: [
+      { key: "saves", label: "Arrêts", fmt: (v) => String(Math.round(v)), desc: "Total d'arrêts effectués." },
+      { key: "save_pct", label: "% Arrêts", fmt: (v) => `${v.toFixed(1)}%`, desc: "Pourcentage de tirs cadrés repoussés." },
+      { key: "clean_sheets", label: "Clean sheets", fmt: (v) => String(Math.round(v)), desc: "Matchs sans encaisser de but." },
+      { key: "goals_conceded", label: "Buts encaissés", fmt: (v) => String(Math.round(v)), desc: "Total de buts encaissés." },
+      { key: "ga_per_90", label: "BC / 90", fmt: (v) => v.toFixed(2), desc: "Buts encaissés par 90 minutes." },
+      { key: "gk_score", label: "Score GK", fmt: (v) => v.toFixed(1), desc: "Indice composite gardien calculé par le pipeline." },
+    ],
+  },
+  {
+    title: "Temps de jeu & Discipline (base)",
+    metrics: [
+      { key: "matches", label: "Matchs", fmt: (v) => String(Math.round(v)), desc: "Nombre de matchs disputés." },
+      { key: "minutes", label: "Minutes", fmt: (v) => String(Math.round(v)), desc: "Temps de jeu total cumulé." },
+      { key: "yellow_cards", label: "Cartons jaunes", fmt: (v) => String(Math.round(v)), desc: "Volume de cartons jaunes reçus." },
+      { key: "red_cards", label: "Cartons rouges", fmt: (v) => String(Math.round(v)), desc: "Volume de cartons rouges reçus." },
+      { key: "cards_total", label: "Indice cartons", fmt: (v) => v.toFixed(1), desc: "Score pondéré (jaune = 1, rouge = 2)." },
+    ],
+  },
+];
+
 function averageRankPctClient(values, target) {
   const n = values.length;
   if (n <= 1) return target > 0 ? 50 : 0;
@@ -758,8 +834,8 @@ function averageRankPctClient(values, target) {
 }
 
 function buildCategoryPieCard(group, target, pool, scoutingIndex) {
-  const targetSc = findScoutingEntry(scoutingIndex, target);
-  const prePct = targetSc?.percentiles_11footy || {};
+  const targetSc = has11Footy ? findScoutingEntry(scoutingIndex, target) : null;
+  const prePct = has11Footy ? (targetSc?.percentiles_11footy || {}) : {};
   const nPool = pool.length || 1;
 
   const items = group.metrics.map((m) => {
@@ -769,11 +845,11 @@ function buildCategoryPieCard(group, target, pool, scoutingIndex) {
     }
     const raw = getMetricValue(target, targetSc, m.key);
     let pctVal;
-    if (Object.prototype.hasOwnProperty.call(prePct, m.key) && Number.isFinite(Number(prePct[m.key]))) {
+    if (has11Footy && Object.prototype.hasOwnProperty.call(prePct, m.key) && Number.isFinite(Number(prePct[m.key]))) {
       pctVal = Math.max(0, Math.min(100, Number(prePct[m.key])));
     } else {
       const vals = pool
-        .map((p) => getMetricValue(p, findScoutingEntry(scoutingIndex, p), m.key))
+        .map((p) => getMetricValue(p, has11Footy ? findScoutingEntry(scoutingIndex, p) : null, m.key))
         .filter((v) => Number.isFinite(v));
       pctVal = averageRankPctClient(vals, raw);
     }
@@ -832,11 +908,16 @@ function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = n
   if (pool.length < 3) pool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk);
   if (!pool.length) pool = [player];
 
-  const groups = gk ? GK_CHART_GROUPS : OUTFIELD_CHART_GROUPS;
-  const scEntry = findScoutingEntry(scoutingIndex, player);
-  const coverageNote = scEntry?.coverage_through
-    ? ` · Couverture 11footy jusqu'au ${esc(scEntry.coverage_through)}`
-    : " · Fallback stats de base si 11footy absent";
+  const groups = has11Footy
+    ? (gk ? GK_CHART_GROUPS : OUTFIELD_CHART_GROUPS)
+    : (gk ? EURO_GK_CHART_GROUPS : EURO_OUTFIELD_CHART_GROUPS);
+
+  const scEntry = has11Footy ? findScoutingEntry(scoutingIndex, player) : null;
+  const coverageNote = has11Footy
+    ? (scEntry?.coverage_through
+      ? ` · Couverture 11footy jusqu'au ${esc(scEntry.coverage_through)}`
+      : " · Fallback stats de base si 11footy absent")
+    : " · Stats de base uniquement (couverture 11footy indisponible ou partielle sur cette coupe d'Europe)";
 
   return `
     <h2>Profil de centiles par catégorie</h2>
