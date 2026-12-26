@@ -15,7 +15,14 @@ def run_step(cmd: list[str], cwd: Path, dry_run: bool, timeout: int = 300) -> st
     print("->", " ".join(cmd), flush=True)
     if dry_run:
         return ""
-    res = subprocess.run(cmd, cwd=cwd, check=True, text=True, capture_output=True, timeout=timeout)
+    try:
+        res = subprocess.run(cmd, cwd=cwd, check=True, text=True, capture_output=True, timeout=timeout)
+    except subprocess.CalledProcessError as exc:
+        if exc.stdout:
+            print(exc.stdout.strip(), flush=True)
+        if exc.stderr:
+            print(exc.stderr.strip(), file=sys.stderr, flush=True)
+        raise
     if res.stdout:
         print(res.stdout.strip(), flush=True)
     if res.stderr:

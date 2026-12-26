@@ -4,6 +4,7 @@ import argparse
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -61,9 +62,22 @@ def main() -> None:
     root = Path(__file__).resolve().parent.parent
     token = os.environ.get("GITHUB_TOKEN", "") or os.environ.get("GH_TOKEN", "")
 
-    release = fetch_json(f"https://api.github.com/repos/{args.repo}/releases/latest", token=token)
+    url = f"https://api.github.com/repos/{args.repo}/releases/latest"
+    try:
+        release = fetch_json(url, token=token)
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:400]
+        print(f"[11footy] ERREUR API {exc.code} sur {url} : {body}", file=sys.stderr, flush=True)
+        sys.exit(1)
+    except Exception as exc:
+        print(f"[11footy] ERREUR réseau sur {url} : {exc}", file=sys.stderr, flush=True)
+        sys.exit(1)
+
     tag = str(release.get("tag_name") or "11footy-latest")
     assets = {str(a.get("name", "")): str(a.get("browser_download_url", "")) for a in release.get("assets", [])}
+    if not assets:
+        print(f"[11footy] Aucun asset dans la release {tag} de {args.repo}", file=sys.stderr, flush=True)
+        sys.exit(1)
 
     dest_root = Path(args.out_dir) if args.out_dir else (root / "data" / "external" / tag)
     tmp_dir = dest_root / "_zips"
@@ -74,15 +88,21 @@ def main() -> None:
         asset_name = LEAGUE_ASSETS.get(lg.lower())
         if asset_name and asset_name in assets:
             wanted_names.append(asset_name)
+        else:
+            print(f"[11footy] Asset introuvable pour {lg}: {asset_name}", file=sys.stderr, flush=True)
     if "players.csv.zip" in assets:
         wanted_names.append("players.csv.zip")
 
+    if not wanted_names:
+        print(f"[11footy] Assets disponibles: {sorted(assets.keys())}", file=sys.stderr, flush=True)
+        sys.exit(1)
+
     for name in wanted_names:
-        url = assets[name]
+        url_asset = assets[name]
         print(f"[11footy] Téléchargement {name} ({tag})...", file=sys.stderr, flush=True)
         zip_path = tmp_dir / name
-        download_file(url, zip_path, token=token)
-        extract_dir = dest_root / name[:-4]  # ex: france.ligue-1.csv/
+        download_file(url_asset, zip_path, token=token)
+        extract_dir = dest_root / name[:-4]
         safe_extract_zip(zip_path, extract_dir)
 
     (dest_root / ".release_ok").write_text(tag + "\n", encoding="utf-8")
