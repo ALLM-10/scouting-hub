@@ -39,10 +39,17 @@ const CLUB_ALIASES = {
   "paris saint germain": "paris saint germain",
   "ol": "olympique lyonnais",
   "om": "olympique de marseille",
+  "racing santander": "racing santander",
+  "real racing club": "racing santander",
+  "racing club de lens": "racing club de lens",
+  "rc lens": "racing club de lens",
+  "rc strasbourg alsace": "rc strasbourg alsace",
+  "strasbourg": "rc strasbourg alsace",
+  "chelsea": "chelsea",
 };
+
 const clubKey = (name) => {
   const k = normKey(name);
-  if (!k) return "";
   return CLUB_ALIASES[k] || k;
 };
 
