@@ -181,6 +181,27 @@ async function loadScouting() {
   return load("scouting", {});
 }
 
+function buildScoutingIndex(rawMap) {
+  const idx = new Map();
+  if (!rawMap || typeof rawMap !== "object") return idx;
+  for (const [k, entry] of Object.entries(rawMap)) {
+    if (!entry || typeof entry !== "object") continue;
+    const nk = normKey(entry.player || k);
+    const dk = playerDedupeKey(entry.player || k);
+    if (nk && !idx.has(nk)) idx.set(nk, entry);
+    if (dk && !idx.has(dk)) idx.set(dk, entry);
+  }
+  return idx;
+}
+
+function findScoutingEntry(scoutingIndex, player) {
+  if (!scoutingIndex || !player) return null;
+  if (scoutingIndex instanceof Map) {
+    return scoutingIndex.get(normKey(player.player)) || scoutingIndex.get(playerDedupeKey(player.player)) || null;
+  }
+  return scoutingIndex[normKey(player.player)] || scoutingIndex[playerDedupeKey(player.player)] || null;
+}
+
 function scopeLeaguePlayers(players) {
   if (!Array.isArray(players)) return [];
   const scoped = players.filter((row) => !row.league || row.league === league);
@@ -595,6 +616,17 @@ function safeDiv(a, b) {
   return numA / numB;
 }
 
+function hasMetricData(p, sc, key) {
+  if (sc && Object.prototype.hasOwnProperty.call(sc, key) && sc[key] != null) return true;
+  if (p && Object.prototype.hasOwnProperty.call(p, key) && p[key] != null) return true;
+  return [
+    "goals", "goals_per_match", "goals_per_90",
+    "assists", "assists_per_match", "assists_per_90",
+    "matches", "minutes", "yellow_cards", "red_cards", "cards_total",
+    "saves", "save_pct", "clean_sheets", "goals_conceded", "ga_per_90", "gk_score",
+  ].includes(key);
+}
+
 function getMetricValue(p, sc, key) {
   const mins = Number(p.minutes) || 0;
   const matches = Number(p.matches) || 0;
@@ -609,7 +641,6 @@ function getMetricValue(p, sc, key) {
   const savePct = p.save_pct != null && !Number.isNaN(Number(p.save_pct)) ? Number(p.save_pct) : safeDiv(saves, saves + gc) * 100;
 
   switch (key) {
-    // Offensif (base + 11footy)
     case "goals": return goals;
     case "goals_per_match": return p.goals_per_match != null ? Number(p.goals_per_match) : safeDiv(goals, matches);
     case "goals_per_90": return p.goals_per_90 != null ? Number(p.goals_per_90) : safeDiv(goals * 90, mins);
@@ -622,14 +653,12 @@ function getMetricValue(p, sc, key) {
     case "headed_attempts_per_90": return Number(sc?.headed_attempts_per_90 ?? 0);
     case "xg_diff_per_90": return Number(sc?.xg_diff_per_90 ?? (safeDiv(goals * 90, mins) - Number(sc?.xg_per_90 ?? 0)));
 
-    // Passes & Création
     case "assists": return assists;
     case "assists_per_match": return p.assists_per_match != null ? Number(p.assists_per_match) : safeDiv(assists, matches);
     case "assists_per_90": return p.assists_per_90 != null ? Number(p.assists_per_90) : safeDiv(assists * 90, mins);
     case "key_passes_per_90": return Number(sc?.key_passes_per_90 ?? 0);
     case "fouls_suffered_per_90": return Number(sc?.fouls_suffered_per_90 ?? 0);
 
-    // Temps de jeu & Discipline
     case "matches": return matches;
     case "minutes": return mins;
     case "starts": return Number(sc?.starts ?? p.starts ?? 0);
@@ -638,7 +667,6 @@ function getMetricValue(p, sc, key) {
     case "cards_total": return yc + rc * 2;
     case "fouls_committed_per_90": return Number(sc?.fouls_committed_per_90 ?? 0);
 
-    // Gardiens
     case "saves": return saves;
     case "save_pct": return savePct;
     case "clean_sheets": return cs;
@@ -717,33 +745,59 @@ const GK_CHART_GROUPS = [
   },
 ];
 
-function buildCategoryPieCard(group, target, pool, scoutingMap) {
-  const prePct = scoutingMap[normKey(target.player)]?.percentiles_11footy || {};
+function averageRankPctClient(values, target) {
+  const n = values.length;
+  if (n <= 1) return target > 0 ? 50 : 0;
+  let below = 0;
+  let equal = 0;
+  for (const v of values) {
+    if (v < target) below++;
+    else if (v === target) equal++;
+  }
+  return Math.round(((below + 0.5 * equal) / n) * 100);
+}
+
+function buildCategoryPieCard(group, target, pool, scoutingIndex) {
+  const targetSc = findScoutingEntry(scoutingIndex, target);
+  const prePct = targetSc?.percentiles_11footy || {};
   const nPool = pool.length || 1;
+
   const items = group.metrics.map((m) => {
-    const raw = getMetricValue(target, scoutingMap[normKey(target.player)], m.key);
+    const available = hasMetricData(target, targetSc, m.key);
+    if (!available) {
+      return { ...m, available: false, pct: 0, valueText: "—" };
+    }
+    const raw = getMetricValue(target, targetSc, m.key);
     let pctVal;
     if (Object.prototype.hasOwnProperty.call(prePct, m.key) && Number.isFinite(Number(prePct[m.key]))) {
       pctVal = Math.max(0, Math.min(100, Number(prePct[m.key])));
     } else {
-      const vals = pool.map((p) => getMetricValue(p, scoutingMap[normKey(p.player)], m.key)).sort((a, b) => a - b);
-      const le = vals.filter((x) => x <= raw).length;
-      pctVal = vals.length > 1 ? Math.round((le / vals.length) * 100) : raw > 0 ? 50 : 0;
+      const vals = pool
+        .map((p) => getMetricValue(p, findScoutingEntry(scoutingIndex, p), m.key))
+        .filter((v) => Number.isFinite(v));
+      pctVal = averageRankPctClient(vals, raw);
     }
-    return { ...m, raw, pct: pctVal, valueText: m.fmt(raw) };
+    return { ...m, available: true, raw, pct: pctVal, valueText: m.fmt(raw) };
   });
 
   const R = 185, size = 490, c = size / 2, sector = (2 * Math.PI) / items.length;
   const P = (r, a) => [c + Math.cos(a) * r, c + Math.sin(a) * r].map((v) => v.toFixed(1));
-  const colorFor = (v) => (v >= 90 ? "#10b981" : v >= 80 ? "#22c55e" : v >= 65 ? "#84cc16" : v >= 50 ? "#eab308" : v >= 35 ? "#f97316" : "#ef4444");
+  const colorFor = (v, ok) => {
+    if (!ok) return "#334155";
+    return v >= 90 ? "#10b981" : v >= 80 ? "#22c55e" : v >= 65 ? "#84cc16" : v >= 50 ? "#eab308" : v >= 35 ? "#f97316" : "#ef4444";
+  };
 
   const slices = items.map((it, i) => {
     const start = -Math.PI / 2 + i * sector;
     const end = start + sector;
     const mid = start + sector / 2;
-    const r = R * Math.max(0.1, it.pct / 100);
+    const r = it.available ? R * Math.max(0.1, it.pct / 100) : R * 0.14;
     const [tx, ty] = P(Math.max(30, r * 0.64), mid);
-    return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct)}"><title>${esc(it.label)} : ${esc(it.valueText)} (P${it.pct} · n=${nPool})</title></path><text x="${tx}" y="${ty}" class="pie-value">${it.pct}</text>`;
+    const title = it.available
+      ? `${it.label} : ${it.valueText} (P${it.pct} · n=${nPool})`
+      : `${it.label} : donnée absente dans le dataset`;
+    const labelPct = it.available ? String(it.pct) : "—";
+    return `<path d="M ${c} ${c} L ${P(r, start)} A ${r} ${r} 0 0 1 ${P(r, end)} Z" fill="${colorFor(it.pct, it.available)}"><title>${esc(title)}</title></path><text x="${tx}" y="${ty}" class="pie-value">${esc(labelPct)}</text>`;
   }).join("");
 
   const spokes = items.map((_, i) => {
@@ -758,7 +812,10 @@ function buildCategoryPieCard(group, target, pool, scoutingMap) {
     return `<text transform="translate(${x} ${y}) rotate(${turn.toFixed(1)})" class="pie-label">${esc(it.label)}</text>`;
   }).join("");
 
-  const defsHtml = `<ul class="metric-defs">${items.map((it) => `<li><b>${esc(it.label)}</b> (${esc(it.valueText)}, P${it.pct}) — ${esc(it.desc)}</li>`).join("")}</ul>`;
+  const defsHtml = `<ul class="metric-defs">${items.map((it) => {
+    const badge = it.available ? `(${esc(it.valueText)}, P${it.pct})` : `(non disponible)`;
+    return `<li><b>${esc(it.label)}</b> ${badge} — ${esc(it.desc)}</li>`;
+  }).join("")}</ul>`;
 
   return `
     <section class="scout-card">
@@ -769,14 +826,14 @@ function buildCategoryPieCard(group, target, pool, scoutingMap) {
   `;
 }
 
-function renderPlayerPercentileCharts(player, allPlayers = [], scoutingMap = {}) {
+function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = new Map()) {
   const gk = isGkPlayer(player);
   let pool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk && tmGroup(p) === tmGroup(player));
   if (pool.length < 3) pool = (allPlayers || []).filter((p) => isGkPlayer(p) === gk);
   if (!pool.length) pool = [player];
 
   const groups = gk ? GK_CHART_GROUPS : OUTFIELD_CHART_GROUPS;
-  const scEntry = scoutingMap[normKey(player.player)];
+  const scEntry = findScoutingEntry(scoutingIndex, player);
   const coverageNote = scEntry?.coverage_through
     ? ` · Couverture 11footy jusqu'au ${esc(scEntry.coverage_through)}`
     : " · Fallback stats de base si 11footy absent";
@@ -785,7 +842,7 @@ function renderPlayerPercentileCharts(player, allPlayers = [], scoutingMap = {})
     <h2>Profil de centiles par catégorie</h2>
     <p class="meta">Comparaison ${gk ? "gardiens" : "joueurs de champ"} · affichage forcé sans restriction de minutes${coverageNote}</p>
     <div class="scout-grid">
-      ${groups.map((grp) => buildCategoryPieCard(grp, player, pool, scoutingMap)).join("")}
+      ${groups.map((grp) => buildCategoryPieCard(grp, player, pool, scoutingIndex)).join("")}
     </div>
   `;
 }
@@ -794,6 +851,7 @@ async function pageJoueur() {
   const targetName = params.get("p") || "";
   const targetTeam = params.get("c") || "";
   const [rawPlayers, scoutingMap] = await Promise.all([load("players", []), loadScouting()]);
+  const scoutingIndex = buildScoutingIndex(scoutingMap);
   const players = scopeLeaguePlayers(rawPlayers);
   const p = players.find((row) => playerDedupeKey(row.player) === playerDedupeKey(targetName) && (!targetTeam || sameClub(row.team, targetTeam))) || players.find((row) => playerDedupeKey(row.player) === playerDedupeKey(targetName));
   if (!p) return (app.innerHTML = `<h1>Joueur introuvable</h1>${empty("Aucun profil trouvé pour ce joueur dans cette compétition.")}`);
@@ -812,7 +870,7 @@ async function pageJoueur() {
       <div class="kpi"><span>Buts</span><b>${esc(p.goals)}</b></div>
       <div class="kpi"><span>Passes D</span><b>${esc(p.assists)}</b></div>
     </div>
-    ${renderPlayerPercentileCharts(p, players, scoutingMap)}
+    ${renderPlayerPercentileCharts(p, players, scoutingIndex)}
   `;
 }
 
