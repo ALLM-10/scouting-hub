@@ -360,6 +360,7 @@ function renderHeader() {
     ["index.html", "classement", "Classement"],
     ["matchs.html", "matchs", "Matchs"],
     ["joueurs.html", "joueurs", "Classements joueurs"],
+    ["comparer.html", "comparer", "Comparer"],
   ];
   const target = ["equipe", "joueur"].includes(PAGE) ? "index.html" : location.pathname.split("/").pop() || "index.html";
   document.querySelector("#top").innerHTML = `
@@ -1294,4 +1295,4 @@ async function pageJoueur() {
 }
 
 renderHeader();
-({ classement: isHome ? pageAccueil : pageClassement, matchs: pageMatchs, joueurs: pageJoueurs, equipe: pageEquipe, joueur: pageJoueur })[PAGE]();
+({ classement: isHome ? pageAccueil : pageClassement, matchs: pageMatchs, joueurs: pageJoueurs, equipe: pageEquipe, joueur: pageJoueur })[PAGE]?.();
