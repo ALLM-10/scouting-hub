@@ -765,7 +765,7 @@ const GK_CHART_GROUPS = [
       { key: "clean_sheets", label: "Clean sheets", fmt: (v) => String(Math.round(v)), desc: "Matchs sans encaisser de but." },
       { key: "goals_conceded", label: "Buts encaissés", fmt: (v) => String(Math.round(v)), desc: "Total de buts encaissés." },
       { key: "ga_per_90", label: "BC / 90", fmt: (v) => v.toFixed(2), desc: "Buts encaissés par 90 minutes." },
-      { key: "gk_score", label: "Score GK", fmt: (v) => v.toFixed(1), desc: "Indice composite gardien calculé par le pipeline." },
+      { key: "gk_score", label: "Score GK", fmt: (v) => v.toFixed(1), desc: "Note globale du gardien combinant volume d'arrêts, efficacité (% d'arrêts), clean sheets et maîtrise des buts encaissés." },
     ],
   },
   {
