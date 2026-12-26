@@ -60,10 +60,10 @@ CLUB_ID_ALIASES: dict[int, str] = {
     738: "Havre Athletic Club",
     989: "AFC Bournemouth",
     714: "RCD Espanyol de Barcelona",
-    631: "R. Racing Club",
     897: "RC Deportivo",
     27: "FC Bayern München",
     12: "Roma",
+    631: "Chelsea FC",
 }
 
 DEFAULT_NAME_ALIASES: dict[str, str] = {
