@@ -726,7 +726,6 @@ const OUTFIELD_CHART_GROUPS = [
       { key: "xg_per_90", label: "xG / 90", fmt: (v) => v.toFixed(2), desc: "Qualité d'occasions créées/conclues par 90 min." },
       { key: "shots_per_90", label: "Tirs / 90", fmt: (v) => v.toFixed(2), desc: "Volume de tirs tentés par 90 minutes." },
       { key: "sot_per_90", label: "Cadrés / 90", fmt: (v) => v.toFixed(2), desc: "Tirs cadrés par 90 minutes." },
-      { key: "big_chances_per_90", label: "Grosses occ. / 90", fmt: (v) => v.toFixed(2), desc: "Grosses occasions franches par 90 min." },
       { key: "attempts_inside_box_per_90", label: "Tirs surface / 90", fmt: (v) => v.toFixed(2), desc: "Frappes dans la surface par 90 min." },
       { key: "headed_attempts_per_90", label: "Têtes / 90", fmt: (v) => v.toFixed(2), desc: "Tentatives de la tête par 90 min." },
       { key: "xg_diff_per_90", label: "Buts - xG / 90", fmt: (v) => signed(Number(v.toFixed(2))), desc: "Écart de finition par 90 min (positif = surperformance)." },
