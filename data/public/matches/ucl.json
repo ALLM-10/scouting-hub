@@ -1,5 +1,977 @@
 [
   {
+    "date": "2026-09-08",
+    "matchday": 1,
+    "home_team": "AEK Athens",
+    "away_team": "LASK",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-08",
+    "matchday": 1,
+    "home_team": "Borussia Dortmund",
+    "away_team": "Villarreal",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-08",
+    "matchday": 1,
+    "home_team": "Club Brugge",
+    "away_team": "Aston Villa",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-08",
+    "matchday": 1,
+    "home_team": "LOSC Lille",
+    "away_team": "Real Betis",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-08",
+    "matchday": 1,
+    "home_team": "Porto",
+    "away_team": "Manchester City",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-08",
+    "matchday": 1,
+    "home_team": "Real Madrid",
+    "away_team": "Inter Milan",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-09",
+    "matchday": 1,
+    "home_team": "Barcelona",
+    "away_team": "Feyenoord",
+    "home_goals": 5,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-09",
+    "matchday": 1,
+    "home_team": "Liverpool",
+    "away_team": "Atlético Madrid",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-09",
+    "matchday": 1,
+    "home_team": "Napoli",
+    "away_team": "Arsenal",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-09",
+    "matchday": 1,
+    "home_team": "Paris Saint-Germain",
+    "away_team": "S. Bratislava",
+    "home_goals": 6,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-09",
+    "matchday": 1,
+    "home_team": "Sporting CP",
+    "away_team": "Galatasaray",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-09",
+    "matchday": 1,
+    "home_team": "VfB Stuttgart",
+    "away_team": "Viking",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-10",
+    "matchday": 1,
+    "home_team": "Bayern Munich",
+    "away_team": "Bodø/Glimt",
+    "home_goals": 5,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-10",
+    "matchday": 1,
+    "home_team": "Como",
+    "away_team": "Leipzig",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-10",
+    "matchday": 1,
+    "home_team": "Fenerbahçe",
+    "away_team": "Roma",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-10",
+    "matchday": 1,
+    "home_team": "Manchester United",
+    "away_team": "Sabah FK",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-10",
+    "matchday": 1,
+    "home_team": "PSV",
+    "away_team": "Shakhtar",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-09-10",
+    "matchday": 1,
+    "home_team": "Slavia Prague",
+    "away_team": "RC Lens",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "Arsenal",
+    "away_team": "LOSC Lille",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "Atlético Madrid",
+    "away_team": "Manchester United",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "Galatasaray",
+    "away_team": "Barcelona",
+    "home_goals": 1,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "Inter Milan",
+    "away_team": "Club Brugge",
+    "home_goals": 3,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "Leipzig",
+    "away_team": "PSV",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "RC Lens",
+    "away_team": "Sporting CP",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "Sabah FK",
+    "away_team": "Slavia Prague",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "Viking",
+    "away_team": "Bayern Munich",
+    "home_goals": 3,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-13",
+    "matchday": 2,
+    "home_team": "Villarreal",
+    "away_team": "Napoli",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "Aston Villa",
+    "away_team": "Fenerbahçe",
+    "home_goals": 6,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "Bodø/Glimt",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "Feyenoord",
+    "away_team": "Como",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "LASK",
+    "away_team": "Liverpool",
+    "home_goals": 3,
+    "away_goals": 6,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "Manchester City",
+    "away_team": "Paris Saint-Germain",
+    "home_goals": 2,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "Real Betis",
+    "away_team": "Porto",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "Roma",
+    "away_team": "Real Madrid",
+    "home_goals": 3,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "S. Bratislava",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-14",
+    "matchday": 2,
+    "home_team": "Shakhtar",
+    "away_team": "AEK Athens",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "Fenerbahçe",
+    "away_team": "Slavia Prague",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "Liverpool",
+    "away_team": "Villarreal",
+    "home_goals": 4,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "Manchester City",
+    "away_team": "AEK Athens",
+    "home_goals": 5,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "Napoli",
+    "away_team": "Bodø/Glimt",
+    "home_goals": 4,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "Paris Saint-Germain",
+    "away_team": "Barcelona",
+    "home_goals": 4,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "Porto",
+    "away_team": "PSV",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "Roma",
+    "away_team": "S. Bratislava",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "Sabah FK",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-20",
+    "matchday": 3,
+    "home_team": "VfB Stuttgart",
+    "away_team": "Atlético Madrid",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "Aston Villa",
+    "away_team": "Viking",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "Bayern Munich",
+    "away_team": "Arsenal",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "Club Brugge",
+    "away_team": "RC Lens",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "Como",
+    "away_team": "Manchester United",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "Inter Milan",
+    "away_team": "Shakhtar",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "LOSC Lille",
+    "away_team": "Galatasaray",
+    "home_goals": 2,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "Real Betis",
+    "away_team": "Feyenoord",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "Real Madrid",
+    "away_team": "Leipzig",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-10-21",
+    "matchday": 3,
+    "home_team": "Sporting CP",
+    "away_team": "LASK",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "Atlético Madrid",
+    "away_team": "Bayern Munich",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "Barcelona",
+    "away_team": "Aston Villa",
+    "home_goals": 3,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "Bodø/Glimt",
+    "away_team": "LOSC Lille",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "Feyenoord",
+    "away_team": "Inter Milan",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "Galatasaray",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "LASK",
+    "away_team": "S. Bratislava",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "Manchester United",
+    "away_team": "Roma",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "Shakhtar",
+    "away_team": "Sporting CP",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-03",
+    "matchday": 4,
+    "home_team": "Villarreal",
+    "away_team": "Paris Saint-Germain",
+    "home_goals": 0,
+    "away_goals": 6,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "AEK Athens",
+    "away_team": "Real Madrid",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "Borussia Dortmund",
+    "away_team": "Real Betis",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "Fenerbahçe",
+    "away_team": "Liverpool",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "Leipzig",
+    "away_team": "Manchester City",
+    "home_goals": 2,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "PSV",
+    "away_team": "Club Brugge",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "Porto",
+    "away_team": "Napoli",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "RC Lens",
+    "away_team": "Como",
+    "home_goals": 1,
+    "away_goals": 9,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "Slavia Prague",
+    "away_team": "Arsenal",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-04",
+    "matchday": 4,
+    "home_team": "Viking",
+    "away_team": "Sabah FK",
+    "home_goals": 4,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "Arsenal",
+    "away_team": "Borussia Dortmund",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "Bodø/Glimt",
+    "away_team": "LASK",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "Como",
+    "away_team": "AEK Athens",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "Feyenoord",
+    "away_team": "Porto",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "Galatasaray",
+    "away_team": "Aston Villa",
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "Leipzig",
+    "away_team": "RC Lens",
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "Manchester City",
+    "away_team": "Napoli",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "Real Madrid",
+    "away_team": "PSV",
+    "home_goals": 5,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-24",
+    "matchday": 5,
+    "home_team": "S. Bratislava",
+    "away_team": "Real Betis",
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "Atlético Madrid",
+    "away_team": "Viking",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "Club Brugge",
+    "away_team": "Liverpool",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "Inter Milan",
+    "away_team": "VfB Stuttgart",
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "LOSC Lille",
+    "away_team": "Bayern Munich",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "Paris Saint-Germain",
+    "away_team": "Roma",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "Sabah FK",
+    "away_team": "Barcelona",
+    "home_goals": 1,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "Shakhtar",
+    "away_team": "Fenerbahçe",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "Slavia Prague",
+    "away_team": "Villarreal",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-11-25",
+    "matchday": 5,
+    "home_team": "Sporting CP",
+    "away_team": "Manchester United",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "AEK Athens",
+    "away_team": "Galatasaray",
+    "home_goals": 3,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "Aston Villa",
+    "away_team": "Paris Saint-Germain",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "Barcelona",
+    "away_team": "Manchester City",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "Bayern Munich",
+    "away_team": "Slavia Prague",
+    "home_goals": 3,
+    "away_goals": 5,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "Manchester United",
+    "away_team": "Leipzig",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "Napoli",
+    "away_team": "Club Brugge",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "Roma",
+    "away_team": "Sporting CP",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "Viking",
+    "away_team": "Feyenoord",
+    "home_goals": 3,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-08",
+    "matchday": 6,
+    "home_team": "Villarreal",
+    "away_team": "Sabah FK",
+    "home_goals": 4,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "Arsenal",
+    "away_team": "Real Madrid",
+    "home_goals": 2,
+    "away_goals": 4,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "Borussia Dortmund",
+    "away_team": "Inter Milan",
+    "home_goals": 2,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "LASK",
+    "away_team": "Fenerbahçe",
+    "home_goals": 2,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "Liverpool",
+    "away_team": "Porto",
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "PSV",
+    "away_team": "Atlético Madrid",
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "RC Lens",
+    "away_team": "Bodø/Glimt",
+    "home_goals": 4,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "Real Betis",
+    "away_team": "Como",
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "S. Bratislava",
+    "away_team": "Shakhtar",
+    "home_goals": 0,
+    "away_goals": 3,
+    "status": "finished"
+  },
+  {
+    "date": "2026-12-09",
+    "matchday": 6,
+    "home_team": "VfB Stuttgart",
+    "away_team": "LOSC Lille",
+    "home_goals": 0,
+    "away_goals": 1,
+    "status": "finished"
+  },
+  {
     "date": "2027-01-19",
     "matchday": 7,
     "home_team": "AEK Athens",
