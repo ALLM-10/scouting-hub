@@ -744,7 +744,7 @@
   {
     "league": "ucl",
     "player": "Sasa Kalajdzic",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "F",
     "position_group": "Attaquants",
     "foot": "",
@@ -797,7 +797,7 @@
   {
     "league": "ucl",
     "player": "Alessandro Schöpf",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CM-L",
     "position_group": "Milieux",
     "foot": "",
@@ -850,7 +850,7 @@
   {
     "league": "ucl",
     "player": "Florian Flecker",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -903,7 +903,7 @@
   {
     "league": "ucl",
     "player": "Lukas Jungwirth",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "G",
     "position_group": "Gardiens",
     "foot": "",
@@ -956,7 +956,7 @@
   {
     "league": "ucl",
     "player": "Alemão",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CD",
     "position_group": "Défenseurs",
     "foot": "",
@@ -1009,7 +1009,7 @@
   {
     "league": "ucl",
     "player": "Andrés Andrade",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CD-L",
     "position_group": "Défenseurs",
     "foot": "",
@@ -1062,7 +1062,7 @@
   {
     "league": "ucl",
     "player": "Xavier Mbuyamba",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CD-R",
     "position_group": "Défenseurs",
     "foot": "",
@@ -1115,7 +1115,7 @@
   {
     "league": "ucl",
     "player": "Melayro Bogarde",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CM",
     "position_group": "Milieux",
     "foot": "",
@@ -1168,7 +1168,7 @@
   {
     "league": "ucl",
     "player": "Sascha Horvath",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CM-L",
     "position_group": "Milieux",
     "foot": "",
@@ -1221,7 +1221,7 @@
   {
     "league": "ucl",
     "player": "Robert Ljubicic",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CM-R",
     "position_group": "Milieux",
     "foot": "",
@@ -1274,7 +1274,7 @@
   {
     "league": "ucl",
     "player": "George Bello",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "LM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -1327,7 +1327,7 @@
   {
     "league": "ucl",
     "player": "Kasper Jørgensen",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "RB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -1380,7 +1380,7 @@
   {
     "league": "ucl",
     "player": "Christoph Lang",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CF-L",
     "position_group": "Attaquants",
     "foot": "",
@@ -1433,7 +1433,7 @@
   {
     "league": "ucl",
     "player": "Moses Usor",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CF-R",
     "position_group": "Attaquants",
     "foot": "",
@@ -17492,7 +17492,7 @@
   {
     "league": "ucl",
     "player": "Dominik Takac",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "G",
     "position_group": "Gardiens",
     "foot": "",
@@ -17545,7 +17545,7 @@
   {
     "league": "ucl",
     "player": "Svetozar Markovic",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "CD-L",
     "position_group": "Défenseurs",
     "foot": "",
@@ -17598,7 +17598,7 @@
   {
     "league": "ucl",
     "player": "Kenan Bajric",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "CD-R",
     "position_group": "Défenseurs",
     "foot": "",
@@ -17651,7 +17651,7 @@
   {
     "league": "ucl",
     "player": "Peter Pokorny",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "RM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -17704,7 +17704,7 @@
   {
     "league": "ucl",
     "player": "Sandro Cruz",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "LB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -17757,7 +17757,7 @@
   {
     "league": "ucl",
     "player": "César Blackman",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "RB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -17810,7 +17810,7 @@
   {
     "league": "ucl",
     "player": "Rahim Ibrahim",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "AM",
     "position_group": "Milieux",
     "foot": "",
@@ -17863,7 +17863,7 @@
   {
     "league": "ucl",
     "player": "Cristian Martínez",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "CM-R",
     "position_group": "Milieux",
     "foot": "",
@@ -17916,7 +17916,7 @@
   {
     "league": "ucl",
     "player": "Suleiman Camara",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "AM-R",
     "position_group": "Milieux",
     "foot": "",
@@ -17969,7 +17969,7 @@
   {
     "league": "ucl",
     "player": "Tigran Barseghyan",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "RM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -18022,7 +18022,7 @@
   {
     "league": "ucl",
     "player": "Andraz Sporar",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "F",
     "position_group": "Attaquants",
     "foot": "",
@@ -18075,7 +18075,7 @@
   {
     "league": "ucl",
     "player": "Alen Mustafic",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "CM-L",
     "position_group": "Milieux",
     "foot": "",
@@ -18128,7 +18128,7 @@
   {
     "league": "ucl",
     "player": "Artur Gajdos",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "LM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -18181,7 +18181,7 @@
   {
     "league": "ucl",
     "player": "Alexej Maros",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "CF-R",
     "position_group": "Attaquants",
     "foot": "",
@@ -18234,7 +18234,7 @@
   {
     "league": "ucl",
     "player": "Nino Marcelli",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "AM-L",
     "position_group": "Milieux",
     "foot": "",
@@ -21573,7 +21573,7 @@
   {
     "league": "ucl",
     "player": "Matej Kovár",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "G",
     "position_group": "Gardiens",
     "foot": "",
@@ -21626,7 +21626,7 @@
   {
     "league": "ucl",
     "player": "Armando Obispo",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "CD-L",
     "position_group": "Défenseurs",
     "foot": "",
@@ -21679,7 +21679,7 @@
   {
     "league": "ucl",
     "player": "Lutsharel Geertruida",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "CD-R",
     "position_group": "Défenseurs",
     "foot": "",
@@ -21732,7 +21732,7 @@
   {
     "league": "ucl",
     "player": "Filip Kostic",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "LB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -21785,7 +21785,7 @@
   {
     "league": "ucl",
     "player": "Sergiño Dest",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "RB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -21838,7 +21838,7 @@
   {
     "league": "ucl",
     "player": "Kodai Sano",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "RM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -21891,7 +21891,7 @@
   {
     "league": "ucl",
     "player": "Paul Wanner",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "LM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -21944,7 +21944,7 @@
   {
     "league": "ucl",
     "player": "Guus Til",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "CM",
     "position_group": "Milieux",
     "foot": "",
@@ -21997,7 +21997,7 @@
   {
     "league": "ucl",
     "player": "Ricardo Pepi",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "F",
     "position_group": "Attaquants",
     "foot": "",
@@ -22050,7 +22050,7 @@
   {
     "league": "ucl",
     "player": "Ruben Van Bommel",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "LF",
     "position_group": "Attaquants",
     "foot": "",
@@ -22103,7 +22103,7 @@
   {
     "league": "ucl",
     "player": "Ivan Perisic",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "RF",
     "position_group": "Attaquants",
     "foot": "",
@@ -22156,7 +22156,7 @@
   {
     "league": "ucl",
     "player": "Ryan Flamingo",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -22209,7 +22209,7 @@
   {
     "league": "ucl",
     "player": "Sven Mijnans",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "CF-L",
     "position_group": "Attaquants",
     "foot": "",
@@ -23905,7 +23905,7 @@
   {
     "league": "ucl",
     "player": "Nikita Haykin",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "G",
     "position_group": "Gardiens",
     "foot": "",
@@ -23958,7 +23958,7 @@
   {
     "league": "ucl",
     "player": "Odin Bjørtuft",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "CD-R",
     "position_group": "Défenseurs",
     "foot": "",
@@ -24011,7 +24011,7 @@
   {
     "league": "ucl",
     "player": "Villads Nielsen",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "CD-R",
     "position_group": "Défenseurs",
     "foot": "",
@@ -24064,7 +24064,7 @@
   {
     "league": "ucl",
     "player": "Fredrik André Bjørkan",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "LB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -24117,7 +24117,7 @@
   {
     "league": "ucl",
     "player": "Fredrik Sjøvold",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "RB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -24170,7 +24170,7 @@
   {
     "league": "ucl",
     "player": "Patrick Berg",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "CM",
     "position_group": "Milieux",
     "foot": "",
@@ -24223,7 +24223,7 @@
   {
     "league": "ucl",
     "player": "Sondre Brunstad Fet",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "LM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -24276,7 +24276,7 @@
   {
     "league": "ucl",
     "player": "Joshua Kitolano",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "RM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -24329,7 +24329,7 @@
   {
     "league": "ucl",
     "player": "Andreas Helmersen",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "F",
     "position_group": "Attaquants",
     "foot": "",
@@ -24382,7 +24382,7 @@
   {
     "league": "ucl",
     "player": "Ole Didrik Blomberg",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "RF",
     "position_group": "Attaquants",
     "foot": "",
@@ -24435,7 +24435,7 @@
   {
     "league": "ucl",
     "player": "Sondre Auklend",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "RM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -24488,7 +24488,7 @@
   {
     "league": "ucl",
     "player": "Ulrik Saltnes",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -24541,7 +24541,7 @@
   {
     "league": "ucl",
     "player": "Julian Faye Lund",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -24594,7 +24594,7 @@
   {
     "league": "ucl",
     "player": "Jens Petter Hauge",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "LF",
     "position_group": "Attaquants",
     "foot": "",
@@ -24647,7 +24647,7 @@
   {
     "league": "ucl",
     "player": "Isak Dybvik Määttä",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -24700,7 +24700,7 @@
   {
     "league": "ucl",
     "player": "Ola Brynhildsen",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "F",
     "position_group": "Attaquants",
     "foot": "",
@@ -32067,7 +32067,7 @@
   {
     "league": "ucl",
     "player": "Mauro Júnior",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "LM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -32120,7 +32120,7 @@
   {
     "league": "ucl",
     "player": "Mikkel Hansen",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -32173,7 +32173,7 @@
   {
     "league": "ucl",
     "player": "Yarek Gasiorowski",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "LB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -32226,7 +32226,7 @@
   {
     "league": "ucl",
     "player": "Ayoni Santos",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -33286,7 +33286,7 @@
   {
     "league": "ucl",
     "player": "Yvan Dibango",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "LB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -33339,7 +33339,7 @@
   {
     "league": "ucl",
     "player": "Krystof Danek",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CM-R",
     "position_group": "Milieux",
     "foot": "",
@@ -33392,7 +33392,7 @@
   {
     "league": "ucl",
     "player": "Samuel Adeniran",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CF-L",
     "position_group": "Attaquants",
     "foot": "",
@@ -33445,7 +33445,7 @@
   {
     "league": "ucl",
     "player": "Nael Kane",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -33498,7 +33498,7 @@
   {
     "league": "ucl",
     "player": "Daniel Elfadli",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -34187,7 +34187,7 @@
   {
     "league": "ucl",
     "player": "Haitam Aleesami",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "CD-L",
     "position_group": "Défenseurs",
     "foot": "",
@@ -34240,7 +34240,7 @@
   {
     "league": "ucl",
     "player": "Jostein Gundersen",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "CD-L",
     "position_group": "Défenseurs",
     "foot": "",
@@ -35512,7 +35512,7 @@
   {
     "league": "ucl",
     "player": "Alasana Yirajang",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -35565,7 +35565,7 @@
   {
     "league": "ucl",
     "player": "Roman Cerepkai",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -35618,7 +35618,7 @@
   {
     "league": "ucl",
     "player": "Kevin Wimmer",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "CD-L",
     "position_group": "Défenseurs",
     "foot": "",
@@ -36731,7 +36731,7 @@
   {
     "league": "ucl",
     "player": "Joel Mvuka",
-    "team": "Bodo/Glimt",
+    "team": "Bodø/Glimt",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -37049,7 +37049,7 @@
   {
     "league": "ucl",
     "player": "Esmir Bajraktarevic",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "AM-R",
     "position_group": "Milieux",
     "foot": "",
@@ -37102,7 +37102,7 @@
   {
     "league": "ucl",
     "player": "Noah Fernandez",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -37155,7 +37155,7 @@
   {
     "league": "ucl",
     "player": "Amir Bouhamdi",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -37208,7 +37208,7 @@
   {
     "league": "ucl",
     "player": "Dennis Man",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -38586,7 +38586,7 @@
   {
     "league": "ucl",
     "player": "Tobias Schützenauer",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "G",
     "position_group": "Gardiens",
     "foot": "",
@@ -39328,7 +39328,7 @@
   {
     "league": "ucl",
     "player": "Aleksander Popovic",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "G",
     "position_group": "Gardiens",
     "foot": "",
@@ -39381,7 +39381,7 @@
   {
     "league": "ucl",
     "player": "Samuel Kozlovsky",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "LM",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -39434,7 +39434,7 @@
   {
     "league": "ucl",
     "player": "Leo Hofstädter",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",
@@ -40335,7 +40335,7 @@
   {
     "league": "ucl",
     "player": "Miguel Freckleton",
-    "team": "LASK Linz",
+    "team": "LASK",
     "position": "CD-L",
     "position_group": "Défenseurs",
     "foot": "",
@@ -40812,7 +40812,7 @@
   {
     "league": "ucl",
     "player": "Daiki Matsuoka",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "RB",
     "position_group": "Défenseurs",
     "foot": "",
@@ -40865,7 +40865,7 @@
   {
     "league": "ucl",
     "player": "Adam Griger",
-    "team": "Slovan Bratislava",
+    "team": "S. Bratislava",
     "position": "F",
     "position_group": "Attaquants",
     "foot": "",
@@ -42031,7 +42031,7 @@
   {
     "league": "ucl",
     "player": "Sam Lammers",
-    "team": "PSV Eindhoven",
+    "team": "PSV",
     "position": "Non précisé",
     "position_group": "Poste non précisé",
     "foot": "",

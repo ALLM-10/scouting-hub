@@ -138,6 +138,36 @@ CANONICAL_TEAM_KEYS: dict[str, str] = {
     "slavia praha": "Slavia Prague",
     "sabah": "Sabah FK",
     "sabah fk": "Sabah FK",
+        # Bundesliga
+    "bayer leverkusen": "Bayer 04 Leverkusen",
+    "bayer 04 leverkusen": "Bayer 04 Leverkusen",
+    "fc cologne": "1. FC Köln",
+    "hamburg sv": "Hamburger SV",
+    "sv elversberg": "SV 07 Elversberg",
+    # UCL
+    "bodo glimt": "Bodø/Glimt",
+    "bodo/glimt": "Bodø/Glimt",
+    "lask linz": "LASK",
+    "psv eindhoven": "PSV",
+    "slovan bratislava": "S. Bratislava",
+    # UEL
+    "dinamo zagreb": "GNK Dinamo",
+    "hapoel be er": "H. Beer-Sheva",
+    "nec nijmegen": "N.E.C.",
+    "nk celje": "Celje",
+    "union st gilloise": "Union SG",
+    # UECL
+    "ajax amsterdam": "Ajax",
+    "borac banja luka": "Borac",
+    "fc thun": "Thun",
+    "heart of midlothian": "Hearts",
+    "inter d escaldes": "Inter Escaldes",
+    "kaa gent": "Gent",
+    "lincoln red imps": "L. Red Imps",
+    "riga fc": "Riga",
+    "sk brann": "Brann",
+    "universitatea craiova": "U. Craiova",
+
 }
 
 POINT_PENALTIES: dict[str, dict[str, int]] = {

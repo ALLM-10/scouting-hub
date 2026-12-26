@@ -114,12 +114,12 @@
     "goals_events": []
   },
   {
-    "id": "2026-09-16_bayer_leverkusen_celje",
+    "id": "2026-09-16_bayer_04_leverkusen_celje",
     "league": "uel",
     "matchday": 1,
     "date": "2026-09-16",
     "status": "finished",
-    "home_team": "Bayer Leverkusen",
+    "home_team": "Bayer 04 Leverkusen",
     "away_team": "Celje",
     "home_goals": 2,
     "away_goals": 0,
@@ -134,7 +134,7 @@
     "goals_events": [
       {
         "minute": 15,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "home",
         "player": "Svit Seslar",
         "assist": null,
@@ -1073,13 +1073,13 @@
     ]
   },
   {
-    "id": "2026-10-15_lech_poznan_bayer_leverkusen",
+    "id": "2026-10-15_lech_poznan_bayer_04_leverkusen",
     "league": "uel",
     "matchday": 2,
     "date": "2026-10-15",
     "status": "finished",
     "home_team": "Lech Poznan",
-    "away_team": "Bayer Leverkusen",
+    "away_team": "Bayer 04 Leverkusen",
     "home_goals": 0,
     "away_goals": 4,
     "home_yellow": null,
@@ -1093,7 +1093,7 @@
     "goals_events": [
       {
         "minute": 29,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "away",
         "player": "Patrik Schick",
         "assist": null,
@@ -1101,7 +1101,7 @@
       },
       {
         "minute": 32,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "away",
         "player": "Malik Tillman",
         "assist": null,
@@ -1109,7 +1109,7 @@
       },
       {
         "minute": 41,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "away",
         "player": "Patrik Schick",
         "assist": null,
@@ -1117,7 +1117,7 @@
       },
       {
         "minute": 88,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "away",
         "player": "Ibrahim Maza",
         "assist": "Afonso Moreira",
@@ -1981,13 +1981,13 @@
     ]
   },
   {
-    "id": "2026-10-22_ofi_crete_bayer_leverkusen",
+    "id": "2026-10-22_ofi_crete_bayer_04_leverkusen",
     "league": "uel",
     "matchday": 3,
     "date": "2026-10-22",
     "status": "finished",
     "home_team": "OFI Crete",
-    "away_team": "Bayer Leverkusen",
+    "away_team": "Bayer 04 Leverkusen",
     "home_goals": 0,
     "away_goals": 2,
     "home_yellow": null,
@@ -2001,7 +2001,7 @@
     "goals_events": [
       {
         "minute": 35,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "away",
         "player": "Jonas Hofmann",
         "assist": null,
@@ -2009,7 +2009,7 @@
       },
       {
         "minute": 37,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "away",
         "player": "Jonas Hofmann",
         "assist": "Malik Tillman",
@@ -2566,12 +2566,12 @@
     ]
   },
   {
-    "id": "2026-11-05_bayer_leverkusen_marseille",
+    "id": "2026-11-05_bayer_04_leverkusen_marseille",
     "league": "uel",
     "matchday": 4,
     "date": "2026-11-05",
     "status": "finished",
-    "home_team": "Bayer Leverkusen",
+    "home_team": "Bayer 04 Leverkusen",
     "away_team": "Marseille",
     "home_goals": 0,
     "away_goals": 1,
@@ -3092,13 +3092,13 @@
     "goals_events": []
   },
   {
-    "id": "2026-11-26_gnk_dinamo_bayer_leverkusen",
+    "id": "2026-11-26_gnk_dinamo_bayer_04_leverkusen",
     "league": "uel",
     "matchday": 5,
     "date": "2026-11-26",
     "status": "finished",
     "home_team": "GNK Dinamo",
-    "away_team": "Bayer Leverkusen",
+    "away_team": "Bayer 04 Leverkusen",
     "home_goals": 0,
     "away_goals": 2,
     "home_yellow": null,
@@ -3112,7 +3112,7 @@
     "goals_events": [
       {
         "minute": 10,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "away",
         "player": "Malik Tillman",
         "assist": null,
@@ -3120,7 +3120,7 @@
       },
       {
         "minute": 45,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "away",
         "player": "Jarell Quansah",
         "assist": "Moussa Diaby",
@@ -4185,12 +4185,12 @@
     ]
   },
   {
-    "id": "2026-12-10_bayer_leverkusen_besiktas",
+    "id": "2026-12-10_bayer_04_leverkusen_besiktas",
     "league": "uel",
     "matchday": 6,
     "date": "2026-12-10",
     "status": "finished",
-    "home_team": "Bayer Leverkusen",
+    "home_team": "Bayer 04 Leverkusen",
     "away_team": "Besiktas",
     "home_goals": 4,
     "away_goals": 0,
@@ -4205,7 +4205,7 @@
     "goals_events": [
       {
         "minute": 18,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "home",
         "player": "Afonso Moreira",
         "assist": "Patrik Schick",
@@ -4213,7 +4213,7 @@
       },
       {
         "minute": 55,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "home",
         "player": "Christian Kofane",
         "assist": "Nathan Tella",
@@ -4221,7 +4221,7 @@
       },
       {
         "minute": 86,
-        "team": "Bayer Leverkusen",
+        "team": "Bayer 04 Leverkusen",
         "side": "home",
         "player": "Jarell Quansah",
         "assist": null,
@@ -4813,12 +4813,12 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-21_bayer_leverkusen_salzburg",
+    "id": "2027-01-21_bayer_04_leverkusen_salzburg",
     "league": "uel",
     "matchday": 7,
     "date": "2027-01-21",
     "status": "scheduled",
-    "home_team": "Bayer Leverkusen",
+    "home_team": "Bayer 04 Leverkusen",
     "away_team": "Salzburg",
     "home_goals": null,
     "away_goals": null,
@@ -5113,13 +5113,13 @@
     "goals_events": []
   },
   {
-    "id": "2027-01-28_olympique_lyonnais_bayer_leverkusen",
+    "id": "2027-01-28_olympique_lyonnais_bayer_04_leverkusen",
     "league": "uel",
     "matchday": 8,
     "date": "2027-01-28",
     "status": "scheduled",
     "home_team": "Olympique Lyonnais",
-    "away_team": "Bayer Leverkusen",
+    "away_team": "Bayer 04 Leverkusen",
     "home_goals": null,
     "away_goals": null,
     "home_yellow": null,

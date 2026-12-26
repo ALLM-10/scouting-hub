@@ -1,0 +1,153 @@
+date,matchday,home_team,away_team,home_goals,away_goals,status
+2026-09-16,1,Anderlecht,Lyon,1,2,finished
+2026-09-16,1,Ararat-Armenia,Sparta Prague,1,4,finished
+2026-09-16,1,Ararat-Armenia,Sparta Praha,1,4,finished
+2026-09-16,1,H. Beer-Sheva,GNK Dinamo,0,0,finished
+2026-09-16,1,Leverkusen,Celje,2,0,finished
+2026-09-16,1,Milan,Benfica,0,2,finished
+2026-09-16,1,Olympiacos,Jagiellonia,2,1,finished
+2026-09-16,1,Omonia,Celta,1,0,finished
+2026-09-16,1,Sturm Graz,Rennes,0,0,finished
+2026-09-16,1,Sunderland,AZ Alkmaar,1,0,finished
+2026-09-17,1,Besiktas,Marseille,4,1,finished
+2026-09-17,1,Celtic,Ferencváros,1,3,finished
+2026-09-17,1,Crystal Palace,Lech Poznan,4,0,finished
+2026-09-17,1,Juventus,N.E.C.,5,0,finished
+2026-09-17,1,Levski Sofia,Salzburg,0,1,finished
+2026-09-17,1,Lillestrøm,Torreense,1,2,finished
+2026-09-17,1,OFI Crete,Hoffenheim,2,0,finished
+2026-09-17,1,Real Sociedad,Bournemouth,1,2,finished
+2026-09-17,1,Viktoria Plzen,Union SG,0,3,finished
+2026-10-15,2,AZ Alkmaar,H. Beer-Sheva,2,1,finished
+2026-10-15,2,Benfica,Celtic,4,1,finished
+2026-10-15,2,Bournemouth,Sturm Graz,3,0,finished
+2026-10-15,2,Celje,Omonia,0,3,finished
+2026-10-15,2,Celta,Juventus,1,2,finished
+2026-10-15,2,Ferencváros,Viktoria Plzen,2,1,finished
+2026-10-15,2,GNK Dinamo,Anderlecht,1,0,finished
+2026-10-15,2,Hoffenheim,Besiktas,2,3,finished
+2026-10-15,2,Jagiellonia,Ararat-Armenia,3,1,finished
+2026-10-15,2,Lech Poznan,Leverkusen,0,4,finished
+2026-10-15,2,Lyon,Crystal Palace,3,2,finished
+2026-10-15,2,Marseille,Olympiacos,0,1,finished
+2026-10-15,2,N.E.C.,Levski Sofia,1,1,finished
+2026-10-15,2,Rennes,OFI Crete,2,1,finished
+2026-10-15,2,Salzburg,Milan,0,4,finished
+2026-10-15,2,Sparta Prague,Lillestrom,1,1,finished
+2026-10-15,2,Sparta Praha,Lillestrøm,1,1,finished
+2026-10-15,2,Torreense,Sunderland,1,2,finished
+2026-10-15,2,Union SG,Real Sociedad,1,1,finished
+2026-10-22,3,Ararat-Armenia,AZ Alkmaar,0,4,finished
+2026-10-22,3,Besiktas,Crystal Palace,2,2,finished
+2026-10-22,3,Bournemouth,Milan,3,0,finished
+2026-10-22,3,Celje,Salzburg,2,2,finished
+2026-10-22,3,Celtic,Celta,1,2,finished
+2026-10-22,3,Ferencváros,Torreense,4,1,finished
+2026-10-22,3,GNK Dinamo,N.E.C.,2,4,finished
+2026-10-22,3,Hoffenheim,Lyon,3,0,finished
+2026-10-22,3,Jagiellonia,Anderlecht,0,3,finished
+2026-10-22,3,Juventus,Rennes,2,2,finished
+2026-10-22,3,Lech Poznan,Sunderland,1,1,finished
+2026-10-22,3,Lillestrøm,Real Sociedad,0,6,finished
+2026-10-22,3,OFI Crete,Leverkusen,0,2,finished
+2026-10-22,3,Olympiacos,Sparta Prague,1,0,finished
+2026-10-22,3,Olympiacos,Sparta Praha,1,0,finished
+2026-10-22,3,Omonia,Benfica,1,4,finished
+2026-10-22,3,Sturm Graz,Marseille,1,0,finished
+2026-10-22,3,Union SG,H. Beer-Sheva,4,0,finished
+2026-10-22,3,Viktoria Plzen,Levski Sofia,1,2,finished
+2026-11-04,4,Rennes,Olympiacos,0,0,finished
+2026-11-05,4,AZ Alkmaar,Juventus,1,2,finished
+2026-11-05,4,Anderlecht,Salzburg,2,0,finished
+2026-11-05,4,Benfica,Lech Poznan,3,1,finished
+2026-11-05,4,Celta,Union SG,1,2,finished
+2026-11-05,4,Celtic,Besiktas,3,2,finished
+2026-11-05,4,Crystal Palace,Hoffenheim,1,1,finished
+2026-11-05,4,H. Beer-Sheva,OFI Crete,0,2,finished
+2026-11-05,4,Leverkusen,Marseille,0,1,finished
+2026-11-05,4,Levski Sofia,Jagiellonia,1,0,finished
+2026-11-05,4,Lillestrøm,Viktoria Plzen,0,1,finished
+2026-11-05,4,Milan,Ferencváros,0,2,finished
+2026-11-05,4,N.E.C.,Omonia,3,1,finished
+2026-11-05,4,Real Sociedad,Lyon,1,1,finished
+2026-11-05,4,Sparta Prague,AFC Bournemouth,1,3,finished
+2026-11-05,4,Sparta Praha,Bournemouth,1,3,finished
+2026-11-05,4,Sturm Graz,Celje,2,3,finished
+2026-11-05,4,Sunderland,GNK Dinamo,0,2,finished
+2026-11-05,4,Torreense,Ararat-Armenia,3,2,finished
+2026-11-26,5,Besiktas,H. Beer-Sheva,2,1,finished
+2026-11-26,5,Celta,Bournemouth,1,2,finished
+2026-11-26,5,Crystal Palace,Real Sociedad,2,1,finished
+2026-11-26,5,Ferencváros,Celje,0,0,finished
+2026-11-26,5,GNK Dinamo,Leverkusen,0,2,finished
+2026-11-26,5,Hoffenheim,Sturm Graz,3,1,finished
+2026-11-26,5,Juventus,Omonia,4,1,finished
+2026-11-26,5,Lyon,Lillestrøm,0,0,finished
+2026-11-26,5,Marseille,Levski Sofia,1,0,finished
+2026-11-26,5,N.E.C.,Rennes,3,1,finished
+2026-11-26,5,OFI Crete,Anderlecht,1,3,finished
+2026-11-26,5,Olympiacos,Milan,2,4,finished
+2026-11-26,5,Salzburg,Ararat-Armenia,2,0,finished
+2026-11-26,5,Sparta Prague,AZ Alkmaar,2,4,finished
+2026-11-26,5,Sparta Praha,AZ Alkmaar,2,4,finished
+2026-11-26,5,Sunderland,Jagiellonia,1,1,finished
+2026-11-26,5,Torreense,Celtic,1,2,finished
+2026-11-26,5,Union SG,Lech Poznan,2,2,finished
+2026-11-26,5,Viktoria Plzen,Benfica,4,0,finished
+2026-12-10,6,AZ Alkmaar,Sturm Graz,1,0,finished
+2026-12-10,6,Anderlecht,Hoffenheim,1,4,finished
+2026-12-10,6,Ararat-Armenia,N.E.C.,2,3,finished
+2026-12-10,6,Benfica,OFI Crete,6,1,finished
+2026-12-10,6,Bournemouth,Viktoria Plzen,2,3,finished
+2026-12-10,6,Celje,Olympiacos,1,1,finished
+2026-12-10,6,H. Beer-Sheva,Juventus,1,5,finished
+2026-12-10,6,Jagiellonia,Crystal Palace,2,2,finished
+2026-12-10,6,Lech Poznan,Ferencváros,2,1,finished
+2026-12-10,6,Leverkusen,Besiktas,4,0,finished
+2026-12-10,6,Levski Sofia,Lillestrøm,3,3,finished
+2026-12-10,6,Lyon,Union SG,2,2,finished
+2026-12-10,6,Marseille,Celta,1,1,finished
+2026-12-10,6,Milan,Sunderland,3,0,finished
+2026-12-10,6,Omonia,Celtic,2,3,finished
+2026-12-10,6,RB Salzburg,Sparta Prague,1,0,finished
+2026-12-10,6,Real Sociedad,Torreense,3,2,finished
+2026-12-10,6,Rennes,GNK Dinamo,2,1,finished
+2026-12-10,6,Salzburg,Sparta Praha,1,0,finished
+2027-01-21,7,AZ Alkmaar,GNK Dinamo,,,scheduled
+2027-01-21,7,Anderlecht,Sunderland,,,scheduled
+2027-01-21,7,Ararat-Armenia,Celje,,,scheduled
+2027-01-21,7,Besiktas,Union SG,,,scheduled
+2027-01-21,7,Celtic,Marseille,,,scheduled
+2027-01-21,7,Crystal Palace,Sparta Prague,,,scheduled
+2027-01-21,7,Crystal Palace,Sparta Praha,,,scheduled
+2027-01-21,7,Ferencváros,Juventus,,,scheduled
+2027-01-21,7,H. Beer-Sheva,Celta,,,scheduled
+2027-01-21,7,Jagiellonia,Lyon,,,scheduled
+2027-01-21,7,Lech Poznan,Torreense,,,scheduled
+2027-01-21,7,Leverkusen,Salzburg,,,scheduled
+2027-01-21,7,Levski Sofia,Milan,,,scheduled
+2027-01-21,7,Lillestrøm,Bournemouth,,,scheduled
+2027-01-21,7,N.E.C.,Benfica,,,scheduled
+2027-01-21,7,Olympiacos,Hoffenheim,,,scheduled
+2027-01-21,7,Real Sociedad,Viktoria Plzen,,,scheduled
+2027-01-21,7,Rennes,Omonia,,,scheduled
+2027-01-21,7,Sturm Graz,OFI Crete,,,scheduled
+2027-01-28,8,Benfica,AZ Alkmaar,,,scheduled
+2027-01-28,8,Bournemouth,H. Beer-Sheva,,,scheduled
+2027-01-28,8,Celje,N.E.C.,,,scheduled
+2027-01-28,8,Celta,Lillestrøm,,,scheduled
+2027-01-28,8,GNK Dinamo,Sturm Graz,,,scheduled
+2027-01-28,8,Hoffenheim,Ferencváros,,,scheduled
+2027-01-28,8,Juventus,Real Sociedad,,,scheduled
+2027-01-28,8,Lyon,Leverkusen,,,scheduled
+2027-01-28,8,Marseille,Anderlecht,,,scheduled
+2027-01-28,8,Milan,Ararat-Armenia,,,scheduled
+2027-01-28,8,OFI Crete,Lech Poznan,,,scheduled
+2027-01-28,8,Omonia,Besiktas,,,scheduled
+2027-01-28,8,Salzburg,Crystal Palace,,,scheduled
+2027-01-28,8,Sparta Prague,Stade Rennais,,,scheduled
+2027-01-28,8,Sparta Praha,Rennes,,,scheduled
+2027-01-28,8,Sunderland,Levski Sofia,,,scheduled
+2027-01-28,8,Torreense,Olympiacos,,,scheduled
+2027-01-28,8,Union SG,Celtic,,,scheduled
+2027-01-28,8,Viktoria Plzen,Jagiellonia,,,scheduled

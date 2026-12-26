@@ -1,0 +1,153 @@
+date,matchday,home_team,away_team,home_goals,away_goals,status
+2026-09-08,1,AEK Athens,LASK,1,0,finished
+2026-09-08,1,B. Dortmund,Villarreal,3,2,finished
+2026-09-08,1,Club Brugge,Aston Villa,2,3,finished
+2026-09-08,1,Lille,Real Betis,2,3,finished
+2026-09-08,1,Porto,Man City,0,2,finished
+2026-09-08,1,Real Madrid,Inter,2,1,finished
+2026-09-09,1,Barcelona,Feyenoord,5,1,finished
+2026-09-09,1,Liverpool,Atleti,2,1,finished
+2026-09-09,1,Napoli,Arsenal,0,1,finished
+2026-09-09,1,Paris,S. Bratislava,6,1,finished
+2026-09-09,1,Sporting CP,Galatasaray,3,1,finished
+2026-09-09,1,Stuttgart,Viking,3,1,finished
+2026-09-10,1,Bayern München,Bodø/Glimt,5,0,finished
+2026-09-10,1,Como,Leipzig,4,1,finished
+2026-09-10,1,Fenerbahçe,Roma,1,1,finished
+2026-09-10,1,Man Utd,Sabah,4,0,finished
+2026-09-10,1,PSV,Shakhtar,1,1,finished
+2026-09-10,1,Slavia Prague,Lens,2,3,finished
+2026-09-10,1,Slavia Praha,Lens,2,3,finished
+2026-10-13,2,Arsenal,Lille,3,0,finished
+2026-10-13,2,Atleti,Man Utd,2,0,finished
+2026-10-13,2,Galatasaray,Barcelona,1,4,finished
+2026-10-13,2,Inter,Club Brugge,3,4,finished
+2026-10-13,2,Leipzig,PSV,1,0,finished
+2026-10-13,2,Lens,Sporting CP,0,2,finished
+2026-10-13,2,Sabah,Slavia Praha,2,0,finished
+2026-10-13,2,Sabah FK,Slavia Prague,2,0,finished
+2026-10-13,2,Viking,Bayern München,3,3,finished
+2026-10-13,2,Villarreal,Napoli,3,1,finished
+2026-10-14,2,Aston Villa,Fenerbahçe,6,0,finished
+2026-10-14,2,Bodø/Glimt,B. Dortmund,1,0,finished
+2026-10-14,2,Feyenoord,Como,3,2,finished
+2026-10-14,2,LASK,Liverpool,3,6,finished
+2026-10-14,2,Man City,Paris,2,4,finished
+2026-10-14,2,Real Betis,Porto,3,2,finished
+2026-10-14,2,Roma,Real Madrid,3,4,finished
+2026-10-14,2,S. Bratislava,Stuttgart,0,3,finished
+2026-10-14,2,Shakhtar,AEK Athens,3,1,finished
+2026-10-20,3,Fenerbahce,Slavia Prague,2,2,finished
+2026-10-20,3,Fenerbahçe,Slavia Praha,2,2,finished
+2026-10-20,3,Liverpool,Villarreal,4,3,finished
+2026-10-20,3,Man City,AEK Athens,5,1,finished
+2026-10-20,3,Napoli,Bodø/Glimt,4,3,finished
+2026-10-20,3,Paris,Barcelona,4,2,finished
+2026-10-20,3,Porto,PSV,0,1,finished
+2026-10-20,3,Roma,S. Bratislava,4,0,finished
+2026-10-20,3,Sabah,B. Dortmund,1,2,finished
+2026-10-20,3,Stuttgart,Atleti,1,1,finished
+2026-10-21,3,Aston Villa,Viking,3,1,finished
+2026-10-21,3,Bayern München,Arsenal,2,2,finished
+2026-10-21,3,Club Brugge,Lens,3,0,finished
+2026-10-21,3,Como,Man Utd,4,1,finished
+2026-10-21,3,Inter,Shakhtar,1,0,finished
+2026-10-21,3,Lille,Galatasaray,2,4,finished
+2026-10-21,3,Real Betis,Feyenoord,1,0,finished
+2026-10-21,3,Real Madrid,Leipzig,4,1,finished
+2026-10-21,3,Sporting CP,LASK,2,3,finished
+2026-11-03,4,Atleti,Bayern München,0,2,finished
+2026-11-03,4,Barcelona,Aston Villa,3,0,finished
+2026-11-03,4,Bodø/Glimt,Lille,0,0,finished
+2026-11-03,4,Feyenoord,Inter,0,3,finished
+2026-11-03,4,Galatasaray,Stuttgart,2,0,finished
+2026-11-03,4,LASK,S. Bratislava,4,0,finished
+2026-11-03,4,Man Utd,Roma,3,2,finished
+2026-11-03,4,Shakhtar,Sporting CP,0,1,finished
+2026-11-03,4,Villarreal,Paris,0,6,finished
+2026-11-04,4,AEK Athens,Real Madrid,2,3,finished
+2026-11-04,4,B. Dortmund,Real Betis,2,1,finished
+2026-11-04,4,Fenerbahçe,Liverpool,3,2,finished
+2026-11-04,4,Leipzig,Man City,2,3,finished
+2026-11-04,4,Lens,Como,1,9,finished
+2026-11-04,4,PSV,Club Brugge,1,2,finished
+2026-11-04,4,Porto,Napoli,4,1,finished
+2026-11-04,4,Slavia Prague,Arsenal,1,2,finished
+2026-11-04,4,Slavia Praha,Arsenal,1,2,finished
+2026-11-04,4,Viking,Sabah,4,1,finished
+2026-11-24,5,Arsenal,B. Dortmund,1,1,finished
+2026-11-24,5,Bodø/Glimt,LASK,1,0,finished
+2026-11-24,5,Como,AEK Athens,1,0,finished
+2026-11-24,5,Feyenoord,Porto,0,1,finished
+2026-11-24,5,Galatasaray,Aston Villa,1,0,finished
+2026-11-24,5,Leipzig,Lens,3,1,finished
+2026-11-24,5,Man City,Napoli,2,2,finished
+2026-11-24,5,Real Madrid,PSV,5,1,finished
+2026-11-24,5,S. Bratislava,Real Betis,0,2,finished
+2026-11-25,5,Atleti,Viking,2,0,finished
+2026-11-25,5,Club Brugge,Liverpool,0,3,finished
+2026-11-25,5,Inter,Stuttgart,2,0,finished
+2026-11-25,5,Lille,Bayern München,2,1,finished
+2026-11-25,5,Paris,Roma,2,2,finished
+2026-11-25,5,Sabah,Barcelona,1,4,finished
+2026-11-25,5,Shakhtar,Fenerbahçe,0,1,finished
+2026-11-25,5,Slavia Prague,Villarreal,0,1,finished
+2026-11-25,5,Slavia Praha,Villarreal,0,1,finished
+2026-11-25,5,Sporting CP,Man Utd,2,2,finished
+2026-12-08,6,AEK Athens,Galatasaray,3,3,finished
+2026-12-08,6,Aston Villa,Paris,1,1,finished
+2026-12-08,6,Barcelona,Man City,2,1,finished
+2026-12-08,6,Bayern Munich,Slavia Prague,3,5,finished
+2026-12-08,6,Bayern München,Slavia Praha,3,5,finished
+2026-12-08,6,Man Utd,Leipzig,1,1,finished
+2026-12-08,6,Napoli,Club Brugge,2,1,finished
+2026-12-08,6,Roma,Sporting CP,0,0,finished
+2026-12-08,6,Viking,Feyenoord,3,2,finished
+2026-12-08,6,Villarreal,Sabah,4,2,finished
+2026-12-09,6,Arsenal,Real Madrid,2,4,finished
+2026-12-09,6,B. Dortmund,Inter,2,1,finished
+2026-12-09,6,LASK,Fenerbahçe,2,2,finished
+2026-12-09,6,Lens,Bodø/Glimt,4,0,finished
+2026-12-09,6,Liverpool,Porto,1,2,finished
+2026-12-09,6,PSV,Atleti,1,1,finished
+2026-12-09,6,Real Betis,Como,0,0,finished
+2026-12-09,6,S. Bratislava,Shakhtar,0,3,finished
+2026-12-09,6,Stuttgart,Lille,0,1,finished
+2027-01-19,7,AEK Athens,Roma,,,scheduled
+2027-01-19,7,Aston Villa,B. Dortmund,,,scheduled
+2027-01-19,7,Bodø/Glimt,Atleti,,,scheduled
+2027-01-19,7,FC Porto,Slavia Prague,,,scheduled
+2027-01-19,7,Galatasaray,Feyenoord,,,scheduled
+2027-01-19,7,Inter,Liverpool,,,scheduled
+2027-01-19,7,Lille,S. Bratislava,,,scheduled
+2027-01-19,7,Porto,Slavia Praha,,,scheduled
+2027-01-19,7,Real Madrid,LASK,,,scheduled
+2027-01-19,7,Stuttgart,Club Brugge,,,scheduled
+2027-01-20,7,Como,Paris,,,scheduled
+2027-01-20,7,Fenerbahçe,Villarreal,,,scheduled
+2027-01-20,7,Leipzig,Shakhtar,,,scheduled
+2027-01-20,7,Lens,Man City,,,scheduled
+2027-01-20,7,Man Utd,Bayern München,,,scheduled
+2027-01-20,7,Real Betis,Arsenal,,,scheduled
+2027-01-20,7,Sabah,Napoli,,,scheduled
+2027-01-20,7,Sporting CP,Barcelona,,,scheduled
+2027-01-20,7,Viking,PSV,,,scheduled
+2027-01-27,8,Arsenal,Sabah,,,scheduled
+2027-01-27,8,Atleti,Fenerbahçe,,,scheduled
+2027-01-27,8,B. Dortmund,AEK Athens,,,scheduled
+2027-01-27,8,Barcelona,Como,,,scheduled
+2027-01-27,8,Bayern München,Real Betis,,,scheduled
+2027-01-27,8,Club Brugge,Bodø/Glimt,,,scheduled
+2027-01-27,8,Feyenoord,Leipzig,,,scheduled
+2027-01-27,8,LASK,Porto,,,scheduled
+2027-01-27,8,Liverpool,Lens,,,scheduled
+2027-01-27,8,Man City,Sporting CP,,,scheduled
+2027-01-27,8,Napoli,Viking,,,scheduled
+2027-01-27,8,PSV,Stuttgart,,,scheduled
+2027-01-27,8,Paris,Galatasaray,,,scheduled
+2027-01-27,8,Roma,Lille,,,scheduled
+2027-01-27,8,S. Bratislava,Inter,,,scheduled
+2027-01-27,8,Shakhtar,Real Madrid,,,scheduled
+2027-01-27,8,Slavia Prague,Aston Villa,,,scheduled
+2027-01-27,8,Slavia Praha,Aston Villa,,,scheduled
+2027-01-27,8,Villarreal,Man Utd,,,scheduled
