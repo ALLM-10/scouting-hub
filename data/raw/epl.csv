@@ -159,13 +159,13 @@ date,matchday,home_team,away_team,home_goals,away_goals,status
 2026-12-20,16,Nott'm Forest,Everton,2,1,finished
 2026-12-20,16,Sunderland,Crystal Palace,2,2,finished
 2026-12-21,16,Chelsea,Aston Villa,0,2,finished
-2026-12-26,17,Aston Villa,Leeds,,,scheduled
-2026-12-26,17,Everton,Sunderland,,,scheduled
-2026-12-26,17,Fulham,Brighton,,,scheduled
-2026-12-26,17,Hull,Liverpool,,,scheduled
-2026-12-26,17,Ipswich,Brentford,,,scheduled
-2026-12-26,17,Newcastle,Man City,,,scheduled
-2026-12-26,17,Spurs,Bournemouth,,,scheduled
+2026-12-26,17,Aston Villa,Leeds,2,0,finished
+2026-12-26,17,Everton,Sunderland,0,2,finished
+2026-12-26,17,Fulham,Brighton,0,4,finished
+2026-12-26,17,Hull,Liverpool,1,1,finished
+2026-12-26,17,Ipswich,Brentford,0,0,finished
+2026-12-26,17,Newcastle,Man City,1,2,finished
+2026-12-26,17,Spurs,Bournemouth,1,0,finished
 2026-12-27,17,Coventry,Chelsea,,,scheduled
 2026-12-27,17,Crystal Palace,Arsenal,,,scheduled
 2026-12-27,17,Man Utd,Nott'm Forest,,,scheduled

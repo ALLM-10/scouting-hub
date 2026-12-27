@@ -1444,63 +1444,63 @@
     "matchday": 17,
     "home_team": "Aston Villa",
     "away_team": "Leeds United",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
   },
   {
     "date": "2026-12-26",
     "matchday": 17,
     "home_team": "Everton",
     "away_team": "Sunderland",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 0,
+    "away_goals": 2,
+    "status": "finished"
   },
   {
     "date": "2026-12-26",
     "matchday": 17,
     "home_team": "Fulham",
     "away_team": "Brighton & Hove Albion",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 0,
+    "away_goals": 4,
+    "status": "finished"
   },
   {
     "date": "2026-12-26",
     "matchday": 17,
     "home_team": "Hull City",
     "away_team": "Liverpool",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
   },
   {
     "date": "2026-12-26",
     "matchday": 17,
     "home_team": "Ipswich Town",
     "away_team": "Brentford",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 0,
+    "away_goals": 0,
+    "status": "finished"
   },
   {
     "date": "2026-12-26",
     "matchday": 17,
     "home_team": "Newcastle United",
     "away_team": "Manchester City",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 1,
+    "away_goals": 2,
+    "status": "finished"
   },
   {
     "date": "2026-12-26",
     "matchday": 17,
     "home_team": "Tottenham Hotspur",
     "away_team": "AFC Bournemouth",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 1,
+    "away_goals": 0,
+    "status": "finished"
   },
   {
     "date": "2026-12-27",
