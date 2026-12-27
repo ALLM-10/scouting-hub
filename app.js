@@ -179,6 +179,92 @@ function getBirthDateRaw(p) {
   return p?.birth_date || p?.date_of_birth || p?.dob || p?.born || p?.birthdate || "";
 }
 
+function parseBirthDate(raw) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(raw || "").trim());
+  return m ? new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]))) : null;
+}
+
+// Âge d'un joueur : toujours un entier (années révolues), calculé depuis la date de naissance
+function playerAge(p) {
+  const dob = parseBirthDate(getBirthDateRaw(p));
+  if (dob) {
+    const now = new Date();
+    let age = now.getUTCFullYear() - dob.getUTCFullYear();
+    const beforeBirthday = now.getUTCMonth() < dob.getUTCMonth() || (now.getUTCMonth() === dob.getUTCMonth() && now.getUTCDate() < dob.getUTCDate());
+    if (beforeBirthday) age -= 1;
+    return age > 0 ? age : null;
+  }
+  const n = Number(p?.age);
+  return Number.isFinite(n) && n > 0 ? Math.floor(n) : null;
+}
+
+function formatPlayerAge(p) {
+  const a = playerAge(p);
+  return a == null ? "-" : String(a);
+}
+
+// Âge exact avec décimales : réservé aux moyennes d'âge des clubs
+function exactAge(p) {
+  const dob = parseBirthDate(getBirthDateRaw(p));
+  if (dob) return (Date.now() - dob.getTime()) / 31557600000;
+  const n = Number(p?.age);
+  return Number.isFinite(n) && n > 0 ? n : null;
+}
+
+function formatAvgAge(players) {
+  const ages = players.map(exactAge).filter((a) => a != null);
+  return ages.length ? (ages.reduce((a, b) => a + b, 0) / ages.length).toFixed(1).replace(".", ",") : "-";
+}
+
+const avgAgeLabel = (v) => (v === "-" ? "-" : `${v} ans`);
+
+// Buts + passes décisives : total, par 90 minutes et par match (poids décisif d'un joueur)
+function contribution(goals, assists, minutes, matches) {
+  const total = (Number(goals) || 0) + (Number(assists) || 0);
+  const mins = Number(minutes) || 0;
+  const mj = Number(matches) || 0;
+  return { total, per90: mins > 0 ? (total * 90) / mins : 0, perMatch: mj > 0 ? total / mj : 0 };
+}
+
+// Trois cartes de chiffres : G+PD total, par 90 min, par match. `extra` : détail par compétition (facultatif)
+function contribKpis(c, suffix = "", extra = null) {
+  const sm = (key) => (extra ? `<small>${extra.map((e) => `${esc(e.label)} : ${esc(e[key])}`).join(" · ")}</small>` : "");
+  return `<div class="kpi"><span>Buts + PD${suffix}</span><b>${esc(c.total)}</b>${sm("total")}</div>
+    <div class="kpi"><span>G+PD / 90 min${suffix}</span><b>${esc(c.per90.toFixed(2))}</b>${sm("per90")}</div>
+    <div class="kpi"><span>G+PD / match${suffix}</span><b>${esc(c.perMatch.toFixed(2))}</b>${sm("perMatch")}</div>`;
+}
+
+// Deux noms désignent-ils le même joueur ? "Jon Rowe" = "Jonathan Rowe", "Alisson" = "Alisson Becker",
+// mais "Ricardo Araujo" ≠ "Ronald Araujo"
+function samePlayerName(a, b) {
+  const x = normKey(a);
+  const y = normKey(b);
+  if (!x || !y) return false;
+  if (x === y) return true;
+  const tx = x.split(" ");
+  const ty = y.split(" ");
+  const sx = new Set(tx);
+  const sy = new Set(ty);
+  if ([...sx].every((t) => sy.has(t)) || [...sy].every((t) => sx.has(t))) return true;
+  if (tx.length < 2 || ty.length < 2) return false;
+  const f1 = tx[0];
+  const f2 = ty[0];
+  return tx[tx.length - 1] === ty[ty.length - 1] && (f1 === f2 || f1.startsWith(f2) || f2.startsWith(f1));
+}
+
+// Retrouve la ligne d'un joueur : même club d'abord, sinon nom complet identique et unique (jamais un homonyme)
+function findPlayerRow(players, name, team) {
+  const named = players.filter((p) => samePlayerName(p.player, name));
+  if (!named.length) return null;
+  const exact = named.filter((p) => normKey(p.player) === normKey(name));
+  if (team) {
+    const sameTeam = named.filter((p) => sameClub(p.team, team));
+    if (sameTeam.length) return sameTeam.find((p) => normKey(p.player) === normKey(name)) || sameTeam[0];
+    return exact.length === 1 ? exact[0] : null;
+  }
+  return named.length === 1 ? named[0] : exact[0] || null;
+}
+
 function formatBirthDate(raw) {
   if (!raw) return "";
   const s = String(raw).trim();
@@ -228,22 +314,28 @@ async function loadScouting(lg = league) {
 function buildScoutingIndex(rawMap, lg = league) {
   const idx = new Map();
   if (!FOOTY_11_LEAGUES.has(lg) || !rawMap || typeof rawMap !== "object") return idx;
+  const shortKeys = new Map();
   for (const [k, entry] of Object.entries(rawMap)) {
     if (!entry || typeof entry !== "object") continue;
     const nk = normKey(entry.player || k);
     const dk = playerDedupeKey(entry.player || k);
     if (nk && !idx.has(nk)) idx.set(nk, entry);
-    if (dk && !idx.has(dk)) idx.set(dk, entry);
+    if (dk) shortKeys.set(dk, [...(shortKeys.get(dk) || []), entry]);
+  }
+  // La clé courte (nom + initiale) n'est gardée que si elle désigne un seul joueur
+  for (const [dk, list] of shortKeys) {
+    if (list.length === 1 && !idx.has(dk)) idx.set(dk, list[0]);
   }
   return idx;
 }
 
 function findScoutingEntry(scoutingIndex, player, lg = league) {
   if (!FOOTY_11_LEAGUES.has(lg) || !scoutingIndex || !player) return null;
-  if (scoutingIndex instanceof Map) {
-    return scoutingIndex.get(normKey(player.player)) || scoutingIndex.get(playerDedupeKey(player.player)) || null;
-  }
-  return scoutingIndex[normKey(player.player)] || scoutingIndex[playerDedupeKey(player.player)] || null;
+  const byKey = (k) => (scoutingIndex instanceof Map ? scoutingIndex.get(k) : scoutingIndex[k]) || null;
+  const exact = byKey(normKey(player.player));
+  if (exact) return exact;
+  const short = byKey(playerDedupeKey(player.player));
+  return short && samePlayerName(short.player, player.player) ? short : null;
 }
 
 function scopeLeaguePlayers(players, lg = league) {
@@ -550,6 +642,9 @@ const BOARDS = {
     top_key_passes: ["Passes clés (Top 30)", [...who(), min, strong("Passes clés", "key_passes"), num("PC/90", "key_passes_per_90")]],
     best_goal_ratio: ["Ratio buts", [...who(), strong("Buts/90", "goals_per_90"), num("Buts/MJ", "goals_per_match"), num("Buts", "goals"), min]],
     best_assist_ratio: ["Ratio passes D", [...who(), strong("PD/90", "assists_per_90"), num("PD/MJ", "assists_per_match"), num("PD", "assists"), min]],
+    goal_contrib: ["Buts + PD (total)", [...who(), num("MJ", "matches"), strong("G+PD", "goal_contrib"), num("Buts", "goals"), num("PD", "assists")]],
+    goal_contrib_per_90: ["Buts + PD / 90 min (≥ 270')", [...who(), strong("G+PD/90", "goal_contrib_per_90"), num("G+PD/MJ", "goal_contrib_per_match"), num("G+PD", "goal_contrib"), min]],
+    goal_contrib_per_match: ["Buts + PD / match (≥ 270')", [...who(), strong("G+PD/MJ", "goal_contrib_per_match"), num("G+PD/90", "goal_contrib_per_90"), num("G+PD", "goal_contrib"), num("MJ", "matches")]],
   },
   "Gardiens": {
     best_goalkeepers: ["Meilleurs gardiens", [...who("Gardien"), min, num("CS", "clean_sheets"), num("Arrêts", "saves"), pct, strong("Score", "gk_score")]],
@@ -604,6 +699,15 @@ async function pageJoueurs() {
   if (!Array.isArray(boardsData.top_key_passes) || !boardsData.top_key_passes.length) {
     boardsData.top_key_passes = buildScoutingBoard(scoutingMap, players, "key_passes", "key_passes_per_90");
   }
+  // Buts + PD : calculés ici. Par 90 min et par match, seuls les joueurs ayant assez joué sont classés
+  const withContrib = players.map((p) => {
+    const c = contribution(p.goals, p.assists, p.minutes, p.matches);
+    return { ...p, goal_contrib: c.total, goal_contrib_per_90: Number(c.per90.toFixed(2)), goal_contrib_per_match: Number(c.perMatch.toFixed(2)) };
+  }).filter((p) => p.goal_contrib > 0);
+  const reliableContrib = withContrib.filter((p) => Number(p.minutes) >= MIN_MINUTES_RELIABILITY);
+  boardsData.goal_contrib = [...withContrib].sort((a, b) => b.goal_contrib - a.goal_contrib || b.goal_contrib_per_90 - a.goal_contrib_per_90);
+  boardsData.goal_contrib_per_90 = [...reliableContrib].sort((a, b) => b.goal_contrib_per_90 - a.goal_contrib_per_90 || b.goal_contrib - a.goal_contrib);
+  boardsData.goal_contrib_per_match = [...reliableContrib].sort((a, b) => b.goal_contrib_per_match - a.goal_contrib_per_match || b.goal_contrib - a.goal_contrib);
 
   const flat = Object.assign({}, ...Object.values(BOARDS));
   const initialKey = flat[params.get("t")] ? params.get("t") : "top_scorers";
@@ -684,6 +788,10 @@ function dedupeSquadClient(squad) {
       continue;
     }
     const cur = map.get(k);
+    if (!samePlayerName(cur.player, p.player)) {
+      map.set(`${k}|${normKey(p.player)}`, { ...p });
+      continue;
+    }
     for (const s of ["matches", "minutes", "goals", "assists", "yellow_cards", "red_cards", "saves", "clean_sheets"]) {
       cur[s] = Math.max(Number(cur[s] || 0), Number(p[s] || 0));
     }
@@ -701,7 +809,7 @@ function squadByPosition(squad) {
   const cols = [
     ["Joueur", (p) => playerLink(p.player, p.team)],
     ["Poste", (p) => esc(formatPosition(p))],
-    ["Âge", (p) => esc(formatAge(p.age))],
+    ["Âge", (p) => esc(formatPlayerAge(p))],
     ["Pied", (p) => esc(p.foot || "-")],
     ["Valeur", (p) => esc(formatMarketValue(p.market_value_eur))],
     num("MJ", "matches"), min, num("Buts", "goals"), num("PD", "assists"),
@@ -733,8 +841,8 @@ function computeTeamMetrics(team, standing, matches, squad) {
   });
 
   const totalValue = squad.reduce((acc, p) => acc + (Number(p.market_value_eur) || 0), 0);
-  const ages = squad.map((p) => Number(p.age)).filter((a) => Number.isFinite(a) && a > 0);
-  const avgAge = ages.length ? String(Math.round(ages.reduce((a, b) => a + b, 0) / ages.length)) : "-";
+  // Moyenne d'âge avec une décimale (seul endroit du site où l'âge n'est pas un entier)
+  const avgAge = formatAvgAge(squad);
   const played = standing?.played ?? finished.length;
   const ptsUsed = standing?.points ?? totalPts;
   const gfUsed = standing?.gf ?? totalGf;
@@ -867,7 +975,8 @@ async function pageEquipe() {
         ${comps.map((c) => standingBannerLine(c.league, c.standing)).join("")}
         <div class="kpi-grid">
           <div class="kpi"><span>Valeur effectif (TM)</span><b>${esc(formatMarketValue(totM.totalValue))}</b></div>
-          <div class="kpi"><span>Âge moyen</span><b>${esc(totM.avgAge)} ans</b></div>
+          <div class="kpi"><span>Âge moyen</span><b>${esc(avgAgeLabel(totM.avgAge))}</b></div>
+          <div class="kpi"><span>Buts marqués (total)</span><b>${esc(totM.totalGf)}</b><small>${esc(dom.label)} : ${esc(domM.totalGf)} · ${esc(euro.label)} : ${esc(euroM.totalGf)} · encaissés : ${esc(totM.totalGa)}</small></div>
           <div class="kpi"><span>Pts / match (total)</span><b>${esc(totM.ppg)}</b><small>${esc(dom.label)} : ${esc(domM.ppg)} · ${esc(euro.label)} : ${esc(euroM.ppg)}</small></div>
           <div class="kpi"><span>Buts / match (total)</span><b>${esc(totM.gfPerMatch)}</b><small>${esc(dom.label)} : ${esc(domM.gfPerMatch)} · ${esc(euro.label)} : ${esc(euroM.gfPerMatch)}</small></div>
           <div class="kpi"><span>Encaissés / match (total)</span><b>${esc(totM.gaPerMatch)}</b><small>${esc(dom.label)} : ${esc(domM.gaPerMatch)} · ${esc(euro.label)} : ${esc(euroM.gaPerMatch)}</small></div>
@@ -900,7 +1009,8 @@ async function pageEquipe() {
     ${standingBannerLine(league, s)}
     <div class="kpi-grid">
       <div class="kpi"><span>Valeur effectif (TM)</span><b>${esc(formatMarketValue(m.totalValue))}</b></div>
-      <div class="kpi"><span>Âge moyen</span><b>${esc(m.avgAge)} ans</b></div>
+      <div class="kpi"><span>Âge moyen</span><b>${esc(avgAgeLabel(m.avgAge))}</b></div>
+      <div class="kpi"><span>Buts marqués</span><b>${esc(m.totalGf)}</b><small>encaissés : ${esc(m.totalGa)}</small></div>
       <div class="kpi"><span>Pts / match</span><b>${esc(m.ppg)}</b></div>
       <div class="kpi"><span>Buts / match</span><b>${esc(m.gfPerMatch)}</b></div>
       <div class="kpi"><span>Encaissés / match</span><b>${esc(m.gaPerMatch)}</b></div>
@@ -948,6 +1058,7 @@ function hasMetricData(p, sc, key, lg = league) {
   return [
     "goals", "goals_per_match", "goals_per_90",
     "assists", "assists_per_match", "assists_per_90",
+    "goal_contrib", "goal_contrib_per_match", "goal_contrib_per_90",
     "matches", "minutes", "yellow_cards", "red_cards", "cards_total",
     "saves", "save_pct", "clean_sheets", "goals_conceded", "ga_per_90", "gk_score",
   ].includes(key);
@@ -978,6 +1089,10 @@ function getMetricValue(p, sc, key) {
     case "attempts_inside_box_per_90": return Number(sc?.attempts_inside_box_per_90 ?? 0);
     case "headed_attempts_per_90": return Number(sc?.headed_attempts_per_90 ?? 0);
     case "xg_diff_per_90": return Number(sc?.xg_diff_per_90 ?? (safeDiv(goals * 90, mins) - Number(sc?.xg_per_90 ?? 0)));
+
+    case "goal_contrib": return goals + assists;
+    case "goal_contrib_per_90": return safeDiv((goals + assists) * 90, mins);
+    case "goal_contrib_per_match": return safeDiv(goals + assists, matches);
 
     case "assists": return assists;
     case "assists_per_match": return p.assists_per_match != null ? Number(p.assists_per_match) : safeDiv(assists, matches);
@@ -1018,6 +1133,14 @@ const OUTFIELD_CHART_GROUPS = [
       { key: "attempts_inside_box_per_90", label: "Tirs surface / 90", fmt: (v) => v.toFixed(2), desc: "Frappes dans la surface par 90 min." },
       { key: "headed_attempts_per_90", label: "Têtes / 90", fmt: (v) => v.toFixed(2), desc: "Tentatives de la tête par 90 min." },
       { key: "xg_diff_per_90", label: "Buts - xG / 90", fmt: (v) => signed(Number(v.toFixed(2))), desc: "Écart de finition par 90 min (positif = surperformance)." },
+    ],
+  },
+  {
+    title: "Impact décisif (buts + PD)",
+    metrics: [
+      { key: "goal_contrib", label: "Buts + PD", fmt: (v) => String(Math.round(v)), desc: "Total de buts marqués et de passes décisives." },
+      { key: "goal_contrib_per_match", label: "G+PD / MJ", fmt: (v) => v.toFixed(2), desc: "Buts + passes décisives par match joué : poids décisif à chaque match." },
+      { key: "goal_contrib_per_90", label: "G+PD / 90", fmt: (v) => v.toFixed(2), desc: "Buts + passes décisives par 90 minutes : poids décisif à temps de jeu égal." },
     ],
   },
   {
@@ -1076,6 +1199,14 @@ const EURO_OUTFIELD_CHART_GROUPS = [
       { key: "goals", label: "Buts", fmt: (v) => String(Math.round(v)), desc: "Total de buts inscrits dans la compétition." },
       { key: "goals_per_match", label: "Buts / MJ", fmt: (v) => v.toFixed(2), desc: "Moyenne de buts marqués par match joué." },
       { key: "goals_per_90", label: "Buts / 90", fmt: (v) => v.toFixed(2), desc: "Rythme de buts rapporté à 90 minutes." },
+    ],
+  },
+  {
+    title: "Impact décisif (base)",
+    metrics: [
+      { key: "goal_contrib", label: "Buts + PD", fmt: (v) => String(Math.round(v)), desc: "Total de buts marqués et de passes décisives." },
+      { key: "goal_contrib_per_match", label: "G+PD / MJ", fmt: (v) => v.toFixed(2), desc: "Buts + passes décisives par match joué : poids décisif à chaque match." },
+      { key: "goal_contrib_per_90", label: "G+PD / 90", fmt: (v) => v.toFixed(2), desc: "Buts + passes décisives par 90 minutes : poids décisif à temps de jeu égal." },
     ],
   },
   {
@@ -1266,7 +1397,6 @@ function renderPlayerPercentileCharts(player, allPlayers = [], scoutingIndex = n
 }
 
 async function fetchPlayerAllCompetitions(targetName, targetTeam) {
-  const pk = playerDedupeKey(targetName);
   const entries = [];
   await Promise.all(
     ALL_LEAGUE_IDS.map(async (lg) => {
@@ -1275,8 +1405,7 @@ async function fetchPlayerAllCompetitions(targetName, targetTeam) {
         loadScouting(lg),
       ]);
       const players = scopeLeaguePlayers(rawPlayers, lg);
-      const p = players.find((row) => playerDedupeKey(row.player) === pk && (!targetTeam || sameClub(row.team, targetTeam)))
-        || players.find((row) => playerDedupeKey(row.player) === pk);
+      const p = findPlayerRow(players, targetName, targetTeam);
       if (p) {
         entries.push({
           league: lg,
@@ -1295,7 +1424,12 @@ async function fetchPlayerAllCompetitions(targetName, targetTeam) {
 
 function renderAgeDetailBox(p) {
   const dob = formatBirthDate(getBirthDateRaw(p));
-  return `<div class="detail-box"><span>Âge</span><b>${esc(formatAge(p.age))}${p.age ? " ans" : ""}</b>${dob ? `<small>${esc(dob)}</small>` : ""}</div>`;
+  const age = formatPlayerAge(p);
+  return `<div class="detail-box"><span>Âge</span><b>${esc(age)}${age !== "-" ? " ans" : ""}</b>${dob ? `<small>${esc(dob)}</small>` : ""}</div>`;
+}
+
+function renderFootBox(p) {
+  return `<div class="detail-box"><span>Pied fort</span><b>${esc(p.foot || "-")}</b></div>`;
 }
 
 async function exportSvgAsPng(svgEl, filename = "graphique.png", bgColor = "#0f172a") {
@@ -1385,6 +1519,13 @@ async function pageJoueur() {
       const totMins = (Number(dom.player.minutes) || 0) + (Number(euro.player.minutes) || 0);
       const totGoals = (Number(dom.player.goals) || 0) + (Number(euro.player.goals) || 0);
       const totAssists = (Number(dom.player.assists) || 0) + (Number(euro.player.assists) || 0);
+      const cDom = contribution(dom.player.goals, dom.player.assists, dom.player.minutes, dom.player.matches);
+      const cEuro = contribution(euro.player.goals, euro.player.assists, euro.player.minutes, euro.player.matches);
+      const cTot = contribution(totGoals, totAssists, totMins, totMatches);
+      const cDetail = [
+        { label: dom.label, total: cDom.total, per90: cDom.per90.toFixed(2), perMatch: cDom.perMatch.toFixed(2) },
+        { label: euro.label, total: cEuro.total, per90: cEuro.per90.toFixed(2), perMatch: cEuro.perMatch.toFixed(2) },
+      ];
 
       document.title = `${p.player} — Profil combiné — ScouTim`;
       app.innerHTML = `
@@ -1398,6 +1539,7 @@ async function pageJoueur() {
         <div class="detail-grid">
           <div class="detail-box"><span>Nationalité</span><b>${esc(p.nationality || "-")}</b></div>
           ${renderAgeDetailBox(p)}
+          ${renderFootBox(p)}
           <div class="detail-box"><span>Variation</span><b>${formatChangePct(p.market_value_change_pct)}</b></div>
           <div class="detail-box"><span>Fiche</span><b>${safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">Transfermarkt</a>` : "-"}</b></div>
         </div>
@@ -1406,6 +1548,7 @@ async function pageJoueur() {
           <div class="kpi"><span>Minutes (total)</span><b>${esc(totMins)}</b><small>${esc(dom.label)} : ${esc(dom.player.minutes || 0)} · ${esc(euro.label)} : ${esc(euro.player.minutes || 0)}</small></div>
           <div class="kpi"><span>Buts (total)</span><b>${esc(totGoals)}</b><small>${esc(dom.label)} : ${esc(dom.player.goals || 0)} · ${esc(euro.label)} : ${esc(euro.player.goals || 0)}</small></div>
           <div class="kpi"><span>Passes D (total)</span><b>${esc(totAssists)}</b><small>${esc(dom.label)} : ${esc(dom.player.assists || 0)} · ${esc(euro.label)} : ${esc(euro.player.assists || 0)}</small></div>
+          ${contribKpis(cTot, " (total)", cDetail)}
         </div>
         <div class="dual-charts">
           <div class="dual-col">${renderPlayerPercentileCharts(dom.player, dom.allPlayers, dom.scoutingIndex, dom.league, dom.label)}</div>
@@ -1420,7 +1563,7 @@ async function pageJoueur() {
   const [rawPlayers, scoutingMap] = await Promise.all([load("players", []), loadScouting()]);
   const scoutingIndex = buildScoutingIndex(scoutingMap);
   const players = scopeLeaguePlayers(rawPlayers);
-  const p = players.find((row) => playerDedupeKey(row.player) === playerDedupeKey(targetName) && (!targetTeam || sameClub(row.team, targetTeam))) || players.find((row) => playerDedupeKey(row.player) === playerDedupeKey(targetName));
+  const p = findPlayerRow(players, targetName, targetTeam);
   if (!p) return (app.innerHTML = `<h1>Joueur introuvable</h1>${empty("Aucun profil trouvé pour ce joueur dans cette compétition.")}`);
   const safeUrl = /^https?:\/\//i.test(p.url || "") ? p.url : "";
   app.innerHTML = `
@@ -1428,6 +1571,7 @@ async function pageJoueur() {
     <div class="detail-grid">
       <div class="detail-box"><span>Nationalité</span><b>${esc(p.nationality || "-")}</b></div>
       ${renderAgeDetailBox(p)}
+      ${renderFootBox(p)}
       <div class="detail-box"><span>Variation</span><b>${formatChangePct(p.market_value_change_pct)}</b></div>
       <div class="detail-box"><span>Fiche</span><b>${safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">Transfermarkt</a>` : "-"}</b></div>
     </div>
@@ -1436,6 +1580,7 @@ async function pageJoueur() {
       <div class="kpi"><span>Minutes</span><b>${esc(p.minutes)}</b></div>
       <div class="kpi"><span>Buts</span><b>${esc(p.goals)}</b></div>
       <div class="kpi"><span>Passes D</span><b>${esc(p.assists)}</b></div>
+      ${contribKpis(contribution(p.goals, p.assists, p.minutes, p.matches))}
     </div>
     ${renderPlayerPercentileCharts(p, players, scoutingIndex)}
   `;

@@ -604,7 +604,13 @@ def _same_person(a: object, b: object) -> bool:
     if not na or not nb:
         return True
     ta, tb = set(na.split()), set(nb.split())
-    return SequenceMatcher(None, na, nb).ratio() >= 0.80 or ta <= tb or tb <= ta
+    if SequenceMatcher(None, na, nb).ratio() >= 0.80 or ta <= tb or tb <= ta:
+        return True
+    # Même nom de famille et prénoms qui se complètent : "Jon Rowe" / "Jonathan Rowe"
+    la, lb = na.split(), nb.split()
+    if len(la) >= 2 and len(lb) >= 2 and la[-1] == lb[-1]:
+        return la[0].startswith(lb[0]) or lb[0].startswith(la[0])
+    return False
 
 
 def _dedupe_players(players: list[dict], name_aliases: dict[str, str]) -> list[dict]:
@@ -830,7 +836,7 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
 
                 if tm:
                     tm_name_ratio = SequenceMatcher(None, norm_text(tm.get("player", "")), norm_text(name)).ratio()
-                    if tm_name_ratio < 0.80:
+                    if tm_name_ratio < 0.80 and not _same_person(tm.get("player", ""), name):
                         tm_rejects.append({"team": team, "player": name, "tm_player": tm.get("player", ""), "reason": f"nom trop différent ({tm_name_ratio:.2f})"})
                         tm = {}
                     elif not team_in_standings(tm.get("team", ""), standings_map):
@@ -859,10 +865,15 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                 gk_score = round((clean_sheets * 4.0) + (saves * 0.35) + (save_pct * 0.25) - (ga_per_90 or 0.0) * 2.0, 2)
 
                 seen_keys.add((norm_text(team), player_match_key(name, name_aliases) or canonical_player_norm(name, name_aliases)))
+                if has_tm and tm.get("player"):
+                    # La fiche TM (ex. "Alisson") ne doit pas être ajoutée en double à côté du joueur ("Alisson Becker")
+                    seen_keys.add((norm_text(team), player_match_key(tm["player"], name_aliases) or canonical_player_norm(tm["player"], name_aliases)))
+                tm_tokens = set(norm_text(tm.get("player", "")).split()) if has_tm else set()
+                display_name = name if (not has_tm or (tm_tokens and tm_tokens < set(norm_text(name).split()))) else (tm.get("player") or name)
 
                 players.append(
                     {
-                        "player": name if not has_tm else (tm.get("player") or name),
+                        "player": display_name,
                         "team": team,
                         "position": pos_label,
                         "position_group": pos_group,
