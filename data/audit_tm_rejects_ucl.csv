@@ -1,8 +1,5 @@
 team,player,tm_player,reason
 Borussia Dortmund,Kouakou Gadou,Joane Gadou,nom trop différent (0.67)
-Liverpool,Alisson Becker,Alisson,nom trop différent (0.67)
-Atlético Madrid,Lee Kang-In,Kang-in Lee,nom trop différent (0.64)
-Arsenal,Gabriel Magalhães,Gabriel,nom trop différent (0.58)
 FC Bayern München,Manuel Neuer,Manuel Neuer,club TM « FC Bayern München » absent du classement
 FC Bayern München,Jonathan Tah,Jonathan Tah,club TM « FC Bayern München » absent du classement
 FC Bayern München,Dayot Upamecano,Dayot Upamecano,club TM « FC Bayern München » absent du classement
@@ -21,9 +18,8 @@ FC Bayern München,Lennart Karl,Lennart Karl,club TM « FC Bayern München » ab
 FC Bayern München,Tom Bischof,Tom Bischof,club TM « FC Bayern München » absent du classement
 RC Lens,Pierre Ganiou,Ismaëlo Ganiou,nom trop différent (0.67)
 FC Bayern München,Jonas Urbig,Jonas Urbig,club TM « FC Bayern München » absent du classement
-FC Bayern München,Kim Min-Jae,Min-jae Kim,nom trop différent (0.64)
+FC Bayern München,Kim Min-Jae,Min-jae Kim,club TM « FC Bayern München » absent du classement
 FC Bayern München,Nathaniel Brown,Nathaniel Brown,club TM « FC Bayern München » absent du classement
-Manchester City,Allan Elias,Allan,nom trop différent (0.62)
 FC Bayern München,Serge Gnabry,Serge Gnabry,club TM « FC Bayern München » absent du classement
 FC Bayern München,Bara Sapoko Ndiaye,Bara Sapoko Ndiaye,club TM « FC Bayern München » absent du classement
 FC Bayern München,Sacha Boey,Sacha Boey,club TM « FC Bayern München » absent du classement
