@@ -50,9 +50,32 @@ EXTRA_TEAM_ALIASES: dict[str, str] = {
     "bayern munchen": "FC Bayern München",
     "fc bayern munich": "FC Bayern München",
     "fc bayern munchen": "FC Bayern München",
+    "union berlin": "1.FC Union Berlin",
+    "1 fc union berlin": "1.FC Union Berlin",
+    "1. fc union berlin": "1.FC Union Berlin",
     # Serie A
     "as roma": "Roma",
     "roma": "Roma",
+    "lecce": "US Lecce",
+    "us lecce": "US Lecce",
+}
+
+# Un gardien compte un clean sheet s'il a joué au moins 60 min sans encaisser de but
+MIN_CLEAN_SHEET_MINUTES = 60
+GK_POSITION_CODES = {"G", "GK", "GOALKEEPER"}
+
+# Codes de poste du fichier brut, utilisés quand Transfermarkt ne connaît pas le joueur
+RAW_POSITION_CODES: dict[str, tuple[str, str]] = {
+    "d": ("Défenseurs", "Non précisé"),
+    "m": ("Milieux", "Non précisé"),
+    "cd": ("Défenseurs", "Centre-Back"), "cd-l": ("Défenseurs", "Centre-Back"), "cd-r": ("Défenseurs", "Centre-Back"),
+    "lb": ("Défenseurs", "Left-Back"), "rb": ("Défenseurs", "Right-Back"),
+    "dm": ("Milieux", "Defensive Midfield"),
+    "cm": ("Milieux", "Central Midfield"), "cm-l": ("Milieux", "Central Midfield"), "cm-r": ("Milieux", "Central Midfield"),
+    "am": ("Milieux", "Attacking Midfield"), "am-l": ("Milieux", "Attacking Midfield"), "am-r": ("Milieux", "Attacking Midfield"),
+    "lm": ("Milieux", "Left Midfield"), "rm": ("Milieux", "Right Midfield"),
+    "lw": ("Attaquants", "Left Winger"), "rw": ("Attaquants", "Right Winger"),
+    "cf": ("Attaquants", "Centre-Forward"), "cf-l": ("Attaquants", "Centre-Forward"), "cf-r": ("Attaquants", "Centre-Forward"),
 }
 
 CLUB_ID_ALIASES: dict[int, str] = {
@@ -64,6 +87,8 @@ CLUB_ID_ALIASES: dict[int, str] = {
     27: "FC Bayern München",
     12: "Roma",
     631: "Chelsea FC",
+    1005: "US Lecce",
+    89: "1.FC Union Berlin",
 }
 
 DEFAULT_NAME_ALIASES: dict[str, str] = {
@@ -209,7 +234,33 @@ def canonical_team(
         if len(s_key) >= 6 and (s_key in m_key or m_key in s_key):
             return s_label
 
-    return mapped
+    return (standings_label_for(mapped, standings_map) if standings_map else "") or mapped
+
+
+# Mots d'« habillage » d'un nom de club, ignorés pour savoir si deux libellés désignent le même club
+TEAM_GENERIC_TOKENS = {
+    "fc", "ac", "as", "us", "afc", "cf", "sc", "ss", "ssc", "rc", "rcd", "ud", "cd", "sd", "ca",
+    "fsv", "sv", "vfl", "vfb", "tsg", "ogc", "ssd", "calcio", "club", "de", "1",
+}
+
+
+def team_core_key(label: object) -> str:
+    tokens = [t for t in norm_text(label).split() if t not in TEAM_GENERIC_TOKENS]
+    return " ".join(tokens) or norm_text(label)
+
+
+def standings_label_for(label: object, standings_map: dict[str, str]) -> str:
+    """Libellé du classement qui désigne le même club que `label`, ou "" s'il n'y en a pas (ou pas un seul)."""
+    key = norm_text(label)
+    if key in standings_map:
+        return standings_map[key]
+    core = team_core_key(label)
+    found = {lab for k, lab in standings_map.items() if team_core_key(k) == core}
+    return next(iter(found)) if len(found) == 1 else ""
+
+
+def team_in_standings(label: object, standings_map: dict[str, str]) -> bool:
+    return not standings_map or bool(standings_label_for(label, standings_map))
 
 
 def canonical_player_norm(name: object, name_aliases: dict[str, str] | None = None) -> str:
@@ -292,6 +343,9 @@ def map_tm_position(position: str, position_group: str = "") -> tuple[str, str]:
     if raw_norm in {"sub", "substitutes", "bench", "remplacant"}:
         return "Poste non précisé", "Non précisé"
 
+    code = RAW_POSITION_CODES.get(raw_norm.replace(" ", "-"))
+    if code:
+        return code
     if any(k in key for k in ("goalkeeper", "keeper", "gardien", "gk")) or raw_norm in {"g", "gk"}:
         return "Gardiens", raw_pos or "Goalkeeper"
     if any(
@@ -478,50 +532,79 @@ def _find_tm_match(
 ) -> tuple[dict, bool]:
     t_key = norm_text(team)
     p_key = canonical_player_norm(name, name_aliases)
+    p_mk = player_match_key(name, name_aliases)
 
-    # 1. Correspondance exacte club + nom
     if (t_key, p_key) in tm_lookup:
         return tm_lookup[(t_key, p_key)], False
 
     team_entries = tm_by_team.get(t_key, [])
     p_tokens = set(p_key.split())
-    p_mk = player_match_key(name, name_aliases)
 
-    # 2. Même club + inclusion de tokens
-    for entry_norm, entry in team_entries:
-        e_tokens = set(entry_norm.split())
-        if p_tokens and (p_tokens.issubset(e_tokens) or e_tokens.issubset(p_tokens)):
-            return entry, False
-        if player_match_key(entry.get("player", ""), name_aliases) == p_mk and p_mk:
-            return entry, False
+    def tokens_of(entry: dict) -> set[str]:
+        return set(canonical_player_norm(entry.get("player", ""), name_aliases).split())
 
-    # 3. Même club + similarité très stricte (évite de confondre deux joueurs différents)
-    best_score = 0.0
-    best_entry: dict | None = None
-    for entry_norm, entry in team_entries:
-        score = SequenceMatcher(None, p_key, entry_norm).ratio()
-        if score > best_score:
-            best_score = score
-            best_entry = entry
-    if best_entry is not None and best_score >= 0.86:
-        return best_entry, False
+    def first_names_compatible(entry: dict) -> bool:
+        a = p_key.split()
+        b = canonical_player_norm(entry.get("player", ""), name_aliases).split()
+        if len(a) < 2 or len(b) < 2:
+            return True
+        f1, f2 = a[0], b[0]
+        return f1 == f2 or f1.startswith(f2) or f2.startswith(f1) or SequenceMatcher(None, f1, f2).ratio() >= 0.80
 
-    # Plus aucun fallback entre clubs différents :
-    # on n'associe pas une fiche Transfermarkt d'un autre club (évite Adam Ilic -> Andrej Ilić, etc.).
+    # 1. Même nom de famille, même initiale et prénoms compatibles (seulement si un seul joueur du club correspond)
+    if p_mk:
+        same_key = [
+            e for _, e in team_entries
+            if player_match_key(e.get("player", ""), name_aliases) == p_mk and first_names_compatible(e)
+        ]
+        if len(same_key) == 1:
+            return same_key[0], False
+        same_key = [e for e in same_key if tokens_of(e) == p_tokens]
+        if len(same_key) == 1:
+            return same_key[0], False
+
+    # 2. Les mots d'un nom sont contenus dans l'autre (idem : un seul candidat)
+    inside = [e for _, e in team_entries if p_tokens and (p_tokens <= tokens_of(e) or tokens_of(e) <= p_tokens)]
+    if len(inside) == 1:
+        return inside[0], False
+    inside = [e for e in inside if tokens_of(e) == p_tokens]
+    if len(inside) == 1:
+        return inside[0], False
+
+    # 3. Ressemblance >= 0.90, avec un gagnant net
+    scored = sorted(
+        ((SequenceMatcher(None, p_key, entry_norm).ratio(), entry) for entry_norm, entry in team_entries),
+        key=lambda x: x[0],
+        reverse=True,
+    )
+    if scored and scored[0][0] >= 0.90 and (len(scored) == 1 or scored[1][0] < scored[0][0] - 0.05):
+        return scored[0][1], False
+
     return {}, False
 
 
 def _apply_tm_fixed_fields(target: dict, tm: dict) -> None:
     if not tm:
         return
-    if tm.get("player"):
-        target["player"] = tm["player"]
+    tm_name = str(tm.get("player") or "").strip()
+    cur_name = str(target.get("player") or "").strip()
+    if tm_name and cur_name:
+        if SequenceMatcher(None, norm_text(tm_name), norm_text(cur_name)).ratio() >= 0.90:
+            target["player"] = tm_name
     for field in FIXED_TM_FIELDS:
         val = tm.get(field)
         if val not in (None, "", "Poste non précisé"):
             target[field] = val
     target["_from_tm"] = True
     target["is_gk"] = target.get("position_group") == "Gardiens"
+
+
+def _same_person(a: object, b: object) -> bool:
+    na, nb = norm_text(a), norm_text(b)
+    if not na or not nb:
+        return True
+    ta, tb = set(na.split()), set(nb.split())
+    return SequenceMatcher(None, na, nb).ratio() >= 0.80 or ta <= tb or tb <= ta
 
 
 def _dedupe_players(players: list[dict], name_aliases: dict[str, str]) -> list[dict]:
@@ -538,6 +621,9 @@ def _dedupe_players(players: list[dict], name_aliases: dict[str, str]) -> list[d
         url_val = _clean_str(p.get("url"))
         if url_val and url_val in url_to_key:
             key = url_to_key[url_val]
+
+        if key in merged and not _same_person(merged[key].get("player"), p.get("player")):
+            key = (key[0], f"{key[1]}|{canonical_player_norm(p.get('player', ''), name_aliases)}")
 
         if key not in merged:
             item = dict(p)
@@ -654,6 +740,7 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
     seen_keys: set[tuple[str, str]] = set()
     tm_matched_count = 0
     tm_fallback_count = 0
+    tm_rejects: list[dict] = []
 
     if raw_csv.exists():
         df = _read_csv_smart(raw_csv)
@@ -697,15 +784,19 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                 }
             )
             work = work[(work["player"] != "") & (work["team"] != "")].copy()
+            if not c_cs:
+                is_keeper = work["position"].str.upper().isin(GK_POSITION_CODES)
+                work["clean_sheets"] = (
+                    is_keeper & (work["minutes"] >= MIN_CLEAN_SHEET_MINUTES) & (work["goals_conceded"] == 0)
+                ).astype(float)
             work["match_key"] = work["gw"] + "|" + work["date"] + "|" + work["team"]
             work["played_flag"] = (
                 (work["minutes"] > 0) | (work["goals"] > 0) | (work["assists"] > 0) | (work["saves"] > 0)
             ).astype(int)
 
-            has_pid = work["player_id"].ne("") & work["player_id"].str.lower().ne("nan")
             work["group_key"] = [
-                f"id:{pid}" if ok else f"name:{player_match_key(pl, name_aliases)}|{norm_text(tm)}"
-                for pid, pl, tm, ok in zip(work["player_id"], work["player"], work["team"], has_pid)
+                f"name:{player_match_key(pl, name_aliases)}|{norm_text(tm)}"
+                for pl, tm in zip(work["player"], work["team"])
             ]
 
             for _, grp in work.groupby("group_key", sort=False):
@@ -736,6 +827,16 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                 tm, is_fallback = _find_tm_match(
                     tm_lookup, tm_by_team, tm_by_norm_name, tm_by_key, team, name, name_aliases
                 )
+
+                if tm:
+                    tm_name_ratio = SequenceMatcher(None, norm_text(tm.get("player", "")), norm_text(name)).ratio()
+                    if tm_name_ratio < 0.80:
+                        tm_rejects.append({"team": team, "player": name, "tm_player": tm.get("player", ""), "reason": f"nom trop différent ({tm_name_ratio:.2f})"})
+                        tm = {}
+                    elif not team_in_standings(tm.get("team", ""), standings_map):
+                        tm_rejects.append({"team": team, "player": name, "tm_player": tm.get("player", ""), "reason": f"club TM « {tm.get('team', '')} » absent du classement"})
+                        tm = {}
+
                 fallback_group, fallback_label = map_tm_position(raw_pos)
                 has_tm = bool(tm)
                 if has_tm:
@@ -761,17 +862,17 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
 
                 players.append(
                     {
-                        "player": tm.get("player") or name,
+                        "player": name if not has_tm else (tm.get("player") or name),
                         "team": team,
                         "position": pos_label,
                         "position_group": pos_group,
-                        "foot": tm.get("foot", ""),
-                        "market_value_eur": tm.get("market_value_eur"),
-                        "market_value_date": tm.get("market_value_date", ""),
-                        "height_cm": tm.get("height_cm"),
-                        "age": tm.get("age"),
-                        "nationality": tm.get("nationality", ""),
-                        "shirt_number": tm.get("shirt_number", ""),
+                        "foot": tm.get("foot", "") if has_tm else "",
+                        "market_value_eur": tm.get("market_value_eur") if has_tm else None,
+                        "market_value_date": tm.get("market_value_date", "") if has_tm else "",
+                        "height_cm": tm.get("height_cm") if has_tm else None,
+                        "age": tm.get("age") if has_tm else None,
+                        "nationality": tm.get("nationality", "") if has_tm else "",
+                        "shirt_number": tm.get("shirt_number", "") if has_tm else "",
                         **_tm_fields(tm, club_mismatch=is_fallback),
                         "_from_tm": has_tm,
                         "is_gk": is_gk,
@@ -795,6 +896,13 @@ def build_players_and_leaderboards(root: Path, league: str, limit: int = 30) -> 
                         "gk_score": gk_score,
                     }
                 )
+
+    audit_path = root / "data" / f"audit_tm_rejects_{league}.csv"
+    if tm_rejects:
+        pd.DataFrame(tm_rejects).to_csv(audit_path, index=False, encoding="utf-8")
+        print(f"[warn] {len(tm_rejects)} fiches Transfermarkt rejetées (joueurs conservés, sans fiche) -> {audit_path.name}")
+    elif audit_path.exists():
+        audit_path.unlink()
 
     league_teams = set(standings_map.keys())
     for (t_norm, _), tm in tm_lookup.items():
