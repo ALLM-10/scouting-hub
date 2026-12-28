@@ -1507,27 +1507,27 @@
     "matchday": 17,
     "home_team": "Coventry City",
     "away_team": "Chelsea",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 1,
+    "away_goals": 3,
+    "status": "finished"
   },
   {
     "date": "2026-12-27",
     "matchday": 17,
     "home_team": "Crystal Palace",
     "away_team": "Arsenal",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 1,
+    "away_goals": 1,
+    "status": "finished"
   },
   {
     "date": "2026-12-27",
     "matchday": 17,
     "home_team": "Manchester United",
     "away_team": "Nottingham Forest",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 2,
+    "away_goals": 0,
+    "status": "finished"
   },
   {
     "date": "2026-12-29",
