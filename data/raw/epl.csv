@@ -169,16 +169,16 @@ date,matchday,home_team,away_team,home_goals,away_goals,status
 2026-12-27,17,Coventry,Chelsea,1,3,finished
 2026-12-27,17,Crystal Palace,Arsenal,1,1,finished
 2026-12-27,17,Man Utd,Nott'm Forest,2,0,finished
-2026-12-29,18,Everton,Man City,,,scheduled
-2026-12-29,18,Hull,Leeds,,,scheduled
-2026-12-29,18,Spurs,Brighton,,,scheduled
-2026-12-30,18,Aston Villa,Liverpool,,,scheduled
-2026-12-30,18,Coventry,Brentford,,,scheduled
-2026-12-30,18,Crystal Palace,Bournemouth,,,scheduled
-2026-12-30,18,Fulham,Arsenal,,,scheduled
-2026-12-30,18,Ipswich,Chelsea,,,scheduled
-2026-12-30,18,Man Utd,Sunderland,,,scheduled
-2026-12-30,18,Newcastle,Nott'm Forest,,,scheduled
+2026-12-29,18,Everton,Man City,0,0,finished
+2026-12-29,18,Hull,Leeds,0,5,finished
+2026-12-29,18,Spurs,Brighton,1,1,finished
+2026-12-30,18,Aston Villa,Liverpool,2,5,finished
+2026-12-30,18,Coventry,Brentford,1,3,finished
+2026-12-30,18,Crystal Palace,Bournemouth,0,2,finished
+2026-12-30,18,Fulham,Arsenal,1,2,finished
+2026-12-30,18,Ipswich,Chelsea,0,4,finished
+2026-12-30,18,Man Utd,Sunderland,2,0,finished
+2026-12-30,18,Newcastle,Nott'm Forest,2,2,finished
 2027-01-01,19,Leeds,Everton,,,scheduled
 2027-01-02,19,Arsenal,Ipswich,,,scheduled
 2027-01-02,19,Bournemouth,Aston Villa,,,scheduled
