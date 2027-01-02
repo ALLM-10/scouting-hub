@@ -1624,9 +1624,9 @@
     "matchday": 19,
     "home_team": "Leeds United",
     "away_team": "Everton",
-    "home_goals": null,
-    "away_goals": null,
-    "status": "scheduled"
+    "home_goals": 3,
+    "away_goals": 1,
+    "status": "finished"
   },
   {
     "date": "2027-01-02",
